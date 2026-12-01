@@ -505,19 +505,68 @@ export function EditorialGuideTemplate({
                                 </div>
                               </div>
 
-                              <div className="flex items-center justify-between pt-2.5 border-t border-slate-100">
-                                <span className="text-[11px] text-slate-600 truncate pr-2">
+                              <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-slate-100">
+                                <span className="text-[11px] text-slate-600 truncate max-w-[160px]">
                                   {m.focus}
                                 </span>
-                                <Link
-                                  href="/free-mentorship-session"
-                                  className="text-xs font-bold text-[#2563EB] hover:underline shrink-0"
-                                >
-                                  Talk Free →
-                                </Link>
+                                <div className="flex items-center gap-2 shrink-0">
+                                  <Link
+                                    href="/book-call"
+                                    className="px-2.5 py-1 rounded-lg bg-[#2563EB] hover:bg-[#1D4ED8] text-white text-[11px] font-bold transition-colors"
+                                  >
+                                    Book 1:1 →
+                                  </Link>
+                                  <Link
+                                    href="/cohort"
+                                    className="px-2.5 py-1 rounded-lg border border-blue-200 bg-blue-50/70 hover:bg-blue-100 text-[#2B3A67] text-[11px] font-bold transition-colors"
+                                  >
+                                    Cohort
+                                  </Link>
+                                </div>
                               </div>
                             </div>
                           ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {/* Second Mid-Article Senior Profile + 1:1 vs Cohort Choice after Section 6 */}
+                    {idx === 5 && (
+                      <div className="my-8 rounded-2xl border border-blue-200 bg-gradient-to-r from-blue-50/70 via-white to-[#F8FAFC] p-5 sm:p-6 shadow-sm">
+                        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                          <div className="flex items-start gap-3.5">
+                            <div className="w-12 h-12 rounded-full bg-[#2B3A67] text-white font-bold text-sm flex items-center justify-center shrink-0">
+                              {isJee ? "VK" : "AK"}
+                            </div>
+                            <div>
+                              <span className="inline-block text-[10px] font-bold uppercase tracking-wider text-[#2563EB] bg-blue-100 px-2 py-0.5 rounded-full mb-1">
+                                {isJee ? "IIT Kanpur • Senior Mentor" : "AIIMS Jodhpur • Senior Mentor"}
+                              </span>
+                              <h4 className="text-base sm:text-lg font-bold text-[#14181F] leading-snug">
+                                {isJee
+                                  ? "Want Personal Help Fixing Your Mock Scores & Backlogs?"
+                                  : "Want a Topper to Audit Your NCERT & Mock Errors?"}
+                              </h4>
+                              <p className="text-xs sm:text-sm text-slate-600 mt-1">
+                                Choose a 1-on-1 call with a verified senior or join a focused 30-student mentor cohort.
+                              </p>
+                            </div>
+                          </div>
+
+                          <div className="flex flex-wrap sm:flex-col gap-2 shrink-0">
+                            <Link
+                              href="/book-call"
+                              className="px-4 py-2.5 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] text-white text-xs font-bold text-center transition-colors"
+                            >
+                              Book 1:1 Call (₹0) →
+                            </Link>
+                            <Link
+                              href="/cohort"
+                              className="px-4 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-[#2B3A67] text-xs font-bold text-center transition-colors"
+                            >
+                              Explore Mentor Cohorts →
+                            </Link>
+                          </div>
                         </div>
                       </div>
                     )}

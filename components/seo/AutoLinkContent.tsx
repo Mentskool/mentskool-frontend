@@ -170,6 +170,24 @@ const KEYWORD_MAP: KeywordMapping[] = [
   { pattern: /molecular basis of inheritance/i, href: "/neet-molecular-basis-of-inheritance-dna-rna-scoring" },
   { pattern: /biotechnology.*pcr guide/i, href: "/neet-biotechnology-principles-and-applications-pcr-guide" },
   { pattern: /microbes in human welfare/i, href: "/neet-microbes-in-human-welfare-easy-marks-chapter" },
+
+  { pattern: /error analysis and significant figures/i, href: "/jee-main-error-analysis-and-significant-figures" },
+  { pattern: /salt analysis.*qualitative/i, href: "/jee-main-salt-analysis-qualitative-analysis-shortcuts" },
+  { pattern: /binomial theorem.*coefficient/i, href: "/jee-main-binomial-theorem-coefficient-extraction-tricks" },
+  { pattern: /definite integration.*properties/i, href: "/jee-main-definite-integration-properties-shortcut-list" },
+  { pattern: /jee main.*time management/i, href: "/jee-main-time-management-30-questions-per-hour-drill" },
+  { pattern: /how to analyze.*jee mock test/i, href: "/how-to-analyze-jee-mock-test-properly-step-by-step" },
+  { pattern: /c3.*c4.*cam/i, href: "/neet-photosynthesis-c3-c4-cam-comparison-chart" },
+  { pattern: /glycolysis.*krebs/i, href: "/neet-respiration-in-plants-glycolysis-krebs-etc-chart" },
+  { pattern: /ray optics.*mirror.*lens/i, href: "/neet-physics-ray-optics-mirror-lens-formula-shortcuts" },
+  { pattern: /current electricity.*circuit/i, href: "/neet-physics-current-electricity-circuit-solving-tricks" },
+  { pattern: /coordination compounds.*isomerism/i, href: "/neet-chemistry-coordination-compounds-isomerism-types" },
+  { pattern: /nernst equation/i, href: "/neet-chemistry-electrochemistry-nernst-equation-problems" },
+  { pattern: /assertion-reason/i, href: "/neet-assertion-reason-questions-solving-technique" },
+  { pattern: /neet 700\+? marks strategy/i, href: "/neet-700-marks-strategy-from-scratch-12-months-plan" },
+  { pattern: /neet 650\+? marks strategy/i, href: "/neet-650-marks-strategy-6-month-plan-for-dropper" },
+  { pattern: /ncert line-by-line/i, href: "/how-to-build-ncert-line-by-line-reading-habit-neet" },
+  { pattern: /omr sheet filling/i, href: "/neet-omr-sheet-filling-tips-and-common-mistakes" },
 ];
 
 /**
