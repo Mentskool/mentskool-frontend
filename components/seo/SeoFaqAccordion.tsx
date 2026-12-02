@@ -14,6 +14,8 @@ interface SeoFaqAccordionProps {
   faqs?: FaqItem[];
   items?: FaqItem[];
   hideHeader?: boolean;
+  /** Emit FAQPage JSON-LD only on pages that do not already include FAQPage in their page-level graph. */
+  includeSchema?: boolean;
 }
 
 export function SeoFaqAccordion({
@@ -22,6 +24,7 @@ export function SeoFaqAccordion({
   faqs,
   items,
   hideHeader,
+  includeSchema = false,
 }: SeoFaqAccordionProps) {
   const faqList = faqs || items || [];
   const [openIndex, setOpenIndex] = useState<number | null>(0);
@@ -30,18 +33,20 @@ export function SeoFaqAccordion({
     setOpenIndex(openIndex === idx ? null : idx);
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqList.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.answer,
-      },
-    })),
-  };
+  const faqSchema = includeSchema
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faqList.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      }
+    : null;
 
   const shouldShowHeader = !hideHeader && (title ? true : !items);
   const displayTitle = title || "Frequently Asked Questions";
@@ -51,10 +56,12 @@ export function SeoFaqAccordion({
 
   return (
     <div className={`w-full ${shouldShowHeader ? "my-16" : ""}`}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <div className="max-w-4xl mx-auto">
         {shouldShowHeader && (
           <div className="text-center mb-10 space-y-3">

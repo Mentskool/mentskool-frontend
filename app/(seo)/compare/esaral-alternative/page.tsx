@@ -188,6 +188,7 @@ export default function ESaralAlternativePage() {
               faqs={faqs}
               title="Frequently Asked Questions: eSaral vs Mentskool"
               subtitle="Clear comparison of mentorship structure, pricing, and independent coaching support."
+              includeSchema
             />
           </section>
 

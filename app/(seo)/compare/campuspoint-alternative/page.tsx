@@ -142,14 +142,6 @@ export default function CampusPointAlternativePage() {
           "India's premier 1-on-1 strategic mentorship platform connecting JEE & NEET aspirants with verified IIT and AIIMS rankers.",
       },
       {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://mentskool.com" },
-          { "@type": "ListItem", position: 2, name: "Comparisons", item: "https://mentskool.com/#comparisons" },
-          { "@type": "ListItem", position: 3, name: "CampusPoint Alternative", item: "https://mentskool.com/compare/campuspoint-alternative" },
-        ],
-      },
-      {
         "@type": "Service",
         name: "CampusPoint Alternative - 1:1 Verified Ranker Mentorship",
         serviceType: "Competitive Exam Mentorship & Strategy Audit",

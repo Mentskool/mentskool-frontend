@@ -99,14 +99,17 @@ export default function JeetneetiAlternativePage() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Product",
+        "@type": "Service",
         name: "Mentskool Mentorship Platform — Alternative to JeetNeeti",
+        serviceType: "1-on-1 Competitive Exam Mentorship",
         description:
           "High-accountability 1-on-1 mentorship with verified IIT and AIIMS rankers, flexible monthly pricing, and automated task efficiency scoring.",
-        brand: {
-          "@type": "Brand",
+        provider: {
+          "@type": "EducationalOrganization",
           name: "Mentskool",
+          url: "https://mentskool.com",
         },
+        areaServed: "IN",
       },
       {
         "@type": "FAQPage",
