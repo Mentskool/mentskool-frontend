@@ -126,50 +126,74 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function MentorPage({ params }: PageProps) {
   const mentor = await fetchMentor(params.id);
 
-  // Schema.org Person & Service Structured Data for Google Knowledge Graph
-  const jsonLd = mentor
-    ? {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        name: mentor.full_name,
-        description: mentor.bio,
-        image: mentor.avatar_url || undefined,
-        jobTitle: `${CATEGORY_LABELS[mentor.category] || "Academic"} Mentor`,
-        alumniOf: mentor.college
-          ? {
-              "@type": "CollegeOrUniversity",
-              name: mentor.college,
-            }
-          : undefined,
-        knowsAbout: [
-          CATEGORY_LABELS[mentor.category],
-          mentor.college,
-          mentor.exam_rank,
-          "Mentorship",
-          "Competitive Exam Preparation",
-        ].filter(Boolean),
-        url: `${SITE_URL}/mentors/${mentor.slug || mentor.user_id}`,
-        aggregateRating:
-          mentor.rating_avg && mentor.review_count && mentor.review_count > 0
-            ? {
-                "@type": "AggregateRating",
-                ratingValue: Number(mentor.rating_avg).toFixed(1),
-                reviewCount: mentor.review_count,
-                bestRating: "5",
-                worstRating: "1",
-              }
-            : undefined,
-        offers: {
-          "@type": "Offer",
-          price: Number(mentor.price_per_month) || 0,
-          priceCurrency: "INR",
-          availability:
-            mentor.available_seats > 0
-              ? "https://schema.org/InStock"
-              : "https://schema.org/SoldOut",
-        },
-      }
+  const mentorUrl = mentor
+    ? `${SITE_URL}/mentors/${mentor.slug || mentor.user_id}`
     : null;
+
+  // Schema.org Person & Service Structured Data for Google Knowledge Graph
+  const jsonLd =
+    mentor && mentorUrl
+      ? {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Person",
+              "@id": `${mentorUrl}#person`,
+              name: mentor.full_name,
+              description: mentor.bio,
+              image: mentor.avatar_url || undefined,
+              jobTitle: `${CATEGORY_LABELS[mentor.category] || "Academic"} Mentor`,
+              alumniOf: mentor.college
+                ? {
+                    "@type": "CollegeOrUniversity",
+                    name: mentor.college,
+                  }
+                : undefined,
+              knowsAbout: [
+                CATEGORY_LABELS[mentor.category],
+                mentor.college,
+                mentor.exam_rank,
+                "Mentorship",
+                "Competitive Exam Preparation",
+              ].filter(Boolean),
+              url: mentorUrl,
+            },
+            {
+              "@type": "Service",
+              "@id": `${mentorUrl}#service`,
+              name: `1:1 Mentorship with ${mentor.full_name}`,
+              serviceType: `${CATEGORY_LABELS[mentor.category] || "Academic"} Mentorship`,
+              description: mentor.bio,
+              url: mentorUrl,
+              areaServed: "IN",
+              provider: {
+                "@id": `${mentorUrl}#person`,
+              },
+              aggregateRating:
+                mentor.rating_avg &&
+                mentor.review_count &&
+                mentor.review_count > 0
+                  ? {
+                      "@type": "AggregateRating",
+                      ratingValue: Number(mentor.rating_avg).toFixed(1),
+                      reviewCount: mentor.review_count,
+                      bestRating: "5",
+                      worstRating: "1",
+                    }
+                  : undefined,
+              offers: {
+                "@type": "Offer",
+                price: Number(mentor.price_per_month) || 0,
+                priceCurrency: "INR",
+                availability:
+                  mentor.available_seats > 0
+                    ? "https://schema.org/InStock"
+                    : "https://schema.org/SoldOut",
+              },
+            },
+          ],
+        }
+      : null;
 
   const fallbackInfo = !mentor ? parseMentorSlug(params.id) : null;
 

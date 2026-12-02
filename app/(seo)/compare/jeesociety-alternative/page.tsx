@@ -99,14 +99,17 @@ export default function JeeSocietyAlternativePage() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Product",
+        "@type": "Service",
         name: "Mentskool Mentorship Platform — Alternative to JEE Society",
+        serviceType: "1-on-1 Competitive Exam Mentorship",
         description:
           "Dual-mode 1:1 mentorship and small-cohort live problem-solving with verified IIT and AIIMS rankers, 94% efficiency scoring, and atomic 30-student cohort caps.",
-        brand: {
-          "@type": "Brand",
+        provider: {
+          "@type": "EducationalOrganization",
           name: "Mentskool",
+          url: "https://mentskool.com",
         },
+        areaServed: "IN",
       },
       {
         "@type": "FAQPage",

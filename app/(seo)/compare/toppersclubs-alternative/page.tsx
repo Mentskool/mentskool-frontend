@@ -99,14 +99,17 @@ export default function ToppersclubsAlternativePage() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Product",
+        "@type": "Service",
         name: "Mentskool Mentorship Platform — Alternative to ToppersClubs",
+        serviceType: "1-on-1 Competitive Exam Mentorship",
         description:
           "Structured preparation workspace with verified deadlines, 94% efficiency scoring, and 1:1 strategy calls with verified IIT and AIIMS rankers.",
-        brand: {
-          "@type": "Brand",
+        provider: {
+          "@type": "EducationalOrganization",
           name: "Mentskool",
+          url: "https://mentskool.com",
         },
+        areaServed: "IN",
       },
       {
         "@type": "FAQPage",

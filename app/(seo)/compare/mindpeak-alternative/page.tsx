@@ -142,14 +142,6 @@ export default function MindpeakAlternativePage() {
           "India's premier 1-on-1 strategic mentorship platform connecting JEE & NEET aspirants with verified IIT and AIIMS rankers.",
       },
       {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://mentskool.com" },
-          { "@type": "ListItem", position: 2, name: "Comparisons", item: "https://mentskool.com/#comparisons" },
-          { "@type": "ListItem", position: 3, name: "Mindpeak Alternative", item: "https://mentskool.com/compare/mindpeak-alternative" },
-        ],
-      },
-      {
         "@type": "Service",
         name: "Mindpeak Alternative - Transparent 1:1 Ranker Mentorship",
         serviceType: "Competitive Exam Mentorship & Strategy Audit",

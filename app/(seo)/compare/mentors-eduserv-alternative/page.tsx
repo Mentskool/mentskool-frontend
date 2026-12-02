@@ -185,6 +185,7 @@ export default function MentorsEduservAlternativePage() {
               faqs={faqs}
               title="Frequently Asked Questions: Mentors Eduserv vs Mentskool"
               subtitle="Clear answers about curriculum fit, mentor credentials, and 1:1 strategy sessions."
+              includeSchema
             />
           </section>
 

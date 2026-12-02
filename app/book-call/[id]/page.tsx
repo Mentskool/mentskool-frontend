@@ -99,39 +99,63 @@ export default async function BookCallMentorPage({ params }: PageProps) {
   const mentor = await fetchMentor1on1(params.id);
   const trackInfo = getMentorTrackLabel(mentor);
 
-  const jsonLd = mentor
-    ? {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        name: mentor.name,
-        description: mentor.bio,
-        image: mentor.avatar_url || undefined,
-        jobTitle: trackInfo.headline,
-        alumniOf: mentor.college
-          ? {
-              "@type": "CollegeOrUniversity",
-              name: mentor.college,
-            }
-          : undefined,
-        url: `${SITE_URL}/book-call/${mentor.slug || mentor.mentor_id}`,
-        aggregateRating:
-          mentor.rating && mentor.total_reviews && mentor.total_reviews > 0
-            ? {
-                "@type": "AggregateRating",
-                ratingValue: Number(mentor.rating).toFixed(1),
-                reviewCount: mentor.total_reviews,
-                bestRating: "5",
-                worstRating: "1",
-              }
-            : undefined,
-        offers: {
-          "@type": "Offer",
-          price: Number(mentor.one_on_one_price) || 0,
-          priceCurrency: "INR",
-          availability: "https://schema.org/InStock",
-        },
-      }
+  const callUrl = mentor
+    ? `${SITE_URL}/book-call/${mentor.slug || mentor.mentor_id}`
     : null;
+
+  const jsonLd =
+    mentor && callUrl
+      ? {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Person",
+              "@id": `${callUrl}#person`,
+              name: mentor.name,
+              description: mentor.bio,
+              image: mentor.avatar_url || undefined,
+              jobTitle: trackInfo.headline,
+              alumniOf: mentor.college
+                ? {
+                    "@type": "CollegeOrUniversity",
+                    name: mentor.college,
+                  }
+                : undefined,
+              url: callUrl,
+            },
+            {
+              "@type": "Service",
+              "@id": `${callUrl}#service`,
+              name: `1:1 Strategy Call with ${mentor.name}`,
+              serviceType: "1-on-1 Academic Mentorship Video Consultation",
+              description: mentor.bio,
+              url: callUrl,
+              areaServed: "IN",
+              provider: {
+                "@id": `${callUrl}#person`,
+              },
+              aggregateRating:
+                mentor.rating &&
+                mentor.total_reviews &&
+                mentor.total_reviews > 0
+                  ? {
+                      "@type": "AggregateRating",
+                      ratingValue: Number(mentor.rating).toFixed(1),
+                      reviewCount: mentor.total_reviews,
+                      bestRating: "5",
+                      worstRating: "1",
+                    }
+                  : undefined,
+              offers: {
+                "@type": "Offer",
+                price: Number(mentor.one_on_one_price) || 0,
+                priceCurrency: "INR",
+                availability: "https://schema.org/InStock",
+              },
+            },
+          ],
+        }
+      : null;
 
   return (
     <>

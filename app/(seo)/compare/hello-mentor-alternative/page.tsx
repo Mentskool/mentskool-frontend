@@ -179,6 +179,7 @@ export default function HelloMentorAlternativePage() {
               faqs={faqs}
               title="Frequently Asked Questions: Hello Mentor vs Mentskool"
               subtitle="Everything you need to know about academic mentorship vs medical admission counselling."
+              includeSchema
             />
           </section>
 

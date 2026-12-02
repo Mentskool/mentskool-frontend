@@ -105,14 +105,17 @@ export default function MentorPrepAlternativePage() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Product",
+        "@type": "Service",
         name: "Mentskool Mentorship Platform — Alternative to Mentor Prep",
+        serviceType: "1-on-1 Competitive Exam Mentorship",
         description:
           "High-accountability 1-on-1 mentorship for JEE & NEET with verified IIT and AIIMS rankers, daily task audits, and 30-student cohort limits.",
-        brand: {
-          "@type": "Brand",
+        provider: {
+          "@type": "EducationalOrganization",
           name: "Mentskool",
+          url: "https://mentskool.com",
         },
+        areaServed: "IN",
       },
       {
         "@type": "FAQPage",

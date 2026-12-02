@@ -98,14 +98,17 @@ export default function PwDishaAlternativePage() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Product",
+        "@type": "Service",
         name: "Mentskool Mentorship Platform — Alternative to PW Disha",
+        serviceType: "1-on-1 Competitive Exam Mentorship",
         description:
           "Intimate 30-student cohort 1-on-1 mentorship with verified IIT and AIIMS rankers, personal Google Meet strategy calls, and dynamic efficiency scoring.",
-        brand: {
-          "@type": "Brand",
+        provider: {
+          "@type": "EducationalOrganization",
           name: "Mentskool",
+          url: "https://mentskool.com",
         },
+        areaServed: "IN",
       },
       {
         "@type": "FAQPage",

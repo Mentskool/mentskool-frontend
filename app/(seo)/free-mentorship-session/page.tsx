@@ -168,6 +168,7 @@ export default function FreeMentorshipSessionPage() {
               faqs={freeSessionFaqs}
               title="Frequently Asked Questions: Free Mentorship Consultation"
               subtitle="Everything you need to know about claiming your free strategy session."
+              includeSchema
             />
           </section>
 
