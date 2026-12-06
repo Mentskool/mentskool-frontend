@@ -23,7 +23,7 @@ import { HeroGridBackground } from "@/components/HeroGridBackground";
 export const metadata: Metadata = {
   title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool Resources",
   description:
-    "Browse 730+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
+    "Browse 770+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
   keywords: [
     "JEE study guide",
     "NEET preparation guide",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool",
     description:
-      "730+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
+      "770+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
     url: "https://mentskool.com/resources",
     siteName: "Mentskool",
     images: [
@@ -828,6 +828,64 @@ const categories: Category[] = [
       { label: "Mock Score Plateau Fix", href: "/neet-mock-test-score-not-improving-troubleshooting", badge: "NEET Guide" },
     ],
   },
+  {
+    title: "JEE Lifestyle, Habits & Free Resources",
+    icon: <Target className="w-5 h-5" />,
+    description: "20 comprehensive upGrad-style JEE guides covering 95–99.9 percentile jumps, hostel vs home, health, and free resources.",
+    colorClass: "text-sky-400",
+    borderColor: "border-sky-500/30",
+    guides: [
+      { label: "Handle Breakup During JEE Prep", href: "/how-to-handle-breakup-during-jee-preparation", badge: "JEE Guide" },
+      { label: "Sunday Revision Strategy for JEE", href: "/sunday-revision-strategy-for-jee-weekly-consolidation", badge: "JEE Guide" },
+      { label: "Bounce Back From 60 to 95+ Percentile", href: "/how-to-bounce-back-from-200-to-250-percentile-in-jee", badge: "JEE Guide" },
+      { label: "95 to 99 Percentile Plateau Fix", href: "/how-to-go-from-95-to-99-percentile-in-jee-main", badge: "JEE Guide" },
+      { label: "99.9 Percentile Topper Habits", href: "/how-to-crack-99-9-percentile-in-jee-main-topper-habits", badge: "JEE Guide" },
+      { label: "JEE Plan With Working Parents", href: "/study-plan-for-working-parents-child-preparing-for-jee", badge: "JEE Guide" },
+      { label: "Hostel vs Home Prep for JEE", href: "/hostel-life-vs-home-preparation-for-jee-which-is-better", badge: "JEE Guide" },
+      { label: "Night Owl vs Early Bird JEE Schedule", href: "/night-owl-vs-early-bird-study-schedule-for-jee", badge: "JEE Guide" },
+      { label: "ADHD-Friendly JEE Study Guide", href: "/how-to-study-with-adhd-for-jee-preparation", badge: "JEE Guide" },
+      { label: "Restart After Long Study Break", href: "/how-to-recover-from-long-study-break-during-jee", badge: "JEE Guide" },
+      { label: "JEE Diet & Nutrition Guide", href: "/jee-preparation-diet-and-nutrition-for-peak-focus", badge: "JEE Guide" },
+      { label: "Exercise & Fitness During JEE", href: "/exercise-and-physical-fitness-during-jee-preparation", badge: "JEE Guide" },
+      { label: "Optimal JEE Sleep Schedule", href: "/sleep-schedule-for-jee-aspirants-how-much-is-enough", badge: "JEE Guide" },
+      { label: "Breathing & Meditation for JEE Stress", href: "/meditation-and-breathing-exercises-for-exam-stress", badge: "JEE Guide" },
+      { label: "Survive Toxic Coaching Culture", href: "/how-to-deal-with-toxic-coaching-environment", badge: "JEE Guide" },
+      { label: "Kota Loneliness & Coping Guide", href: "/kota-student-loneliness-and-coping-strategies", badge: "JEE Guide" },
+      { label: "Leave Coaching vs Self-Study", href: "/when-to-leave-coaching-and-switch-to-self-study", badge: "JEE Guide" },
+      { label: "Using YouTube Effectively for JEE", href: "/how-to-use-youtube-lectures-effectively-for-jee", badge: "JEE Guide" },
+      { label: "Best Free JEE Resources 2027", href: "/best-free-resources-for-jee-preparation-2027", badge: "JEE Guide" },
+      { label: "Resonance vs Allen for JEE", href: "/how-to-choose-between-resonance-and-allen-for-jee", badge: "JEE Guide" },
+    ],
+  },
+  {
+    title: "NEET Lifestyle, Flashcards & Topper Habits",
+    icon: <BookOpen className="w-5 h-5" />,
+    description: "20 comprehensive upGrad-style NEET guides covering negative marking, Anki/mind maps, rural/Hindi prep, and topper routines.",
+    colorClass: "text-emerald-400",
+    borderColor: "border-emerald-500/30",
+    guides: [
+      { label: "NEET Negative Marking Analysis", href: "/neet-negative-marking-impact-analysis-how-many-wrong", badge: "NEET Guide" },
+      { label: "NEET Controversial & Bonus Questions", href: "/neet-dealing-with-controversial-questions-and-bonus", badge: "NEET Guide" },
+      { label: "NEET Answer Key Challenge 2027", href: "/neet-answer-key-challenge-process-and-fee-2027", badge: "NEET Guide" },
+      { label: "Phone Addiction & Screen Time NEET", href: "/managing-screen-time-phone-addiction-neet-preparation", badge: "NEET Guide" },
+      { label: "Healthy Study Breaks for NEET", href: "/study-break-activities-for-neet-aspirants", badge: "NEET Guide" },
+      { label: "NEET Diet Plan for Memory", href: "/neet-aspirant-diet-plan-for-concentration-and-memory", badge: "NEET Guide" },
+      { label: "NEET Sleep: 7 vs 8 Hours", href: "/neet-aspirant-sleep-schedule-7-hours-vs-8-hours", badge: "NEET Guide" },
+      { label: "NEET Stress-Relief Exercise", href: "/neet-aspirant-exercise-routine-for-stress-reduction", badge: "NEET Guide" },
+      { label: "NEET With Health Challenges", href: "/neet-preparation-with-chronic-illness-or-disability", badge: "NEET Guide" },
+      { label: "Rural Area NEET Prep Guide", href: "/neet-preparation-in-rural-area-limited-resources-guide", badge: "NEET Guide" },
+      { label: "Hindi Medium & State Board NEET", href: "/neet-preparation-in-hindi-medium-state-board-background", badge: "NEET Guide" },
+      { label: "NEET + CUET Parallel Plan", href: "/neet-preparation-alongside-cuet-bsc-entrance-exams", badge: "NEET Guide" },
+      { label: "NEET + AIIMS Nursing/Paramedical", href: "/neet-preparation-alongside-aiims-nursing-paramedical", badge: "NEET Guide" },
+      { label: "NEET Topper Daily Routine", href: "/neet-topper-daily-routine-and-habits-analysis", badge: "NEET Guide" },
+      { label: "NEET Topper Mistakes & Fixes", href: "/neet-topper-mistakes-they-made-and-how-they-recovered", badge: "NEET Guide" },
+      { label: "NEET Biology Flashcards Guide", href: "/how-to-create-effective-flashcards-for-neet-biology", badge: "NEET Guide" },
+      { label: "Anki Setup for NEET Biology", href: "/anki-flashcards-for-neet-biology-ready-to-use-guide", badge: "NEET Guide" },
+      { label: "Mind Maps for NEET Biology", href: "/mind-maps-for-neet-biology-chapters-how-to-create", badge: "NEET Guide" },
+      { label: "NEET Revision Notebook Format", href: "/neet-revision-notebook-what-to-write-and-format", badge: "NEET Guide" },
+      { label: "NEET Study Group: Helpful or Harmful?", href: "/study-group-for-neet-is-group-study-effective", badge: "NEET Guide" },
+    ],
+  },
 ];
 
 export default function ResourcesPage() {
@@ -836,7 +894,7 @@ export default function ResourcesPage() {
     "@type": "CollectionPage",
     name: "Mentskool Resources — Free JEE & NEET Guides, Study Plans & Tools",
     description:
-      "Browse 730+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
+      "Browse 770+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
     url: "https://mentskool.com/resources",
     isPartOf: {
       "@type": "WebSite",
@@ -865,7 +923,7 @@ export default function ResourcesPage() {
           <div className="text-center max-w-4xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-300 text-xs font-semibold mb-4">
               <BookOpen className="w-3.5 h-3.5" />
-              <span>730+ Free Guides & Tools</span>
+              <span>770+ Free Guides & Tools</span>
             </div>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
               JEE & NEET{" "}

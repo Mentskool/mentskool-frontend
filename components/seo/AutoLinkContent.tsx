@@ -188,6 +188,15 @@ const KEYWORD_MAP: KeywordMapping[] = [
   { pattern: /neet 650\+? marks strategy/i, href: "/neet-650-marks-strategy-6-month-plan-for-dropper" },
   { pattern: /ncert line-by-line/i, href: "/how-to-build-ncert-line-by-line-reading-habit-neet" },
   { pattern: /omr sheet filling/i, href: "/neet-omr-sheet-filling-tips-and-common-mistakes" },
+
+  { pattern: /95 to 99 percentile/i, href: "/how-to-go-from-95-to-99-percentile-in-jee-main" },
+  { pattern: /99\.9 percentile/i, href: "/how-to-crack-99-9-percentile-in-jee-main-topper-habits" },
+  { pattern: /youtube lectures.*for jee/i, href: "/how-to-use-youtube-lectures-effectively-for-jee" },
+  { pattern: /resonance.*allen/i, href: "/how-to-choose-between-resonance-and-allen-for-jee" },
+  { pattern: /neet negative marking/i, href: "/neet-negative-marking-impact-analysis-how-many-wrong" },
+  { pattern: /anki.*neet biology/i, href: "/anki-flashcards-for-neet-biology-ready-to-use-guide" },
+  { pattern: /mind maps.*neet biology/i, href: "/mind-maps-for-neet-biology-chapters-how-to-create" },
+  { pattern: /neet revision notebook/i, href: "/neet-revision-notebook-what-to-write-and-format" },
 ];
 
 /**
