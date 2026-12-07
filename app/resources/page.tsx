@@ -23,7 +23,7 @@ import { HeroGridBackground } from "@/components/HeroGridBackground";
 export const metadata: Metadata = {
   title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool Resources",
   description:
-    "Browse 770+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
+    "Browse 790+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
   keywords: [
     "JEE study guide",
     "NEET preparation guide",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool",
     description:
-      "770+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
+      "790+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
     url: "https://mentskool.com/resources",
     siteName: "Mentskool",
     images: [
@@ -886,6 +886,44 @@ const categories: Category[] = [
       { label: "NEET Study Group: Helpful or Harmful?", href: "/study-group-for-neet-is-group-study-effective", badge: "NEET Guide" },
     ],
   },
+  {
+    title: "JEE Coaching Batches & JoSAA Counseling",
+    icon: <Target className="w-5 h-5" />,
+    description: "10 upGrad-style JEE guides comparing coaching institutes/batches and walking through JoSAA 2027 choice filling, Freeze/Float/Slide, documents, and refunds.",
+    colorClass: "text-sky-400",
+    borderColor: "border-sky-500/30",
+    guides: [
+      { label: "Vibrant vs Bansal Kota Comparison", href: "/vibrant-academy-vs-bansal-classes-kota-comparison", badge: "JEE Guide" },
+      { label: "Narayana vs Sri Chaitanya JEE", href: "/narayana-vs-chaitanya-for-jee-south-india", badge: "JEE Guide" },
+      { label: "FIITJEE Integrated Program Review", href: "/fiitjee-integrated-school-program-honest-review", badge: "JEE Guide" },
+      { label: "Allen Leader vs Enthusiast Batch", href: "/allen-leader-batch-vs-enthusiast-batch-difference", badge: "JEE Guide" },
+      { label: "Missed JEE Advanced Registration?", href: "/what-happens-if-jee-advanced-registration-is-missed", badge: "JEE Guide" },
+      { label: "JoSAA Counseling Guide 2027", href: "/josaa-counseling-complete-guide-2027-step-by-step", badge: "JEE Guide" },
+      { label: "JoSAA Choice Filling Strategy", href: "/josaa-choice-filling-strategy-and-common-mistakes", badge: "JEE Guide" },
+      { label: "JoSAA Freeze vs Float vs Slide", href: "/josaa-seat-allotment-freeze-float-slide-explained", badge: "JEE Guide" },
+      { label: "JoSAA Document Checklist 2027", href: "/josaa-document-verification-checklist-2027", badge: "JEE Guide" },
+      { label: "JoSAA Fee Refund & Withdrawal", href: "/josaa-fee-refund-policy-and-seat-withdrawal-rules", badge: "JEE Guide" },
+    ],
+  },
+  {
+    title: "NEET Dropper Reality & MCC/State Counseling",
+    icon: <BookOpen className="w-5 h-5" />,
+    description: "10 upGrad-style NEET guides on strict parents, dropper stats, MCC 15% AIQ & 85% State counseling, choice filling, documents, and deposit refunds.",
+    colorClass: "text-emerald-400",
+    borderColor: "border-emerald-500/30",
+    guides: [
+      { label: "Strict Parents & NEET Prep", href: "/neet-preparation-with-strict-indian-parents-guide", badge: "NEET Guide" },
+      { label: "When to Pivot Beyond NEET", href: "/neet-aspiration-vs-reality-when-to-accept-other-options", badge: "NEET Guide" },
+      { label: "Village to AIIMS Mindset", href: "/neet-inspiration-stories-from-village-to-aiims", badge: "NEET Guide" },
+      { label: "NEET Dropper Success Rate", href: "/neet-dropper-success-rate-statistics-and-reality", badge: "NEET Guide" },
+      { label: "Why NEET 2nd Attempt Fails", href: "/neet-dropper-common-mistakes-why-second-attempt-fails", badge: "NEET Guide" },
+      { label: "MCC AIQ NEET Counseling 2027", href: "/mcc-neet-counseling-aiq-round-wise-process-2027", badge: "NEET Guide" },
+      { label: "NEET AIQ Choice Filling Strategy", href: "/neet-aiq-choice-filling-strategy-top-50-colleges", badge: "NEET Guide" },
+      { label: "NEET State Counseling Guide 2027", href: "/neet-state-counseling-process-state-wise-links-2027", badge: "NEET Guide" },
+      { label: "NEET Counseling Documents", href: "/neet-counseling-document-checklist-category-wise", badge: "NEET Guide" },
+      { label: "NEET Security Deposit Refund", href: "/neet-counseling-security-deposit-fee-refund-rules", badge: "NEET Guide" },
+    ],
+  },
 ];
 
 export default function ResourcesPage() {
@@ -894,7 +932,7 @@ export default function ResourcesPage() {
     "@type": "CollectionPage",
     name: "Mentskool Resources — Free JEE & NEET Guides, Study Plans & Tools",
     description:
-      "Browse 770+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
+      "Browse 790+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
     url: "https://mentskool.com/resources",
     isPartOf: {
       "@type": "WebSite",
@@ -923,7 +961,7 @@ export default function ResourcesPage() {
           <div className="text-center max-w-4xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-300 text-xs font-semibold mb-4">
               <BookOpen className="w-3.5 h-3.5" />
-              <span>770+ Free Guides & Tools</span>
+              <span>790+ Free Guides & Tools</span>
             </div>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
               JEE & NEET{" "}
