@@ -197,6 +197,13 @@ const KEYWORD_MAP: KeywordMapping[] = [
   { pattern: /anki.*neet biology/i, href: "/anki-flashcards-for-neet-biology-ready-to-use-guide" },
   { pattern: /mind maps.*neet biology/i, href: "/mind-maps-for-neet-biology-chapters-how-to-create" },
   { pattern: /neet revision notebook/i, href: "/neet-revision-notebook-what-to-write-and-format" },
+
+  { pattern: /josaa counseling.*2027/i, href: "/josaa-counseling-complete-guide-2027-step-by-step" },
+  { pattern: /josaa choice filling/i, href: "/josaa-choice-filling-strategy-and-common-mistakes" },
+  { pattern: /freeze.*float.*slide/i, href: "/josaa-seat-allotment-freeze-float-slide-explained" },
+  { pattern: /mcc.*neet counseling/i, href: "/mcc-neet-counseling-aiq-round-wise-process-2027" },
+  { pattern: /aiq choice filling/i, href: "/neet-aiq-choice-filling-strategy-top-50-colleges" },
+  { pattern: /neet dropper success rate/i, href: "/neet-dropper-success-rate-statistics-and-reality" },
 ];
 
 /**
