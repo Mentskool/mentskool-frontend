@@ -23,7 +23,7 @@ import { HeroGridBackground } from "@/components/HeroGridBackground";
 export const metadata: Metadata = {
   title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool Resources",
   description:
-    "Browse 790+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
+    "Browse 830+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
   keywords: [
     "JEE study guide",
     "NEET preparation guide",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool",
     description:
-      "790+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
+      "830+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
     url: "https://mentskool.com/resources",
     siteName: "Mentskool",
     images: [
@@ -924,6 +924,64 @@ const categories: Category[] = [
       { label: "NEET Security Deposit Refund", href: "/neet-counseling-security-deposit-fee-refund-rules", badge: "NEET Guide" },
     ],
   },
+  {
+    title: "JEE State Counselings, College ROI & Eligibility",
+    icon: <Target className="w-5 h-5" />,
+    description: "20 upGrad-style JEE guides covering JAC Delhi, WBJEE, MHT-CET, KCET, TNEA, COMEDK, UPTAC, Bihar, Odisha, AP/TS EAMCET, college decisions, and attempts/eligibility.",
+    colorClass: "text-sky-400",
+    borderColor: "border-sky-500/30",
+    guides: [
+      { label: "JAC Delhi Counseling 2027", href: "/jac-delhi-counseling-dtu-nsut-iiit-delhi-guide-2027", badge: "JEE Guide" },
+      { label: "WBJEE Counseling 2027", href: "/wbjee-counseling-process-top-colleges-cutoff-2027", badge: "JEE Guide" },
+      { label: "MHT-CET CAP Rounds 2027", href: "/mht-cet-counseling-cap-round-explained-2027", badge: "JEE Guide" },
+      { label: "KCET Counseling Process 2027", href: "/kcet-counseling-process-top-colleges-karnataka-2027", badge: "JEE Guide" },
+      { label: "TNEA Counseling 2027 Guide", href: "/tnea-counseling-anna-university-cutoff-guide-2027", badge: "JEE Guide" },
+      { label: "COMEDK Counseling 2027", href: "/comedk-counseling-rvce-msrit-cutoff-2027", badge: "JEE Guide" },
+      { label: "UPTAC / AKTU Counseling 2027", href: "/upsee-aktu-counseling-top-colleges-cutoff-2027", badge: "JEE Guide" },
+      { label: "BCECE / UGEAC Bihar 2027", href: "/bcece-bihar-engineering-counseling-guide-2027", badge: "JEE Guide" },
+      { label: "OJEE Odisha B.Tech Guide 2027", href: "/ojee-odisha-engineering-counseling-cutoff-2027", badge: "JEE Guide" },
+      { label: "AP EAMCET (EAPCET) Guide 2027", href: "/ap-eamcet-counseling-top-colleges-cutoff-2027", badge: "JEE Guide" },
+      { label: "TS EAMCET (TG EAPCET) Guide 2027", href: "/ts-eamcet-counseling-telangana-engineering-2027", badge: "JEE Guide" },
+      { label: "Deciding Between Two College Offers", href: "/how-to-decide-between-two-college-offers-after-josaa", badge: "JEE Guide" },
+      { label: "Lower Branch Old IIT vs CSE New IIT", href: "/should-i-take-lower-branch-at-better-iit-or-cse-at-new-iit", badge: "JEE Guide" },
+      { label: "Join NIT Now vs Drop for IIT", href: "/should-i-join-nit-or-take-a-drop-for-iit", badge: "JEE Guide" },
+      { label: "Private vs Govt College ROI", href: "/private-engineering-college-vs-government-college-roi", badge: "JEE Guide" },
+      { label: "Diploma to IIT/NIT Lateral Entry", href: "/lateral-entry-to-iit-nit-after-diploma-process-2027", badge: "JEE Guide" },
+      { label: "JEE Eligibility After Diploma", href: "/can-i-write-jee-after-diploma-eligibility-rules", badge: "JEE Guide" },
+      { label: "JEE State Eligibility Rules", href: "/jee-main-state-eligibility-and-domicile-certificate-rules", badge: "JEE Guide" },
+      { label: "JEE Main Attempts & Age Limit 2027", href: "/jee-main-number-of-attempts-allowed-age-limit-2027", badge: "JEE Guide" },
+      { label: "JEE Adv Top 2.5 Lakh Cutoff Explained", href: "/jee-advanced-eligibility-top-250000-cutoff-meaning", badge: "JEE Guide" },
+    ],
+  },
+  {
+    title: "NEET Counseling Quotas, Cutoffs & Certificates",
+    icon: <BookOpen className="w-5 h-5" />,
+    description: "20 upGrad-style NEET guides covering Deemed/Central/ESIC/AFMC counseling, Mop-Up/Stray rounds, AIIMS & State cutoffs, PwD/OBC/EWS/Domicile certificates, and MBBS loans.",
+    colorClass: "text-emerald-400",
+    borderColor: "border-emerald-500/30",
+    guides: [
+      { label: "Deemed University NEET Counseling 2027", href: "/neet-deemed-university-counseling-fee-and-process-2027", badge: "NEET Guide" },
+      { label: "BHU AMU DU NEET Counseling 2027", href: "/neet-central-university-bhu-amu-du-counseling-2027", badge: "NEET Guide" },
+      { label: "ESIC Medical College IP Quota 2027", href: "/neet-esic-medical-college-counseling-ip-quota-2027", badge: "NEET Guide" },
+      { label: "AFMC Pune & AMC Admission 2027", href: "/neet-army-medical-corps-amc-admission-process", badge: "NEET Guide" },
+      { label: "Round 1 vs Round 2 Cutoff Shift", href: "/neet-counseling-round-1-vs-round-2-cutoff-movement", badge: "NEET Guide" },
+      { label: "NEET Mop-Up (Round 3) Strategy", href: "/neet-mop-up-round-surprise-seats-every-year", badge: "NEET Guide" },
+      { label: "NEET Stray Vacancy Round", href: "/neet-stray-vacancy-round-last-chance-seats", badge: "NEET Guide" },
+      { label: "Private MBBS vs NEET Drop", href: "/neet-should-i-join-private-college-or-take-drop", badge: "NEET Guide" },
+      { label: "BDS + NEET Partial Drop", href: "/neet-should-i-join-bds-and-reattempt-next-year", badge: "NEET Guide" },
+      { label: "BAMS/BHMS + NEET Repeat Plan", href: "/neet-should-i-join-bams-bhms-and-reattempt-neet", badge: "NEET Guide" },
+      { label: "Marks Needed for Top 10 AIIMS", href: "/neet-marks-needed-for-top-10-aiims-category-wise", badge: "NEET Guide" },
+      { label: "State-Wise GMC Cutoff Marks", href: "/neet-marks-needed-for-home-state-gmc-each-state", badge: "NEET Guide" },
+      { label: "NEET Marks to Rank Formula", href: "/neet-marks-to-rank-conversion-formula-explained", badge: "NEET Guide" },
+      { label: "NEET Cutoff Trends 2020–2027", href: "/neet-category-wise-cutoff-trend-2020-to-2027", badge: "NEET Guide" },
+      { label: "NEET Category Percentile Analysis", href: "/neet-ews-obc-sc-st-cutoff-percentile-analysis-2027", badge: "NEET Guide" },
+      { label: "NEET PwD Quota & Certificate 2027", href: "/neet-pwd-quota-eligibility-certificate-process", badge: "NEET Guide" },
+      { label: "NEET Domicile Certificate 2027", href: "/neet-domicile-certificate-state-wise-process-2027", badge: "NEET Guide" },
+      { label: "NEET OBC-NCL Certificate Rules", href: "/neet-obc-ncl-certificate-income-limit-and-validity", badge: "NEET Guide" },
+      { label: "NEET EWS Certificate Criteria 2027", href: "/neet-ews-certificate-income-and-asset-criteria-2027", badge: "NEET Guide" },
+      { label: "MBBS Education Loan Comparison", href: "/education-loan-for-mbbs-sbi-vs-hdfc-vs-credila", badge: "NEET Guide" },
+    ],
+  },
 ];
 
 export default function ResourcesPage() {
@@ -932,7 +990,7 @@ export default function ResourcesPage() {
     "@type": "CollectionPage",
     name: "Mentskool Resources — Free JEE & NEET Guides, Study Plans & Tools",
     description:
-      "Browse 790+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
+      "Browse 830+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
     url: "https://mentskool.com/resources",
     isPartOf: {
       "@type": "WebSite",
@@ -961,7 +1019,7 @@ export default function ResourcesPage() {
           <div className="text-center max-w-4xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-300 text-xs font-semibold mb-4">
               <BookOpen className="w-3.5 h-3.5" />
-              <span>790+ Free Guides & Tools</span>
+              <span>830+ Free Guides & Tools</span>
             </div>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
               JEE & NEET{" "}

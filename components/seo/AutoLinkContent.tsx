@@ -204,6 +204,15 @@ const KEYWORD_MAP: KeywordMapping[] = [
   { pattern: /mcc.*neet counseling/i, href: "/mcc-neet-counseling-aiq-round-wise-process-2027" },
   { pattern: /aiq choice filling/i, href: "/neet-aiq-choice-filling-strategy-top-50-colleges" },
   { pattern: /neet dropper success rate/i, href: "/neet-dropper-success-rate-statistics-and-reality" },
+
+  { pattern: /jac delhi/i, href: "/jac-delhi-counseling-dtu-nsut-iiit-delhi-guide-2027" },
+  { pattern: /mht-?cet.*cap/i, href: "/mht-cet-counseling-cap-round-explained-2027" },
+  { pattern: /jee main.*state of eligibility/i, href: "/jee-main-state-eligibility-and-domicile-certificate-rules" },
+  { pattern: /top 2,?50,?000/i, href: "/jee-advanced-eligibility-top-250000-cutoff-meaning" },
+  { pattern: /deemed university.*counseling/i, href: "/neet-deemed-university-counseling-fee-and-process-2027" },
+  { pattern: /stray vacancy round/i, href: "/neet-stray-vacancy-round-last-chance-seats" },
+  { pattern: /neet marks to rank/i, href: "/neet-marks-to-rank-conversion-formula-explained" },
+  { pattern: /education loan for mbbs/i, href: "/education-loan-for-mbbs-sbi-vs-hdfc-vs-credila" },
 ];
 
 /**
