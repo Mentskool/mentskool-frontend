@@ -213,6 +213,15 @@ const KEYWORD_MAP: KeywordMapping[] = [
   { pattern: /stray vacancy round/i, href: "/neet-stray-vacancy-round-last-chance-seats" },
   { pattern: /neet marks to rank/i, href: "/neet-marks-to-rank-conversion-formula-explained" },
   { pattern: /education loan for mbbs/i, href: "/education-loan-for-mbbs-sbi-vs-hdfc-vs-credila" },
+
+  { pattern: /cengage vs arihant/i, href: "/cengage-vs-arihant-for-jee-main-maths-2027" },
+  { pattern: /dc pandey vs hc verma/i, href: "/dc-pandey-vs-hc-verma-for-jee-physics" },
+  { pattern: /iit fee structure/i, href: "/iit-fee-structure-scholarship-and-loan-options-2027" },
+  { pattern: /dasa scheme/i, href: "/what-is-dasa-scheme-for-nri-students-in-iit-nit" },
+  { pattern: /mbbs fee structure/i, href: "/mbbs-fee-structure-government-vs-private-vs-deemed" },
+  { pattern: /mbbs doctor salary/i, href: "/mbbs-doctor-salary-in-india-government-vs-private" },
+  { pattern: /mtg.*fingertips/i, href: "/ncert-at-your-fingertips-mtg-review-for-neet-bio" },
+  { pattern: /can.*pcm student give neet/i, href: "/can-pcm-student-give-neet-eligibility-rules-2027" },
 ];
 
 /**
