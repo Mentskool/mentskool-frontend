@@ -23,7 +23,7 @@ import { HeroGridBackground } from "@/components/HeroGridBackground";
 export const metadata: Metadata = {
   title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool Resources",
   description:
-    "Browse 830+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
+    "Browse 870+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
   keywords: [
     "JEE study guide",
     "NEET preparation guide",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool",
     description:
-      "830+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
+      "870+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
     url: "https://mentskool.com/resources",
     siteName: "Mentskool",
     images: [
@@ -982,6 +982,64 @@ const categories: Category[] = [
       { label: "MBBS Education Loan Comparison", href: "/education-loan-for-mbbs-sbi-vs-hdfc-vs-credila", badge: "NEET Guide" },
     ],
   },
+  {
+    title: "JEE Forms, Fees, IIT Life & Book Reviews",
+    icon: <Target className="w-5 h-5" />,
+    description: "20 upGrad-style JEE guides covering OBC/EWS/Aadhaar, Admit Card, Scorecard, DASA, IIT/NIT fees & loans, first-year IIT life, and Cengage/Arihant/HCV/Irodov reviews.",
+    colorClass: "text-sky-400",
+    borderColor: "border-sky-500/30",
+    guides: [
+      { label: "OBC-NCL & EWS Certificate for JEE 2027", href: "/how-to-get-obc-ncl-ews-certificate-for-jee-2027", badge: "JEE Guide" },
+      { label: "Aadhaar-JEE Linking Errors Fix", href: "/aadhar-linked-jee-registration-common-errors-fix", badge: "JEE Guide" },
+      { label: "JEE Admit Card & Center Tips", href: "/jee-main-admit-card-download-and-exam-center-tips", badge: "JEE Guide" },
+      { label: "JEE Reporting Time & What to Carry", href: "/jee-main-reporting-time-and-exam-center-what-to-carry", badge: "JEE Guide" },
+      { label: "JEE Scorecard: Percentile vs Marks", href: "/jee-main-scorecard-percentile-vs-marks-explained", badge: "JEE Guide" },
+      { label: "JEE Advanced Registration 2027", href: "/jee-advanced-aab-registration-fee-and-process-2027", badge: "JEE Guide" },
+      { label: "JEE Advanced Paper Pattern 2027", href: "/jee-advanced-paper-pattern-marking-scheme-2027", badge: "JEE Guide" },
+      { label: "JEE Session 1 vs Session 2 Strategy", href: "/jee-main-session-1-vs-session-2-which-to-prioritize", badge: "JEE Guide" },
+      { label: "JoSAA vs CSAB vs JAC Explained", href: "/josaa-vs-csab-vs-jac-difference-explained", badge: "JEE Guide" },
+      { label: "DASA Scheme for NRI/OCI in NITs", href: "/what-is-dasa-scheme-for-nri-students-in-iit-nit", badge: "JEE Guide" },
+      { label: "IIT Fee Structure & Scholarships 2027", href: "/iit-fee-structure-scholarship-and-loan-options-2027", badge: "JEE Guide" },
+      { label: "NIT Fee & Scholarships 2027", href: "/nit-fee-structure-and-scholarship-for-economically-weak", badge: "JEE Guide" },
+      { label: "IIT/NIT Education Loan Guide", href: "/education-loan-for-iit-nit-sbi-vs-private-bank-comparison", badge: "JEE Guide" },
+      { label: "IIT Hostel & Monthly Expenses", href: "/iit-hostel-mess-fee-and-monthly-expenses-breakdown", badge: "JEE Guide" },
+      { label: "First Year at IIT Survival Guide", href: "/first-year-at-iit-what-to-expect-and-how-to-prepare", badge: "JEE Guide" },
+      { label: "Cengage vs Arihant JEE Maths", href: "/cengage-vs-arihant-for-jee-main-maths-2027", badge: "JEE Guide" },
+      { label: "DC Pandey vs HC Verma JEE Physics", href: "/dc-pandey-vs-hc-verma-for-jee-physics", badge: "JEE Guide" },
+      { label: "MS Chauhan Organic Review", href: "/ms-chauhan-organic-chemistry-review-for-jee", badge: "JEE Guide" },
+      { label: "Is Irodov Necessary for JEE Adv?", href: "/irodov-problems-is-it-necessary-for-jee-advanced", badge: "JEE Guide" },
+      { label: "RD Sharma vs SL Loney Trigonometry", href: "/rd-sharma-vs-sl-loney-for-jee-main-trigonometry", badge: "JEE Guide" },
+    ],
+  },
+  {
+    title: "MBBS Fees, Career Reality & NEET Book Reviews",
+    icon: <BookOpen className="w-5 h-5" />,
+    description: "20 upGrad-style NEET & MBBS guides covering Govt/Pvt/Deemed fees, 1st-year MBBS, NEET PG timeline, doctor salaries, NEET form/Aadhaar/attempts/PCM rules, and book reviews.",
+    colorClass: "text-emerald-400",
+    borderColor: "border-emerald-500/30",
+    guides: [
+      { label: "MBBS Fee Structure Comparison", href: "/mbbs-fee-structure-government-vs-private-vs-deemed", badge: "NEET Guide" },
+      { label: "MBBS Hostel & Monthly Expenses", href: "/mbbs-hostel-mess-monthly-expenses-realistic-breakdown", badge: "NEET Guide" },
+      { label: "MBBS First Year Survival Guide", href: "/mbbs-first-year-subjects-and-what-to-expect", badge: "NEET Guide" },
+      { label: "MBBS to MD/MS Career Timeline", href: "/mbbs-to-md-ms-neet-pg-preparation-timeline", badge: "NEET Guide" },
+      { label: "When to Start NEET PG Prep?", href: "/neet-pg-preparation-when-to-start-during-mbbs", badge: "NEET Guide" },
+      { label: "Highest-Paying Medical Branches", href: "/highest-paying-medical-specializations-in-india-2027", badge: "NEET Guide" },
+      { label: "MBBS Doctor Salary in India", href: "/mbbs-doctor-salary-in-india-government-vs-private", badge: "NEET Guide" },
+      { label: "NEET Scorecard Verification & Recheck", href: "/neet-scorecard-verification-and-revaluation-process", badge: "NEET Guide" },
+      { label: "NEET Exam Center & City Tips", href: "/neet-exam-center-allotment-and-city-preference-tips", badge: "NEET Guide" },
+      { label: "NEET Admit Card Mismatch Fix", href: "/neet-admit-card-correction-name-photo-mismatch-fix", badge: "NEET Guide" },
+      { label: "NEET Form Mistakes & Correction", href: "/neet-registration-common-mistakes-and-correction", badge: "NEET Guide" },
+      { label: "NEET Aadhaar Linking Errors", href: "/neet-aadhar-number-linking-process-and-errors", badge: "NEET Guide" },
+      { label: "NEET Fee Refund Rules", href: "/neet-application-fee-refund-for-cancelled-exam", badge: "NEET Guide" },
+      { label: "NEET Attempts & Age Limit 2027", href: "/neet-number-of-attempts-allowed-age-limit-2027", badge: "NEET Guide" },
+      { label: "Can PCM Students Give NEET?", href: "/can-pcm-student-give-neet-eligibility-rules-2027", badge: "NEET Guide" },
+      { label: "Trueman vs Pradeep Biology Review", href: "/trueman-biology-vs-pradeep-biology-for-neet-review", badge: "NEET Guide" },
+      { label: "MTG Fingertips vs DC Pandey Physics", href: "/mtg-fingertips-vs-dc-pandey-for-neet-physics", badge: "NEET Guide" },
+      { label: "VK Jaiswal Inorganic NEET Review", href: "/vk-jaiswal-inorganic-chemistry-for-neet-review", badge: "NEET Guide" },
+      { label: "OP Tandon Organic NEET Review", href: "/op-tandon-organic-chemistry-for-neet-review", badge: "NEET Guide" },
+      { label: "MTG NCERT Fingertips Biology Review", href: "/ncert-at-your-fingertips-mtg-review-for-neet-bio", badge: "NEET Guide" },
+    ],
+  },
 ];
 
 export default function ResourcesPage() {
@@ -990,7 +1048,7 @@ export default function ResourcesPage() {
     "@type": "CollectionPage",
     name: "Mentskool Resources — Free JEE & NEET Guides, Study Plans & Tools",
     description:
-      "Browse 830+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
+      "Browse 870+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
     url: "https://mentskool.com/resources",
     isPartOf: {
       "@type": "WebSite",
@@ -1019,7 +1077,7 @@ export default function ResourcesPage() {
           <div className="text-center max-w-4xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-300 text-xs font-semibold mb-4">
               <BookOpen className="w-3.5 h-3.5" />
-              <span>830+ Free Guides & Tools</span>
+              <span>870+ Free Guides & Tools</span>
             </div>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
               JEE & NEET{" "}
