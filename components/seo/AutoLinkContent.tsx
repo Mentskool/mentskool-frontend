@@ -222,6 +222,15 @@ const KEYWORD_MAP: KeywordMapping[] = [
   { pattern: /mbbs doctor salary/i, href: "/mbbs-doctor-salary-in-india-government-vs-private" },
   { pattern: /mtg.*fingertips/i, href: "/ncert-at-your-fingertips-mtg-review-for-neet-bio" },
   { pattern: /can.*pcm student give neet/i, href: "/can-pcm-student-give-neet-eligibility-rules-2027" },
+
+  { pattern: /ncert.*jee main chemistry/i, href: "/ncert-sufficient-for-jee-main-chemistry-analysis" },
+  { pattern: /best.*test series for jee main/i, href: "/best-online-test-series-for-jee-main-2027-review" },
+  { pattern: /desmos.*jee maths/i, href: "/how-to-use-desmos-graphing-calculator-for-jee-maths" },
+  { pattern: /notion template for jee/i, href: "/notion-template-for-jee-preparation-tracking" },
+  { pattern: /best.*test series for neet/i, href: "/best-online-test-series-for-neet-2027-comparison" },
+  { pattern: /300 marks in neet/i, href: "/neet-300-marks-which-colleges-can-i-get" },
+  { pattern: /400 marks in neet/i, href: "/neet-400-marks-state-quota-government-college-chances" },
+  { pattern: /500 marks in neet/i, href: "/neet-500-marks-category-wise-college-options-2027" },
 ];
 
 /**

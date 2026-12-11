@@ -23,7 +23,7 @@ import { HeroGridBackground } from "@/components/HeroGridBackground";
 export const metadata: Metadata = {
   title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool Resources",
   description:
-    "Browse 870+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
+    "Browse 910+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
   keywords: [
     "JEE study guide",
     "NEET preparation guide",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool",
     description:
-      "870+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
+      "910+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
     url: "https://mentskool.com/resources",
     siteName: "Mentskool",
     images: [
@@ -1040,6 +1040,64 @@ const categories: Category[] = [
       { label: "MTG NCERT Fingertips Biology Review", href: "/ncert-at-your-fingertips-mtg-review-for-neet-bio", badge: "NEET Guide" },
     ],
   },
+  {
+    title: "JEE YouTube Teachers, Trackers & Tech Tools",
+    icon: <Target className="w-5 h-5" />,
+    description: "20 upGrad-style JEE guides covering NCERT Chemistry, PYQ books, MathonGo/PW/Competishun reviews, best YouTube PCM teachers, Anki/Notion/Sheets trackers, iPad, Desmos, and Wolfram Alpha.",
+    colorClass: "text-sky-400",
+    borderColor: "border-sky-500/30",
+    guides: [
+      { label: "Is NCERT Enough for JEE Chemistry?", href: "/ncert-sufficient-for-jee-main-chemistry-analysis", badge: "JEE Guide" },
+      { label: "Best JEE Main PYQ Book 2027", href: "/best-jee-main-previous-year-paper-book-2027", badge: "JEE Guide" },
+      { label: "Best JEE Advanced PYQ Book 2027", href: "/best-jee-advanced-previous-year-paper-book-2027", badge: "JEE Guide" },
+      { label: "Best Online JEE Test Series 2027", href: "/best-online-test-series-for-jee-main-2027-review", badge: "JEE Guide" },
+      { label: "MathonGo vs Unacademy vs PW JEE", href: "/mathongo-vs-unacademy-vs-physicswallah-for-jee-review", badge: "JEE Guide" },
+      { label: "Competishun & Mohit Tyagi JEE Review", href: "/competishun-vs-mohit-tyagi-for-jee-advanced-youtube", badge: "JEE Guide" },
+      { label: "Best YouTube Physics for JEE 2027", href: "/best-physics-teacher-on-youtube-for-jee-main-2027", badge: "JEE Guide" },
+      { label: "Best YouTube Chemistry for JEE 2027", href: "/best-chemistry-teacher-on-youtube-for-jee-2027", badge: "JEE Guide" },
+      { label: "Best YouTube Maths for JEE Adv", href: "/best-maths-teacher-on-youtube-for-jee-advanced", badge: "JEE Guide" },
+      { label: "Are Coaching Modules Enough for JEE?", href: "/is-coaching-material-sufficient-without-reference-books", badge: "JEE Guide" },
+      { label: "How Many Books Per Subject for JEE", href: "/how-many-books-to-follow-per-subject-for-jee", badge: "JEE Guide" },
+      { label: "Best Formula & Short-Notes Books JEE", href: "/best-short-notes-and-formula-books-for-jee-revision", badge: "JEE Guide" },
+      { label: "Using JEE PYQ PDFs Effectively", href: "/jee-main-pyq-chapter-wise-pdf-how-to-use-effectively", badge: "JEE Guide" },
+      { label: "Anki Flashcards for JEE Formulas", href: "/anki-flashcards-for-jee-chemistry-and-physics-formulas", badge: "JEE Guide" },
+      { label: "Notion Tracker for JEE Prep", href: "/notion-template-for-jee-preparation-tracking", badge: "JEE Guide" },
+      { label: "Google Sheets JEE Mock Tracker", href: "/google-sheets-jee-mock-test-tracker-template", badge: "JEE Guide" },
+      { label: "Best Tablet / iPad for JEE Prep", href: "/best-tablet-or-ipad-for-jee-preparation-note-taking", badge: "JEE Guide" },
+      { label: "Desmos Graphing Calculator for JEE Maths", href: "/how-to-use-desmos-graphing-calculator-for-jee-maths", badge: "JEE Guide" },
+      { label: "Wolfram Alpha for JEE Maths", href: "/wolfram-alpha-for-verifying-jee-maths-solutions", badge: "JEE Guide" },
+      { label: "Best Timer Apps for Timed JEE Practice", href: "/best-stopwatch-timer-apps-for-timed-jee-practice", badge: "JEE Guide" },
+    ],
+  },
+  {
+    title: "NEET YouTube, Test Series & 300–500 Score Guides",
+    icon: <BookOpen className="w-5 h-5" />,
+    description: "20 upGrad-style NEET guides covering NCERT Xtract, Dinesh, PYQs, Allen/Aakash/PW test series, best YouTube PCB teachers, Notion/Sheets trackers, and 300–500 marks college options.",
+    colorClass: "text-emerald-400",
+    borderColor: "border-emerald-500/30",
+    guides: [
+      { label: "Objective NCERT Xtract Biology Review", href: "/objective-ncert-xtract-for-neet-biology-review", badge: "NEET Guide" },
+      { label: "Dinesh Objective Biology Review", href: "/dinesh-objective-biology-for-neet-review-2027", badge: "NEET Guide" },
+      { label: "Best NEET PYQ Book 2027 Review", href: "/best-neet-previous-year-paper-book-2027-review", badge: "NEET Guide" },
+      { label: "Best Online NEET Test Series 2027", href: "/best-online-test-series-for-neet-2027-comparison", badge: "NEET Guide" },
+      { label: "Paid vs Free NEET Mock Tests", href: "/allen-aakash-neet-test-series-vs-free-mock-tests", badge: "NEET Guide" },
+      { label: "Best YouTube Biology for NEET 2027", href: "/best-biology-teacher-on-youtube-for-neet-2027", badge: "NEET Guide" },
+      { label: "Best YouTube Physics for NEET 2027", href: "/best-physics-teacher-on-youtube-for-neet-2027", badge: "NEET Guide" },
+      { label: "Best YouTube Chemistry for NEET 2027", href: "/best-chemistry-teacher-on-youtube-for-neet-2027", badge: "NEET Guide" },
+      { label: "PW vs Unacademy for NEET 2027", href: "/physicswallah-vs-unacademy-for-neet-honest-comparison", badge: "NEET Guide" },
+      { label: "Are Coaching Modules Enough for NEET?", href: "/is-coaching-material-enough-for-neet-without-extra-books", badge: "NEET Guide" },
+      { label: "How Many Books Per Subject for NEET?", href: "/how-many-books-per-subject-for-neet-preparation", badge: "NEET Guide" },
+      { label: "NEET PYQ Solving Strategy", href: "/neet-pyq-chapter-wise-solving-strategy-and-schedule", badge: "NEET Guide" },
+      { label: "Notion Tracker for NEET Prep", href: "/notion-template-for-neet-preparation-tracking", badge: "NEET Guide" },
+      { label: "Google Sheets NEET Mock Tracker", href: "/google-sheets-neet-mock-test-tracker-template", badge: "NEET Guide" },
+      { label: "NEET Physics & Chem Formula Sheet", href: "/neet-formula-and-reaction-sheet-chemistry-physics", badge: "NEET Guide" },
+      { label: "300 Marks in NEET: Real Options", href: "/neet-300-marks-which-colleges-can-i-get", badge: "NEET Guide" },
+      { label: "350 Marks in NEET: Real Options", href: "/neet-350-marks-government-or-private-college-options", badge: "NEET Guide" },
+      { label: "400 Marks in NEET: GMC & Options", href: "/neet-400-marks-state-quota-government-college-chances", badge: "NEET Guide" },
+      { label: "450 Marks in NEET: Real Chances", href: "/neet-450-marks-aiims-or-top-gmc-possibility", badge: "NEET Guide" },
+      { label: "500 Marks in NEET: Category Options", href: "/neet-500-marks-category-wise-college-options-2027", badge: "NEET Guide" },
+    ],
+  },
 ];
 
 export default function ResourcesPage() {
@@ -1048,7 +1106,7 @@ export default function ResourcesPage() {
     "@type": "CollectionPage",
     name: "Mentskool Resources — Free JEE & NEET Guides, Study Plans & Tools",
     description:
-      "Browse 870+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
+      "Browse 910+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
     url: "https://mentskool.com/resources",
     isPartOf: {
       "@type": "WebSite",
@@ -1077,7 +1135,7 @@ export default function ResourcesPage() {
           <div className="text-center max-w-4xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-300 text-xs font-semibold mb-4">
               <BookOpen className="w-3.5 h-3.5" />
-              <span>870+ Free Guides & Tools</span>
+              <span>910+ Free Guides & Tools</span>
             </div>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
               JEE & NEET{" "}
