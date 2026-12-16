@@ -231,6 +231,15 @@ const KEYWORD_MAP: KeywordMapping[] = [
   { pattern: /300 marks in neet/i, href: "/neet-300-marks-which-colleges-can-i-get" },
   { pattern: /400 marks in neet/i, href: "/neet-400-marks-state-quota-government-college-chances" },
   { pattern: /500 marks in neet/i, href: "/neet-500-marks-category-wise-college-options-2027" },
+
+  { pattern: /jee main.*qualifying cutoff/i, href: "/jee-main-qualifying-cutoff-for-jee-advanced-category-wise" },
+  { pattern: /jee main.*negative marking/i, href: "/jee-main-negative-marking-analysis-how-many-wrong-is-ok" },
+  { pattern: /150 marks in jee main/i, href: "/jee-main-150-marks-what-percentile-and-college-options" },
+  { pattern: /200 marks in jee main/i, href: "/jee-main-200-marks-percentile-and-iit-nit-chances" },
+  { pattern: /600 marks in neet/i, href: "/neet-600-marks-aiims-delhi-or-top-5-gmc-chances" },
+  { pattern: /650 marks in neet/i, href: "/neet-650-marks-rank-prediction-and-college-options" },
+  { pattern: /total mbbs seats in india/i, href: "/neet-total-mbbs-bds-seats-in-india-2027-updated" },
+  { pattern: /neet physics difficulty/i, href: "/neet-physics-difficulty-trend-getting-harder-or-easier" },
 ];
 
 /**

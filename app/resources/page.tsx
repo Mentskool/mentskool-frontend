@@ -23,7 +23,7 @@ import { HeroGridBackground } from "@/components/HeroGridBackground";
 export const metadata: Metadata = {
   title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool Resources",
   description:
-    "Browse 910+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
+    "Browse 950+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
   keywords: [
     "JEE study guide",
     "NEET preparation guide",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool",
     description:
-      "910+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
+      "950+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
     url: "https://mentskool.com/resources",
     siteName: "Mentskool",
     images: [
@@ -1098,6 +1098,64 @@ const categories: Category[] = [
       { label: "500 Marks in NEET: Category Options", href: "/neet-500-marks-category-wise-college-options-2027", badge: "NEET Guide" },
     ],
   },
+  {
+    title: "JEE Cutoff History, Paper 2 & Score Benchmarks",
+    icon: <Target className="w-5 h-5" />,
+    description: "20 upGrad-style JEE guides covering focus gear, 2018–2027 Main & Advanced cutoffs, negative marking, Section B rounding, normalization, Hindi/regional mediums, B.Arch Paper 2, PCB eligibility, and 105–200 marks college guides.",
+    colorClass: "text-sky-400",
+    borderColor: "border-sky-500/30",
+    guides: [
+      { label: "Focus Gear & Earplugs for JEE", href: "/best-noise-cancelling-headphones-for-jee-study", badge: "JEE Guide" },
+      { label: "Study Lamp & Ergonomic Chair JEE", href: "/best-study-lamp-and-ergonomic-chair-for-long-study", badge: "JEE Guide" },
+      { label: "JEE Main Cutoff Trends 2018–2027", href: "/jee-main-previous-year-cutoff-data-2018-to-2027", badge: "JEE Guide" },
+      { label: "JEE Advanced Cutoff Trends 2018–2027", href: "/jee-advanced-previous-year-cutoff-data-2018-to-2027", badge: "JEE Guide" },
+      { label: "JEE Adv Qualifying Cutoff by Category", href: "/jee-main-qualifying-cutoff-for-jee-advanced-category-wise", badge: "JEE Guide" },
+      { label: "JEE Main Negative Marking Analysis", href: "/jee-main-negative-marking-analysis-how-many-wrong-is-ok", badge: "JEE Guide" },
+      { label: "JEE Numerical Rounding Rules", href: "/jee-main-numerical-answer-type-rounding-rules", badge: "JEE Guide" },
+      { label: "JEE Normalization Across Shifts & Sessions", href: "/jee-main-what-if-two-sessions-have-different-difficulty", badge: "JEE Guide" },
+      { label: "Skipping JEE January Session: Safe or Risky?", href: "/jee-main-can-i-skip-one-session-and-write-only-april", badge: "JEE Guide" },
+      { label: "Hindi vs English Medium JEE Main Tips", href: "/jee-main-language-medium-hindi-vs-english-exam-tips", badge: "JEE Guide" },
+      { label: "Regional Language Options in JEE Main", href: "/jee-main-state-language-option-gujarati-marathi-bengali", badge: "JEE Guide" },
+      { label: "JEE Main Paper 2 (B.Arch / B.Plan)", href: "/jee-main-b-arch-b-planning-preparation-separate-guide", badge: "JEE Guide" },
+      { label: "JEE Paper 2 Drawing Test Tips", href: "/jee-main-paper-2-drawing-test-preparation-tips", badge: "JEE Guide" },
+      { label: "Can PCB Students Give JEE Main?", href: "/can-pcb-student-give-jee-main-eligibility-rules", badge: "JEE Guide" },
+      { label: "JEE Main With Biology Instead of Maths?", href: "/jee-main-with-biology-instead-of-maths-is-it-possible", badge: "JEE Guide" },
+      { label: "15-Day Gap Between Boards & JEE", href: "/jee-mains-and-boards-gap-of-15-days-revision-schedule", badge: "JEE Guide" },
+      { label: "Percentile Needed for NIT (General)", href: "/what-percentile-guarantees-nit-admission-general-category", badge: "JEE Guide" },
+      { label: "105 Marks in JEE Main Percentile", href: "/jee-main-105-marks-approximate-percentile-prediction", badge: "JEE Guide" },
+      { label: "150 Marks in JEE Main Percentile & Colleges", href: "/jee-main-150-marks-what-percentile-and-college-options", badge: "JEE Guide" },
+      { label: "200 Marks in JEE Main Chances", href: "/jee-main-200-marks-percentile-and-iit-nit-chances", badge: "JEE Guide" },
+    ],
+  },
+  {
+    title: "NEET 550–700+ Benchmarks, Seat Matrix & Exam Trends",
+    icon: <BookOpen className="w-5 h-5" />,
+    description: "20 upGrad-style NEET guides covering 550–700+ & below-300 options, UR/OBC/SC/ST/EWS cutoffs, 2024–2026 marks-vs-rank, total MBBS seats, new NMC colleges, difficulty trends, and bonus rules.",
+    colorClass: "text-emerald-400",
+    borderColor: "border-emerald-500/30",
+    guides: [
+      { label: "550 Marks in NEET: Top GMCs?", href: "/neet-550-marks-top-government-college-list-2027", badge: "NEET Guide" },
+      { label: "600 Marks in NEET: AIIMS & Top GMCs", href: "/neet-600-marks-aiims-delhi-or-top-5-gmc-chances", badge: "NEET Guide" },
+      { label: "650 Marks in NEET: Rank & Colleges", href: "/neet-650-marks-rank-prediction-and-college-options", badge: "NEET Guide" },
+      { label: "700+ Marks NEET Topper Choices", href: "/neet-700-marks-topper-college-and-branch-choices", badge: "NEET Guide" },
+      { label: "Career Options Below 300 in NEET", href: "/neet-below-300-marks-career-options-other-than-mbbs", badge: "NEET Guide" },
+      { label: "General Category GMC Cutoff 2027", href: "/neet-general-category-cutoff-for-government-mbbs-2027", badge: "NEET Guide" },
+      { label: "OBC Cutoff for Govt MBBS 2027", href: "/neet-obc-cutoff-for-government-mbbs-state-wise", badge: "NEET Guide" },
+      { label: "SC & ST NEET Cutoff 2027", href: "/neet-sc-st-cutoff-for-government-mbbs-2027", badge: "NEET Guide" },
+      { label: "GEN-EWS NEET Cutoff 2027", href: "/neet-ews-cutoff-for-government-mbbs-2027-analysis", badge: "NEET Guide" },
+      { label: "NEET Marks vs Rank Table 2024–2026", href: "/neet-marks-vs-rank-table-2024-2025-2026-data", badge: "NEET Guide" },
+      { label: "NEET Percentile vs Rank Formula", href: "/neet-percentile-vs-rank-conversion-explained", badge: "NEET Guide" },
+      { label: "NEET Topper Score History 2018–2027", href: "/neet-topper-marks-and-rank-history-2018-to-2027", badge: "NEET Guide" },
+      { label: "State-Wise Total MBBS Seats", href: "/neet-state-wise-total-mbbs-seats-government-private", badge: "NEET Guide" },
+      { label: "Total MBBS & BDS Seats in India 2027", href: "/neet-total-mbbs-bds-seats-in-india-2027-updated", badge: "NEET Guide" },
+      { label: "New Medical Colleges Approved 2026–27", href: "/neet-new-medical-colleges-approved-2026-2027-list", badge: "NEET Guide" },
+      { label: "NEET Difficulty Trend 2022–2027", href: "/neet-exam-difficulty-level-analysis-2022-to-2027", badge: "NEET Guide" },
+      { label: "NEET Biology Difficulty Trend", href: "/neet-biology-easy-moderate-difficult-year-wise", badge: "NEET Guide" },
+      { label: "Is NEET Physics Getting Harder?", href: "/neet-physics-difficulty-trend-getting-harder-or-easier", badge: "NEET Guide" },
+      { label: "NEET Chemistry: NCERT vs Coaching Trend", href: "/neet-chemistry-ncert-based-vs-coaching-based-trend", badge: "NEET Guide" },
+      { label: "NEET Wrong Question & Bonus Marks", href: "/neet-wrong-question-bonus-marks-history-and-process", badge: "NEET Guide" },
+    ],
+  },
 ];
 
 export default function ResourcesPage() {
@@ -1106,7 +1164,7 @@ export default function ResourcesPage() {
     "@type": "CollectionPage",
     name: "Mentskool Resources — Free JEE & NEET Guides, Study Plans & Tools",
     description:
-      "Browse 910+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
+      "Browse 950+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
     url: "https://mentskool.com/resources",
     isPartOf: {
       "@type": "WebSite",
@@ -1135,7 +1193,7 @@ export default function ResourcesPage() {
           <div className="text-center max-w-4xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-300 text-xs font-semibold mb-4">
               <BookOpen className="w-3.5 h-3.5" />
-              <span>910+ Free Guides & Tools</span>
+              <span>950+ Free Guides & Tools</span>
             </div>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
               JEE & NEET{" "}
