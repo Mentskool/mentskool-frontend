@@ -18,6 +18,7 @@ import { Skeleton } from "@/components/ui/Skeleton";
 import { ApiError, CATEGORY_LABELS, MentorProfile } from "@/lib/types";
 import { formatExamRank } from "@/lib/mentor-utils";
 import { getUserFriendlyError } from "@/lib/error-utils";
+import { shouldHideEnrollmentCounts, shouldHideZeroReviews } from "@/lib/launch-display";
 import { ActivityHeatmap } from "@/components/ActivityHeatmap";
 import { Book1on1Modal } from "@/components/sessions/Book1on1Modal";
 import { initiateRazorpayCheckout } from "@/lib/razorpay";
@@ -772,15 +773,24 @@ export default function MentorDetailClient({
                       Authentic ratings and feedback from verified students enrolled in this cohort.
                     </p>
                   </div>
-                  <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200/80">
-                    <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-500" />
-                    <span className="text-xs font-bold text-amber-900">
-                      {mentor.rating_avg ? `${mentor.rating_avg.toFixed(1)} ★` : "5.0 ★"}
-                    </span>
-                    <span className="text-[11px] text-amber-700 font-medium">
-                      ({reviewsData?.total ?? mentor.review_count ?? 0} reviews)
-                    </span>
-                  </div>
+                  {shouldHideZeroReviews(reviewsData?.total ?? mentor.review_count) ? (
+                    <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/80">
+                      <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
+                      <span className="text-xs font-bold text-emerald-900">
+                        Verified Mentor
+                      </span>
+                    </div>
+                  ) : (
+                    <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200/80">
+                      <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-500" />
+                      <span className="text-xs font-bold text-amber-900">
+                        {mentor.rating_avg ? `${mentor.rating_avg.toFixed(1)} ★` : "5.0 ★"}
+                      </span>
+                      <span className="text-[11px] text-amber-700 font-medium">
+                        ({reviewsData?.total ?? mentor.review_count ?? 0} reviews)
+                      </span>
+                    </div>
+                  )}
                 </div>
 
                 {/* Student Review Input / 20-Day Gate Status */}
@@ -938,13 +948,27 @@ export default function MentorDetailClient({
                     ))
                   ) : (
                     <div className="p-8 text-center rounded-xl bg-slate-50/50 border border-dashed border-slate-200 space-y-2">
-                      <Star className="w-6 h-6 text-slate-300 mx-auto" />
-                      <p className="text-xs font-semibold text-slate-700">
-                        No reviews yet for this mentor
-                      </p>
-                      <p className="text-[11px] text-slate-400 max-w-sm mx-auto">
-                        Enrolled students can submit verified feedback once they complete 20 days in this cohort.
-                      </p>
+                      {shouldHideZeroReviews(reviewsData?.total ?? mentor.review_count) ? (
+                        <>
+                          <ShieldCheck className="w-6 h-6 text-emerald-500 mx-auto" />
+                          <p className="text-xs font-semibold text-slate-700">
+                            Verified Cohort Mentor
+                          </p>
+                          <p className="text-[11px] text-slate-400 max-w-sm mx-auto">
+                            Verified student reviews will appear here once enrolled mentees complete their 20-day feedback milestone.
+                          </p>
+                        </>
+                      ) : (
+                        <>
+                          <Star className="w-6 h-6 text-slate-300 mx-auto" />
+                          <p className="text-xs font-semibold text-slate-700">
+                            No reviews yet for this mentor
+                          </p>
+                          <p className="text-[11px] text-slate-400 max-w-sm mx-auto">
+                            Enrolled students can submit verified feedback once they complete 20 days in this cohort.
+                          </p>
+                        </>
+                      )}
                     </div>
                   )}
                 </div>
@@ -975,38 +999,58 @@ export default function MentorDetailClient({
             </div>
 
             {/* Seat Limit Meter */}
-            <div className="space-y-2.5">
+            {shouldHideEnrollmentCounts() ? (
               <div className="flex items-center justify-between text-xs font-semibold text-slate-700">
-                <span>Cohort Capacity</span>
+                <span className="inline-flex items-center gap-1.5">
+                  <Users className="w-4 h-4 text-slate-400" />
+                  <span>Cohort Capacity</span>
+                </span>
                 <span
                   className={
-                    mentor.available_seats <= 5
+                    mentor.available_seats <= 0
                       ? "text-amber-600 font-bold"
-                      : "text-slate-600 font-medium"
+                      : "text-slate-700 font-semibold"
                   }
                 >
                   {mentor.available_seats > 0
-                    ? `${mentor.available_seats} of ${mentor.seat_limit} seats available`
+                    ? `Max ${mentor.seat_limit} students`
                     : "Cohort is currently full"}
                 </span>
               </div>
+            ) : (
+              <div className="space-y-2.5">
+                <div className="flex items-center justify-between text-xs font-semibold text-slate-700">
+                  <span>Cohort Capacity</span>
+                  <span
+                    className={
+                      mentor.available_seats <= 5
+                        ? "text-amber-600 font-bold"
+                        : "text-slate-600 font-medium"
+                    }
+                  >
+                    {mentor.available_seats > 0
+                      ? `${mentor.available_seats} of ${mentor.seat_limit} seats available`
+                      : "Cohort is currently full"}
+                  </span>
+                </div>
 
-              <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
-                <div
-                  className={`h-full transition-all duration-500 rounded-full ${
-                    mentor.available_seats <= 3
-                      ? "bg-amber-500"
-                      : "bg-emerald-500"
-                  }`}
-                  style={{ width: `${progressPercent}%` }}
-                />
-              </div>
+                <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                  <div
+                    className={`h-full transition-all duration-500 rounded-full ${
+                      mentor.available_seats <= 3
+                        ? "bg-amber-500"
+                        : "bg-emerald-500"
+                    }`}
+                    style={{ width: `${progressPercent}%` }}
+                  />
+                </div>
 
-              <div className="flex items-center justify-between text-[11px] text-slate-400">
-                <span>{enrolledStudents} enrolled</span>
-                <span>Max {mentor.seat_limit} students</span>
+                <div className="flex items-center justify-between text-[11px] text-slate-400">
+                  <span>{enrolledStudents} enrolled</span>
+                  <span>Max {mentor.seat_limit} students</span>
+                </div>
               </div>
-            </div>
+            )}
 
             {/* Enrollment Indicator */}
             {isEnrolledHere ? (

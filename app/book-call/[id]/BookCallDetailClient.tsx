@@ -11,6 +11,7 @@ import { Card } from "@/components/ui/Card";
 import { Mentor1on1Card, CATEGORY_LABELS } from "@/lib/types";
 import { formatExamRank, getMentorTrackLabel } from "@/lib/mentor-utils";
 import { getUserFriendlyError } from "@/lib/error-utils";
+import { shouldHideZeroReviews, shouldHideZeroSessions } from "@/lib/launch-display";
 import {
   Video,
   Star,
@@ -160,6 +161,9 @@ export default function BookCallDetailClient({
     const sum = allReviews.reduce((acc, r) => acc + r.rating, 0);
     return (sum / allReviews.length).toFixed(1);
   }, [allReviews, mentor?.rating]);
+
+  const hideZeroReviews = shouldHideZeroReviews(allReviews.length);
+  const hideZeroSessions = shouldHideZeroSessions(mentor?.total_sessions_delivered);
 
   const handleBookSession = async () => {
     if (!isAuthenticated) {
@@ -377,23 +381,40 @@ export default function BookCallDetailClient({
               </div>
 
               {/* Star Rating & Delivered Sessions Count */}
-              <div className="flex items-center gap-3 pt-1">
-                <div className="flex items-center gap-1 text-amber-400">
-                  {[1, 2, 3, 4, 5].map((star) => (
-                    <Star
-                      key={star}
-                      className="w-4 h-4 fill-amber-400 text-amber-400"
-                    />
-                  ))}
+              {hideZeroReviews && hideZeroSessions ? (
+                <div className="flex items-center gap-2.5 pt-1 text-xs text-slate-300 font-medium">
+                  <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
+                  <span className="font-semibold text-white">Verified Academic Ranker</span>
+                  <span className="text-slate-500">&bull;</span>
+                  <span>Accepting 1:1 Sessions</span>
                 </div>
-                <span className="text-sm font-bold text-white">
-                  {averageRatingScore}
-                </span>
-                <span className="text-slate-500">•</span>
-                <span className="text-xs text-slate-300 font-medium">
-                  {mentor.total_sessions_delivered || 0}+ sessions delivered
-                </span>
-              </div>
+              ) : (
+                <div className="flex items-center gap-3 pt-1">
+                  {!hideZeroReviews && (
+                    <>
+                      <div className="flex items-center gap-1 text-amber-400">
+                        {[1, 2, 3, 4, 5].map((star) => (
+                          <Star
+                            key={star}
+                            className="w-4 h-4 fill-amber-400 text-amber-400"
+                          />
+                        ))}
+                      </div>
+                      <span className="text-sm font-bold text-white">
+                        {averageRatingScore}
+                      </span>
+                    </>
+                  )}
+                  {!hideZeroReviews && !hideZeroSessions && (
+                    <span className="text-slate-500">&bull;</span>
+                  )}
+                  {!hideZeroSessions && (
+                    <span className="text-xs text-slate-300 font-medium">
+                      {mentor.total_sessions_delivered || 0}+ sessions delivered
+                    </span>
+                  )}
+                </div>
+              )}
 
               {/* Primary Call to Action & Pricing Tag */}
               <div className="pt-2 flex items-center gap-4 flex-wrap">
@@ -491,11 +512,18 @@ export default function BookCallDetailClient({
                 {/* Subtle vignette gradient overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
 
-                {/* Top-Right Floating Star Badge */}
-                <div className="absolute top-4 right-4 backdrop-blur-md bg-slate-900/80 border border-white/10 text-white px-3 py-1.5 rounded-2xl flex items-center gap-1 text-xs font-bold shadow-lg">
-                  <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-                  <span>{averageRatingScore}</span>
-                </div>
+                {/* Top-Right Floating Badge */}
+                {hideZeroReviews ? (
+                  <div className="absolute top-4 right-4 backdrop-blur-md bg-slate-900/80 border border-white/10 text-white px-3 py-1.5 rounded-2xl flex items-center gap-1.5 text-xs font-bold shadow-lg">
+                    <Video className="w-3.5 h-3.5 text-blue-400" />
+                    <span>{durationMins}m 1:1</span>
+                  </div>
+                ) : (
+                  <div className="absolute top-4 right-4 backdrop-blur-md bg-slate-900/80 border border-white/10 text-white px-3 py-1.5 rounded-2xl flex items-center gap-1 text-xs font-bold shadow-lg">
+                    <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
+                    <span>{averageRatingScore}</span>
+                  </div>
+                )}
 
                 {/* Bottom-Left Floating Verified Badge */}
                 <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
@@ -513,29 +541,57 @@ export default function BookCallDetailClient({
       {/* Metrics Banner Bar */}
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 -mt-5 relative z-20">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <Card className="p-4 bg-white border border-slate-200/80 rounded-2xl shadow-sm flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
-              <Star className="w-5 h-5 fill-amber-500 text-amber-500" />
-            </div>
-            <div>
-              <p className="text-xs text-slate-500 font-medium">Student Rating</p>
-              <h4 className="text-base font-extrabold text-slate-900">
-                {averageRatingScore} / 5.0
-              </h4>
-            </div>
-          </Card>
+          {hideZeroReviews ? (
+            <Card className="p-4 bg-white border border-slate-200/80 rounded-2xl shadow-sm flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
+                <Clock className="w-5 h-5" />
+              </div>
+              <div>
+                <p className="text-xs text-slate-500 font-medium">Session Format</p>
+                <h4 className="text-base font-extrabold text-slate-900">
+                  {durationMins} Min Private Call
+                </h4>
+              </div>
+            </Card>
+          ) : (
+            <Card className="p-4 bg-white border border-slate-200/80 rounded-2xl shadow-sm flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
+                <Star className="w-5 h-5 fill-amber-500 text-amber-500" />
+              </div>
+              <div>
+                <p className="text-xs text-slate-500 font-medium">Student Rating</p>
+                <h4 className="text-base font-extrabold text-slate-900">
+                  {averageRatingScore} / 5.0
+                </h4>
+              </div>
+            </Card>
+          )}
 
-          <Card className="p-4 bg-white border border-slate-200/80 rounded-2xl shadow-sm flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-              <Video className="w-5 h-5" />
-            </div>
-            <div>
-              <p className="text-xs text-slate-500 font-medium">1:1 Calls Delivered</p>
-              <h4 className="text-base font-extrabold text-slate-900">
-                {mentor.total_sessions_delivered || 0}+ Completed
-              </h4>
-            </div>
-          </Card>
+          {hideZeroSessions ? (
+            <Card className="p-4 bg-white border border-slate-200/80 rounded-2xl shadow-sm flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                <Calendar className="w-5 h-5" />
+              </div>
+              <div>
+                <p className="text-xs text-slate-500 font-medium">1:1 Availability</p>
+                <h4 className="text-base font-extrabold text-slate-900">
+                  Instant Slot Booking
+                </h4>
+              </div>
+            </Card>
+          ) : (
+            <Card className="p-4 bg-white border border-slate-200/80 rounded-2xl shadow-sm flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                <Video className="w-5 h-5" />
+              </div>
+              <div>
+                <p className="text-xs text-slate-500 font-medium">1:1 Calls Delivered</p>
+                <h4 className="text-base font-extrabold text-slate-900">
+                  {mentor.total_sessions_delivered || 0}+ Completed
+                </h4>
+              </div>
+            </Card>
+          )}
 
           <Card className="p-4 bg-white border border-slate-200/80 rounded-2xl shadow-sm flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
@@ -881,9 +937,15 @@ export default function BookCallDetailClient({
                     Real feedback from students who took private calls
                   </p>
                 </div>
-                <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">
-                  {allReviews.length} {allReviews.length === 1 ? "review" : "reviews"}
-                </span>
+                {hideZeroReviews ? (
+                  <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200/70">
+                    Verified Profile
+                  </span>
+                ) : (
+                  <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">
+                    {allReviews.length} {allReviews.length === 1 ? "review" : "reviews"}
+                  </span>
+                )}
               </div>
 
               {allReviews.length > 0 ? (
@@ -1047,11 +1109,23 @@ export default function BookCallDetailClient({
                 </div>
               ) : (
                 <div className="text-center py-8 space-y-2 text-slate-500">
-                  <MessageSquare className="w-8 h-8 text-slate-300 mx-auto" />
-                  <p className="text-xs font-semibold text-slate-700">No 1:1 Reviews Yet</p>
-                  <p className="text-[11px] text-slate-400 max-w-xs mx-auto">
-                    Be the first student to book a call with {mentor.name} and share your experience!
-                  </p>
+                  {hideZeroReviews ? (
+                    <>
+                      <ShieldCheck className="w-8 h-8 text-emerald-500 mx-auto" />
+                      <p className="text-xs font-semibold text-slate-700">Verified 1:1 Mentor</p>
+                      <p className="text-[11px] text-slate-400 max-w-xs mx-auto">
+                        Book a private strategy call with {mentor.name}; verified student feedback appears here after completed sessions.
+                      </p>
+                    </>
+                  ) : (
+                    <>
+                      <MessageSquare className="w-8 h-8 text-slate-300 mx-auto" />
+                      <p className="text-xs font-semibold text-slate-700">No 1:1 Reviews Yet</p>
+                      <p className="text-[11px] text-slate-400 max-w-xs mx-auto">
+                        Be the first student to book a call with {mentor.name} and share your experience!
+                      </p>
+                    </>
+                  )}
                 </div>
               )}
             </Card>

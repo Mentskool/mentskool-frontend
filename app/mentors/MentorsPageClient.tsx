@@ -11,6 +11,7 @@ import { CardSkeleton } from "@/components/ui/Skeleton";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { CATEGORY_LABELS, MentorCategory, MentorListResponse } from "@/lib/types";
 import { formatExamRank } from "@/lib/mentor-utils";
+import { shouldHideEnrollmentCounts } from "@/lib/launch-display";
 import { ActivityHeatmap } from "@/components/ActivityHeatmap";
 import {
   Search,
@@ -310,35 +311,55 @@ export default function MentorsPageClient({ initialData }: MentorsPageClientProp
                   </div>
 
                   {/* Seat Meter */}
-                  <div className="pt-1 space-y-1.5">
-                    <div className="flex items-center justify-between text-[11px] font-medium text-slate-500">
-                      <span>Seat Capacity</span>
+                  {shouldHideEnrollmentCounts() ? (
+                    <div className="pt-1 flex items-center justify-between text-[11px] font-medium text-slate-500">
+                      <span className="inline-flex items-center gap-1.5">
+                        <Users className="w-3.5 h-3.5 text-slate-400" />
+                        <span>Batch Capacity</span>
+                      </span>
                       <span
                         className={
-                          mentor.available_seats <= 5
+                          mentor.available_seats <= 0
                             ? "text-amber-600 font-bold"
                             : "text-slate-700 font-semibold"
                         }
                       >
                         {mentor.available_seats > 0
-                          ? `${mentor.available_seats} of ${mentor.seat_limit} open`
+                          ? `Max ${mentor.seat_limit} students`
                           : "Cohort Full"}
                       </span>
                     </div>
-                    <div className="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
-                      <div
-                        className={`h-full rounded-full transition-all duration-300 ${
-                          mentor.available_seats <= 3 ? "bg-amber-500" : "bg-emerald-500"
-                        }`}
-                        style={{
-                          width: `${Math.min(
-                            100,
-                            Math.round((enrolledCount / Math.max(1, mentor.seat_limit)) * 100)
-                          )}%`,
-                        }}
-                      />
+                  ) : (
+                    <div className="pt-1 space-y-1.5">
+                      <div className="flex items-center justify-between text-[11px] font-medium text-slate-500">
+                        <span>Seat Capacity</span>
+                        <span
+                          className={
+                            mentor.available_seats <= 5
+                              ? "text-amber-600 font-bold"
+                              : "text-slate-700 font-semibold"
+                          }
+                        >
+                          {mentor.available_seats > 0
+                            ? `${mentor.available_seats} of ${mentor.seat_limit} open`
+                            : "Cohort Full"}
+                        </span>
+                      </div>
+                      <div className="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                        <div
+                          className={`h-full rounded-full transition-all duration-300 ${
+                            mentor.available_seats <= 3 ? "bg-amber-500" : "bg-emerald-500"
+                          }`}
+                          style={{
+                            width: `${Math.min(
+                              100,
+                              Math.round((enrolledCount / Math.max(1, mentor.seat_limit)) * 100)
+                            )}%`,
+                          }}
+                        />
+                      </div>
                     </div>
-                  </div>
+                  )}
                 </div>
 
                 {/* Footer: Price and CTA */}
