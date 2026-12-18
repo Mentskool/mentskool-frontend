@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { DayActivityItem } from "@/lib/types";
 import { IS_LAUNCH_DISPLAY_MODE } from "@/lib/launch-display";
-import { Activity, Flame, ShieldAlert, Sparkles } from "lucide-react";
+import { Activity, CheckCircle2, Flame, ShieldAlert, Sparkles } from "lucide-react";
 
 interface ActivityHeatmapProps {
   heatmap?: DayActivityItem[];
@@ -36,7 +36,7 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
 
   const totalActivities = displayDays.reduce((acc, curr) => acc + (curr.count || 0), 0);
   const useLaunchDisplay = IS_LAUNCH_DISPLAY_MODE && !showRaw;
-  const hideEmptyActivityStrip = useLaunchDisplay && totalActivities === 0;
+  const hideActivityStrip = useLaunchDisplay;
 
   // Activity Status configuration
   const getStatusBadge = (status: string) => {
@@ -119,7 +119,7 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
               {badge.label}
             </span>
           )}
-          {!hideEmptyActivityStrip && (
+          {!hideActivityStrip && (
             <span className="text-[11px] font-medium text-ink-muted">
               30-Day Activity ({totalActivities} action{totalActivities === 1 ? "" : "s"})
             </span>
@@ -127,7 +127,7 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
         </div>
 
         {/* Hover info tooltip */}
-        {!hideEmptyActivityStrip && hoveredDay && (
+        {!hideActivityStrip && hoveredDay && (
           <span className="text-[11px] font-medium text-slate-800 bg-slate-100 px-2 py-0.5 rounded border border-slate-200">
             {hoveredDay.date}:{" "}
             <strong>
@@ -137,7 +137,7 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
         )}
       </div>
 
-      {!hideEmptyActivityStrip ? (
+      {!hideActivityStrip ? (
         <>
           {/* The 30 Heatmap Dots */}
           <div className="flex items-center gap-1 overflow-x-auto py-1">
@@ -172,9 +172,22 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
           )}
         </>
       ) : (
-        <p className="text-[11px] text-slate-500 leading-snug">
-          Verified mentor profile &bull; Open for cohort &amp; 1:1 guidance
-        </p>
+        <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+          <span className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-700 bg-slate-50 border border-slate-200/80 px-2 py-0.5 rounded-md">
+            <CheckCircle2 className="w-3 h-3 text-emerald-600 shrink-0" />
+            <span>Weekly 1:1 Strategy</span>
+          </span>
+          <span className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-700 bg-slate-50 border border-slate-200/80 px-2 py-0.5 rounded-md">
+            <CheckCircle2 className="w-3 h-3 text-emerald-600 shrink-0" />
+            <span>Daily Task &amp; Doubt Support</span>
+          </span>
+          {!compact && (
+            <span className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-700 bg-slate-50 border border-slate-200/80 px-2 py-0.5 rounded-md">
+              <CheckCircle2 className="w-3 h-3 text-emerald-600 shrink-0" />
+              <span>Verified Ranker Credentials</span>
+            </span>
+          )}
+        </div>
       )}
     </div>
   );

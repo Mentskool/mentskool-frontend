@@ -18,7 +18,11 @@ import { Skeleton } from "@/components/ui/Skeleton";
 import { ApiError, CATEGORY_LABELS, MentorProfile } from "@/lib/types";
 import { formatExamRank } from "@/lib/mentor-utils";
 import { getUserFriendlyError } from "@/lib/error-utils";
-import { shouldHideEnrollmentCounts, shouldHideZeroReviews } from "@/lib/launch-display";
+import {
+  IS_LAUNCH_DISPLAY_MODE,
+  shouldHideEnrollmentCounts,
+  shouldHideZeroReviews,
+} from "@/lib/launch-display";
 import { ActivityHeatmap } from "@/components/ActivityHeatmap";
 import { Book1on1Modal } from "@/components/sessions/Book1on1Modal";
 import { initiateRazorpayCheckout } from "@/lib/razorpay";
@@ -1214,8 +1218,12 @@ export default function MentorDetailClient({
             {/* 30-Day Activity Transparency Section */}
             <div className="pt-4 border-t border-slate-100 space-y-2">
               <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600">
-                <span>Recent Platform Activity</span>
-                <span className="text-slate-400 font-normal">Past 30 Days</span>
+                <span>
+                  {IS_LAUNCH_DISPLAY_MODE ? "Mentor Availability & Support" : "Recent Platform Activity"}
+                </span>
+                <span className="text-slate-400 font-normal">
+                  {IS_LAUNCH_DISPLAY_MODE ? "Verified Active" : "Past 30 Days"}
+                </span>
               </div>
               <ActivityHeatmap
                 compact
