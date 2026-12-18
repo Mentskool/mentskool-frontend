@@ -234,6 +234,7 @@ export const MentorAuditModal: React.FC<MentorAuditModalProps> = ({
               <ActivityHeatmap
                 heatmap={stats.heatmap_30d}
                 activityStatus={stats.activity_status}
+                showRaw
               />
             </div>
 

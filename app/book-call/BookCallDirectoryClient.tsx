@@ -9,6 +9,7 @@ import { CardSkeleton } from "@/components/ui/Skeleton";
 import { Book1on1Modal } from "@/components/sessions/Book1on1Modal";
 import { Mentor1on1Card } from "@/lib/types";
 import { formatExamRank } from "@/lib/mentor-utils";
+import { shouldHideZeroReviews, shouldHideZeroSessions } from "@/lib/launch-display";
 import {
   Video,
   Star,
@@ -391,23 +392,43 @@ export default function BookCallDirectoryClient({
 
                     {/* Quick Stats: Rating & Calls Delivered */}
                     <div className="grid grid-cols-2 gap-2 p-2.5 rounded-xl bg-slate-50 border border-slate-100 text-center">
-                      <div>
-                        <div className="flex items-center justify-center gap-1 text-xs font-bold text-slate-900">
-                          <Star className="w-3.5 h-3.5 text-amber-500 fill-amber-500" />
-                          <span>{m.rating ? m.rating.toFixed(1) : "5.0"}</span>
+                      {shouldHideZeroReviews(m.total_reviews) ? (
+                        <div>
+                          <div className="flex items-center justify-center gap-1 text-xs font-bold text-slate-900">
+                            <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
+                            <span>Verified</span>
+                          </div>
+                          <p className="text-[10px] text-slate-500">Academic Ranker</p>
                         </div>
-                        <p className="text-[10px] text-slate-500">
-                          {m.total_reviews} {m.total_reviews === 1 ? "review" : "reviews"}
-                        </p>
-                      </div>
+                      ) : (
+                        <div>
+                          <div className="flex items-center justify-center gap-1 text-xs font-bold text-slate-900">
+                            <Star className="w-3.5 h-3.5 text-amber-500 fill-amber-500" />
+                            <span>{m.rating ? m.rating.toFixed(1) : "5.0"}</span>
+                          </div>
+                          <p className="text-[10px] text-slate-500">
+                            {m.total_reviews} {m.total_reviews === 1 ? "review" : "reviews"}
+                          </p>
+                        </div>
+                      )}
 
-                      <div>
-                        <div className="flex items-center justify-center gap-1 text-xs font-bold text-slate-900">
-                          <Video className="w-3.5 h-3.5 text-blue-600" />
-                          <span>{m.total_sessions_delivered || 0}+</span>
+                      {shouldHideZeroSessions(m.total_sessions_delivered) ? (
+                        <div>
+                          <div className="flex items-center justify-center gap-1 text-xs font-bold text-slate-900">
+                            <Video className="w-3.5 h-3.5 text-blue-600" />
+                            <span>1:1 Open</span>
+                          </div>
+                          <p className="text-[10px] text-slate-500">Accepting calls</p>
                         </div>
-                        <p className="text-[10px] text-slate-500">calls delivered</p>
-                      </div>
+                      ) : (
+                        <div>
+                          <div className="flex items-center justify-center gap-1 text-xs font-bold text-slate-900">
+                            <Video className="w-3.5 h-3.5 text-blue-600" />
+                            <span>{m.total_sessions_delivered || 0}+</span>
+                          </div>
+                          <p className="text-[10px] text-slate-500">calls delivered</p>
+                        </div>
+                      )}
                     </div>
 
                     {/* Bio snippet */}

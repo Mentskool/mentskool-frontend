@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { DayActivityItem } from "@/lib/types";
+import { IS_LAUNCH_DISPLAY_MODE } from "@/lib/launch-display";
 import { Activity, Flame, ShieldAlert, Sparkles } from "lucide-react";
 
 interface ActivityHeatmapProps {
@@ -9,6 +10,7 @@ interface ActivityHeatmapProps {
   activityStatus?: string;
   compact?: boolean;
   showStatusBadge?: boolean;
+  showRaw?: boolean;
   className?: string;
 }
 
@@ -17,6 +19,7 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
   activityStatus = "ACTIVE_TODAY",
   compact = false,
   showStatusBadge = true,
+  showRaw = false,
   className = "",
 }) => {
   const [hoveredDay, setHoveredDay] = useState<DayActivityItem | null>(null);
@@ -30,6 +33,10 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
           count: i === 29 ? 1 : 0,
           level: i === 29 ? 1 : 0,
         }));
+
+  const totalActivities = displayDays.reduce((acc, curr) => acc + (curr.count || 0), 0);
+  const useLaunchDisplay = IS_LAUNCH_DISPLAY_MODE && !showRaw;
+  const hideEmptyActivityStrip = useLaunchDisplay && totalActivities === 0;
 
   // Activity Status configuration
   const getStatusBadge = (status: string) => {
@@ -64,6 +71,14 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
           icon: <Sparkles className="w-3.5 h-3.5 text-amber-600" />,
         };
       default:
+        if (useLaunchDisplay) {
+          return {
+            label: "Verified & Accepting Students",
+            color: "bg-emerald-50 text-emerald-700 border-emerald-200",
+            dot: "bg-emerald-500",
+            icon: <Sparkles className="w-3.5 h-3.5 text-emerald-600" />,
+          };
+        }
         return {
           label: "Inactive",
           color: "bg-slate-100 text-slate-600 border-slate-200",
@@ -91,13 +106,11 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
     }
   };
 
-  const totalActivities = displayDays.reduce((acc, curr) => acc + (curr.count || 0), 0);
-
   return (
     <div className={`space-y-2 ${className}`}>
       {/* Header with Activity Status */}
       <div className="flex items-center justify-between gap-2">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 flex-wrap">
           {showStatusBadge && (
             <span
               className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold border ${badge.color}`}
@@ -106,13 +119,15 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
               {badge.label}
             </span>
           )}
-          <span className="text-[11px] font-medium text-ink-muted">
-            30-Day Activity ({totalActivities} action{totalActivities === 1 ? "" : "s"})
-          </span>
+          {!hideEmptyActivityStrip && (
+            <span className="text-[11px] font-medium text-ink-muted">
+              30-Day Activity ({totalActivities} action{totalActivities === 1 ? "" : "s"})
+            </span>
+          )}
         </div>
 
         {/* Hover info tooltip */}
-        {hoveredDay && (
+        {!hideEmptyActivityStrip && hoveredDay && (
           <span className="text-[11px] font-medium text-slate-800 bg-slate-100 px-2 py-0.5 rounded border border-slate-200">
             {hoveredDay.date}:{" "}
             <strong>
@@ -122,36 +137,44 @@ export const ActivityHeatmap: React.FC<ActivityHeatmapProps> = ({
         )}
       </div>
 
-      {/* The 30 Heatmap Dots */}
-      <div className="flex items-center gap-1 overflow-x-auto py-1">
-        {displayDays.map((day, idx) => (
-          <div
-            key={day.date || idx}
-            onMouseEnter={() => setHoveredDay(day)}
-            onMouseLeave={() => setHoveredDay(null)}
-            className={`transition-all duration-150 rounded cursor-pointer border ${getLevelColor(
-              day.level
-            )} ${compact ? "w-2.5 h-4" : "w-3 h-5 flex-1 min-w-[7px]"}`}
-            title={`${day.date}: ${day.count} activities`}
-          />
-        ))}
-      </div>
-
-      {/* Legend */}
-      {!compact && (
-        <div className="flex items-center justify-between text-[10px] text-ink-muted px-0.5 pt-0.5">
-          <span>30 days ago</span>
-          <div className="flex items-center gap-1">
-            <span>Less</span>
-            <span className="w-2 h-2 rounded bg-slate-100 border border-slate-200" />
-            <span className="w-2 h-2 rounded bg-emerald-200 border border-emerald-300" />
-            <span className="w-2 h-2 rounded bg-emerald-400 border border-emerald-500" />
-            <span className="w-2 h-2 rounded bg-emerald-600 border border-emerald-600" />
-            <span className="w-2 h-2 rounded bg-emerald-800 border border-emerald-700" />
-            <span>More</span>
+      {!hideEmptyActivityStrip ? (
+        <>
+          {/* The 30 Heatmap Dots */}
+          <div className="flex items-center gap-1 overflow-x-auto py-1">
+            {displayDays.map((day, idx) => (
+              <div
+                key={day.date || idx}
+                onMouseEnter={() => setHoveredDay(day)}
+                onMouseLeave={() => setHoveredDay(null)}
+                className={`transition-all duration-150 rounded cursor-pointer border ${getLevelColor(
+                  day.level
+                )} ${compact ? "w-2.5 h-4" : "w-3 h-5 flex-1 min-w-[7px]"}`}
+                title={`${day.date}: ${day.count} activities`}
+              />
+            ))}
           </div>
-          <span>Today</span>
-        </div>
+
+          {/* Legend */}
+          {!compact && (
+            <div className="flex items-center justify-between text-[10px] text-ink-muted px-0.5 pt-0.5">
+              <span>30 days ago</span>
+              <div className="flex items-center gap-1">
+                <span>Less</span>
+                <span className="w-2 h-2 rounded bg-slate-100 border border-slate-200" />
+                <span className="w-2 h-2 rounded bg-emerald-200 border border-emerald-300" />
+                <span className="w-2 h-2 rounded bg-emerald-400 border border-emerald-500" />
+                <span className="w-2 h-2 rounded bg-emerald-600 border border-emerald-600" />
+                <span className="w-2 h-2 rounded bg-emerald-800 border border-emerald-700" />
+                <span>More</span>
+              </div>
+              <span>Today</span>
+            </div>
+          )}
+        </>
+      ) : (
+        <p className="text-[11px] text-slate-500 leading-snug">
+          Verified mentor profile &bull; Open for cohort &amp; 1:1 guidance
+        </p>
       )}
     </div>
   );
