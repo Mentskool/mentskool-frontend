@@ -240,6 +240,15 @@ const KEYWORD_MAP: KeywordMapping[] = [
   { pattern: /650 marks in neet/i, href: "/neet-650-marks-rank-prediction-and-college-options" },
   { pattern: /total mbbs seats in india/i, href: "/neet-total-mbbs-bds-seats-in-india-2027-updated" },
   { pattern: /neet physics difficulty/i, href: "/neet-physics-difficulty-trend-getting-harder-or-easier" },
+
+  { pattern: /180 marks in jee advanced/i, href: "/jee-advanced-180-marks-rank-and-iit-branch-options" },
+  { pattern: /cbse improvement exam/i, href: "/jee-main-cbse-improvement-exam-eligibility-impact" },
+  { pattern: /nios.*jee/i, href: "/jee-main-nios-eligibility-and-document-requirements" },
+  { pattern: /jee main correction window/i, href: "/jee-main-correction-window-what-can-be-changed" },
+  { pattern: /neet 2027.*dress code/i, href: "/neet-exam-dress-code-what-to-wear-2027" },
+  { pattern: /neet.*diagram-based questions/i, href: "/neet-biology-diagram-based-questions-scoring-guide" },
+  { pattern: /match-the-column/i, href: "/neet-match-the-column-questions-elimination-method" },
+  { pattern: /second drop.*neet/i, href: "/neet-dropper-is-second-drop-worth-it-analysis" },
 ];
 
 /**
