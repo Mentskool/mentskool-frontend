@@ -23,7 +23,7 @@ import { HeroGridBackground } from "@/components/HeroGridBackground";
 export const metadata: Metadata = {
   title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool Resources",
   description:
-    "Browse 950+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
+    "Browse 990+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
   keywords: [
     "JEE study guide",
     "NEET preparation guide",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool",
     description:
-      "950+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
+      "990+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
     url: "https://mentskool.com/resources",
     siteName: "Mentskool",
     images: [
@@ -1156,6 +1156,64 @@ const categories: Category[] = [
       { label: "NEET Wrong Question & Bonus Marks", href: "/neet-wrong-question-bonus-marks-history-and-process", badge: "NEET Guide" },
     ],
   },
+  {
+    title: "JEE Advanced Marks, Boards & Form Fixes",
+    icon: <Target className="w-5 h-5" />,
+    description: "20 upGrad-style JEE guides covering 250–280 Main & 120–250 Adv marks, answer key objections, center glitches, CBSE Improvement/NIOS/ISC/State boards, OBC/SC/ST/EWS, and form/name fixes.",
+    colorClass: "text-sky-400",
+    borderColor: "border-sky-500/30",
+    guides: [
+      { label: "250 Marks in JEE Main Rank & Colleges", href: "/jee-main-250-marks-what-rank-and-college-to-expect", badge: "JEE Guide" },
+      { label: "280 Marks in JEE Main Reality", href: "/jee-main-280-marks-am-i-safe-for-jee-advanced-cutoff", badge: "JEE Guide" },
+      { label: "120/360 in JEE Advanced Rank", href: "/jee-advanced-120-out-of-360-marks-rank-prediction", badge: "JEE Guide" },
+      { label: "180/360 in JEE Advanced Rank & IITs", href: "/jee-advanced-180-marks-rank-and-iit-branch-options", badge: "JEE Guide" },
+      { label: "250/360 in JEE Advanced: Top IIT CSE", href: "/jee-advanced-250-marks-top-iit-branch-possibilities", badge: "JEE Guide" },
+      { label: "JEE Answer Key Objection Tips", href: "/jee-main-answer-key-objection-success-rate-and-tips", badge: "JEE Guide" },
+      { label: "JEE Main Re-Exam & Revaluation Rules", href: "/jee-main-re-exam-and-re-evaluation-process-explained", badge: "JEE Guide" },
+      { label: "Technical Glitch During JEE Exam", href: "/jee-main-technical-glitch-during-exam-what-to-do", badge: "JEE Guide" },
+      { label: "NTA Wrong Answer Key History", href: "/jee-main-wrong-answer-key-by-nta-past-instances", badge: "JEE Guide" },
+      { label: "CBSE Improvement Exam & JEE 75%", href: "/jee-main-cbse-improvement-exam-eligibility-impact", badge: "JEE Guide" },
+      { label: "NIOS Students JEE Eligibility", href: "/jee-main-nios-eligibility-and-document-requirements", badge: "JEE Guide" },
+      { label: "State Board vs JEE Syllabus Gaps", href: "/jee-main-state-board-syllabus-gap-with-jee-syllabus", badge: "JEE Guide" },
+      { label: "ICSE/ISC Board Advantage for JEE", href: "/icse-isc-board-students-jee-preparation-advantage", badge: "JEE Guide" },
+      { label: "OBC-NCL Cutoff JEE Main Analysis", href: "/jee-main-obc-ncl-cutoff-is-it-easier-honest-analysis", badge: "JEE Guide" },
+      { label: "SC & ST JEE Main Cutoff Analysis", href: "/jee-main-sc-st-cutoff-percentile-category-analysis", badge: "JEE Guide" },
+      { label: "JEE Main EWS Income & Process", href: "/jee-main-ews-quota-certificate-income-limit-and-process", badge: "JEE Guide" },
+      { label: "Changing JEE Exam Center After Registration", href: "/can-i-change-jee-main-exam-center-after-registration", badge: "JEE Guide" },
+      { label: "JEE Photo & Signature Spec Fix", href: "/jee-main-photo-signature-specification-and-rejection-fix", badge: "JEE Guide" },
+      { label: "JEE Correction Window Editable Fields", href: "/jee-main-correction-window-what-can-be-changed", badge: "JEE Guide" },
+      { label: "JEE Name Mismatch With Aadhaar Fix", href: "/jee-main-admit-card-name-mismatch-with-aadhar-fix", badge: "JEE Guide" },
+    ],
+  },
+  {
+    title: "NEET Question Tactics, Dress Code & Dropper Plans",
+    icon: <BookOpen className="w-5 h-5" />,
+    description: "20 upGrad-style NEET guides covering 13 languages, 2027 180-min pattern, diagram/match/A-R/trap tactics, dress code, OMR/rough-sheet rules, 2nd drop, Kota vs home, and 6-month plans.",
+    colorClass: "text-emerald-400",
+    borderColor: "border-emerald-500/30",
+    guides: [
+      { label: "NEET Language Medium Options", href: "/neet-language-medium-options-hindi-english-regional", badge: "NEET Guide" },
+      { label: "NEET 2027 Exam Pattern & Marking", href: "/neet-exam-pattern-2027-marking-scheme-changes", badge: "NEET Guide" },
+      { label: "NEET Section A vs Section B Evolution", href: "/neet-section-a-vs-section-b-strategy-analysis", badge: "NEET Guide" },
+      { label: "NEET Biology Diagram Questions", href: "/neet-biology-diagram-based-questions-scoring-guide", badge: "NEET Guide" },
+      { label: "NEET Match-the-Column Method", href: "/neet-match-the-column-questions-elimination-method", badge: "NEET Guide" },
+      { label: "NEET Assertion-Reason Pattern Analysis", href: "/neet-reason-assertion-questions-past-pattern-analysis", badge: "NEET Guide" },
+      { label: "Exact-Line NCERT Chapters in NEET", href: "/neet-ncert-line-questions-which-chapters-exact-lines", badge: "NEET Guide" },
+      { label: "How NTA Designs Trap Options", href: "/neet-trap-options-how-nta-designs-wrong-choices", badge: "NEET Guide" },
+      { label: "NEET Security & Anti-Leak Rules", href: "/neet-question-paper-leaked-history-and-security-measures", badge: "NEET Guide" },
+      { label: "When Does NTA Grant NEET Re-Exam?", href: "/neet-re-exam-when-does-nta-grant-retest", badge: "NEET Guide" },
+      { label: "NEET Center Glitch & Rights", href: "/neet-centre-technical-glitch-rights-and-complaint", badge: "NEET Guide" },
+      { label: "NEET Rough Work & Space Strategy", href: "/neet-rough-sheet-usage-and-bio-diagram-drawing-tips", badge: "NEET Guide" },
+      { label: "NEET OMR Double-Marking Penalty", href: "/neet-omr-multiple-marking-penalty-and-correction", badge: "NEET Guide" },
+      { label: "NEET 2027 Dress Code Guide", href: "/neet-exam-dress-code-what-to-wear-2027", badge: "NEET Guide" },
+      { label: "Outstation NEET Center Travel Tips", href: "/neet-exam-center-different-city-travel-planning-tips", badge: "NEET Guide" },
+      { label: "Is a 2nd NEET Drop Worth It?", href: "/neet-dropper-is-second-drop-worth-it-analysis", badge: "NEET Guide" },
+      { label: "Kota vs Home for NEET Drop Year", href: "/neet-dropper-living-in-kota-or-preparing-at-home", badge: "NEET Guide" },
+      { label: "Allen vs Aakash for NEET Repeaters", href: "/neet-dropper-coaching-allen-vs-aakash-for-repeaters", badge: "NEET Guide" },
+      { label: "6-Month NEET Plan (Dec to May)", href: "/neet-dropper-6-month-intensive-plan-december-to-may", badge: "NEET Guide" },
+      { label: "Rebuild NEET Biology Foundation", href: "/neet-dropper-biology-weak-foundation-rebuild-plan", badge: "NEET Guide" },
+    ],
+  },
 ];
 
 export default function ResourcesPage() {
@@ -1164,7 +1222,7 @@ export default function ResourcesPage() {
     "@type": "CollectionPage",
     name: "Mentskool Resources — Free JEE & NEET Guides, Study Plans & Tools",
     description:
-      "Browse 950+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
+      "Browse 990+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
     url: "https://mentskool.com/resources",
     isPartOf: {
       "@type": "WebSite",
@@ -1193,7 +1251,7 @@ export default function ResourcesPage() {
           <div className="text-center max-w-4xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-300 text-xs font-semibold mb-4">
               <BookOpen className="w-3.5 h-3.5" />
-              <span>950+ Free Guides & Tools</span>
+              <span>990+ Free Guides & Tools</span>
             </div>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
               JEE & NEET{" "}
