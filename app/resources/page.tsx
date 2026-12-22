@@ -23,7 +23,7 @@ import { HeroGridBackground } from "@/components/HeroGridBackground";
 export const metadata: Metadata = {
   title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool Resources",
   description:
-    "Browse 990+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
+    "Browse 1,060+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE Main, JEE Advanced, and NEET-UG aspirants.",
   keywords: [
     "JEE study guide",
     "NEET preparation guide",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Free JEE & NEET Guides, Study Plans & Tools | Mentskool",
     description:
-      "990+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
+      "1,060+ free exam guides, subject roadmaps, interactive calculators, and strategy blueprints for JEE & NEET aspirants.",
     url: "https://mentskool.com/resources",
     siteName: "Mentskool",
     images: [
@@ -1214,6 +1214,103 @@ const categories: Category[] = [
       { label: "Rebuild NEET Biology Foundation", href: "/neet-dropper-biology-weak-foundation-rebuild-plan", badge: "NEET Guide" },
     ],
   },
+  {
+    title: "JEE Exam-Day & Drop-Year Mastery (35 Guides)",
+    icon: <Target className="w-5 h-5" />,
+    description: "35 upGrad-style JEE guides covering outstation exam centers, rough-sheet & mark-for-review tactics, realistic 6 AM–11 PM timetables, Kota vs home, 2nd/partial drops, subject turnarounds, and B.Sc/BCA backups.",
+    colorClass: "text-sky-400",
+    borderColor: "border-sky-500/30",
+    guides: [
+      { label: "Outstation JEE Exam Center Travel", href: "/travelling-to-jee-exam-center-in-different-city-tips", badge: "JEE Guide" },
+      { label: "JEE Exam Center Rules & Facilities", href: "/jee-main-exam-center-washroom-water-food-rules", badge: "JEE Guide" },
+      { label: "JEE Main Rough Sheet Strategy", href: "/jee-main-rough-sheet-usage-strategy-during-exam", badge: "JEE Guide" },
+      { label: "JEE Question Attempt Sequence", href: "/jee-main-question-paper-sequence-should-i-go-serial", badge: "JEE Guide" },
+      { label: "JEE Mark for Review Strategy", href: "/jee-main-marking-review-button-when-to-use-it", badge: "JEE Guide" },
+      { label: "JEE Dropper Daily Timetable", href: "/jee-dropper-daily-timetable-6am-to-11pm-realistic", badge: "JEE Guide" },
+      { label: "Is a 2nd JEE Drop Worth It?", href: "/jee-2nd-dropper-is-third-attempt-worth-it", badge: "JEE Guide" },
+      { label: "JEE Dropper: Coaching vs Self-Study", href: "/jee-dropper-coaching-vs-self-study-comparison-2027", badge: "JEE Guide" },
+      { label: "Kota vs Home for JEE Drop", href: "/jee-dropper-living-alone-in-kota-or-preparing-at-home", badge: "JEE Guide" },
+      { label: "JEE Dropper Monthly Plan", href: "/jee-dropper-monthly-milestone-plan-april-to-january", badge: "JEE Guide" },
+      { label: "Recovering After JEE Failure", href: "/jee-dropper-motivation-after-first-failed-attempt", badge: "JEE Guide" },
+      { label: "JEE Partial Drop Guide", href: "/jee-partial-dropper-attending-college-and-preparing", badge: "JEE Guide" },
+      { label: "JEE Dropper Test Series Schedule", href: "/jee-dropper-test-series-schedule-weekly-biweekly", badge: "JEE Guide" },
+      { label: "Why JEE Droppers Fail Again", href: "/jee-dropper-common-mistakes-that-lead-to-second-failure", badge: "JEE Guide" },
+      { label: "JEE Dropper Physics Turnaround", href: "/jee-dropper-physics-weak-6-month-turnaround-plan", badge: "JEE Guide" },
+      { label: "JEE Dropper Maths Rebuild", href: "/jee-dropper-maths-weak-foundation-rebuilding-plan", badge: "JEE Guide" },
+      { label: "JEE Organic Chemistry Restart", href: "/jee-dropper-organic-chemistry-restart-from-basics", badge: "JEE Guide" },
+      { label: "JEE Post-Syllabus Revision Plan", href: "/jee-dropper-revision-only-strategy-when-syllabus-done", badge: "JEE Guide" },
+      { label: "Explaining a Gap Year in Interviews", href: "/how-to-explain-gap-year-in-college-interviews", badge: "JEE Guide" },
+      { label: "JEE Dropper Fitness & Health", href: "/jee-dropper-fitness-and-weight-gain-prevention", badge: "JEE Guide" },
+      { label: "30-Day Phone & Social Media Detox", href: "/jee-dropper-social-media-detox-30-day-protocol", badge: "JEE Guide" },
+      { label: "Coping With Friends in College", href: "/jee-dropper-dealing-with-friends-going-to-college", badge: "JEE Guide" },
+      { label: "JEE Dropper Weekly Break", href: "/jee-dropper-weekly-off-day-what-to-do", badge: "JEE Guide" },
+      { label: "Boards Compartment & JEE Eligibility", href: "/jee-dropper-boards-compartment-effect-on-jee-eligibility", badge: "JEE Guide" },
+      { label: "Switching Coaching Mid-Drop Year", href: "/jee-dropper-switching-from-fiitjee-to-allen-mid-year", badge: "JEE Guide" },
+      { label: "JEE Dropper Score Growth Curve", href: "/jee-dropper-score-improvement-graph-percentile-month-wise", badge: "JEE Guide" },
+      { label: "Final 90-Day JEE Dropper Plan", href: "/jee-dropper-last-3-months-before-january-action-plan", badge: "JEE Guide" },
+      { label: "All 3 Subjects Weak: Where to Start", href: "/jee-dropper-weak-in-all-three-subjects-where-to-start", badge: "JEE Guide" },
+      { label: "JEE Dropper Comeback Case Studies", href: "/jee-dropper-200-percentile-jump-real-student-examples", badge: "JEE Guide" },
+      { label: "Toppers Who Took a Gap Year", href: "/jee-dropper-previous-year-toppers-gap-year-stories", badge: "JEE Guide" },
+      { label: "Low-Cost JEE Drop Preparation", href: "/jee-dropper-financial-stress-low-cost-preparation", badge: "JEE Guide" },
+      { label: "Weekly Parent Progress Report", href: "/jee-dropper-keeping-parents-updated-weekly-report", badge: "JEE Guide" },
+      { label: "Breaking JEE Mock Score Plateaus", href: "/jee-dropper-mock-score-stagnation-plateau-breaking", badge: "JEE Guide" },
+      { label: "JEE Dropper Self-Assessment", href: "/jee-dropper-am-i-improving-or-wasting-time-self-check", badge: "JEE Guide" },
+      { label: "B.Sc / BCA Backup Alongside JEE", href: "/jee-dropper-backup-plan-bsc-bca-alongside-preparation", badge: "JEE Guide" },
+    ],
+  },
+  {
+    title: "NEET Drop-Year Turnaround & Strategy (15 Guides)",
+    icon: <BookOpen className="w-5 h-5" />,
+    description: "15 upGrad-style NEET guides covering Physics 0-to-120, Organic & Inorganic resets, FOMO, low-cost prep, mock analysis checklists, 3rd-attempt ROI, and nursing/paramedical backups.",
+    colorClass: "text-emerald-400",
+    borderColor: "border-emerald-500/30",
+    guides: [
+      { label: "NEET Dropper Physics 0 to 120", href: "/neet-dropper-physics-zero-to-120-marks-strategy", badge: "NEET Guide" },
+      { label: "NEET Organic Chemistry Restart", href: "/neet-dropper-organic-chemistry-restart-approach", badge: "NEET Guide" },
+      { label: "NEET Inorganic Last 2 Months", href: "/neet-dropper-inorganic-chemistry-last-2-months-plan", badge: "NEET Guide" },
+      { label: "NEET Dropper FOMO & Friends", href: "/neet-dropper-friends-in-college-dealing-with-fomo", badge: "NEET Guide" },
+      { label: "Low-Cost NEET Drop Prep", href: "/neet-dropper-financial-burden-low-cost-preparation", badge: "NEET Guide" },
+      { label: "NEET Dropper Fitness & Health", href: "/neet-dropper-fitness-weight-loss-exercise-routine", badge: "NEET Guide" },
+      { label: "NEET Dropper Phone Detox", href: "/neet-dropper-phone-addiction-digital-detox-plan", badge: "NEET Guide" },
+      { label: "NEET Weekly Parent Report", href: "/neet-dropper-parent-weekly-progress-report-template", badge: "NEET Guide" },
+      { label: "NEET Mock Analysis Checklist", href: "/neet-dropper-mock-test-analysis-checklist-weekly", badge: "NEET Guide" },
+      { label: "NEET Dropper Score Timeline", href: "/neet-dropper-score-improvement-timeline-realistic", badge: "NEET Guide" },
+      { label: "NEET Toppers Who Took a Drop", href: "/neet-dropper-previous-toppers-who-took-gap-year", badge: "NEET Guide" },
+      { label: "NEET Dropper Success Rate", href: "/neet-dropper-success-rate-percentage-data-india", badge: "NEET Guide" },
+      { label: "NEET Dropper Backup Options", href: "/neet-dropper-backup-plan-bsc-nursing-paramedical", badge: "NEET Guide" },
+      { label: "Boards Compartment & NEET Rules", href: "/neet-dropper-boards-reappear-compartment-effect", badge: "NEET Guide" },
+      { label: "Is a 3rd NEET Attempt Worth It?", href: "/neet-3rd-attempt-is-it-ever-worth-taking", badge: "NEET Guide" },
+    ],
+  },
+  {
+    title: "Cross-Exam & High-ROI Career Pathways (20 Guides)",
+    icon: <BookOpen className="w-5 h-5" />,
+    description: "20 upGrad-style career guides covering IIT JAM, NIT MCA (NIMCET), CUET, B.Sc Nursing, B.V.Sc, BPT, Pharmacy, Biotech, Data Science, Defense, Merchant Navy, Pilot Training, and MBBS vs Engineering ROI.",
+    colorClass: "text-indigo-400",
+    borderColor: "border-indigo-500/30",
+    guides: [
+      { label: "Career Options After JEE", href: "/jee-failed-alternative-career-options-2027", badge: "Career Guide" },
+      { label: "Alternative Careers After NEET", href: "/neet-failed-alternative-career-options-2027", badge: "Career Guide" },
+      { label: "B.Sc to M.Sc & PhD Research Path", href: "/bsc-to-msc-to-phd-career-path-after-jee-failure", badge: "Career Guide" },
+      { label: "B.Sc Nursing Career & Salary", href: "/bsc-nursing-career-salary-scope-after-neet-failure", badge: "Career Guide" },
+      { label: "BPT Physiotherapy Scope & Salary", href: "/bpt-physiotherapy-career-and-salary-after-neet", badge: "Career Guide" },
+      { label: "B.Sc Agriculture Scope & Salary", href: "/bsc-agriculture-career-scope-and-salary-2027", badge: "Career Guide" },
+      { label: "B.Sc Forensic Science Scope", href: "/bsc-forensic-science-career-scope-and-colleges", badge: "Career Guide" },
+      { label: "CUET Alongside JEE or NEET", href: "/cuet-preparation-alongside-jee-neet-is-it-feasible", badge: "Career Guide" },
+      { label: "IIT Integrated M.Sc Programs", href: "/iit-integrated-msc-program-admission-and-career-scope", badge: "Career Guide" },
+      { label: "NIT MCA via NIMCET 2027", href: "/nit-mca-admission-after-bca-or-bsc-process-2027", badge: "Career Guide" },
+      { label: "Defense Careers After 12th", href: "/army-navy-airforce-entrance-after-12th-pcm-pcb", badge: "Career Guide" },
+      { label: "Merchant Navy Career Guide", href: "/merchant-navy-career-after-12th-pcm-salary-and-life", badge: "Career Guide" },
+      { label: "Commercial Pilot Career & Cost", href: "/pilot-training-career-after-12th-pcm-cost-and-process", badge: "Career Guide" },
+      { label: "B.Pharm Scope & Salary", href: "/pharmacy-bpharm-career-salary-after-neet-or-without", badge: "Career Guide" },
+      { label: "B.V.Sc Veterinary Scope", href: "/veterinary-science-bvsc-career-scope-after-neet", badge: "Career Guide" },
+      { label: "B.Tech Biotech vs B.Sc Biotech", href: "/biotechnology-engineering-vs-bsc-biotech-comparison", badge: "Career Guide" },
+      { label: "Data Science After Engineering", href: "/data-science-career-after-engineering-roadmap-2027", badge: "Career Guide" },
+      { label: "MBBS vs Engineering 10-Year ROI", href: "/mbbs-vs-engineering-salary-comparison-10-year-view", badge: "Career Guide" },
+      { label: "IIT vs AIIMS Difficulty Analysis", href: "/iit-vs-aiims-which-is-harder-to-crack-analysis", badge: "Career Guide" },
+      { label: "JEE vs NEET Decision Guide (Class 10)", href: "/how-to-decide-between-jee-and-neet-class-10-student", badge: "Career Guide" },
+    ],
+  },
 ];
 
 export default function ResourcesPage() {
@@ -1222,7 +1319,7 @@ export default function ResourcesPage() {
     "@type": "CollectionPage",
     name: "Mentskool Resources — Free JEE & NEET Guides, Study Plans & Tools",
     description:
-      "Browse 990+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
+      "Browse 1,060+ free study guides, subject roadmaps, exam strategy blueprints, interactive calculators, and mentorship comparisons for JEE and NEET aspirants.",
     url: "https://mentskool.com/resources",
     isPartOf: {
       "@type": "WebSite",
@@ -1251,7 +1348,7 @@ export default function ResourcesPage() {
           <div className="text-center max-w-4xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-300 text-xs font-semibold mb-4">
               <BookOpen className="w-3.5 h-3.5" />
-              <span>990+ Free Guides & Tools</span>
+              <span>1,060+ Free Guides & Tools</span>
             </div>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
               JEE & NEET{" "}

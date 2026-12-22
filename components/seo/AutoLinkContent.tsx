@@ -249,6 +249,15 @@ const KEYWORD_MAP: KeywordMapping[] = [
   { pattern: /neet.*diagram-based questions/i, href: "/neet-biology-diagram-based-questions-scoring-guide" },
   { pattern: /match-the-column/i, href: "/neet-match-the-column-questions-elimination-method" },
   { pattern: /second drop.*neet/i, href: "/neet-dropper-is-second-drop-worth-it-analysis" },
+
+  { pattern: /mark for review/i, href: "/jee-main-marking-review-button-when-to-use-it" },
+  { pattern: /rough sheet/i, href: "/jee-main-rough-sheet-usage-strategy-during-exam" },
+  { pattern: /partial drop/i, href: "/jee-partial-dropper-attending-college-and-preparing" },
+  { pattern: /nimcet|nit mca/i, href: "/nit-mca-admission-after-bca-or-bsc-process-2027" },
+  { pattern: /iit jam/i, href: "/bsc-to-msc-to-phd-career-path-after-jee-failure" },
+  { pattern: /aiims norcet|b\.sc nursing/i, href: "/bsc-nursing-career-salary-scope-after-neet-failure" },
+  { pattern: /b\.v\.sc|veterinary/i, href: "/veterinary-science-bvsc-career-scope-after-neet" },
+  { pattern: /cuet/i, href: "/cuet-preparation-alongside-jee-neet-is-it-feasible" },
 ];
 
 /**
