@@ -6,21 +6,15 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Cleared NEET? Earn ₹20,000+/Month Guiding NEET Aspirants 1-on-1 | Mentskool",
+  title: "Cleared NEET? Earn ₹20,000+/Month Guiding NEET Aspirants",
   description:
     "Scored 600+ in NEET-UG and joined an MBBS college? Turn your NEET success into ₹20,000+/month flexible side income by mentoring 2027/2028 aspirants on Mentskool.",
-  keywords: [
-    "NEET topper earn money",
-    "earn money after clearing NEET",
-    "MBBS student NEET mentorship job",
-    "how NEET rankers earn money online",
-    "paid NEET mentor application",
-  ],
+  keywords: ["NEET topper earn money", "earn money after clearing NEET", "MBBS student NEET mentorship job", "how NEET rankers earn money online", "paid NEET mentor application"],
   alternates: {
     canonical: "https://mentskool.com/neet-topper-earn-money-guiding-students",
   },
   openGraph: {
-    title: "Cleared NEET? Earn ₹20,000+/Mo Mentoring Aspirants Online | Mentskool",
+    title: "Cleared NEET? Earn ₹20,000+/Mo Mentoring Aspirants Online",
     description:
       "Guide NEET aspirants on NCERT Biology, Chemistry traps, and Physics speed from your medical college hostel.",
     url: "https://mentskool.com/neet-topper-earn-money-guiding-students",

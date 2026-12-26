@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "College Pocket Money Guide for JEE & NEET Rankers: Earn ₹3 Lakh+/Year | Mentskool",
+  title: "College Pocket Money Guide for JEE & NEET Rankers",
   description:
     "Financial independence playbook for IIT, NIT, IIIT & MBBS students: turn your exam rank into ₹20,000–₹35,000/month pocket money and build ₹3 Lakh+/year savings via Mentskool.",
-  keywords: [
-    "pocket money ideas for IIT NIT MBBS students",
-    "how toppers become financially independent in college",
-    "earn 3 lakh per year in college India",
-    "student financial independence JEE NEET rankers",
-    "college side hustle for top rankers India",
-  ],
+  keywords: ["pocket money ideas for IIT NIT MBBS students", "how toppers become financially independent in college", "earn 3 lakh per year in college India", "student financial independence JEE NEET rankers", "college side hustle for top rankers India"],
   alternates: {
     canonical: "https://mentskool.com/college-pocket-money-guide-for-jee-neet-rankers",
   },

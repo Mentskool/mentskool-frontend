@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-electromagnetic-induction-formula-list",
   "breadcrumbLabel": "EMI Formula List JEE Main",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Electromagnetic Induction (EMI) Formula List: Motional EMF, LR & Mutual Inductance",
+  "metaTitle": "JEE Main Electromagnetic Induction (EMI) Formula List",
   "metaDescription": "Complete JEE Main Electromagnetic Induction formula sheet: Faraday's law, Lenz's law, motional EMF Bvl, rotating rods, LR circuit time constant, and mutual inductance.",
   "keywords": [
     "JEE Main electromagnetic induction formula list",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "EMI shortcuts JEE Physics"
   ],
   "h1": "Electromagnetic Induction (EMI): Complete Formula List & Rotational EMF Tricks",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "Electromagnetic Induction (EMI) consistently delivers 1 to 2 high-scoring questions in every JEE Main shift, bridging Magnetic Fields with Current Electricity. From Faraday's flux rate and rotating conducting rods to LR circuit time-constant transients and coaxial solenoids, having every exact formula and sign convention locked ensures effortless +4 to +8 marks.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for EMI Formula List JEE Main",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Day 1 (Flux & Lenz)",
-            "Faraday's Law, Lenz's Law & Induced Charge",
-            "Master Φ = B·A cosθ, induced current directions, and Q = ΔΦ/R across entering/exiting loops.",
-            "Memorize Φ and ε = -dΦ/dt; Master Lenz's Law opposition rules; Solve 15 induced charge Q = ΔΦ/R PYQs; Verify loop area changes vs B(t) changes"
-          ],
-          [
-            "Day 2 (Motional EMF)",
-            "Translating, Curved & Rotating Conductors",
-            "Master ε = Bvl, effective length vector shortcuts for curved wires, and ½BωL² for rotating rods and spokes.",
-            "Practice effective endpoint length trick; Solve 15 sliding rail + terminal velocity Qs; Master rotating rod & spoked wheel EMF; Apply Right-Hand Palm Rule for polarity"
-          ],
-          [
-            "Day 3 (Induced E & LR)",
-            "Non-Conservative E-Field & LR Transients",
-            "Master ∮ E·dl = -dΦ/dt for time-varying magnetic fields, plus growth/decay equations and t=0/t=∞ circuit shortcuts.",
-            "Compute E = (r/2)(dB/dt) inside cylinder; Master LR t=0 (open) & t=∞ (short) rules; Solve 15 LR multi-loop current problems; Calculate inductor energy ½LI²"
-          ],
-          [
-            "Day 4 (Inductance & PYQs)",
-            "Self/Mutual Inductance & Mixed Drills",
-            "Master solenoid L = μ₀n²Al, coaxial solenoid M = μ₀n₁n₂πr₁²l, transformer turns ratio, and 2020–2026 PYQs.",
-            "Derive M via outer-to-inner flux trick; Master series/parallel inductor combinations; Complete 25 JEE Main EMI PYQs; Final formula audit with IITian mentor"
-          ]
-        ]
       }
     },
     {

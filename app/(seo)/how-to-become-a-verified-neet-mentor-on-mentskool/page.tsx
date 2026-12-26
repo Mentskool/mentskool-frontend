@@ -6,7 +6,7 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Become a Verified NEET Mentor on Mentskool: Complete Onboarding Guide",
+  title: "How to Become a Verified NEET Mentor on Mentskool",
   description: "Step-by-step onboarding guide for MBBS doctors and medical students to join Mentskool. Scorecard verification, mock audit frameworks, and client management.",
   keywords: ["how to become a verified neet mentor on mentskool", "mentskool mentor registration neet", "medical student online mentor onboarding", "how to mentor neet aspirants guide", "paid neet counseling and mentorship platform", "doctor mentor registration india"],
   alternates: {

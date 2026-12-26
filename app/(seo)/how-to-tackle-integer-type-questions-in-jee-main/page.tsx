@@ -6,285 +6,188 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Tackle Integer Type Questions in JEE Main: Section B Accuracy | Mentskool",
-  description: "With negative marking now active in numerical value questions, learn how to select the 5 safest questions, round off accurately, and double-check units.",
-  keywords: ["jee main integer type questions strategy", "section b numerical questions jee main", "negative marking in numerical questions", "how to choose 5 questions in jee numericals", "jee main scoring tips"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-tackle-integer-type-questions-in-jee-main",
+  "title": "How to Tackle Integer Type Questions in JEE Main",
+  "description": "Every JEE Main Section B numerical is compulsory with -1 negative marking. Master attempt ordering, unit conversions, rounding precision, and sign checks.",
+  "keywords": [
+    "jee main integer type questions strategy",
+    "section b numerical questions jee main",
+    "negative marking in numerical questions",
+    "how to choose 5 questions in jee numericals",
+    "jee main scoring tips"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-tackle-integer-type-questions-in-jee-main"
   },
-  openGraph: {
-    title: "How to Tackle Integer Type Questions in JEE Main: Section B Accuracy | Mentskool",
-    description: "With negative marking now active in numerical value questions, learn how to select the 5 safest questions, round off accurately, and double-check units.",
-    url: "https://mentskool.com/how-to-tackle-integer-type-questions-in-jee-main",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Tackle Integer Type Questions in JEE Main",
+    "description": "Every JEE Main Section B numerical is compulsory with -1 negative marking. Master attempt ordering, unit conversions, rounding precision, and sign checks.",
+    "url": "https://mentskool.com/how-to-tackle-integer-type-questions-in-jee-main",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Selection Strategy & Avoiding Negative Marking in Section B",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Tackle Integer Type Questions in JEE Main: Selection Strategy & Avoiding Negative Marking in Section B"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-tackle-integer-type-questions-in-jee-main",
   "breadcrumbLabel": "Tackle Integer Type Questions in JEE Main",
   "examFocus": "JEE",
-  "metaTitle": "How to Tackle Integer Type Questions in JEE Main: Section B Accuracy | Mentskool",
-  "metaDescription": "With negative marking now active in numerical value questions, learn how to select the 5 safest questions, round off accurately, and double-check units.",
-  "keywords": ["jee main integer type questions strategy", "section b numerical questions jee main", "negative marking in numerical questions", "how to choose 5 questions in jee numericals", "jee main scoring tips"],
+  "metaTitle": "How to Tackle Integer Type Questions in JEE Main",
+  "metaDescription": "Every JEE Main Section B numerical is compulsory with -1 negative marking. Master attempt ordering, unit conversions, rounding precision, and sign checks.",
+  "keywords": [
+    "jee main integer type questions strategy",
+    "section b numerical questions jee main",
+    "negative marking in numerical questions",
+    "how to choose 5 questions in jee numericals",
+    "jee main scoring tips"
+  ],
   "badgeText": "Section B Tactics • Numerical Accuracy",
   "h1Prefix": "How to Tackle Integer Type Questions in JEE Main:",
-  "h1Highlight": "Selection Strategy & Avoiding Negative Marking in Section B",
-  "heroDescription": "With negative marking now active in numerical value questions, learn how to select the 5 safest questions, round off accurately, and double-check units.",
+  "h1Highlight": "Compulsory Section B Execution & Zero Negative Marks",
+  "heroDescription": "All 5 numerical value questions per subject in JEE Main Section B are compulsory with +4/-1 marking and zero optional choice. Master attempt ordering, rounding precision, unit checks, and negative-marking discipline.",
   "serviceTitle": "1:1 JEE Main Numerical Value Strategy & Error Reduction Call",
-  "serviceDescription": "Audit your calculation accuracy and question selection protocol in Section B with an IITian ranker.",
+  "serviceDescription": "All 5 numerical value questions per subject in JEE Main Section B are compulsory with +4/-1 marking. Learn attempt ordering, rounding precision, unit conversions, and verification habits to stop avoidable -1 losses.",
   "quickStats": [
     {
-      "label": "Target Score / Rank",
-      "value": "Top 1%ile / Top Med",
-      "hint": "Proven roadmap"
+      "label": "Section B Rule",
+      "value": "5 / Subj",
+      "hint": "All compulsory — zero choice"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Marking",
+      "value": "+4 / -1",
+      "hint": "Same penalty as Section A MCQs"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Total Share",
+      "value": "60 Marks",
+      "hint": "15 numericals inside 75 Qs"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Blind Guess EV",
+      "value": "~-1",
+      "hint": "Never type random integers"
     }
   ],
-  "overviewHeading": "Why Most Students Struggle with Tackle Integer Type Questions in JEE Main",
-  "overviewIntro": "In coaching institutes across India, students dealing with Integer and numerical value question selection in Section B of JEE Main frequently get lost in generalized advice, massive problem sheets, and confusing peer discussions. Top rankers approach Integer and numerical value question selection in Section B of JEE Main not by brute-force memorization, but through a structured, repeatable methodology: recognizing recurring problem patterns, managing time with surgical precision, and eliminating silly mistakes. The comparison below illustrates why personal 1-on-1 mentorship with someone who has actually cracked the exam produces immediate, measurable score gains.",
+  "overviewHeading": "Why Old Optional-Choice Tactics Fail in Modern JEE Main",
+  "overviewIntro": "With NTA mandating all 5 numericals per subject (15 total, 60 marks, +4/-1), dodging weak chapters silently is gone. Winning Section B now hinges on smart attempt ordering, keeping intermediate digits exact, and refusing blind integer entries.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Passive Lecture Watching",
-      "detail": "Watching another 3-hour marathon lecture will not fix your test-hall slips. A senior mentor inspects your rough work sheets line-by-line to diagnose whether mistakes in NTA Information Bulletin on Numerical Value Marking Rules stem from conceptual gaps, calculation errors, or time panic."
+      "title": "Order, Not Skipping",
+      "detail": "Sequence direct formula items inside Pass 1 and multi-step arithmetic inside Pass 2."
     },
     {
-      "title": "Overcoming the Primary Obstacle",
-      "detail": "The most common issue students face is choosing lengthy calculation problems in Section B and losing marks to decimal rounding errors and unit mismatches. Your mentor deconstructs this challenge into clear, actionable daily drills so you know exactly what to execute every morning."
+      "title": "Zero Blind Entries",
+      "detail": "Open integer fields give nearly zero random-hit odds, turning guesses into guaranteed -1 drag."
     },
     {
-      "title": "Systematic Problem-Solving Speed",
-      "detail": "Rather than copying teacher solutions passively, you practice active problem deconstruction out loud with your mentor, mastering a strict 60-second scanning protocol to select the 5 simplest formula-based problems out of 10 under timed exam conditions."
+      "title": "Unit-Check Shield",
+      "detail": "Verify output units (kJ vs J, mm vs m, °C vs K, mA vs A) before saving."
     },
     {
-      "title": "Weekly Accountability & Score Tracking",
-      "detail": "Without weekly check-ins, study plans collapse into backlogs. Your mentor audits your daily question logs, mock percentiles, and revision notebooks every 7 days to keep you on track."
+      "title": "Exact Intermediates",
+      "detail": "Carry 3–4 significant figures through steps; early rounding shifts integers off by ±1."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Diagnostic Paper Audit & Gap Identification",
-      "description": "Your mentor analyzes your recent mock papers, study routine, and rough notes to map out the exact deficiencies in NTA Information Bulletin on Numerical Value Marking Rules.",
-      "deliverables": [
-        "Itemized diagnostic review of Tackle Integer Type Questions in JEE Main",
-        "Pinpointing your top 3 recurring mistake patterns",
-        "Personalized daily timetable tailored to your peak focus hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & Pattern Mastery",
-      "description": "Focused problem-solving sprints targeting recurring questions using verified previous years' papers and exam frameworks.",
-      "deliverables": [
-        "Mastering high-yield concepts and recurring formats in NTA Information Bulletin on Numerical Value Marking Rules",
-        "Setting up and organizing your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Speed Optimization & Negative Marking Control",
-      "description": "Simulating full-length test papers under strict exam conditions to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Eliminating silly calculation, reading, and unit conversion slips",
-        "Hitting a consistent solving pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision Vault & Exam-Day Strategy",
-      "description": "Consolidating core formulas, short revision notes, and exam-hall calming techniques to ensure peak performance on exam day.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple breathing and refocusing techniques for handling tough streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Gives you a total score and batch rank without diagnosing why you lost marks.",
-      "mentskool1on1": "Examines your rough sheets line by line to identify exactly why you slipped in NTA Information Bulletin on Numerical Value Marking Rules."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "One rigid schedule for 150 students that leaves you behind if you miss a topic.",
-      "mentskool1on1": "A custom daily timetable built around your personal strengths, weaknesses, and target score."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video call where your mentor walks you through core concepts step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "Zero follow-up on whether you completed homework or retained previous chapters.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Practical Reality of Tackle Integer Type Questions in JEE Main",
-      "subheading": "What Actually Drives High Ranks vs Common Coaching Myths",
+      "heading": "Two-Pass Ordering Across 15 Compulsory Numericals",
+      "subheading": "Protecting easy MCQ volume while capturing clean numerical +4s",
       "paragraphs": [
-        "Preparing for national entrance exams like JEE and NEET is fundamentally an exercise in precision and consistency, not endless book collecting. When dealing with Integer and numerical value question selection in Section B of JEE Main, thousands of sincere students study 10 to 12 hours every day yet see their test scores stagnate. They spend weeks reading heavy reference volumes while examiners repeatedly test core fundamentals, standard question templates, and clean conceptual execution.",
-        "The primary bottleneck that holds students back is choosing lengthy calculation problems in Section B and losing marks to decimal rounding errors and unit mismatches. When faced with difficult questions or complex mock scores, many students panic and cycle between random YouTube lectures, Telegram channels, and new books without solving problems on paper. In a timed competitive examination where every mark determines college allotment, passive video watching will never build exam-hall speed. You need active, timed problem practice under realistic exam conditions.",
-        "Connecting directly with an IITian Senior Mentor or AIIMS Doctor transforms your entire preparation trajectory. A verified mentor who recently scored in the top 1% can inspect your test papers, show you which questions to attempt first and which to skip, and help you lock in consistent marks through simple, proven protocols."
+        "Clear Chemistry plug-ins (Mole, Faraday, first-order half-life, colligative properties) and Physics single-law ratios (Bohr radius, de Broglie, Lensmaker, parallel resistors) immediately in Pass 1—each resolves cleanly under 90 seconds.",
+        "Push heavy Physical logs, multi-loop Electrostatics, and bulky Maths determinants to Pass 2 after harvesting quick Section A wins. Wrestling Q25 early starves effortless Chemistry +4s sitting unread further down."
       ],
       "keyTakeaways": [
         {
-          "title": "Master Predictable Question Formats",
-          "detail": "Over 70% of exam questions follow recognizable patterns from past 5 years' papers."
+          "title": "Blank Beats Hope",
+          "detail": "An unsolved blank scores 0; a speculative integer typically drops -1 and hurts tie-breakers."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of lectures."
+          "title": "Chemistry First Edge",
+          "detail": "Three of five Chemistry numericals frequently reward direct formula substitution."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Performance",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Rounding Precision, Physical Constants & Sign Traps",
+      "subheading": "Preventing right-physics, wrong-keystroke heartbreak",
       "paragraphs": [
-        "To truly conquer Integer and numerical value question selection in Section B of JEE Main, you need a simple 3-part routine: Concept Verification, Timed Sprints, and Mistake Audits. First, verify your foundational concepts from NTA Information Bulletin on Numerical Value Marking Rules. Write down key equations, boundary conditions, and definitions on a single blank sheet without consulting your books. If you cannot write them from memory, you do not truly own them yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without peeking at the solutions. If you cannot identify the solving pathway within 60 seconds, circle the question, move to the next one immediately, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time on exam day.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Avoid early rounding drift: truncating 1/R or e^(−0.693/t) to one decimal shifts 14.52 accidentally into 14. Keep exact fractions (22/7, 25/3, √3) intact until cancellation, and always obey the exact printed constant (g = 9.8 vs 10, R = 8.314 vs 25/3).",
+        "Audit multipliers like '× 10⁻³ m' or 'in mJ' plus sign wording—Chemistry work (w = −PΔV) versus Physics work, concave focal lengths, and 'magnitude only' clauses swing +4 straight to -1."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you do not see the method within 60 seconds, skip immediately. Never let one difficult problem steal time from three easy ones."
+          "title": "10-Second Stem Check",
+          "detail": "Re-read strictly the last sentence before entering digits to confirm unit, power, and sign."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Keep Symbols Intact",
+          "detail": "Cancel common π, g, or R terms algebraically before touching decimals."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Four Fast Sanity Checks During Practice",
+      "subheading": "Catching 80 percent of off-by-one slips without calculators",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you do not have a battle-tested strategy. When taking high-stakes papers, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle longer numericals or complex problems if time permits. This ensures you never leave easy marks unattempted.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Run instant bounds: efficiency cannot exceed 100%, dilute acid pH stays below 7, spring compression stays positive. Memorize squares to 30, log 2 = 0.301, log 3 = 0.477, log 5 = 0.699, log 7 = 0.845, √2 = 1.414, √3 = 1.732, and √5 = 2.236.",
+        "Separate exponents (10⁻⁴ × 10⁶ ÷ 10⁻²) from mantissas on neat scratch columns so rushed handwriting never swaps 1 for 7."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Exponent Quarantine",
+          "detail": "Compute powers of 10 on a dedicated line before multiplying leading digits."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking national competitive exams is about daily consistency, not pulling all-nighters. To master Integer and numerical value question selection in Section B of JEE Main while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Keypad Verification",
+          "detail": "Glance directly at the on-screen box after clicking mouse buttons to catch dropped minus signs."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian and AIIMS Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with Tackle Integer Type Questions in JEE Main?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in Integer and numerical value question selection in Section B of JEE Main, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Can I skip optional numericals in JEE Main 2027 Section B?",
+      "answer": "No—all 75 questions (20 MCQ + 5 numericals per subject) are compulsory with +4/-1 marking. Leaving an item blank scores 0, yet zero optional buffer exists."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Do Section B numericals expect decimals or nearest integers?",
+      "answer": "Always follow the specific prompt and active bulletin at jeemain.nta.nic.in. Most ask rounding to the nearest integer unless decimals are specified."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Why did my answer land at 24.49 right on the rounding edge?",
+      "answer": "Premature rounding or using g = 10 instead of 9.8 typically causes edge drift. Recompute retaining 4 digits; NTA items normally sit close to true integers."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "When is guessing an integer ever justified?",
+      "answer": "Virtually never—wide open integer space yields expected value near -1. Commit only values backed by completed derivation."
     }
   ],
   "relatedLinks": [
     {
-        "label": "Spot NTA Trap Questions in JEE",
-        "href": "/nta-trap-questions-in-jee-main-and-how-to-spot-them"
+      "label": "Spot NTA Trap Questions in JEE",
+      "href": "/nta-trap-questions-in-jee-main-and-how-to-spot-them"
     },
     {
-        "label": "How to Avoid Negative Marking",
-        "href": "/how-to-avoid-negative-marking-in-jee-main"
+      "label": "How to Avoid Negative Marking",
+      "href": "/how-to-avoid-negative-marking-in-jee-main"
     },
     {
-        "label": "Free 1:1 Strategy Session",
-        "href": "/free-mentorship-session"
+      "label": "Free 1:1 Strategy Session",
+      "href": "/free-mentorship-session"
     }
-]
+  ]
 };
 
 export default function Page() {

@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 JEE Mentorship Session with IITian Rankers | Mentskool",
-  description: "Book a private 1-on-1 video mentorship session with top IIT Bombay and IIT Delhi rankers. Audit your JEE Main & Advanced prep, fix mock scores, and get a 30-day action plan.",
-  keywords: ["book 1:1 jee mentorship session", "book 1 on 1 session jee main", "iit jee 1 on 1 guidance call", "talk to iitian mentor", "jee strategy call online", "jee mock analysis 1 on 1"],
-  alternates: {
-    canonical: "https://mentskool.com/book-1-on-1-jee-mentorship-session",
+  "title": "Book 1:1 JEE Mentorship Session with IITian Rankers",
+  "description": "Book a private 1-on-1 video mentorship session with top IIT Bombay and IIT Delhi rankers. Audit your JEE Main & Advanced prep, fix mock scores, and get a 30-day action plan.",
+  "keywords": [
+    "book 1:1 jee mentorship session",
+    "book 1 on 1 session jee main",
+    "iit jee 1 on 1 guidance call",
+    "talk to iitian mentor",
+    "jee strategy call online",
+    "jee mock analysis 1 on 1"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/book-1-on-1-jee-mentorship-session"
   },
-  openGraph: {
-    title: "Book 1:1 JEE Mentorship Session with IITian Rankers | Mentskool",
-    description: "Book a private 1-on-1 video mentorship session with top IIT Bombay and IIT Delhi rankers. Audit your JEE Main & Advanced prep, fix mock scores, and get a 30-day action plan.",
-    url: "https://mentskool.com/book-1-on-1-jee-mentorship-session",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 JEE Mentorship Session with IITian Rankers",
+    "description": "Book a private 1-on-1 video mentorship session with top IIT Bombay and IIT Delhi rankers. Audit your JEE Main & Advanced prep, fix mock scores, and get a 30-day action plan.",
+    "url": "https://mentskool.com/book-1-on-1-jee-mentorship-session",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 JEE Mentorship & Strategy Video Session",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 JEE Mentorship Session with Top IITian Rankers"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "book-1-on-1-jee-mentorship-session",
   "breadcrumbLabel": "Book 1:1 JEE Mentorship Session",
   "examFocus": "JEE",
-  "metaTitle": "Book 1:1 JEE Mentorship Session with IITian Rankers | Mentskool",
+  "metaTitle": "Book 1:1 JEE Mentorship Session with IITian Rankers",
   "metaDescription": "Book a private 1-on-1 video mentorship session with top IIT Bombay and IIT Delhi rankers. Audit your JEE Main & Advanced prep, fix mock scores, and get a 30-day action plan.",
   "keywords": [
     "book 1:1 jee mentorship session",
@@ -71,7 +78,7 @@ const config: BookCallPageConfig = {
     }
   ],
   "overviewHeading": "Session Scope: Why a 1:1 JEE Strategy Call Transforms Your Rank",
-  "overviewIntro": "Most JEE aspirants attend 6 hours of coaching lectures every day, yet their mock test scores remain trapped between 90 and 130 marks. Classroom faculty rarely have the bandwidth to review individual test papers or unpick why you commit 8\u201312 silly mistakes per exam. A 1:1 Mentskool video session provides clinical, personalized scrutiny from an IITian who cracked the exact same exam within the last 1\u20133 years.",
+  "overviewIntro": "Most JEE aspirants attend 6 hours of coaching lectures every day, yet their mock test scores remain trapped between 90 and 130 marks. Classroom faculty rarely have the bandwidth to review individual test papers or unpick why you commit 8–12 silly mistakes per exam. A 1:1 Mentskool video session provides clinical, personalized scrutiny from an IITian who cracked the exact same exam within the last 1–3 years.",
   "overviewPoints": [
     {
       "title": "Direct Mock Paper Diagnosis",
@@ -92,7 +99,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Diagnostic Triage & Score Audit",
       "description": "The mentor reviews your self-study logs, current coaching pace, and recent mock score breakdown across Physics, Chemistry, and Mathematics.",
       "deliverables": [
@@ -102,9 +109,9 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Subject-Wise Roadblock Deconstruction",
-      "description": "Deep dive into your weakest subject\u2014unraveling whether physical chemistry calculation speed, calculus problem selection, or mechanics visualization is dragging your rank.",
+      "description": "Deep dive into your weakest subject—unraveling whether physical chemistry calculation speed, calculus problem selection, or mechanics visualization is dragging your rank.",
       "deliverables": [
         "Question selection rubric",
         "High-yield chapter prioritization list",
@@ -112,7 +119,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Resource & Daily Routine Calibration",
       "description": "Restructure your 24-hour daily routine to carve out 5 hours of distraction-free active problem-solving around your coaching lecture hours.",
       "deliverables": [
@@ -122,7 +129,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "30-Day Milestone Map & Q&A",
       "description": "Finalize a written action plan with weekly target chapters, revision checkpoints, and an open floor for student and parent questions.",
       "deliverables": [
@@ -166,8 +173,8 @@ const config: BookCallPageConfig = {
       "heading": "Breaking Through the 120-Mark Plateau in JEE Main",
       "subheading": "Why More Lectures Will Never Fix a Strategy Bottleneck",
       "paragraphs": [
-        "Hundreds of thousands of students study 10 to 12 hours every day yet find their JEE Main mock scores permanently stuck in the 100 to 130 mark corridor. When this happens, coaching institutes invariably advise students to 'revise theory again' or 'watch one-shot lectures.' This advice is fundamentally flawed. When you score 120, your barrier is rarely lack of theoretical exposure\u2014it is poor question triage and high negative marking.",
-        "In a standard JEE Main paper, attempting 45 questions with 75% accuracy yields 114 marks because of 11 negative marks (-11). In contrast, attempting only 38 high-confidence questions with 92% accuracy yields 143 marks\u2014an immediate jump of nearly 30 marks and 5 to 7 percentile points without learning a single new chapter. During your 1:1 session, your IITian mentor audits your negative marks and instills a strict 3-round attempt framework."
+        "Hundreds of thousands of students study 10 to 12 hours every day yet find their JEE Main mock scores permanently stuck in the 100 to 130 mark corridor. When this happens, coaching institutes invariably advise students to 'revise theory again' or 'watch one-shot lectures.' This advice is fundamentally flawed. When you score 120, your barrier is rarely lack of theoretical exposure—it is poor question triage and high negative marking.",
+        "In a standard JEE Main paper, attempting 45 questions with 75% accuracy yields 114 marks because of 11 negative marks (-11). In contrast, attempting only 38 high-confidence questions with 92% accuracy yields 143 marks—an immediate jump of nearly 30 marks and 5 to 7 percentile points without learning a single new chapter. During your 1:1 session, your IITian mentor audits your negative marks and instills a strict 3-round attempt framework."
       ],
       "keyTakeaways": [
         {
@@ -210,7 +217,7 @@ const config: BookCallPageConfig = {
       "heading": "Mentorship Accountability: From 1:1 Call to Daily Execution",
       "subheading": "Translating Session Insights into Measurable Weekly Milestones",
       "paragraphs": [
-        "A strategy session is only as valuable as the discipline applied in the weeks that follow. During the 45-minute call, your mentor does not just offer generic advice\u2014they co-create a weekly tracking sheet tailored to your coaching batch timings, school requirements, and personal energy cycles.",
+        "A strategy session is only as valuable as the discipline applied in the weeks that follow. During the 45-minute call, your mentor does not just offer generic advice—they co-create a weekly tracking sheet tailored to your coaching batch timings, school requirements, and personal energy cycles.",
         "Whether you need to clear 6 backlog chapters before your next coaching cumulative test or master JEE Advanced paragraph-type questions, having an IITian validate your target list eliminates self-doubt. If you decide to transition into Mentskool's ongoing monthly cohort after your 1:1 call, your mentor will monitor your daily problem counts and weekly mock percentiles continuously."
       ],
       "keyTakeaways": [

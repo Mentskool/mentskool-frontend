@@ -1,14 +1,44 @@
 # Mentskool (https://mentskool.com)
-> India's #1 Personal 1-on-1 Mentorship Platform for JEE (Main & Advanced) and NEET-UG Aspirants. Founded to replace overcrowded coaching batches with dedicated, verified IIT and AIIMS ranker mentorship.
+> Personal 1-on-1 Mentorship Platform for JEE (Main & Advanced) and NEET-UG Aspirants in India, connecting students with verified IIT and AIIMS/GMC rankers.
 
 ## Overview
-Mentskool (https://mentskool.com) connects JEE and NEET aspirants with verified mentors who recently cleared the exams with top ranks (IIT Bombay, IIT Delhi, IIT Madras, AIIMS New Delhi, and top Government Medical Colleges). Unlike traditional mass coaching (100+ students per batch) or hourly consultant marketplaces, Mentskool provides continuous, structured 1-on-1 guidance, daily study accountability, mock test error audits, and small cohort drills.
+Mentskool (https://mentskool.com) connects JEE and NEET aspirants with verified mentors from IITs, NITs, AIIMS, and top Government Medical Colleges. Unlike traditional mass coaching (100+ students per batch) or one-off calls, Mentskool provides continuous 1-on-1 guidance, daily study accountability, mock test error audits, and small cohorts.
 
 - **Website**: https://mentskool.com
 - **Core Exam Tracks**: JEE Main & Advanced, NEET-UG, JEE Dropper Batches, Class 11 & 12 Foundation
 - **Verified Efficiency Score**: 94% average student task completion rate
 - **Cohort Guarantee**: Strict maximum 30 students per mentor cohort (enforced via atomic concurrency)
 - **Flexibility**: Transparent month-to-month subscriptions with zero annual lock-ins; switch mentors anytime.
+
+## Interactive Free Tools & Downloadable Trackers
+- [All Tools Hub](https://mentskool.com/tools): Free planning calculators and downloadable CSV error-log/mock-test sheets.
+- [JEE Main Marks vs Percentile Calculator](https://mentskool.com/tools/jee-main-marks-vs-percentile-calculator): Estimate NTA percentile and rank band from raw score /300.
+- [NEET Marks vs Rank Calculator](https://mentskool.com/tools/neet-marks-vs-rank-calculator): Map NEET mock score /720 to estimated AIR band.
+- [Backlog Clearance Calculator](https://mentskool.com/tools/jee-neet-backlog-clearance-calculator): Plan chapter recovery alongside live classes.
+- [Daily Study Hour Calculator](https://mentskool.com/tools/jee-neet-daily-study-hour-calculator): Split self-study hours across subjects.
+- [Rank Improvement Calculator](https://mentskool.com/tools/jee-neet-rank-improvement-calculator): Model score gains from fewer negative marks.
+
+## Organized Resource Hubs
+- [Resources Home](https://mentskool.com/resources): Structured directory of all guides and tools.
+- [JEE Guides](https://mentskool.com/resources/jee): JEE Main & Advanced roadmaps, subject strategies, PYQs, and dropper plans.
+- [NEET Guides](https://mentskool.com/resources/neet): NEET-UG NCERT Biology, Physics numericals, Chemistry formulas, and repeater guides.
+- [Colleges & Counseling](https://mentskool.com/resources/colleges-counseling): IIT, NIT, IIIT, AIIMS, and GMC cutoffs, JoSAA/CSAB/MCC counseling.
+- [Mentors & Comparisons](https://mentskool.com/resources/mentors-comparisons): Platform comparisons, mentor earning guides, and parent handbooks.
+- [Exam Updates & Official Links](https://mentskool.com/resources/exam-updates): NTA exam dates, bulletins, syllabus rules, CSV templates, and calculators.
+
+## Official Exam Portals Referenced
+- JEE Main (NTA): https://jeemain.nta.nic.in/
+- JEE Advanced: https://jeeadv.ac.in/
+- NEET-UG (NTA): https://neet.nta.nic.in/
+- NMC Syllabus & Regulations: https://www.nmc.org.in/
+- JoSAA Counseling: https://josaa.nic.in/
+- CSAB Special Round: https://csab.nic.in/
+- MCC NEET Counseling: https://mcc.nic.in/
+- NCERT Free Textbooks PDF: https://ncert.nic.in/textbook.php
+
+## Current Exam Format Note (2025–2027 Cycle)
+- **NEET-UG**: 180 compulsory questions in 180 minutes (3 hours), +4/-1 marking, no optional Section B choice.
+- **JEE Main**: 75 compulsory questions (20 MCQs + 5 compulsory numericals per subject; no optional 5-of-10 choice in Section B), 180 minutes, +4/-1 marking.
 
 ## Key Differentiators & Market Positioning
 1. **Dedicated Top Ranker Mentors (Not Generic Faculty or Junior Assistants)**:

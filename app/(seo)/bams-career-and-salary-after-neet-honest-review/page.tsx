@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "bams-career-and-salary-after-neet-honest-review",
   "breadcrumbLabel": "BAMS Career & Salary Review",
   "examFocus": "NEET",
-  "metaTitle": "BAMS Career & Salary After NEET (2027 Honest Review): Scope, Govt Jobs & Private Practice",
+  "metaTitle": "BAMS Career & Salary After NEET (2027 Honest Review)",
   "metaDescription": "Honest 2027 guide to BAMS (Bachelor of Ayurvedic Medicine and Surgery) after NEET. Explore starting salaries, Govt AYUSH MO jobs, MD Ayurveda stipends, and clinic scope.",
   "keywords": [
     "BAMS salary in India 2027",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "AYUSH Medical Officer salary"
   ],
   "h1": "BAMS After NEET 2027: Honest Salary, Govt Scope & Practice Review",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "With NEET UG cutoffs climbing sharply, thousands of aspirants scoring between 380 and 550 evaluate BAMS (Bachelor of Ayurvedic Medicine and Surgery) as their primary clinical alternative to MBBS. Unlike BDS, BAMS trains students in both classical Ayurvedic therapeutics and modern clinical anatomy/diagnostics—opening doors to Government AYUSH Medical Officer roles, NHM postings, and thriving semi-urban/wellness practices.",
   "sections": [
     {
@@ -83,48 +83,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for BAMS Career & Salary Review",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Years 1 - 4.5 (Prof Exams)",
-            "Samhita, Anatomy, Kayachikitsa & Shalya",
-            "Master Sanskrit slokas and Ayurvedic principles alongside modern Anatomy, Physiology, Pathology, and Clinical interpretation.",
-            "Learn basic Sanskrit terminology early; Master modern ECG, CBC & imaging reading; Target top Govt BAMS colleges (BHU/NIA); Avoid unapproved private colleges"
-          ],
-          [
-            "Year 5.5 (Internship)",
-            "12-Month Clinical & Hospital Internship",
-            "Complete 6 months in Ayurvedic hospital wards and 6 months in modern district/civil hospital postings (where applicable).",
-            "Gain hands-on Panchakarma & OPD skills; Prepare for AIAPGET (Ayurveda PG); Register with State AYUSH / NCISM board; Evaluate NHM CHO vs RMO openings"
-          ],
-          [
-            "Years 6 - 8 (PG / Govt MO)",
-            "AIAPGET MD/MS OR Govt Medical Officer",
-            "Either enter a 3-year Govt MD/MS Ayurveda residency (earning ₹55k–₹80k/mo) or clear State PSC / UPSC AYUSH MO exams.",
-            "AIAPGET Govt PG: ₹55k–₹80k/mo; NHM CHO: ₹35k–₹45k/mo starting; State PSC AYUSH MO: ₹65k–₹85k/mo; Private Hospital RMO: ₹30k–₹45k/mo"
-          ],
-          [
-            "Years 9+ (Clinic / Industry)",
-            "Panchakarma Center, Pharma R&D or Teaching",
-            "Scale an independent Panchakarma/chronic-care clinic, become an Assistant Professor (after MD), or join Ayurvedic pharma R&D.",
-            "Established Clinic: ₹1L–₹3.5L+/mo; Asst Professor (MD): ₹60k–₹1L/mo; Pharma R&D / Wellness Resorts: ₹80k–₹2L/mo; Low clinic setup cost (₹2L–₹5L)"
-          ]
-        ]
       }
     },
     {

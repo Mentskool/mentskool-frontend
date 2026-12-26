@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Inorganic Chemistry NCERT Retention Guide: 100% Recall Method | Mentskool",
-  description: "Stop forgetting Inorganic Chemistry reactions, colors, and trends. Learn the spaced active recall system top rankers use to score full marks in JEE Inorganic.",
-  keywords: ["jee inorganic chemistry ncert retention guide", "how to remember inorganic chemistry for jee", "coordination compounds jee advanced questions", "d and f block ncert line by line notes jee", "salt analysis qualitative analysis jee advanced", "inorganic chemistry memory tricks toppers"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-inorganic-chemistry-ncert-retention-guide",
+  "title": "JEE Inorganic Chemistry NCERT Retention Guide",
+  "description": "Stop forgetting Inorganic Chemistry reactions, colors, and trends. Learn the spaced active recall system top rankers use to score full marks in JEE Inorganic.",
+  "keywords": [
+    "jee inorganic chemistry ncert retention guide",
+    "how to remember inorganic chemistry for jee",
+    "coordination compounds jee advanced questions",
+    "d and f block ncert line by line notes jee",
+    "salt analysis qualitative analysis jee advanced",
+    "inorganic chemistry memory tricks toppers"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-inorganic-chemistry-ncert-retention-guide"
   },
-  openGraph: {
-    title: "JEE Inorganic Chemistry NCERT Retention Guide: 100% Recall Method | Mentskool",
-    description: "Stop forgetting Inorganic Chemistry reactions, colors, and trends. Learn the spaced active recall system top rankers use to score full marks in JEE Inorganic.",
-    url: "https://mentskool.com/jee-inorganic-chemistry-ncert-retention-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Inorganic Chemistry NCERT Retention Guide",
+    "description": "Stop forgetting Inorganic Chemistry reactions, colors, and trends. Learn the spaced active recall system top rankers use to score full marks in JEE Inorganic.",
+    "url": "https://mentskool.com/jee-inorganic-chemistry-ncert-retention-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The NCERT Retention Protocol",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Inorganic Chemistry: The NCERT Retention Protocol"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-inorganic-chemistry-ncert-retention-guide",
   "breadcrumbLabel": "Inorganic NCERT Retention Guide",
   "examFocus": "JEE",
-  "metaTitle": "JEE Inorganic Chemistry NCERT Retention Guide: 100% Recall Method | Mentskool",
+  "metaTitle": "JEE Inorganic Chemistry NCERT Retention Guide",
   "metaDescription": "Stop forgetting Inorganic Chemistry reactions, colors, and trends. Learn the spaced active recall system top rankers use to score full marks in JEE Inorganic.",
   "keywords": [
     "jee inorganic chemistry ncert retention guide",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 JEE Mentorship Call",
       "href": "/book-1-on-1-jee-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

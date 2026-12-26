@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Last 30 Days Biology Revision Checklist: Chapter-wise Daily Reading Count & 100 High-Probability NCERT Tables | Mentskool",
-  description: "A day-by-day checklist covering all 38 chapters of NCERT Biology. Discover which chapters need active reading and which only require summary and table revi",
-  keywords: ["neet last 30 days biology revision checklist", "neet last 30 days biology revision checklist 2027", "neet last 30 days biology revision checklist", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-last-30-days-biology-revision-checklist",
+  "title": "NEET Last 30 Days Biology Revision Checklist",
+  "description": "Day-by-day 30-day NEET Biology revision checklist covering all 32 rationalized NCERT chapters, high-yield tables, diagrams, and active daily recall drills.",
+  "keywords": [
+    "neet last 30 days biology revision checklist",
+    "neet last 30 days biology revision checklist 2027",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-last-30-days-biology-revision-checklist"
   },
-  openGraph: {
-    title: "NEET Last 30 Days Biology Revision Checklist: Chapter-wise Daily Reading Count & 100 High-Probability NCERT Tables | Mentskool",
-    description: "A day-by-day checklist covering all 38 chapters of NCERT Biology. Discover which chapters need active reading and which only require summary and table revi",
-    url: "https://mentskool.com/neet-last-30-days-biology-revision-checklist",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Last 30 Days Biology Revision Checklist",
+    "description": "Day-by-day 30-day NEET Biology revision checklist covering all 32 rationalized NCERT chapters, high-yield tables, diagrams, and active daily recall drills.",
+    "url": "https://mentskool.com/neet-last-30-days-biology-revision-checklist",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET Last 30 Days Biology Revision Checklist",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Last 30 Days Biology Revision Checklist: Chapter-wise Daily Reading Count & 100 High-Probability NCERT Tables"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-last-30-days-biology-revision-checklist",
   "breadcrumbLabel": "Last 30 Days Biology Checklist NEET",
   "examFocus": "NEET",
-  "metaTitle": "NEET Last 30 Days Biology Revision Checklist: Chapter-wise Daily Reading Count & 100 High-Probability NCERT Tables | Mentskool",
-  "metaDescription": "A day-by-day checklist covering all 38 chapters of NCERT Biology. Discover which chapters need active reading and which only require summary and table revi",
+  "metaTitle": "NEET Last 30 Days Biology Revision Checklist",
+  "metaDescription": "Day-by-day 30-day NEET Biology revision checklist covering all 32 rationalized NCERT chapters, high-yield tables, diagrams, and active daily recall drills.",
   "keywords": [
     "neet last 30 days biology revision checklist",
     "neet last 30 days biology revision checklist 2027",
-    "neet last 30 days biology revision checklist",
     "1 on 1 neet mentorship call",
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "30-Day Blueprint \u2022 NCERT Mastery",
+  "badgeText": "30-Day Blueprint • NCERT Mastery",
   "h1Prefix": "NEET Last 30 Days Biology Revision Checklist:",
   "h1Highlight": "Chapter-wise Daily Reading Count & 100 High-Probability NCERT Tables",
-  "heroDescription": "A day-by-day checklist covering all 38 chapters of NCERT Biology. Discover which chapters need active reading and which only require summary and table review.",
+  "heroDescription": "A day-by-day checklist covering all 32 rationalized chapters of NCERT Biology. Discover which chapters need active reading and which only require rapid summary, diagram, and table review.",
   "serviceTitle": "1:1 30-Day Biology Revision Diagnostic Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "A day-by-day checklist covering all 32 rationalized chapters of NCERT Biology. Discover which chapters need active reading and which only require rapid summary, diagram, and table review.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Active Syllabus",
+      "value": "32 Chapters",
+      "hint": "19 Class 11 + 13 Class 12 NCERT"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Revision Depth",
+      "value": "3 Full Passes",
+      "hint": "Tiered by chapter question density"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Daily Bio Time",
+      "value": "3.5–4.5 Hrs",
+      "hint": "Leaves space for Chem & Physics"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Deleted Excluded",
+      "value": "6 Units Off",
+      "hint": "Per rationalized NCERT & NMC"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET Last 30 Days Biology Revision Checklist",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet last 30 days biology revision checklist are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet last 30 days biology revision checklist requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Rationalized 32-Chapter Biology Lets You Revise Deeper in 30 Days",
+  "overviewIntro": "Old checklists floating online still tell students to grind 38 chapters—wasting precious April hours on deleted topics like Digestion & Absorption, Transport in Plants, and Mineral Nutrition. Focusing ruthlessly on the 32 active rationalized NCERT chapters gives you room for three crisp active-recall passes before exam Sunday.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET Last 30 Days Biology Revision Checklist."
+      "title": "Split Chapters Into Three Tiers",
+      "detail": "Heavyweight conceptual units (Genetics, Biotech, Molecular Biology, Reproduction) receive deep line reading; compact units receive crisp table sweeps."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET Last 30 Days Biology Revision Checklist is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Protect Full-Mock Recovery",
+      "detail": "Slot lighter ecology and diversity checklists on full-test days when evening mental energy runs lower."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Audit Tables & Bold Examples",
+      "detail": "Every alternate evening, test yourself strictly on italicized organism names, numbers, enzymes, and NCERT summary paragraphs."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Stay Aligned With Official PDFs",
+      "detail": "Cross-check Morphology families or Animal tissues nuances against NMC notices on nmc.org.in and updated ncert.nic.in textbooks."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET Last 30 Days Biology Revision Checklist.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET Last 30 Days Biology Revision Checklist",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET Last 30 Days Biology Revision Checklist without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Revision Timetable",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET Last 30 Days Biology Revision Checklist."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET Last 30 Days Biology Revision Checklist: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Days 1–14: First Structured Sweep Across Heavy & Medium Units",
+      "subheading": "Two to three chapters daily with zero passive highlighting",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet last 30 days biology revision checklist, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Days 1–4 tackle high-yield Genetics and Biotechnology: Principles of Inheritance, Molecular Basis of Inheritance, Biotechnology Principles & Processes, and Biotech Applications. Days 5–7 sweep Reproduction: Sexual Reproduction in Flowering Plants, Human Reproduction, Reproductive Health, plus Evolution. Use closed-book reciting on operon switches, pedigree symbols, and menstrual hormone curves.",
+        "Days 8–11 cover Cell Biology and Human Physiology: Cell—Unit of Life, Biomolecules, Cell Cycle & Division, Breathing & Exchange, Body Fluids, Excretory Products, Locomotion, Neural Control, and Chemical Coordination (remembering Digestion & Absorption is omitted). Days 12–14 wrap Plant Physiology (Photosynthesis, Respiration, Plant Growth Regulators) plus Plant & Animal Kingdom and Diversity units."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Morning Reading, Afternoon Quiz",
+          "detail": "Finish active chapter reading before lunch, then immediately solve 50–60 timed MCQs on those exact chapters."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet last 30 days biology revision checklist until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Mark Stubborn Pages Only",
+          "detail": "Fold top corners strictly on pages containing a line you forgot twice—ignore already-mastered paragraphs during Pass 2."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Days 15–24: Corner-Folded Second Pass & Visual Table Audit",
+      "subheading": "Compressing all 32 chapters down to ten rapid days",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet last 30 days biology revision checklist requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Revisit every folded page alongside Morphology of Flowering Plants, Anatomy of Flowering Plants, Structural Organisation in Animals (checking NMC-included practical tissue/frog/cockroach specifics), Microbes in Human Welfare, Human Health & Disease, and Ecology (Organisms & Populations, Ecosystem, Biodiversity & Conservation).",
+        "Dedicate forty minutes daily strictly to non-paragraph content: scientist portraits, italicized diagram captions, numerical statistics (species shares, lung volumes, blood values, gestational weeks), and bold table entries such as genetic disorders, infectious pathogens, floral formulas, and enzyme cofactors."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Do One Comparison Grid Daily",
+          "detail": "Sketch quick contrasts—C3 vs C4, mitosis vs meiosis, innate vs acquired immunity, or DNA vs RNA enzymes."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Verify 2026–27 Nomenclature",
+          "detail": "Watch rationalized edits carefully so you rely on updated NCERT phrasing whenever coaching notes differ."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Days 25–30: Ultra-Fast Error Log & Calm Final Scan",
+      "subheading": "Zero new chapters—pure consolidation and sleep hygiene",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet last 30 days biology revision checklist, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Stop attempting heavy full-chapter re-reads during the final six days. Flip rapidly through your personal mistake register, twin-word confusing pairs, diagram-label blinders, and sticky-note exceptions across roughly ninety minutes in the morning and ninety minutes late afternoon.",
+        "Keep the final forty-eight hours serene: skim only your five trickiest high-yield tables (pBR322, hormones, microbes, disorders, ecological graphs), hydrate well, avoid wild last-night CramTube sessions, and protect eight full hours of sleep before exam morning so reading accuracy stays razor sharp."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Keep 3-Hour Clock Ready",
+          "detail": "Practice reading ninety crisp Biology MCQs inside 40 minutes smoothly during your last two mocks."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Never Ignore Summary Boxes",
+          "detail": "NCERT chapter-end 'Summary' paragraphs pack dense exam-ready sentences that occasionally contain extra nuances."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET Last 30 Days Biology Revision Checklist."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET Last 30 Days Biology Revision Checklist?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET Last 30 Days Biology Revision Checklist, and builds a personalized daily timetable."
+      "question": "Why does this checklist list 32 Biology chapters instead of 38?",
+      "answer": "Rationalized NCERT textbooks removed six full chapters: Transport in Plants, Mineral Nutrition, and Digestion & Absorption (Class 11), plus Reproduction in Organisms, Strategies for Enhancement in Food Production, and Environmental Issues (Class 12). Always verify minor topic inclusions on nmc.org.in."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "What if a student needs extra time on Plant Families or Structural Organisation?",
+      "answer": "Verify the current NMC syllabus notice for specific retained families or animal morphology items, and borrow two lighter Ecology half-days from Days 12–14 to practice those exact examples calmly."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "How many Biology MCQs per day should accompany the 30-day revision?",
+      "answer": "Between 100 and 150 targeted questions (either chapter checks or full 90-question mock Biology sections) balances speed training with thorough error review without burning out your eyes."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Should I read coaching notes alongside NCERT in the last 30 days?",
+      "answer": "Keep coaching notes closed except for a specific confusing mechanism you already annotated in pencil inside NCERT margins. Consolidation into one core textbook beats bouncing across four binders."
     }
   ],
   "relatedLinks": [
@@ -301,8 +192,15 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

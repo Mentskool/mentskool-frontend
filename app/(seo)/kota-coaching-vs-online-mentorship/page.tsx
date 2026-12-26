@@ -25,18 +25,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC3Extensions } from "@/lib/seo/extensions/batchC3";
 
 export const metadata: Metadata = {
-  title: "Kota Coaching vs Online Personal Mentorship: The Honest Cost & Reality Analysis",
+  title: "Kota Coaching vs Online Personal Mentorship",
   description:
     "An objective, data-backed comparison between Kota offline coaching (₹3.5L+ cost, 200:1 batch ratios) and home preparation paired with 1-on-1 IITian/AIIMS mentorship for JEE & NEET.",
-  keywords: [
-    "kota coaching vs online mentorship",
-    "is kota worth it for jee neet",
-    "kota coaching fees and hostel cost",
-    "kota vs home preparation",
-    "batch size in kota coaching",
-    "mental health in kota coaching",
-    "can i crack jee from home with mentor",
-  ],
+  keywords: ["kota coaching vs online mentorship", "is kota worth it for jee neet", "kota coaching fees and hostel cost", "kota vs home preparation", "batch size in kota coaching", "mental health in kota coaching", "can i crack jee from home with mentor"],
   alternates: {
     canonical: "https://mentskool.com/kota-coaching-vs-online-mentorship",
   },

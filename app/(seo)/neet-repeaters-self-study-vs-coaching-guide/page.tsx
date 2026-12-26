@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Repeaters & Droppers: Self-Study vs Coaching Guide | Mentskool",
-  description: "The definitive strategic guide for NEET droppers deciding between offline coaching and home self-study. Daily timetables, test series, and 650+ roadmap.",
-  keywords: ["neet repeaters self study vs coaching guide", "is self study enough for neet droppers", "how to study for neet as a repeater at home", "dropper timetable for neet 2026", "how to avoid depression during neet drop year", "can i score 650 in neet by self study"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-repeaters-self-study-vs-coaching-guide",
+  "title": "NEET Repeaters & Droppers: Self-Study vs Coaching Guide",
+  "description": "The definitive strategic guide for NEET droppers deciding between offline coaching and home self-study. Daily timetables, test series, and 650+ roadmap.",
+  "keywords": [
+    "neet repeaters self study vs coaching guide",
+    "is self study enough for neet droppers",
+    "how to study for neet as a repeater at home",
+    "dropper timetable for neet 2026",
+    "how to avoid depression during neet drop year",
+    "can i score 650 in neet by self study"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-repeaters-self-study-vs-coaching-guide"
   },
-  openGraph: {
-    title: "NEET Repeaters & Droppers: Self-Study vs Coaching Guide | Mentskool",
-    description: "The definitive strategic guide for NEET droppers deciding between offline coaching and home self-study. Daily timetables, test series, and 650+ roadmap.",
-    url: "https://mentskool.com/neet-repeaters-self-study-vs-coaching-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Repeaters & Droppers: Self-Study vs Coaching Guide",
+    "description": "The definitive strategic guide for NEET droppers deciding between offline coaching and home self-study. Daily timetables, test series, and 650+ roadmap.",
+    "url": "https://mentskool.com/neet-repeaters-self-study-vs-coaching-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Self-Study vs Coaching Blueprint",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Repeaters & Droppers: The Self-Study vs Coaching Blueprint"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-repeaters-self-study-vs-coaching-guide",
   "breadcrumbLabel": "NEET Repeaters Self-Study Guide",
   "examFocus": "NEET",
-  "metaTitle": "NEET Repeaters & Droppers: Self-Study vs Coaching Guide | Mentskool",
+  "metaTitle": "NEET Repeaters & Droppers: Self-Study vs Coaching Guide",
   "metaDescription": "The definitive strategic guide for NEET droppers deciding between offline coaching and home self-study. Daily timetables, test series, and 650+ roadmap.",
   "keywords": [
     "neet repeaters self study vs coaching guide",
@@ -114,7 +121,7 @@ const config: BookCallPageConfig = {
     {
       "timeframe": "2:00 PM - 5:20 PM",
       "phaseTitle": "Block 2: Mandatory Simulation / Chemistry",
-      "description": "Either writing a full 3-hour-20-minute test (on Sundays/Wednesdays) or completing a focused problem sprint in Physical and Organic Chemistry.",
+      "description": "Either writing a full 3-hour (180-minute) test (on Sundays/Wednesdays) or completing a focused problem sprint in Physical and Organic Chemistry.",
       "deliverables": [
         "Strict exam condition discipline",
         "No food during test window",
@@ -210,7 +217,7 @@ const config: BookCallPageConfig = {
       "heading": "The Sunday 2:00 PM Mock Test Ritual",
       "subheading": "Building ironclad exam-day muscle memory without offline centers",
       "paragraphs": [
-        "Many self-study students make the fatal mistake of taking mock tests casually: pausing the timer to eat lunch, taking breaks, or testing on mobile screens. Come exam day, the strict 3-hour-20-minute physical environment induces severe panic.",
+        "Many self-study students make the fatal mistake of taking mock tests casually: pausing the timer to eat lunch, taking breaks, or testing on mobile screens. Come exam day, the strict 3-hour (180-minute) physical environment induces severe panic.",
         "Elite self-study repeaters treat every single Sunday as an inviolable ritual. At 1:30 PM, clean your desk, turn off your phone, and place a printed question paper, a physical OMR sheet, and a water bottle on the table. From 2:00 PM to 5:20 PM, solve the paper without getting up or turning on air conditioning. When you do this 35 times across your drop year, the actual NEET exam feels like just another routine Sunday afternoon."
       ],
       "keyTakeaways": [

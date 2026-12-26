@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main 2027 Category Certificate Guidelines: Central OBC-NCL, EWS, SC/ST Formats & Crucial Issue Cutoff Dates | Mentskool",
-  description: "Do not lose your reserved seat due to state-format certificate errors. Learn the exact central government formats required for EWS and OBC-NCL candidates f",
-  keywords: ["jee main 2027 category certificate format", "jee main 2027 category certificate format 2027", "jee main 2027 category certificate ews obc ncl format", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-2027-category-certificate-ews-obc-ncl-format",
-  },
-  openGraph: {
-    title: "JEE Main 2027 Category Certificate Guidelines: Central OBC-NCL, EWS, SC/ST Formats & Crucial Issue Cutoff Dates | Mentskool",
-    description: "Do not lose your reserved seat due to state-format certificate errors. Learn the exact central government formats required for EWS and OBC-NCL candidates f",
-    url: "https://mentskool.com/jee-main-2027-category-certificate-ews-obc-ncl-format",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "JEE Main 2027 Category Certificate Rules",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "jee-main-2027-category-certificate-ews-obc-ncl-format",
-  "breadcrumbLabel": "JEE Main Category Certificate Rules",
-  "examFocus": "JEE",
-  "metaTitle": "JEE Main 2027 Category Certificate Guidelines: Central OBC-NCL, EWS, SC/ST Formats & Crucial Issue Cutoff Dates | Mentskool",
-  "metaDescription": "Do not lose your reserved seat due to state-format certificate errors. Learn the exact central government formats required for EWS and OBC-NCL candidates f",
+  "title": "JEE Main 2027 Category Certificate Guidelines",
+  "description": "Do not lose your reserved seat due to state-format certificate errors. Learn the exact central government formats required for EWS and OBC-NCL candidates.",
   "keywords": [
     "jee main 2027 category certificate format",
     "jee main 2027 category certificate format 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "EWS / OBC-NCL / SC / ST \u2022 JoSAA Standards",
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-2027-category-certificate-ews-obc-ncl-format"
+  },
+  "openGraph": {
+    "title": "JEE Main 2027 Category Certificate Guidelines",
+    "description": "Do not lose your reserved seat due to state-format certificate errors. Learn the exact central government formats required for EWS and OBC-NCL candidates.",
+    "url": "https://mentskool.com/jee-main-2027-category-certificate-ews-obc-ncl-format",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main 2027 Category Certificate Guidelines: Central OBC-NCL, EWS, SC/ST Formats & Crucial Issue Cutoff Dates"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "jee-main-2027-category-certificate-ews-obc-ncl-format",
+  "breadcrumbLabel": "JEE Main Category Certificate Rules",
+  "examFocus": "JEE",
+  "metaTitle": "JEE Main 2027 Category Certificate Guidelines",
+  "metaDescription": "Do not lose your reserved seat due to state-format certificate errors. Learn the exact central government formats required for EWS and OBC-NCL candidates.",
+  "keywords": [
+    "jee main 2027 category certificate format",
+    "jee main 2027 category certificate format 2027",
+    "jee main 2027 category certificate ews obc ncl format",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "EWS / OBC-NCL / SC / ST • JoSAA Standards",
   "h1Prefix": "JEE Main 2027 Category Certificate Guidelines:",
   "h1Highlight": "Central OBC-NCL, EWS, SC/ST Formats & Crucial Issue Cutoff Dates",
   "heroDescription": "Do not lose your reserved seat due to state-format certificate errors. Learn the exact central government formats required for EWS and OBC-NCL candidates for JEE Main 2027 and JoSAA counseling.",
   "serviceTitle": "1:1 JEE 2027 Category & Admission Advisory Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Do not lose your reserved seat due to state-format certificate errors. Learn the exact central government formats required for EWS and OBC-NCL candidates for JEE Main 2027 and JoSAA counseling.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Validity Window",
+      "value": "FY Cutoff",
+      "hint": "Post April 1 (JoSAA rule)"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "List Standard",
+      "value": "Central",
+      "hint": "NCBC list, never state-only"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Key Portals",
+      "value": "NTA / JoSAA",
+      "hint": "jeemain.nta.nic.in"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Verification",
+      "value": "Strict",
+      "hint": "24–48 hr query response"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Main 2027 Category Certificate Rules",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting jee main 2027 category certificate rules are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering jee main 2027 category certificate rules requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Preventing Reserved-Seat Loss Over State-Format Paperwork Errors",
+  "overviewIntro": "A tehsil clerk stamping a state-format form or pre-April 1 issue date routinely costs JEE aspirants their reserved IIT or NIT seat during JoSAA checks. Verify central-format OBC-NCL, EWS, and SC/ST annexures directly via jeemain.nta.nic.in and josaa.nic.in months before June.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in JEE Main 2027 Category Certificate Rules."
+      "title": "Central List Match",
+      "detail": "For OBC-NCL, your community must appear specifically on the central NCBC list—being OBC solely on a state government list does not qualify."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in JEE Main 2027 Category Certificate Rules is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Post-April 1 Issue Date",
+      "detail": "JoSAA requires OBC-NCL and GEN-EWS certificates issued on or after April 1 of the admission year (reflecting the latest financial year's income)."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "SC/ST Permanent Validity",
+      "detail": "SC and ST certificates carry no annual financial-year expiry, though they must follow the central Government of India annexure format and bear an authorized stamp."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Declaration Option",
+      "detail": "When applying for JEE Main before April 1, NTA typically allows uploading a signed prescribed declaration/undertaking while you secure the fresh certificate for JoSAA."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in JEE Main 2027 Category Certificate Rules.",
-      "deliverables": [
-        "Itemized diagnostic report for JEE Main 2027 Category Certificate Rules",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in JEE Main 2027 Category Certificate Rules without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Counseling & Reservation",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in JEE Main 2027 Category Certificate Rules."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Main 2027 Category Certificate Rules: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "OBC-NCL vs GEN-EWS: Subtle Clauses That Trigger Rejection",
+      "subheading": "Line-by-line checks to perform before leaving the revenue office",
       "paragraphs": [
-        "When students and parents face challenges surrounding jee main 2027 category certificate rules, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Check OBC-NCL text carefully: it must cite Non-Creamy Layer under Government of India memorandums—never state-only employment wording. Match spellings strictly against Class 10 marksheets.",
+        "GEN-EWS validates family income and asset thresholds for the preceding financial year. Confirm seal legibility, dispatch number, and an issue date on or after April 1."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Compare Against Official Annexure",
+          "detail": "Print the exact sample format from josaa.nic.in or jeemain.nta.nic.in and carry it physically to your tehsildar/SDM office."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix jee main 2027 category certificate rules until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Language Translation",
+          "detail": "If issued strictly in a regional language, verify whether an English/Hindi bilingual format is available or attach certified translation as directed."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Authorized Signatories & Common Technical Pitfalls",
+      "subheading": "Who may sign—and which stamps get queried immediately",
       "paragraphs": [
-        "Achieving a decisive breakthrough in jee main 2027 category certificate rules requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Central formats specify permitted issuing officers: typically District Magistrate, Additional DM, Collector, Deputy Commissioner, SDM, Tehsildar, or equivalent revenue officer not below the specified rank. Certificates signed only by school principals, municipal ward councilors, or expired notary affidavits are rejected automatically.",
+        "Watch digital/QR-signed online state-portal certificates too: ensure the template text matches central Government of India wording rather than auto-populating a state-exam header. Blurred smartphone scans, cropped seal corners, or password-locked PDFs also generate avoidable verification queries."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Scan Cleanly at 200+ DPI",
+          "detail": "Use a flatbed scanner or sharp document scan showing all four borders, QR code, and bottom seal clearly."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Zero Password Locks",
+          "detail": "Double-check PDF size limits and verify files open cleanly on a separate device before uploading."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "What Happens If a Query Strikes During JoSAA Verification",
+      "subheading": "Handling objections swiftly before seat cancellation",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to jee main 2027 category certificate rules, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Once JoSAA allots a seat, verification officers inspect uploaded documents and raise portal queries for any format gap. Missing a query response deadline cancels the allotted seat instantly. If an older certificate fails scrutiny solely on date/format while your fresh one is pending, act immediately—keep receipts ready and contact the office directly, noting JoSAA rules strictly govern whether a candidate drops back to OPEN/CRL for subsequent rounds.",
+        "Start the renewal process every April immediately after the financial year flips, rather than scrambling across government offices in mid-June while Round 1 deadlines tick down."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "April Renewal Calendar",
+          "detail": "File fresh OBC-NCL and EWS applications in early April—leaving a full two-month cushion ahead of JoSAA Round 1."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Check Portal Daily",
+          "detail": "Log in morning and evening during active JoSAA and CSAB verification so no message ages past 24 hours."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in JEE Main 2027 Category Certificate Rules."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with JEE Main 2027 Category Certificate Rules?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in JEE Main 2027 Category Certificate Rules, and builds a personalized daily timetable."
+      "question": "Can I upload last year's OBC-NCL or EWS certificate when JoSAA opens in June?",
+      "answer": "No—JoSAA strictly mandates a fresh central-format certificate issued on or after April 1 of the admission year. Always reconfirm the exact date printed in that year's official josaa.nic.in Business Rules."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "What if my caste is OBC in my home state but absent from the Central NCBC list?",
+      "answer": "You cannot claim OBC-NCL reservation in central institutions like IITs, NITs, or IIITs; you must register under General (or GEN-EWS if eligible). State counseling rules may differ."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Do SC and ST candidates need to renew their certificates after April 1?",
+      "answer": "No. SC/ST certificates do not expire annually, provided they conform to the central Government of India format and bear a valid issuing authority signature and seal."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Where can I download authentic blank certificate formats?",
+      "answer": "Always download annexures straight from the latest official bulletins at https://jeemain.nta.nic.in/, https://jeeadv.ac.in/, https://josaa.nic.in/, and https://csab.nic.in/ — never random third-party PDFs."
     }
   ],
   "relatedLinks": [
@@ -301,7 +194,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

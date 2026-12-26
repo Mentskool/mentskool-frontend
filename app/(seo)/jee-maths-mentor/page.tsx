@@ -25,17 +25,10 @@ import { subjectAndFreeExtensions } from "@/lib/seo/extensions/subjectsAndFree";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "JEE Mathematics Mentor — Conquer Lengthy Papers with IITian Shortcuts",
+  title: "JEE Mathematics Mentor",
   description:
     "Struggling with lengthy JEE Mathematics papers? Learn how top IIT Delhi & Bombay rankers master Vectors, 3D Geometry, Calculus, and Coordinate shortcuts to score 70+ in JEE Maths without getting trapped in endless calculations.",
-  keywords: [
-    "JEE maths mentor",
-    "IIT JEE mathematics tutor 1 on 1",
-    "how to score in JEE maths",
-    "lengthy JEE maths paper strategy",
-    "vector and 3D geometry shortcuts",
-    "calculus mentor for JEE Advanced",
-  ],
+  keywords: ["JEE maths mentor", "IIT JEE mathematics tutor 1 on 1", "how to score in JEE maths", "lengthy JEE maths paper strategy", "vector and 3D geometry shortcuts", "calculus mentor for JEE Advanced"],
   alternates: {
     canonical: "https://mentskool.com/jee-maths-mentor",
   },

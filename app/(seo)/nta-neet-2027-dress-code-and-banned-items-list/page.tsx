@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NTA NEET 2027 Dress Code Guidelines: Male & Female Rules, Footwear, Customary Attire & Banned Items | Mentskool",
-  description: "Strict NTA dress code rules explained for NEET UG 2027. Avoid frisking delays and disqualification by wearing approved clothing, permissible footwear, and ",
-  keywords: ["nta neet 2027 dress code banned items", "nta neet 2027 dress code banned items 2027", "nta neet 2027 dress code and banned items list", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/nta-neet-2027-dress-code-and-banned-items-list",
-  },
-  openGraph: {
-    title: "NTA NEET 2027 Dress Code Guidelines: Male & Female Rules, Footwear, Customary Attire & Banned Items | Mentskool",
-    description: "Strict NTA dress code rules explained for NEET UG 2027. Avoid frisking delays and disqualification by wearing approved clothing, permissible footwear, and ",
-    url: "https://mentskool.com/nta-neet-2027-dress-code-and-banned-items-list",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET 2027 Dress Code Guidelines",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "nta-neet-2027-dress-code-and-banned-items-list",
-  "breadcrumbLabel": "NTA NEET 2027 Dress Code & Rules",
-  "examFocus": "NEET",
-  "metaTitle": "NTA NEET 2027 Dress Code Guidelines: Male & Female Rules, Footwear, Customary Attire & Banned Items | Mentskool",
-  "metaDescription": "Strict NTA dress code rules explained for NEET UG 2027. Avoid frisking delays and disqualification by wearing approved clothing, permissible footwear, and ",
+  "title": "NTA NEET 2027 Dress Code Guidelines",
+  "description": "NTA NEET UG 2027 dress code rules for male and female candidates, open footwear, customary attire screening timing, and barred UFM electronics.",
   "keywords": [
     "nta neet 2027 dress code banned items",
     "nta neet 2027 dress code banned items 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "Exam Hall Verification \u2022 Zero Hassle",
+  "alternates": {
+    "canonical": "https://mentskool.com/nta-neet-2027-dress-code-and-banned-items-list"
+  },
+  "openGraph": {
+    "title": "NTA NEET 2027 Dress Code Guidelines",
+    "description": "NTA NEET UG 2027 dress code rules for male and female candidates, open footwear, customary attire screening timing, and barred UFM electronics.",
+    "url": "https://mentskool.com/nta-neet-2027-dress-code-and-banned-items-list",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NTA NEET 2027 Dress Code Guidelines: Male & Female Rules, Footwear, Customary Attire & Banned Items"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "nta-neet-2027-dress-code-and-banned-items-list",
+  "breadcrumbLabel": "NTA NEET 2027 Dress Code & Rules",
+  "examFocus": "NEET",
+  "metaTitle": "NTA NEET 2027 Dress Code Guidelines",
+  "metaDescription": "NTA NEET UG 2027 dress code rules for male and female candidates, open footwear, customary attire screening timing, and barred UFM electronics.",
+  "keywords": [
+    "nta neet 2027 dress code banned items",
+    "nta neet 2027 dress code banned items 2027",
+    "nta neet 2027 dress code and banned items list",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "Exam Hall Verification • Zero Hassle",
   "h1Prefix": "NTA NEET 2027 Dress Code Guidelines:",
   "h1Highlight": "Male & Female Rules, Footwear, Customary Attire & Banned Items",
   "heroDescription": "Strict NTA dress code rules explained for NEET UG 2027. Avoid frisking delays and disqualification by wearing approved clothing, permissible footwear, and understanding prohibited metal accessories.",
   "serviceTitle": "1:1 NEET 2027 Exam Day Protocol & Confidence Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Strict NTA dress code rules explained for NEET UG 2027. Avoid frisking delays and disqualification by wearing approved clothing, permissible footwear, and understanding prohibited metal accessories.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Male / Female",
+      "value": "Light Half",
+      "hint": "Plain half-sleeve tops, no heavy pockets"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Customary Dress",
+      "value": "Arrive Early",
+      "hint": "Allows thorough pre-gate frisking"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Footwear Rule",
+      "value": "Flat Open",
+      "hint": "Slippers or low sandals — zero shoes"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "UFM Consequence",
+      "value": "Debarment",
+      "hint": "Banned gadgets risk paper cancellation"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET 2027 Dress Code Guidelines",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet 2027 dress code guidelines are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet 2027 dress code guidelines requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Policy Breakdown: Staying Compliant Without Screening Delays",
+  "overviewIntro": "NEET UG enforces among the strictest anti-malpractice dress protocols of any Indian entrance test. Reviewing exact male, female, customary-attire, and unfair-means (UFM) boundaries prevents heartbreaking confrontations during the final 30 minutes before the tentative ~May 2, 2027 paper.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET 2027 Dress Code Guidelines."
+      "title": "Male Candidate Standard",
+      "detail": "Half-sleeve light shirts or tees paired with simple trousers (avoid bulky cargo pockets, full sleeves, thick jackets, big metal buttons, or kurtas unless customary)."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET 2027 Dress Code Guidelines is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Female Candidate Standard",
+      "detail": "Light half-sleeve kurtis/tops with salwars or plain trousers—zero brooches, badges, floral ornaments, metallic hairpins, necklaces, bangles, or stacked rings."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Customary Dress Gets Extra Window",
+      "detail": "Religious or cultural garments are respected, provided you report early enough for dedicated private screening ahead of gate closure."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Zero Electronics Tolerated",
+      "detail": "Smartwatches, earbuds, calculators, health bands, Bluetooth glasses, and switched-off phones trigger unfair-means scrutiny past inner gates."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET 2027 Dress Code Guidelines.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET 2027 Dress Code Guidelines",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET 2027 Dress Code Guidelines without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Exam Day Protocol",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET 2027 Dress Code Guidelines."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET 2027 Dress Code Guidelines: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Detailed Male, Female & Customary Screening Policy",
+      "subheading": "Specific edge cases that routinely trigger secondary checks",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet 2027 dress code guidelines, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "For male candidates, full-sleeve shirts (even rolled neatly above the elbow) frequently draw pushback from strict gate staff—simply wear a crisp half-sleeve cotton top paired with elastic-waist pants or simple chinos. Leave thick leather belts with brass buckles behind. For female candidates, light salwar-kurta or tee-trouser outfits work far smoother than layered dupattas, sequined sleeves, high-heel wedges, or metal-studded denim.",
+        "Under NTA guidelines aligned with court rulings, customary or religious attire (such as turbans, burqas/hijabs, kara, or kirpan where permitted by declaration) is accommodated—candidates wearing such garments should mark the relevant option during online registration if offered and arrive roughly 45–60 minutes earlier than standard reporting to permit respectful separate screening by female/appropriate personnel."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Piercings & Nose Pins",
+          "detail": "Remove removable studs, rings, and anklets safely at home rather than scrambling to twist them off with sweaty hands at the gate."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet 2027 dress code guidelines until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Heels, Sneakers & Socks Are Out",
+          "detail": "Even thin canvas slip-ons get flagged; bring open rubber flip-flops or flat strapped sandals without socks."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Exhaustive Prohibited Items List Under UFM Regulations",
+      "subheading": "Objects that risk exam cancellation if carried past check-in",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet 2027 dress code guidelines requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Prohibited items span four categories: (a) Textual/stationery — loose paper scraps, printed notes, geometry/pencil boxes, plastic pouches, scale, eraser, calculator, log table, writing pads, outside pens; (b) Electronics — mobile phones, Bluetooth chips, earphones, microphones, pagers, health trackers, smart pens, cameras; (c) Timepieces & jewelry — wristwatches (analog AND digital), metallic chains, bracelets, pendants, rings; (d) Personal bags & food — wallets, handbags, goggles, packed chips/biscuits, opaque flasks.",
+        "Note medical carve-outs: diabetic students may carry sugar tablets, plain whole fruit (banana/apple/orange), and a transparent water bottle; surgical implants, braces, or essential medical aids pass after showing concise supporting medical documentation at frisking."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "UFM Rules Apply Even If Power Is Off",
+          "detail": "Carrying a dead smartwatch or forgotten crib sheet in a pocket carries severe cancellation and multi-year debarment risk."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Verify Final 2027 Wording",
+          "detail": "Read the complete Prohibited Items annexure inside the official NEET UG 2027 Information Bulletin on neet.nta.nic.in."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Special Screening Notes for Prescription Glasses & Tattoos",
+      "subheading": "Quiet details that keep center entry calm",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet 2027 dress code guidelines, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "Ordinary prescription spectacles pass cleanly, though avoid oversized dark sunglasses or reflective transitions outdoors once entering verification rooms. Temporary decorative mehndi or ink marks around thumbs can occasionally smudge or obstruct biometric ink/fingerprint scanning—keep palms and fingers clean before exam weekend.",
+        "Check official exam-day updates strictly on neet.nta.nic.in and www.nmc.org.in rather than panic-prone social clips circulating from prior years."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET 2027 Dress Code Guidelines."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET 2027 Dress Code Guidelines?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET 2027 Dress Code Guidelines, and builds a personalized daily timetable."
+      "question": "If I wear a hijab or turban, can security staff force me to remove it publicly?",
+      "answer": "No. Customary attire follows dedicated respectful screening protocols when candidates report early ahead of final gate closure; follow exact instructions in the official 2027 NEET bulletin."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Are simple non-metallic religious threads (kalava/rakhi) removed at gates?",
+      "answer": "Strict centers occasionally cut or inspect bulky wrist threads to prevent hidden micro-slips; avoid thick woven bands or check with the center desk politely beforehand."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Can I keep a ₹100 note inside my pocket for the auto ride home?",
+      "answer": "Policies discourage loose items inside halls, and metallic coins always trigger detectors—leave cash safely with accompanying family or confirm at the center's outside holding desk."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Is a plain analog watch allowed under 2027 rules?",
+      "answer": "No. All wristwatches—mechanical, quartz, or digital—are strictly barred; rely on the classroom wall clock and official invigilator bell announcements."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA NEET-UG Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://neet.nta.nic.in/",
+      "note": "Official NTA site for NEET-UG information bulletins, applications, and results."
+    },
+    {
+      "label": "National Medical Commission (NMC) Official Website",
+      "url": "https://www.nmc.org.in/",
+      "note": "Official NEET-UG syllabus notifications and medical education regulations."
     }
   ]
 };

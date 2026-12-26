@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Balancing Class 12 Boards with NEET Preparation: Leveraging NCERT Overlap for 90%+ in Boards and 650+ in NEET | Mentskool",
-  description: "Since NEET is 100% NCERT-based, board preparation and NEET preparation are two sides of the same coin. Master subjective answer framing while drilling obje",
-  keywords: ["balancing class 12 boards with neet preparation", "balancing class 12 boards with neet preparation 2027", "balancing class 12 boards with neet preparation", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/balancing-class-12-boards-with-neet-preparation",
+  "title": "Balancing Class 12 Boards with NEET Preparation",
+  "description": "Use NCERT overlap to balance Class 12 Boards and NEET UG 2027. Convert subjective diagrams into fast 180-MCQ accuracy for 90%+ boards and 650+ scores.",
+  "keywords": [
+    "balancing class 12 boards with neet preparation",
+    "balancing class 12 boards with neet preparation 2027",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/balancing-class-12-boards-with-neet-preparation"
   },
-  openGraph: {
-    title: "Balancing Class 12 Boards with NEET Preparation: Leveraging NCERT Overlap for 90%+ in Boards and 650+ in NEET | Mentskool",
-    description: "Since NEET is 100% NCERT-based, board preparation and NEET preparation are two sides of the same coin. Master subjective answer framing while drilling obje",
-    url: "https://mentskool.com/balancing-class-12-boards-with-neet-preparation",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Balancing Class 12 Boards with NEET Preparation",
+    "description": "Use NCERT overlap to balance Class 12 Boards and NEET UG 2027. Convert subjective diagrams into fast 180-MCQ accuracy for 90%+ boards and 650+ scores.",
+    "url": "https://mentskool.com/balancing-class-12-boards-with-neet-preparation",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Balancing Boards with NEET Preparation",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Balancing Class 12 Boards with NEET Preparation: Leveraging NCERT Overlap for 90%+ in Boards and 650+ in NEET"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "balancing-class-12-boards-with-neet-preparation",
   "breadcrumbLabel": "Balancing Boards with NEET Prep",
   "examFocus": "NEET",
-  "metaTitle": "Balancing Class 12 Boards with NEET Preparation: Leveraging NCERT Overlap for 90%+ in Boards and 650+ in NEET | Mentskool",
-  "metaDescription": "Since NEET is 100% NCERT-based, board preparation and NEET preparation are two sides of the same coin. Master subjective answer framing while drilling obje",
+  "metaTitle": "Balancing Class 12 Boards with NEET Preparation",
+  "metaDescription": "Use NCERT overlap to balance Class 12 Boards and NEET UG 2027. Convert subjective diagrams into fast 180-MCQ accuracy for 90%+ boards and 650+ scores.",
   "keywords": [
     "balancing class 12 boards with neet preparation",
     "balancing class 12 boards with neet preparation 2027",
-    "balancing class 12 boards with neet preparation",
     "1 on 1 neet mentorship call",
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "NCERT Synergy \u2022 Dual Success",
+  "badgeText": "NCERT Synergy • Dual Success",
   "h1Prefix": "Balancing Class 12 Boards with NEET Preparation:",
   "h1Highlight": "Leveraging NCERT Overlap for 90%+ in Boards and 650+ in NEET",
   "heroDescription": "Since NEET is 100% NCERT-based, board preparation and NEET preparation are two sides of the same coin. Master subjective answer framing while drilling objective speed.",
   "serviceTitle": "1:1 Board & NEET Dual Roadmap Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Since NEET is 100% NCERT-based, board preparation and NEET preparation are two sides of the same coin. Master subjective answer framing while drilling objective speed.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "NEET 2027 Format",
+      "value": "180 MCQs",
+      "hint": "Compulsory in 180 min; no choice questions"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Tentative Exam Date",
+      "value": "May 2, 2027",
+      "hint": "First Sunday of May; verify on neet.nta.nic.in"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Marks Distribution",
+      "value": "360/180/180",
+      "hint": "Biology / Chemistry / Physics (720 total)"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Shared NCERT Core",
+      "value": "~85–90%",
+      "hint": "Direct Class 12 syllabus synergy"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Balancing Boards with NEET Preparation",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting balancing boards with neet preparation are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering balancing boards with neet preparation requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Treating Boards and NEET as Rivals Wastes Effort",
+  "overviewIntro": "Unlike engineering aspirants juggling heavy non-NCERT calculus, medical students prepare from the exact same NCERT textbooks for both Class 12 board exams and NEET UG. The only real difference is output format: structured explanations on ruled sheets versus 180 compulsory MCQs in 180 minutes.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Balancing Boards with NEET Preparation."
+      "title": "Board Answer Writing Cements Retention",
+      "detail": "Explaining lac operon, menstrual cycle hormones, or SN1/SN2 steps in full sentences exposes half-baked rote memory immediately."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Balancing Boards with NEET Preparation is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Diagrams & Graphs Pay Twice",
+      "detail": "Labeling flower parts, ecological pyramids, or transformer coils cleanly boosts board step-marks and sharpens NEET visual recall."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Class 12 Marks Anchor Final Score",
+      "detail": "Genetics, Biotechnology, Electrostatics, Modern Physics, and Organic Carbonyls contribute a massive slice of both papers."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Post-Board Sprint Bridges Class 11",
+      "detail": "Once boards wrap in late March, you get five focused weeks before tentative May 2 to run daily 180-minute full mocks."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Balancing Boards with NEET Preparation.",
-      "deliverables": [
-        "Itemized diagnostic report for Balancing Boards with NEET Preparation",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Balancing Boards with NEET Preparation without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Foundation Mentorship",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Balancing Boards with NEET Preparation."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Balancing Boards with NEET Preparation: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Convert Every NCERT Page Into Both Formats",
+      "subheading": "One study pass, two completely different testing muscles",
       "paragraphs": [
-        "When students and parents face challenges surrounding balancing boards with neet preparation, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Read each Class 12 NCERT chapter actively with two colored pencils: underline exact definitions, bulleted mechanisms, and bold terms required for CBSE 3- and 5-mark answers; box numerical values, exception orders, scientist names, and diagram footnotes favored in NEET MCQs.",
+        "Immediately after reading a topic—say Molecular Basis of Inheritance or Coordination Compounds—write one full 5-mark model answer from memory without peeking, then solve forty timed MCQs from that exact chapter. That back-to-back pairing prevents the classic board-season slump where students write neat essays yet freeze on assertion-reason traps."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "One-Pass Dual Annotation",
+          "detail": "Tag board definitions separately from NEET numeric/exception trivia right inside NCERT margins."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix balancing boards with neet preparation until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Practice Exact PCB Timing",
+          "detail": "With 180 compulsory questions in 180 minutes, train Biology at 45 seconds per item to buy time for Physics."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Keep Physics Numericals & Class 11 Alive During Boards",
+      "subheading": "Prevent the March forgetting cliff",
       "paragraphs": [
-        "Achieving a decisive breakthrough in balancing boards with neet preparation requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "During February and March board gaps, students gladly drop Class 11 altogether and replace Physics calculations with memorized derivations. Three weeks later, returning to Kinematics, Rotational Motion, and Thermodynamics feels painful. Prevent that drop with one non-negotiable 45-minute daily anchor.",
+        "Use that short anchor before breakfast: twenty Class 11 Biology active-recall flashcards on weekdays and twenty mixed Physics numericals on alternate mornings. Do not invest time in removed chapters such as Communication Systems, transistors, potentiometer, States of Matter, Surface Chemistry, Hydrogen, s-Block, Metallurgy, Polymers, or Chemistry in Everyday Life."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "45-Minute Morning Anchor",
+          "detail": "Touch Class 11 flashcard recall and Physics formulas daily so boards never erase foundation chapters."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Do Not Underestimate English",
+          "detail": "Strong Language and 5th elective prep protects your overall board percentage and eligibility peace of mind."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Execute the 5-Week Post-Board NEET Transition",
+      "subheading": "Bridge straight from descriptive writing to OMR dominance",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to balancing boards with neet preparation, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "The week after your final Class 12 board paper is the highest-leverage pivot toward tentative May 2, 2027. Take a calm diagnostic full-syllabus mock on day two—expecting a bit of rust—and map your weakest ten Class 11 chapters plus remaining Chemistry exceptions.",
+        "Run three full-length OMR tests per week inside the afternoon 2:00–5:00 PM slot to train physical focus, wrist stamina, and clean bubbling. Review realistic targets honestly: NMC 2026 shows ~63,296 government MBBS seats across India, and UR All India Quota seats at top institutes like AIIMS Delhi (~695), AIIMS Jodhpur (~676), or KGMU (~650+) demand near-flawless accuracy with minimal negative marking."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Train Afternoon Circadian Focus",
+          "detail": "Sit full-length OMR papers in the exact afternoon test window rather than comfortably at 9 AM."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Zero Negative-Mark Gambling",
+          "detail": "Eliminating risky blind guesses matters more than ever with 180 compulsory MCQs and no spare choice buffer."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Balancing Boards with NEET Preparation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Balancing Boards with NEET Preparation?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Balancing Boards with NEET Preparation, and builds a personalized daily timetable."
+      "question": "Is 90%+ in CBSE Class 12 realistic alongside serious NEET 2027 prep?",
+      "answer": "Yes—in fact, strong NEET aspirants naturally score well in Physics, Chemistry, and Biology boards because they know NCERT deeply. The missing piece is simply practicing CBSE-style stepwise presentation, neat ray/circuit diagrams, and Language/elective formats in January–February."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I skip school practicals and pre-boards to do more MCQs?",
+      "answer": "No. Practical marks count directly toward board totals, and viva questions frequently overlap with NEET experimental Physics and salt-analysis Chemistry. Treat practical prep as a concise 2–3 day sprint instead of ignoring it."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "How do I shift from 5-mark written answers to fast objective thinking?",
+      "answer": "During board gap days, dedicate the final 45 minutes of every evening to 40 timed MCQs on the exact chapter you wrote subjectively that afternoon. That keeps elimination instincts and OMR speed fresh."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Which chapters should I prioritize for maximum dual return?",
+      "answer": "In Biology: Genetics, Biotech, Human Reproduction, and Ecology. In Chemistry: Electrochemistry, Kinetics, Coordination, Biomolecules, and Aldehydes-Ketones. In Physics: Electrostatics, Current Electricity, Ray Optics, and Modern Physics (strictly within the revised NCERT syllabus)."
     }
   ],
   "relatedLinks": [
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

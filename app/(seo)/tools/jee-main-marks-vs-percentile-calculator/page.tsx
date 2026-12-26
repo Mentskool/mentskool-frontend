@@ -24,18 +24,10 @@ import { batchB3Extensions } from "@/lib/seo/extensions/batchB3";
 import { JeeMarksPercentileCalculatorWidget } from "@/components/seo/tools/JeeMarksPercentileCalculatorWidget";
 
 export const metadata: Metadata = {
-  title: "JEE Main Marks vs Percentile Calculator: Predict Percentile & Rank by Shift",
+  title: "JEE Main Marks vs Percentile Calculator",
   description:
     "Interactive JEE Main Marks vs Percentile Calculator. Input your expected raw score (0-300) and shift difficulty to predict your NTA percentile, All India Rank (AIR), and top NIT admission probability.",
-  keywords: [
-    "jee main marks vs percentile calculator",
-    "jee percentile predictor",
-    "predict jee main rank",
-    "jee score to percentile converter",
-    "jee main rank predictor 2027",
-    "marks required for 99 percentile in jee",
-    "calculate jee percentile from marks",
-  ],
+  keywords: ["jee main marks vs percentile calculator", "jee percentile predictor", "predict jee main rank", "jee score to percentile converter", "jee main rank predictor 2027", "marks required for 99 percentile in jee", "calculate jee percentile from marks"],
   alternates: {
     canonical: "https://mentskool.com/tools/jee-main-marks-vs-percentile-calculator",
   },

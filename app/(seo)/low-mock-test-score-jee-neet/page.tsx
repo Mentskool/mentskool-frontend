@@ -26,17 +26,10 @@ import { batchB2Extensions } from "@/lib/seo/extensions/batchB2";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "Low Mock Test Score in JEE or NEET? The 72-Hour Recovery Protocol",
+  title: "Low Mock Test Score in JEE or NEET? The 72-Hour Recovery",
   description:
     "Scored shockingly low marks in your recent JEE or NEET mock test? Don't panic or quit. Follow the 72-Hour Post-Disaster Protocol created by IIT & AIIMS rankers to diagnose negative marks, restore mental calm, and rebound your score.",
-  keywords: [
-    "low mock test score JEE NEET",
-    "how to recover from bad mock test score",
-    "scored 80 marks in JEE mock",
-    "scored 400 marks in NEET mock",
-    "mock test score panic",
-    "improve mock test score with mentor",
-  ],
+  keywords: ["low mock test score JEE NEET", "how to recover from bad mock test score", "scored 80 marks in JEE mock", "scored 400 marks in NEET mock", "mock test score panic", "improve mock test score with mentor"],
   alternates: {
     canonical: "https://mentskool.com/low-mock-test-score-jee-neet",
   },

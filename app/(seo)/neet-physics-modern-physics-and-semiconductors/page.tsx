@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Physics: Modern Physics & Semiconductors 45-Mark Blueprint | Mentskool",
-  description: "Master the highest-ROI cluster in NEET Physics: Dual Nature, Atoms, Nuclei, and Semiconductor Electronics. 10-12 guaranteed questions with zero complex mechanics.",
-  keywords: ["neet physics modern physics and semiconductors", "high weightage physics chapters for neet", "semiconductors neet notes logic gates zener diode", "modern physics formulas for neet pdf", "photoelectric effect de broglie wavelength neet tricks", "how to score 140 in neet physics easily"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-physics-modern-physics-and-semiconductors",
+  "title": "NEET Physics: Modern Physics & Semiconductors 45-Mark",
+  "description": "Master the highest-ROI cluster in NEET Physics: Dual Nature, Atoms, Nuclei, and Semiconductor Electronics. 10-12 guaranteed questions with zero complex mechanics.",
+  "keywords": [
+    "neet physics modern physics and semiconductors",
+    "high weightage physics chapters for neet",
+    "semiconductors neet notes logic gates zener diode",
+    "modern physics formulas for neet pdf",
+    "photoelectric effect de broglie wavelength neet tricks",
+    "how to score 140 in neet physics easily"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-physics-modern-physics-and-semiconductors"
   },
-  openGraph: {
-    title: "NEET Physics: Modern Physics & Semiconductors 45-Mark Blueprint | Mentskool",
-    description: "Master the highest-ROI cluster in NEET Physics: Dual Nature, Atoms, Nuclei, and Semiconductor Electronics. 10-12 guaranteed questions with zero complex mechanics.",
-    url: "https://mentskool.com/neet-physics-modern-physics-and-semiconductors",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Physics: Modern Physics & Semiconductors 45-Mark",
+    "description": "Master the highest-ROI cluster in NEET Physics: Dual Nature, Atoms, Nuclei, and Semiconductor Electronics. 10-12 guaranteed questions with zero complex mechanics.",
+    "url": "https://mentskool.com/neet-physics-modern-physics-and-semiconductors",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 45-Mark High-Yield Blueprint",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Modern Physics & Semiconductors: The 45-Mark High-Yield Blueprint"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-physics-modern-physics-and-semiconductors",
   "breadcrumbLabel": "Modern Physics & Semiconductors NEET",
   "examFocus": "NEET",
-  "metaTitle": "NEET Physics: Modern Physics & Semiconductors 45-Mark Blueprint | Mentskool",
+  "metaTitle": "NEET Physics: Modern Physics & Semiconductors 45-Mark",
   "metaDescription": "Master the highest-ROI cluster in NEET Physics: Dual Nature, Atoms, Nuclei, and Semiconductor Electronics. 10-12 guaranteed questions with zero complex mechanics.",
   "keywords": [
     "neet physics modern physics and semiconductors",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 NEET Mentorship Call",
       "href": "/book-1-on-1-neet-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC2Extensions } from "@/lib/seo/extensions/batchC2";
 
 export const metadata: Metadata = {
-  title: "JEE Main Last 5 Years Trends: Marks vs 99 Percentile & Shift Normalization Analysis",
+  title: "JEE Main Last 5 Years Trends",
   description:
     "Comprehensive 5-year historical analysis of JEE Main (2022-2026). Discover marks vs percentile trends, shift difficulty variance (165 vs 236 marks for 99%ile), NTA normalization formula, and Session 1 vs Session 2 dynamics.",
-  keywords: [
-    "jee main last 5 years trends",
-    "jee main marks vs percentile 5 years",
-    "jee main 99 percentile marks trend",
-    "jee main shift difficulty analysis",
-    "nta normalization formula explained",
-    "jee main january vs april marks required",
-    "historical cutoff trends jee main",
-  ],
+  keywords: ["jee main last 5 years trends", "jee main marks vs percentile 5 years", "jee main 99 percentile marks trend", "jee main shift difficulty analysis", "nta normalization formula explained", "jee main january vs april marks required", "historical cutoff trends jee main"],
   alternates: {
     canonical: "https://mentskool.com/jee-main-last-5-years-trends",
   },

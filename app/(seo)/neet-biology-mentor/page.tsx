@@ -28,14 +28,7 @@ export const metadata: Metadata = {
   title: "NEET Biology Mentor — Score 360/360 with AIIMS Doctors",
   description:
     "Targeting 360/360 in NEET Biology? Learn how top rankers at AIIMS New Delhi master line-by-line NCERT active recall, conquer assertion-reason questions, and finish all 90 questions in 42 minutes.",
-  keywords: [
-    "NEET biology mentor",
-    "score 360 in NEET biology",
-    "NCERT biology line by line mentor",
-    "AIIMS doctor biology tutor",
-    "best biology mentor for NEET UG",
-    "assertion reason biology NEET",
-  ],
+  keywords: ["NEET biology mentor", "score 360 in NEET biology", "NCERT biology line by line mentor", "AIIMS doctor biology tutor", "best biology mentor for NEET UG", "assertion reason biology NEET"],
   alternates: {
     canonical: "https://mentskool.com/neet-biology-mentor",
   },

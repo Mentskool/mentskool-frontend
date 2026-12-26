@@ -12,18 +12,10 @@ import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "eSaral Mentorship Alternative & Review (2027/2028) — Pure 1:1 Rankers vs Multi-Layer Coaching",
+  title: "eSaral Mentorship Alternative & Review (2027/2028)",
   description:
     "Comparing eSaral Mentorship with Mentskool? Discover why JEE & NEET aspirants choose Mentskool for direct 1-on-1 access to verified IIT & AIIMS rankers, flexible monthly plans, and zero lecture course lock-ins.",
-  keywords: [
-    "eSaral mentorship alternative",
-    "eSaral mentorship review",
-    "eSaral mentorship fees",
-    "eSaral vs Mentskool",
-    "best JEE mentorship by IITians",
-    "1 on 1 NEET mentorship AIIMS",
-    "direct mentor vs tiered coaching",
-  ],
+  keywords: ["eSaral mentorship alternative", "eSaral mentorship review", "eSaral mentorship fees", "eSaral vs Mentskool", "best JEE mentorship by IITians", "1 on 1 NEET mentorship AIIMS", "direct mentor vs tiered coaching"],
   alternates: {
     canonical: "https://mentskool.com/compare/esaral-alternative",
   },

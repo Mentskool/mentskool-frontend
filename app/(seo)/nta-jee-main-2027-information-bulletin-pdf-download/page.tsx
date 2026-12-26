@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NTA JEE Main 2027 Information Bulletin: Key Highlights, Marking Scheme, Tie-Breakers & Reservation | Mentskool",
-  description: "A simplified, plain-English executive summary of the 100+ page NTA JEE Main 2027 Information Bulletin. Understand negative marking rules, numerical section",
-  keywords: ["nta jee main 2027 information bulletin", "nta jee main 2027 information bulletin 2027", "nta jee main 2027 information bulletin pdf download", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/nta-jee-main-2027-information-bulletin-pdf-download",
-  },
-  openGraph: {
-    title: "NTA JEE Main 2027 Information Bulletin: Key Highlights, Marking Scheme, Tie-Breakers & Reservation | Mentskool",
-    description: "A simplified, plain-English executive summary of the 100+ page NTA JEE Main 2027 Information Bulletin. Understand negative marking rules, numerical section",
-    url: "https://mentskool.com/nta-jee-main-2027-information-bulletin-pdf-download",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "JEE Main 2027 Information Bulletin",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "nta-jee-main-2027-information-bulletin-pdf-download",
-  "breadcrumbLabel": "JEE Main 2027 Information Bulletin",
-  "examFocus": "JEE",
-  "metaTitle": "NTA JEE Main 2027 Information Bulletin: Key Highlights, Marking Scheme, Tie-Breakers & Reservation | Mentskool",
-  "metaDescription": "A simplified, plain-English executive summary of the 100+ page NTA JEE Main 2027 Information Bulletin. Understand negative marking rules, numerical section",
+  "title": "NTA JEE Main 2027 Information Bulletin",
+  "description": "A simplified, plain-English executive summary of the 100+ page NTA JEE Main 2027 Information Bulletin.",
   "keywords": [
     "nta jee main 2027 information bulletin",
     "nta jee main 2027 information bulletin 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Official NTA Document \u2022 Rulebook Summary",
+  "alternates": {
+    "canonical": "https://mentskool.com/nta-jee-main-2027-information-bulletin-pdf-download"
+  },
+  "openGraph": {
+    "title": "NTA JEE Main 2027 Information Bulletin",
+    "description": "A simplified, plain-English executive summary of the 100+ page NTA JEE Main 2027 Information Bulletin.",
+    "url": "https://mentskool.com/nta-jee-main-2027-information-bulletin-pdf-download",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NTA JEE Main 2027 Information Bulletin: Key Highlights, Marking Scheme, Tie-Breakers & Reservation"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "nta-jee-main-2027-information-bulletin-pdf-download",
+  "breadcrumbLabel": "JEE Main 2027 Information Bulletin",
+  "examFocus": "JEE",
+  "metaTitle": "NTA JEE Main 2027 Information Bulletin",
+  "metaDescription": "A simplified, plain-English executive summary of the 100+ page NTA JEE Main 2027 Information Bulletin.",
+  "keywords": [
+    "nta jee main 2027 information bulletin",
+    "nta jee main 2027 information bulletin 2027",
+    "nta jee main 2027 information bulletin pdf download",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "Official NTA Document • Rulebook Summary",
   "h1Prefix": "NTA JEE Main 2027 Information Bulletin:",
   "h1Highlight": "Key Highlights, Marking Scheme, Tie-Breakers & Reservation",
-  "heroDescription": "A simplified, plain-English executive summary of the 100+ page NTA JEE Main 2027 Information Bulletin. Understand negative marking rules, numerical section choices, and state quota definitions.",
+  "heroDescription": "A simplified, plain-English executive summary of the 100+ page NTA JEE Main 2027 Information Bulletin. Understand negative marking rules, mandatory numerical question rules, and state quota definitions.",
   "serviceTitle": "1:1 JEE 2027 Bulletin Rules & Prep Audit Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "A simplified, plain-English executive summary of the NTA JEE Main 2027 Information Bulletin. Understand negative marking rules, compulsory numerical question rules, and state quota definitions.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Total Questions",
+      "value": "75 Compulsory",
+      "hint": "20 MCQ + 5 numericals per subject"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Time & Max Marks",
+      "value": "180m / 300",
+      "hint": "+4 / -1 across MCQ & numericals"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Board Criterion",
+      "value": "75% / T20",
+      "hint": "65% SC/ST/PwD for NITs/IIITs/IITs"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Official PDF",
+      "value": "jeemain",
+      "hint": "jeemain.nta.nic.in & nta.ac.in"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Main 2027 Information Bulletin",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting jee main 2027 information bulletin are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering jee main 2027 information bulletin requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Executive Digest of the Official JEE Main 2027 Rulebook",
+  "overviewIntro": "NTA's full Information Bulletin crosses 100 dense pages of annexures, legal disclaimers, and certificate formats. Before downloading the authoritative PDF from jeemain.nta.nic.in, scan these essential rulebook mechanics—including the compulsory Section B pattern, reservation splits, and state-eligibility definitions.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in JEE Main 2027 Information Bulletin."
+      "title": "Zero Optional Choice in Section B",
+      "detail": "Every subject carries 20 MCQs + 5 compulsory numerical value questions (75 total, 300 marks, 180 min)—there is NO 5-of-10 choice anymore."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in JEE Main 2027 Information Bulletin is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Uniform +4 / -1 Marking Everywhere",
+      "detail": "Wrong numerical inputs now lose -1 identically to incorrect MCQs; leaving unsure questions blank scores 0."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "State Code ≠ Permanent Home Address",
+      "detail": "Your State Code of Eligibility is strictly the state/UT where you pass Class 12—determines NIT 50% Home State quota later."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "75% Board Rule Governs Seat Allocation",
+      "detail": "You can write JEE Main regardless of board marks, yet NIT/IIIT/GFTI/IIT admissions demand 75% (65% SC/ST/PwD) or Top 20 percentile."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in JEE Main 2027 Information Bulletin.",
-      "deliverables": [
-        "Itemized diagnostic report for JEE Main 2027 Information Bulletin",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in JEE Main 2027 Information Bulletin without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Information Bulletin",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in JEE Main 2027 Information Bulletin."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Main 2027 Information Bulletin: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Key Structural Clauses: Paper 1, Paper 2A & Paper 2B",
+      "subheading": "Duration, language media, and marking mechanics",
       "paragraphs": [
-        "When students and parents face challenges surrounding jee main 2027 information bulletin, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Paper 1 (B.E./B.Tech) runs computer-based in 180 minutes across Mathematics, Physics, and Chemistry (25 compulsory items each = 75 questions, 300 marks). Paper 2A (B.Arch) combines Maths, Aptitude, and a pen-paper Drawing sheet, while Paper 2B (B.Planning) swaps Drawing for Planning-based MCQs; verify exact Paper 2 question splits in the official PDF if opting for Architecture.",
+        "Both English and regional question-paper media are available depending on exam city (with English displayed alongside regional languages). Double-check your medium selection before locking registration, because centers cannot switch printed/digital booklet languages at the desk."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Keep Numerical Rounding Precise",
+          "detail": "Check decimal/nearest-integer instructions printed beside every Section B box before hitting Save & Next."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix jee main 2027 information bulletin until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Download Directly From NTA Servers",
+          "detail": "Avoid stale 2023–2024 mirror PDFs circulated on coaching sites—they still show defunct 5-of-10 optional rules."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Reservation Quotas, PwD Rules & Certificate Annexures",
+      "subheading": "Central government standards required during JoSAA",
       "paragraphs": [
-        "Achieving a decisive breakthrough in jee main 2027 information bulletin requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "For central engineering institutes covered under JoSAA, standard reservation percentages follow central norms: GEN-EWS 10%, OBC-NCL 27% (central list only), SC 15%, ST 7.5%, and horizontal PwD 5% across categories. State-only OBC lists do not automatically qualify as central OBC-NCL—verify your caste entry on the NCBC central list well ahead of counseling.",
+        "The Information Bulletin's final annexures house the exact prescribed specimen formats for EWS, OBC-NCL, SC/ST, PwD, and scribe undertakings. Print those official templates before visiting your tehsildar or district magistrate so documents do not face rejection at seat allocation."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Check Certificate Issue-Date Cutoffs",
+          "detail": "JoSAA requires EWS and OBC-NCL certificates issued after the specified financial-year start date—confirm exact dates in the counseling brochure."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Tie-Breaking Recap",
+          "detail": "Identical NTA scores break via Maths → Physics → Chemistry → lower incorrect/correct ratio overall and per subject → shared rank."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Verified Fees & Remaining 2027 Milestones Inside the Bulletin",
+      "subheading": "Quick look at India single-paper costs and dates",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to jee main 2027 information bulletin, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "For one paper per session in India, JEE Main 2027 fees are ₹1,000 (Gen Male), ₹800 (Gen Female), ₹900 (OBC-NCL/EWS Male), ₹800 (OBC-NCL/EWS Female), and ₹500 (SC/ST/PwD/Third Gender), with Session 2 late registration (Feb 4–7, 2027) carrying ₹500 extra.",
+        "Session 1 exam days span January 20, 21, 22, 23, 24, and 28, 2027 (city slip Dec 30, 2026; admit card Jan 13, 2027). Session 2 registration opens January 5–February 3, 2027 (correction Feb 8–10) ahead of April 2–7, 2027 exams."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in JEE Main 2027 Information Bulletin."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with JEE Main 2027 Information Bulletin?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in JEE Main 2027 Information Bulletin, and builds a personalized daily timetable."
+      "question": "Does the 2027 bulletin still allow attempting any 5 out of 10 numerical questions?",
+      "answer": "No. Section B contains exactly 5 compulsory numerical questions per subject (75 compulsory questions total), each carrying +4 for correct and -1 for incorrect answers."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "If I lived in Rajasthan for 16 years but passed Class 12 in Karnataka, what is my Home State NIT quota?",
+      "answer": "Karnataka—your State Code of Eligibility is strictly governed by the state where you pass the Class 12 qualifying examination."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What 5 subjects count toward the 75% Class 12 board eligibility rule?",
+      "answer": "Physics, Mathematics, one of Chemistry/Biology/Biotechnology/Technical Vocational, one Language, and whichever fifth subject holds the highest mark (distinct from the first four)."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Are the Information Bulletins for Session 1 and Session 2 identical?",
+      "answer": "Core exam structure and eligibility match, yet NTA releases fresh public notices for Session 2 opening dates and correction rules—always check jeemain.nta.nic.in and nta.ac.in."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
     }
   ]
 };

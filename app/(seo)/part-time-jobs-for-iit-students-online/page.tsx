@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Best Part-Time Online Jobs for IIT Students (High Pay, Hostel Friendly) | Mentskool",
+  title: "Best Part-Time Online Jobs for IIT Students (High Pay, Hostel",
   description:
     "Looking for legitimate part-time online jobs for IIT students? Discover why 1:1 JEE mentorship on Mentskool pays ₹1,200–₹2,000/hr without hurting your CGPA or coding prep.",
-  keywords: [
-    "part time jobs for IIT students",
-    "online jobs for IITians in college",
-    "high paying part time job for IIT undergrads",
-    "earn money while studying in IIT",
-    "remote jobs for engineering toppers India",
-  ],
+  keywords: ["part time jobs for IIT students", "online jobs for IITians in college", "high paying part time job for IIT undergrads", "earn money while studying in IIT", "remote jobs for engineering toppers India"],
   alternates: {
     canonical: "https://mentskool.com/part-time-jobs-for-iit-students-online",
   },

@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-advanced-electrostatics-gauss-law-applications",
   "breadcrumbLabel": "Gauss Law & Electrostatics JEE",
   "examFocus": "JEE",
-  "metaTitle": "JEE Advanced Electrostatics: Gauss's Law, Cavity Charges & Self-Energy Applications",
+  "metaTitle": "JEE Advanced Electrostatics",
   "metaDescription": "Master JEE Advanced Electrostatics: non-uniform charge densities, eccentric spherical cavities, Gauss law symmetry limits, dipole torque, and electrostatic self-energy.",
   "keywords": [
     "JEE Advanced electrostatics Gauss law",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "electrostatics JEE Advanced problems"
   ],
   "h1": "JEE Advanced Electrostatics: Gauss's Law, Cavities & Self-Energy Mastery",
-  "readTime": "12 min read",
+  "readTime": "16 min read",
   "quickSummary": "Electrostatics serves as the conceptual gateway to the entire Electrodynamics unit (which accounts for over 32% of JEE Advanced Physics marks). Simply memorizing kQ/r² is nowhere near enough; JEE Advanced rigorously tests non-uniform volume charge densities, eccentric spherical cavities via superposition, conductor earthing redistribution, and electrostatic self-energy.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Gauss Law & Electrostatics JEE",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Week 1 (Gauss & Flux)",
-            "Symmetry, Flux & Solid Angle Mastery",
-            "Master Gauss's Law for non-uniform ρ(r), solid-angle flux through discs/cones, and cube-symmetry flux fractions (q/8ε₀, q/24ε₀).",
-            "Solve 20 radial ρ(r) = kr^n integrals; Memorize solid angle flux Φ=(q/2ε₀)(1-cosθ); Master cube corner/edge/face flux cases; Verify Gauss applicability vs flux validity"
-          ],
-          [
-            "Week 2 (Cavities & Potential)",
-            "Superposition Cavities & Potential Integrals",
-            "Master spherical and cylindrical cavity fields, E = -∇V partial derivatives, and dipole potential/torque in non-uniform fields.",
-            "Derive E = ρd/(3ε₀) inside spherical cavity; Solve 15 cylindrical off-axis cavity problems; Compute potential V(r) inside solid spheres; Master dipole force F = p(dE/dr)"
-          ],
-          [
-            "Week 3 (Conductors & Earthing)",
-            "Concentric Shells, Shielding & Earthing",
-            "Master charge induction on inner/outer surfaces of nested spherical shells, switch closing, and heat dissipated during charge redistribution.",
-            "Solve 20 concentric shell earthing problems; Verify total V=0 on earthed shells; Compute heat lost ΔH = U_i - U_f; Master electrostatic pressure σ²/(2ε₀)"
-          ],
-          [
-            "Week 4 (Self-Energy & PYQs)",
-            "Self-Energy, Interaction & 2016–2026 PYQs",
-            "Master energy density ∫ ½ε₀E² dV, interaction vs self-energy separation, and complete 10-year JEE Advanced Electrostatics PYQs.",
-            "Derive U = 3kQ²/5R via energy density; Compute work assembling concentric shells; Solve 2020-2026 Advanced PYQs; Review mistake log with IITian mentor"
-          ]
-        ]
       }
     },
     {
@@ -407,6 +365,23 @@ const config: EditorialGuideConfig = {
       "label": "Book Free Strategy Call (₹0)",
       "href": "/free-mentorship-session",
       "tag": "Free"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Information Bulletin & Syllabus)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Download the official JEE Main bulletin, syllabus PDF, city slip, and admit card directly from NTA."
+    },
+    {
+      "label": "NTA Official Public Notices & Calendars",
+      "url": "https://nta.ac.in/",
+      "note": "Official exam schedule circulars and updates."
+    },
+    {
+      "label": "JEE Advanced Official Portal (Brochure & Past Papers)",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official information brochure, syllabus PDF, and archive papers."
     }
   ]
 };

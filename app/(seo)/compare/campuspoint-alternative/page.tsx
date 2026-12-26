@@ -12,19 +12,10 @@ import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "CampusPoint Alternative & Review (2027/2028) — 1:1 JEE & NEET Mentorship | Mentskool",
+  title: "CampusPoint Alternative & Review (2027/2028)",
   description:
     "Comparing CampusPoint with Mentskool? Discover why JEE & NEET aspirants choose Mentskool for verified IIT/AIIMS ranker mentorship, real-time efficiency dashboards, and guaranteed small-cohort caps.",
-  keywords: [
-    "CampusPoint alternative",
-    "CampusPoint review",
-    "CampusPoint mentorship",
-    "CampusPoint vs Mentskool",
-    "best JEE mentorship by IITians",
-    "best NEET mentorship AIIMS",
-    "1 on 1 iit jee mentorship review",
-    "personalized medical entrance coaching alternative"
-  ],
+  keywords: ["CampusPoint alternative", "CampusPoint review", "CampusPoint mentorship", "CampusPoint vs Mentskool", "best JEE mentorship by IITians", "best NEET mentorship AIIMS", "1 on 1 iit jee mentorship review", "personalized medical entrance coaching alternative"],
   alternates: {
     canonical: "https://mentskool.com/compare/campuspoint-alternative",
   },

@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "mbbs-in-philippines-fee-and-clinical-rotation-quality",
   "breadcrumbLabel": "MBBS in Philippines Reality",
   "examFocus": "NEET",
-  "metaTitle": "MBBS in Philippines 2027: BS-MD Rule, NMC Compliance, Fees & Clinical Rotation Quality",
+  "metaTitle": "MBBS in Philippines 2027",
   "metaDescription": "Critical 2027 update on MBBS (MD) in Philippines for Indian students. Understand the NMC BS-course rejection trap, total fees, English clinical rotations, and NMAT/FMGE pass rates.",
   "keywords": [
     "MBBS in Philippines fee structure",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "is MBBS in Philippines valid in India"
   ],
   "h1": "MBBS in Philippines 2027: Fees, Clinical Rotations & Critical NMC BS-Course Warning",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "For over a decade, the Philippines boasted the highest FMGE pass rates among popular budget MBBS abroad destinations thanks to English-speaking patients and US-style MD curriculum. However, NMC's strict 54-month medical-degree rule created massive regulatory turmoil around the Philippines' 1.5-year pre-med 'BS Biology' bridge course. Know the exact legal status, true fees, and clinical clerkship quality before enrolling.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for MBBS in Philippines Reality",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Years 1 - 1.5 (Pre-Med BS)",
-            "BS Biology / Psychology & NMAT Preparation",
-            "Complete pre-medical science credits (Chemistry, Zoology, Anatomy intro) and pass the Philippines NMAT exam for MD entry.",
-            "Verify NMC 54-month MD compliance status; Clear NMAT percentile cutoff; Check university CHED accreditation; Avoid non-recognized agent bridge colleges"
-          ],
-          [
-            "Years 2 - 4.5 (MD Academic)",
-            "US-Pattern Pre-Clinical & Para-Clinical Study",
-            "Complete Pathology, Pharmacology, Microbiology, and Internal Medicine modules taught completely in English using US/Indian standard texts.",
-            "Maintain >75% attendance and GPA; Pair MD subjects with Indian FMGE/NExT Q-banks; Practice OSCE clinical exam skills; Verify continuous enrollment records"
-          ],
-          [
-            "Year 5 - 6 (Clerkship & Intern)",
-            "12-Month Hospital Clerkship / Post-Grad Intern",
-            "Rotate through Medicine, Surgery, OBGYN, Pediatrics, and Community Health wards with English-speaking Filipino patients.",
-            "Log 12 months continuous clinical internship; Verify same-institution internship certificate; Confirm host-country licensure compliance; Complete apostilled academic transcripts"
-          ],
-          [
-            "Post-Graduation (India)",
-            "NMC Screening (FMGE/NExT) & Indian CRMI",
-            "Submit degree verification to NMC/NBE, clear the Indian medical licensing exam, and complete 12-month Indian CRMI.",
-            "Pass FMGE / NExT Step 1; Complete 12-month Indian CRMI; Earn permanent medical registration; Target NEET PG or USMLE Step 1/2"
-          ]
-        ]
       }
     },
     {

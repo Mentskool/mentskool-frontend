@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Can I Get a Government MBBS Seat with 550 Marks?: State Quota, Category Cutoffs & Seat Matrix | Mentskool",
-  description: "550 marks is a critical threshold in NEET UG. Unpack state-by-state 85% domicile cutoffs, reserved category safe scores (EWS, OBC, SC, ST), semi-government",
-  keywords: ["can i get government mbbs seat with 550 marks", "government mbbs with 550 marks", "neet exam strategy guide", "neet 2027 high score blueprint", "neet 1 on 1 personal mentor", "neet topper error reduction"],
-  alternates: {
-    canonical: "https://mentskool.com/can-i-get-government-mbbs-seat-with-550-marks",
+  "title": "Can I Get a Government MBBS Seat with 550 Marks?",
+  "description": "550 marks is a critical threshold in NEET UG. Unpack state-by-state 85% domicile cutoffs, reserved category safe scores (EWS, OBC, SC, ST).",
+  "keywords": [
+    "can i get government mbbs seat with 550 marks",
+    "government mbbs with 550 marks",
+    "neet exam strategy guide",
+    "neet 2027 high score blueprint",
+    "neet 1 on 1 personal mentor",
+    "neet topper error reduction"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/can-i-get-government-mbbs-seat-with-550-marks"
   },
-  openGraph: {
-    title: "Can I Get a Government MBBS Seat with 550 Marks?: State Quota, Category Cutoffs & Seat Matrix | Mentskool",
-    description: "550 marks is a critical threshold in NEET UG. Unpack state-by-state 85% domicile cutoffs, reserved category safe scores (EWS, OBC, SC, ST), semi-government",
-    url: "https://mentskool.com/can-i-get-government-mbbs-seat-with-550-marks",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Can I Get a Government MBBS Seat with 550 Marks?",
+    "description": "550 marks is a critical threshold in NEET UG. Unpack state-by-state 85% domicile cutoffs, reserved category safe scores (EWS, OBC, SC, ST).",
+    "url": "https://mentskool.com/can-i-get-government-mbbs-seat-with-550-marks",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "State Quota, Category Cutoffs & Seat Matrix",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Can I Get a Government MBBS Seat with 550 Marks?: State Quota, Category Cutoffs & Seat Matrix"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "can-i-get-government-mbbs-seat-with-550-marks",
   "breadcrumbLabel": "Government MBBS with 550 Marks",
   "examFocus": "NEET",
-  "metaTitle": "Can I Get a Government MBBS Seat with 550 Marks?: State Quota, Category Cutoffs & Seat Matrix | Mentskool",
-  "metaDescription": "550 marks is a critical threshold in NEET UG. Unpack state-by-state 85% domicile cutoffs, reserved category safe scores (EWS, OBC, SC, ST), semi-government",
+  "metaTitle": "Can I Get a Government MBBS Seat with 550 Marks?",
+  "metaDescription": "550 marks is a critical threshold in NEET UG. Unpack state-by-state 85% domicile cutoffs, reserved category safe scores (EWS, OBC, SC, ST).",
   "keywords": [
     "can i get government mbbs seat with 550 marks",
     "government mbbs with 550 marks",
@@ -47,235 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "State Quota, Category Cutoffs & Seat Matrix",
   "heroDescription": "550 marks is a critical threshold in NEET UG. Unpack state-by-state 85% domicile cutoffs, reserved category safe scores (EWS, OBC, SC, ST), semi-government options, and smart counseling strategy.",
   "serviceTitle": "1:1 Government MBBS with 550 Marks Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "550 marks is a critical threshold in NEET UG. Unpack state-by-state 85% domicile cutoffs, reserved category safe scores (EWS, OBC, SC, ST), semi-government options, and smart counseling strategy.",
   "quickStats": [
     {
-      "label": "Target Score Milestone",
-      "value": "650+ / 99%ile",
-      "hint": "Top college cutoff"
+      "label": "India MBBS Seats (2026)",
+      "value": "~1,36,939",
+      "hint": "823 colleges (~63,296 Govt MBBS per NMC)"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "AIIMS Delhi UR (2026)",
+      "value": "Rank 52",
+      "hint": "~695/720 MCC AIQ closing benchmark"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS Doctors"
+      "label": "KGMU UR AIQ (2026)",
+      "value": "~1,349–1,600+",
+      "hint": "~650+/720 closing indicator"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "At 550 / 720",
+      "value": "State Dependent",
+      "hint": "Domicile, category & paper difficulty decide"
     }
   ],
-  "overviewHeading": "Why Traditional Methods Fail in Government MBBS with 550 Marks",
-  "overviewIntro": "In conventional coaching classrooms across India, students dealing with government mbbs with 550 marks are subjected to passive lectures, mass test rankings, and public anxiety. Empirical examination of top rankers reveals that all india quota (15%) vs state quota (85%) divergence, low-cutoff states (karnataka, assam, hp, tamil nadu) vs high-cutoff states (rajasthan, up, delhi, bihar) requires personalized diagnostic analysis, rapid error correction, and step-by-step problem solving. The table below illustrates why 1-on-1 mentorship consistently yields superior outcomes.",
+  "overviewHeading": "The Honest Counseling Reality Behind 550 Marks in NEET",
+  "overviewIntro": "Landing on 550 out of 720 puts you in one of the most emotionally confusing zones in Indian medical admissions. You are clearly a capable, disciplined test-taker—yet whether 550 unlocks a subsidized government MBBS seat depends entirely on your state domicile, reservation category, and that year's overall paper toughness.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Mass Lectures",
-      "detail": "Mass batches assume all 120 students have identical learning bottlenecks. A dedicated AIIMS Doctor Mentor audits your exact rough work to verify whether errors in Valid State Domicile Certificate arise from conceptual gaps or time-pressure slips."
+      "title": "Top UR AIQ Seats Sit Well Above 550",
+      "detail": "In MCC 2026 counseling, UR AIQ closed near AIIMS Delhi (~695), VMMC/MAMC (~690), AIIMS Jodhpur (~676), JIPMER (~675), and AIIMS Bhopal (~669)."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central barrier is relying on generic all india quota cutoffs and missing out on state quota government or semi-government seats where 550 is sufficient. Rather than superficial motivational cliches, 1-on-1 mentorship breaks this obstacle into clear daily micro-milestones."
+      "title": "85% State Quota Creates Huge Gaps",
+      "detail": "Cutoff marks vary dramatically between high-competition states (Delhi, UP, Rajasthan, Bihar) and higher-seat states (Karnataka, TN, MP, Assam)."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship requires you to articulate your reasoning live, cementing long-term active memory."
+      "title": "Category Status Shifts Thresholds Sharply",
+      "detail": "General, OBC-NCL, EWS, SC, ST, and PwD seats follow distinct closing bands across both 15% AIQ and 85% state counseling."
     },
     {
-      "title": "Continuous Accountability & Weekly Audits",
-      "detail": "Without external accountability, self-study schedules collapse into procrastination. Your mentor conducts weekly reviews of your error notebooks, study hours, and mock test post-mortems."
+      "title": "Always Map Marks to Rank First",
+      "detail": "Raw score fluctuates with exam difficulty; counseling portals allocate seats strictly by All India Rank, never raw marks alone."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily routine to uncover hidden vulnerabilities in Valid State Domicile Certificate and Category Documentation (Central vs State Lists).",
-      "deliverables": [
-        "Itemized diagnostic audit of Government MBBS with 550 Marks",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with peak energy hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Core Reconstruction & Speed Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in All India Quota (15%) vs State Quota (85%) divergence, low-cutoff states (Karnataka, Assam, HP, Tamil Nadu) vs high-cutoff states (Rajasthan, UP, Delhi, Bihar).",
-      "deliverables": [
-        "Mastery of core concepts in Valid State Domicile Certificate and Category Documentation (Central vs State Lists)",
-        "Creation of a physical Error Vault / Mistake Notebook",
-        "Timed 45-minute problem-solving sprints without solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Advanced Application & Mock Calibration",
-      "description": "Transition from single-concept practice to mixed multi-chapter questions and full-length exam simulations under strict NTA conditions.",
-      "deliverables": [
-        "Full-length timed mock tests with itemized mistake classification",
-        "Elimination of recurring calculation and reading slips",
-        "Pacing calibration: under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Peak Performance & Exam Hall Strategy",
-      "description": "Consolidation of high-frequency formulas, memorized reaction maps, and mental resilience drills to guarantee peak performance on test day.",
-      "deliverables": [
-        "Final 1-page formula summaries and NCERT exception sheets",
-        "Psychological de-escalation protocols for handling difficult question streaks",
-        "Final strategy calibration with your personal mentor"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Precision",
-      "genericCoaching": "Generic percentage scores without granular classification of conceptual, calculation, or reading errors.",
-      "mentskool1on1": "Line-by-line inspection of your rough work to pinpoint the exact failure point in Valid State Domicile Certificate."
-    },
-    {
-      "aspect": "Pacing & Customization",
-      "genericCoaching": "Strict syllabus schedule dictated by top batch pace, leaving behind students who fall sick or struggle.",
-      "mentskool1on1": "100% personalized pacing designed around your exact strengths, target score, and available daily hours."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Waiting in 30-student queues at coaching doubt counters for brief 2-minute formula explanations.",
-      "mentskool1on1": "Private screen-sharing video sessions where your mentor breaks down multi-step logic from first principles."
-    },
-    {
-      "aspect": "Behavioral Accountability",
-      "genericCoaching": "Zero tracking of daily study hours, phone screentime, or emotional burnout between tests.",
-      "mentskool1on1": "Weekly check-ins, study habit tracking, and direct parental alignment to maintain unshakeable focus."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Understanding the Anatomy of Government MBBS with 550 Marks",
-      "subheading": "Deconstructing Common Misconceptions and Exam Realities",
+      "heading": "Where 550 Stands Across UR AIQ vs State Quotas",
+      "subheading": "Why two students with identical marks see opposite outcomes",
       "paragraphs": [
-        "In the high-stakes environment of NEET-UG, many students spend months working relentlessly without realizing that their core methodology is fundamentally flawed. When tackling government mbbs with 550 marks, traditional advice often emphasizes brute-force memorization and passive video watching. However, top percentile rankers view this topic through an analytical lens: breaking down complex concepts into verifiable rules and systematic problem-solving heuristics.",
-        "The central bottleneck is that relying on generic all india quota cutoffs and missing out on state quota government or semi-government seats where 550 is sufficient. When students encounter friction in Valid State Domicile Certificate, their natural instinct is either to avoid the chapter entirely or to copy solutions passively. In a competitive examination where single-mark differences alter college allotments by thousands of ranks, this passive approach is fatal. What is required instead is hands-on problem practice: testing assumptions, sketching flowcharts, and applying concepts under strict time limits.",
-        "Personalized 1-on-1 mentorship replaces guesswork with scientific structure. By auditing your specific problem attempts in real time, a dedicated AIIMS Doctor Mentor identifies whether your errors stem from foundational knowledge deficits, misreading of question constraints, or algebraic execution errors. This precision intervention saves dozens of hours of futile study and directly accelerates score improvement."
+        "India's NMC 2026 pool offers roughly 1,36,939 MBBS seats across 823 colleges, including around 63,296 government MBBS seats. Within the 15% All India Quota run by MCC, Unreserved closing ranks for flagship campuses remain fiercely tight—AIIMS Delhi closed at rank 52 (~695), VMMC at 124 (~690), MAMC at 129 (~690), and state powerhouse KGMU around 1,349–1,600+ (~650+). For UR candidates, 550 does not realistically secure premier central AIQ campuses.",
+        "Where doors open wider is inside the 85% State Domicile Quota, particularly in newer government medical colleges opened across states adding capacity—or under tough-paper cycles where scores deflate across the board. In SC/ST/PwD pools and select northeastern, southern, or newer state colleges, 550 can cross safely into government seats, whereas in UR Delhi, Rajasthan, or UP it frequently lands just short, pushing candidates toward mop-up/stray rounds or semi-government seats."
       ],
       "keyTakeaways": [
         {
-          "title": "Active Reconstruction Over Passive Consumption",
-          "detail": "Watching lectures creates an false sense of confidence; only unassisted timed problem solving creates true neural pathways."
+          "title": "Never Trust Last Year's Raw Score Blindly",
+          "detail": "A 50-mark swing in overall exam toughness can move the same score by tens of thousands of ranks—verify MCC OR-CR ranks."
         },
         {
-          "title": "Root Cause Diagnosis",
-          "detail": "Every mistake in Valid State Domicile Certificate has an identifiable trigger that can be permanently corrected with targeted drills."
+          "title": "Check Service Bonds & Fees",
+          "detail": "Review state rural-service bond penalties and annual hostel/tuition rules before locking state-quota choices."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Strategic Framework for Mastery",
-      "subheading": "Building a Robust, Repeatable System for High-Pressure Exams",
+      "heading": "Smart Backup Routes If Govt MBBS Falls Short at 550",
+      "subheading": "Compare financial math calmly before committing",
       "paragraphs": [
-        "Achieving mastery in all india quota (15%) vs state quota (85%) divergence, low-cutoff states (karnataka, assam, hp, tamil nadu) vs high-cutoff states (rajasthan, up, delhi, bihar) requires a structured 3-stage protocol: Conceptual Stabilization, Timed Execution, and Error Surgery. During Conceptual Stabilization, you must verify that all definitions, core formulas, and boundary assumptions in Valid State Domicile Certificate are thoroughly understood. Rather than highlighting textbooks passively, summarize the core theorems on a single blank sheet from memory.",
-        "Once concepts are stabilized, transition immediately to Timed Execution. In NEET-UG, having 10 minutes to solve a problem is meaningless if the actual exam permits only 90 to 120 seconds. Practice with 25-question problem sprints, strictly enforcing zero-peeking at solution manuals. If you cannot make meaningful progress on a problem within 60 seconds, mark it, skip it, and return during your review cycle.",
-        "The final and most crucial pillar is Error Surgery. Every evening, spend 30 minutes transcribing incorrect and skipped questions into your Error Vault. Categorize each error: Was it a Conceptual Deficit, a Calculation Slip, a Question Misinterpretation, or Panic-Induced Guessing? By reviewing this ledger twice a week with your mentor, you systematically eliminate the exact traps that cost you marks."
+        "If Round 1 and Round 2 leave you just shy of a government seat, evaluate four sober alternatives side by side. First, semi-government or state-quota private seats in states like Karnataka, Kerala, or Maharashtra sometimes carry manageable fees compared with ₹15–25 lakh/year deemed universities—always verify exact fee notifications before counseling registration.",
+        "Second, check Government BDS (dental), BAMS, BHMS, BVSc, or BSc Nursing at strong public campuses if clinical practice or allied healthcare excites you without heavy loans. Third, participate diligently through MCC stray vacancy rounds—unexpected withdrawals happen annually. Only skip admission outright for a fresh attempt if you know exactly which weak subject stole your marks."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Rule",
-          "detail": "If you cannot identify the governing theorem and setup within 60 seconds, skip the question immediately to preserve momentum."
+          "title": "Map Total 5.5-Year Cost",
+          "detail": "Factor tuition, hostel, exam fees, and hidden bond charges—not just first-year headline tuition."
         },
         {
-          "title": "The Error Ledger Habit",
-          "detail": "Documenting error triggers in an Error Vault reduces recurring mistakes by up to 80% within three weeks."
+          "title": "Stay Alert Through Stray Rounds",
+          "detail": "Do not stop monitoring state and MCC portals until official seat matrices close completely."
         }
       ]
     },
     {
-      "heading": "Exam-Day Psychology and Pacing Optimization",
-      "subheading": "Preventing Cognitive Fatigue and Pressure-Induced Blankouts",
+      "heading": "Should You Take a Focused Drop From 550 to 650+?",
+      "subheading": "Closing the 100-mark gap requires surgery, not repeating everything",
       "paragraphs": [
-        "Test temperament is often the invisible differentiator between students who score at their potential and those who underperform by 40 to 60 marks. When facing NEET-UG, many test-takers experience sudden adrenaline surges, panic and tunnel vision, and racing thoughts—particularly when confronted with an unfamiliar question in government mbbs with 550 marks.",
-        "To maintain peak cognitive state throughout the multi-hour test, adopt the 3-Round Clockwork Strategy. In Round 1, sweep through the paper solving only the direct, single-step questions you can crack with 100% certainty in under 45 seconds. In Round 2, tackle questions requiring standard 2-step calculations. Reserve Round 3 for lengthier numerical challenges. This structure ensures that easy marks are banked early, establishing calm confidence.",
-        "If you notice cognitive fatigue or panic setting in, execute the physiological sigh: two rapid nasal inhales followed by a prolonged, patient mouth exhale. This immediately reduces sympathetic nervous system arousal, restores prefrontal cortex activity, and clears mental fog within 15 seconds."
+        "Jumping from 550 to 650+ for a strong government college is mathematically one of the cleanest comebacks when your Biology base is already solid—say 315–330/360—and leaks live clearly in 15 skipped Physics numericals plus messy Chemistry guesses. In a drop year, you do not need to re-watch 600 hours of basic lectures.",
+        "Instead, audit your exact mock-test error log before enrolling anywhere. Remember NEET UG 2027 follows the crisp 180 compulsory MCQs in 180 minutes pattern (+4/-1, zero choice buffer). Turning 18–20 wrong/blank Physics and Chemistry items into clean +4 answers bridges 90–100 marks inside nine disciplined months—provided emotional stamina holds up."
       ],
       "keyTakeaways": [
         {
-          "title": "3-Round Attempting Discipline",
-          "detail": "Bank high-confidence easy marks in Round 1 before investing energy into multi-step problems."
+          "title": "Audit Biology Ceiling First",
+          "detail": "If Biology already sits below 300, line-by-line NCERT active recall is your fastest low-stress mark jump."
         },
         {
-          "title": "Physiological Reset",
-          "detail": "Two quick nasal inhales followed by a long exhale resets your heart rate and restores analytical focus during exam hall anxiety."
-        }
-      ]
-    },
-    {
-      "heading": "Long-Term Retention and Weekly Habit Architecture",
-      "subheading": "Maintaining High Energy and Consistent Output Across the Preparation Journey",
-      "paragraphs": [
-        "Competitive exam preparation is a marathon where consistency consistently defeats sporadic 14-hour study sprints. To sustain elite focus without burning out while managing government mbbs with 550 marks, organize your study day into 90-minute focused study blocks separated by 15-minute active recovery breaks.",
-        "During focus blocks, your smartphone must be physically placed in another room with all notifications silenced. Deep problem solving in Category Documentation (Central vs State Lists) demands undivided working memory. When you divide attention between social media notifications and physics calculations, cognitive switching penalties degrade problem-solving speed by over 30%.",
-        "Your weekly schedule must also incorporate mandatory active recall sessions. Instead of re-reading chapters, utilize flashcards or blank-sheet retrieval drills. Schedule a weekly 1-on-1 video session with your AIIMS Doctor Mentor to review completed DPPs, audit mock score trajectories, and recalibrate goals for the upcoming week."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work in 90-minute distraction-free blocks with physical phone isolation to achieve deep cognitive engagement."
-        },
-        {
-          "title": "External Accountability",
-          "detail": "Weekly audits with a verified ranker provide the behavioral guardrails necessary to maintain relentless consistency."
+          "title": "Set a One-Attempt Limit",
+          "detail": "Enter any repeat year with clear monthly mock checkpoints and an honest fallback plan rather than open-ended drifting."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from premier institutes who mastered your exact target exam and match your academic learning style."
-    },
-    {
-      "step": "02",
-      "title": "Choose an Open Slot",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits seamlessly around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Upload Diagnostic Materials",
-      "description": "Share your recent mock test scorecards, rough work samples, and top 3 academic pain points for your mentor to pre-analyze."
-    },
-    {
-      "step": "04",
-      "title": "Execute Your Strategy Plan",
-      "description": "Join the private 1-on-1 video session, receive your customized 30-day comeback blueprint, and begin your score transformation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me improve in Government MBBS with 550 Marks?",
-      "answer": "Most students experience immediate relief and clarity during the very first 45-minute diagnostic session, as their mentor identifies hidden error triggers and establishes an exact daily study blueprint. Within 14 to 21 days of disciplined execution, students consistently report measurable score increases and reduced test anxiety."
+      "question": "Can a General category student get a government MBBS seat at 550 marks?",
+      "answer": "Through 15% All India Quota under normal-difficulty cycles, usually no—flagship UR seats close far higher (roughly 650–695 in MCC 2026 benchmarks). Through 85% state quota, it depends sharply on your domicile state's college density and the specific year's paper toughness."
     },
     {
-      "question": "Is this strategy session helpful if I am already enrolled in an offline coaching institute?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students attend offline coaching institutes (Allen, Aakash, FIITJEE). Your mentor will audit which coaching materials and lectures are truly benefiting you and which are causing unproductive fatigue, helping you optimize your self-study hours."
+      "question": "Are OBC-NCL or EWS students safe for government MBBS at 550?",
+      "answer": "In most high-competition northern states, OBC/EWS cutoffs cluster very close to UR, making 550 borderline or dependent on newer state colleges and late mop-up rounds. Always inspect your state counseling authority's previous closing ranks."
     },
     {
-      "question": "Will I speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool never uses sales counselors or junior coordinators for academic sessions. Every 1-on-1 consultation is conducted personally by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the competitive exam."
+      "question": "Which official websites publish authentic seat counts and closing ranks?",
+      "answer": "Track mcc.nic.in for All India Quota/AIIMS/JIPMER/Deemed ranks, nmc.org.in for recognized MBBS seat matrices (~1,36,939 seats across 823 colleges in 2026), and your state's Directorate of Medical Education (DME) portal for 85% domicile rounds."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy call?",
-      "answer": "Yes, parents are warmly invited to participate, especially in the opening 10 minutes and concluding 15 minutes of the session. Your mentor will share objective insights on realistic cutoffs, marks trends, and how to create a supportive home study environment."
-    },
-    {
-      "question": "What documents or materials should I prepare before attending the session?",
-      "answer": "To get the highest value from your session, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Is taking a private MBBS loan at 550 wiser than taking one focused drop?",
+      "answer": "It depends on family cash flow and why you scored 550. If financial strain would hurt your family and you have clear, fixable Physics/Chemistry gaps after only one attempt, a targeted drop is often healthier; avoid repeated multi-year drops if scores have plateaued."
     }
   ],
   "relatedLinks": [
@@ -294,6 +192,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "All India Quota (15%), AIIMS, JIPMER, BHU, AMU, and Deemed University counseling notices."
     }
   ]
 };

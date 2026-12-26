@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC1Extensions } from "@/lib/seo/extensions/batchC1";
 
 export const metadata: Metadata = {
-  title: "How to Score 99+ Percentile in JEE Main: The 185+ Marks Subject-Wise Framework",
+  title: "How to Score 99+ Percentile in JEE Main",
   description:
     "Master the definitive 185+ marks framework to score 99+ percentile in JEE Main. Subject-wise target distribution (75P + 78C + 45M), 3-round test-taking strategy, and unforced error cap protocols from IIT rankers.",
-  keywords: [
-    "how to score 99 percentile in jee main",
-    "180 marks in jee main",
-    "strategy for 99 percentile",
-    "subject wise marks for 99 percentile in jee",
-    "jee main 3 round paper solving strategy",
-    "how many marks for 99 percentile in jee main",
-    "jee main ranker study plan",
-  ],
+  keywords: ["how to score 99 percentile in jee main", "180 marks in jee main", "strategy for 99 percentile", "subject wise marks for 99 percentile in jee", "jee main 3 round paper solving strategy", "how many marks for 99 percentile in jee main", "jee main ranker study plan"],
   alternates: {
     canonical: "https://mentskool.com/how-to-score-99-percentile-in-jee-main",
   },

@@ -6,14 +6,14 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Mentorship Hourly Rates & Payouts in India: Complete Pricing Guide | Mentskool",
+  title: "JEE Mentorship Hourly Rates & Payouts in India",
   description: "Transparent breakdown of hourly rates, monthly earnings, and payout structures for IITian and NITian mentors in India. Learn what parents pay and how mentors earn ₹40k+/month.",
   keywords: ["jee mentorship hourly rates and payouts india", "how much do jee mentors earn in india", "hourly rate for iit jee online mentorship", "iitian mentor salary per hour", "mentskool mentor payout structure", "earn money as iit student online"],
   alternates: {
     canonical: "https://mentskool.com/jee-mentorship-hourly-rates-and-payouts-india",
   },
   openGraph: {
-    title: "JEE Mentorship Hourly Rates & Payouts in India: Complete Pricing Guide | Mentskool",
+    title: "JEE Mentorship Hourly Rates & Payouts in India: Complete Pricing Guide",
     description: "Transparent breakdown of hourly rates, monthly earnings, and payout structures for IITian and NITian mentors in India. Learn what parents pay and how mentors earn ₹40k+/month.",
     url: "https://mentskool.com/jee-mentorship-hourly-rates-and-payouts-india",
     siteName: "Mentskool",
@@ -32,7 +32,7 @@ const config: MentorGuidePageConfig = {
   "slug": "jee-mentorship-hourly-rates-and-payouts-india",
   "breadcrumbLabel": "JEE Mentorship Hourly Rates & Payouts",
   "audience": "BOTH",
-  "metaTitle": "JEE Mentorship Hourly Rates & Payouts in India: Complete Pricing Guide | Mentskool",
+  "metaTitle": "JEE Mentorship Hourly Rates & Payouts in India: Complete Pricing Guide",
   "metaDescription": "Transparent breakdown of hourly rates, monthly earnings, and payout structures for IITian and NITian mentors in India. Learn what parents pay and how mentors earn ₹40k+/month.",
   "keywords": [
     "jee mentorship hourly rates and payouts india",

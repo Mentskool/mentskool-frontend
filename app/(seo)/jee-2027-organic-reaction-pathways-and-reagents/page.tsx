@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE 2027 Organic Reaction Pathways & Reagents Map | Mentskool",
-  description: "Master organic reaction pathways and reagent flowcharts for JEE 2027. Connect GOC, alkanes, alkenes, alkynes, and aromatics with mechanism logic.",
-  keywords: ["jee 2027 organic reaction pathways", "organic chemistry reagents flowchart jee", "goc to hydrocarbons reaction map", "jee advanced organic synthesis guide", "reagent functions in organic chemistry jee", "class 11 organic chemistry flowcharts"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2027-organic-reaction-pathways-and-reagents",
+  "title": "JEE 2027 Organic Reaction Pathways & Reagents Map",
+  "description": "Connect GOC, hydrocarbons, carbonyls, and amines into one deductive electron-flow map for JEE 2027. Master selective reagents and NCERT mechanisms.",
+  "keywords": [
+    "jee 2027 organic reaction pathways",
+    "organic chemistry reagents flowchart jee",
+    "goc to hydrocarbons reaction map",
+    "jee advanced organic synthesis guide",
+    "reagent functions in organic chemistry jee",
+    "class 11 organic chemistry flowcharts"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2027-organic-reaction-pathways-and-reagents"
   },
-  openGraph: {
-    title: "JEE 2027 Organic Reaction Pathways & Reagents Map | Mentskool",
-    description: "Master organic reaction pathways and reagent flowcharts for JEE 2027. Connect GOC, alkanes, alkenes, alkynes, and aromatics with mechanism logic.",
-    url: "https://mentskool.com/jee-2027-organic-reaction-pathways-and-reagents",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE 2027 Organic Reaction Pathways & Reagents Map",
+    "description": "Connect GOC, hydrocarbons, carbonyls, and amines into one deductive electron-flow map for JEE 2027. Master selective reagents and NCERT mechanisms.",
+    "url": "https://mentskool.com/jee-2027-organic-reaction-pathways-and-reagents",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Comprehensive Flowchart from GOC to Class 12",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE 2027 Organic Reaction Pathways & Reagents: The Comprehensive Flowchart from GOC to Class 12"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2027-organic-reaction-pathways-and-reagents",
   "breadcrumbLabel": "JEE 2027 Organic Reagent Maps",
   "examFocus": "JEE",
-  "metaTitle": "JEE 2027 Organic Reaction Pathways & Reagents Map | Mentskool",
-  "metaDescription": "Master organic reaction pathways and reagent flowcharts for JEE 2027. Connect GOC, alkanes, alkenes, alkynes, and aromatics with mechanism logic.",
+  "metaTitle": "JEE 2027 Organic Reaction Pathways & Reagents Map",
+  "metaDescription": "Connect GOC, hydrocarbons, carbonyls, and amines into one deductive electron-flow map for JEE 2027. Master selective reagents and NCERT mechanisms.",
   "keywords": [
     "jee 2027 organic reaction pathways",
     "organic chemistry reagents flowchart jee",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Master electrophilic aromatic substitutions, carbocation rearrangements, and oxidations live with an IITian chemistry specialist.",
   "quickStats": [
     {
-      "label": "Reagents Classified",
-      "value": "45 Essential Reagents",
-      "hint": "Oxidizing, reducing & acid-base"
+      "label": "Master Organizing Rule",
+      "value": "e- Flow",
+      "hint": "Nucleophile attacks electrophile"
     },
     {
-      "label": "Mechanism Types",
-      "value": "SN1, SN2, E1, E2, EAS",
-      "hint": "Master the 5 core paths"
+      "label": "Deleted Units Skipped",
+      "value": "2 Chs",
+      "hint": "Polymers & Everyday Life out"
     },
     {
-      "label": "Synthesis Accuracy",
-      "value": "90%+",
-      "hint": "In multi-step Advanced questions"
+      "label": "High-Weight Hub",
+      "value": "Carbonyls",
+      "hint": "Links alcohols, acids & amines"
     },
     {
-      "label": "Revision Time",
-      "value": "30 Mins / Sheet",
-      "hint": "Visual roadmap review"
+      "label": "Core Text Authority",
+      "value": "NCERT",
+      "hint": "Every named test & exception"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE 2027 Organic Reagent Maps",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with jee 2027 organic reagent maps are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that visual synthesis maps, nucleophilic-electrophilic orbital interactions, and identifying reagent vulnerabilities requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Connecting Reaction Mechanisms Beats Memorizing Loose Flashcards",
+  "overviewIntro": "Organic Chemistry collapses the moment students memorize two hundred isolated arrow-to-product pairs. Almost every transformation between GOC and Class 12 amines obeys one repeating grammar: find the electron-rich site, spot the electron-poor carbon, compare leaving groups, and inspect solvent plus temperature. One clean map shrinks weeks of rote overload into logical prediction.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Inductive & Resonance Effects stem from concept failure or calculation slips."
+      "title": "GOC Controls Everything",
+      "detail": "Inductive, resonance, hyperconjugation, and aromatic stability predict carbocation rearrangements and regioselectivity across all chapters."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is treating every organic reaction as a separate memorized fact rather than an intuitive movement of high electron density to low electron density. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Reagent Roles Over Names",
+      "detail": "Grouping reagents into Oxidizers, Reducers, Nucleophiles, Bases, and Halogens lets you compare PCC vs KMnO4 or NaBH4 vs LiAlH4 effortlessly."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "NCERT Named Tests Rule",
+      "detail": "Tollens, Fehling, iodoform, Lucas, Hinsberg, and Victor Meyer tests appear repeatedly in JEE Main assertion and sequence prompts."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Respect Deleted Syllabus",
+      "detail": "Skip Polymers and Chemistry in Everyday Life for JEE Main 2027; reinvest that bandwidth in Biomolecules and stereochemistry."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Inductive & Resonance Effects and Carbocation Stability.",
-      "deliverables": [
-        "Itemized diagnostic audit of JEE 2027 Organic Reagent Maps",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Visual synthesis maps, nucleophilic-electrophilic orbital interactions, and identifying reagent vulnerabilities.",
-      "deliverables": [
-        "Mastery of core concepts in Inductive & Resonance Effects and Carbocation Stability",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to JEE 2027 Organic Reagent Maps",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Inductive & Resonance Effects and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE 2027 Organic Reagent Maps: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Tracing the Electron-Flow Highway From GOC to Aromatic Rings",
+      "subheading": "Seeing alkenes, alkynes, haloalkanes, and benzene as one continuous ladder",
       "paragraphs": [
-        "When students and parents confront challenges around jee 2027 organic reagent maps, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by treating every organic reaction as a separate memorized fact rather than an intuitive movement of high electron density to low electron density.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Inductive & Resonance Effects, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Start your wall map with Hydrocarbons and Haloalkanes branching outward from double bonds and C-X dipoles. Electrophilic additions onto alkenes depend completely on intermediate stability—mark carbocation shifts carefully with hydrides or methyl migrations when aqueous acids act, while remembering oxymercuration-demercuration prevents rearrangements and anti-Markovnikov HBr with peroxides flips regioselectivity exclusively for HBr.",
+        "Haloalkanes bridge directly toward both substitution (SN1 carbocation stability versus SN2 steric accessibility in polar aprotic solvents) and elimination (E2 anti-periplanar geometry with bulky bases like t-BuOK favoring Hofmann alkenes). Layer aromatic benzene reactions beside that: activating ortho/para directors (OH, OR, NH2, alkyl) versus deactivating meta directors, watching out for halogen's classic paradox—deactivating overall yet ortho/para directing."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Always Draw Intermediates",
+          "detail": "Sketch the actual carbocation, carbanion, or free radical before picking the major isomer."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve jee 2027 organic reagent maps until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Temperature Flip Watch",
+          "detail": "Elevated heat shifts competing substitution-elimination mixtures decisively toward elimination alkenes."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Watch Halide Exceptions",
+          "detail": "Aniline resists direct Friedel-Crafts due to AlCl3 complexation—memorize the mechanistic reason once."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Mastering Selective Oxidation, Reduction, and Carbonyl Chains",
+      "subheading": "The high-frequency multi-step conversion puzzles NTA loves asking",
       "paragraphs": [
-        "Achieving a decisive turnaround in jee 2027 organic reagent maps requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of visual synthesis maps, nucleophilic-electrophilic orbital interactions, and identifying reagent vulnerabilities into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Carbocation Stability, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Carbonyl compounds serve as Organic Chemistry's central railway junction. Step down from carboxylic acids and esters using LiAlH4 (which reduces nearly everything except isolated alkenes), whereas gentler NaBH4 stops selectively at aldehydes and ketones—leaving esters, acids, and amides untouched. Going upward, mild PCC halts primary alcohols cleanly at aldehydes, while hot acidic KMnO4 or Jones reagent pushes straight to carboxylic acids.",
+        "Master ozonolysis cleavage by mentally snipping double bonds and capping both halves with oxygen—reductive Zn/H2O retains aldehydes, while oxidative H2O2 converts them further to acids. Finish the junction with aldol vs Cannizzaro checks (alpha-hydrogen presence!), haloform recognition (CH3CO- or oxidizable CH3CH(OH)- units), and Grignard sensitivity to every acidic proton from water, alcohols, or terminal alkynes."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Chemoselectivity Table",
+          "detail": "Build one half-page grid listing reagent strength across ketone, aldehyde, ester, acid, nitrile, and nitro groups."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Alpha-H Instant Scan",
+          "detail": "Check alpha-hydrogens first in base-catalyzed carbonyl prompts before drafting aldol or Cannizzaro rings."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Protect Grignard Reagents",
+          "detail": "Any trace O-H or N-H proton protonates RMgX instantly into a plain alkane."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Closing Class 12 Amines, Diazonium Bridges, and Biomolecules",
+      "subheading": "Quick-scoring NCERT chapters that finish JEE Main Chemistry fast",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in jee 2027 organic reagent maps, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Inductive & Resonance Effects,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Aromatic diazonium salts act as a master skeleton key converting aniline into fluorides (Balz-Schiemann), chlorides/bromides/cyanides (Sandmeyer), iodides (KI), phenols (warm water), and plain benzene (H3PO2). Basicity trends of aliphatic amines in aqueous media depend simultaneously on inductive donation, hydration, and steric crowding—hence methyl and ethyl orders differ (2 > 1 > 3 for methyl, 2 > 3 > 1 for ethyl in water).",
+        "Close every week with twenty crisp minutes inside NCERT Biomolecules (glucose cyclic anomers, mutarotation, reducing vs non-reducing sugars, peptide bonds, DNA/RNA bases) and qualitative analysis tests. With Polymers and Everyday Life removed from JEE Main, securing near-full marks across these active NCERT pages yields effortless speed."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Aqueous vs Gas Basicity",
+          "detail": "Keep gas-phase amine basicity (3 > 2 > 1) strictly separate from solvated aqueous trends."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Daily 15-Minute Chain",
+          "detail": "Convert one random start molecule (say benzene or ethanol) into three targets purely on blank paper every morning."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Verify Stereochemistry",
+          "detail": "Always recount chiral centers, meso planes, and optical retention/inversion before locking final options."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding jee 2027 organic reagent maps for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in JEE 2027 Organic Reagent Maps?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "How many pages should my personal Organic reagent chart cover?",
+      "answer": "Two to four clean A4 sheets pinned near your desk work far better than a forty-page binder. Group reagents by transformation family—oxidizing, reducing, halogenating, C-C coupling, and distinguishing tests—noting solvent triggers and single-line exceptions."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Are Polymers and Chemistry in Everyday Life still tested in JEE Main 2027?",
+      "answer": "No. Both chapters were removed from the rationalized JEE Main syllabus, along with Surface Chemistry, Metallurgy, States of Matter, s-Block, Hydrogen, and Environmental Chemistry. Always verify the live official syllabus PDF at jeemain.nta.nic.in."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How do I solve long A-to-B-to-C sequential roadmap problems quickly?",
+      "answer": "Read backward as often as forward: a final functional group or positive Tollens/iodoform hint frequently narrows intermediate B down to one unique structure faster than pushing forward blindly from reagent A."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Is NCERT enough for JEE Main Organic Chemistry?",
+      "answer": "NCERT covers almost all core named reactions, qualitative lab tests, and biomolecules directly. Pairing spotless NCERT familiarity with timed 2021–2026 JEE Main PYQs and focused stereochemistry/mechanism drills builds reliable accuracy."
     }
   ],
   "relatedLinks": [
@@ -304,6 +204,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

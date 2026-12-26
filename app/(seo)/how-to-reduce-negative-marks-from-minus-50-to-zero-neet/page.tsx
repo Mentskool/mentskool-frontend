@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Reduce Negative Marks from -50 to Zero in NEET: The Surgical 2-Finger Elimination Discipline | Mentskool",
-  description: "Negative marks are the #1 killer of government medical college dreams. A student with 140 correct and 40 incorrect scores 520; with zero negatives and 130 ",
-  keywords: ["how to reduce negative marks from minus 50 to zero neet", "reduce negative marks in neet", "neet main exam strategy", "neet 2027 preparation guide", "neet 1 on 1 mentorship call", "neet topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-reduce-negative-marks-from-minus-50-to-zero-neet",
+  "title": "How to Reduce Negative Marks from -50 to Zero in NEET",
+  "description": "Stop losing 40–50 marks to negative marking in NEET. Compare smart skipping vs guessing across 180 compulsory MCQs using the 2-finger check.",
+  "keywords": [
+    "how to reduce negative marks from minus 50 to zero neet",
+    "reduce negative marks in neet",
+    "neet main exam strategy",
+    "neet 2027 preparation guide",
+    "neet 1 on 1 mentorship call",
+    "neet topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-reduce-negative-marks-from-minus-50-to-zero-neet"
   },
-  openGraph: {
-    title: "How to Reduce Negative Marks from -50 to Zero in NEET: The Surgical 2-Finger Elimination Discipline | Mentskool",
-    description: "Negative marks are the #1 killer of government medical college dreams. A student with 140 correct and 40 incorrect scores 520; with zero negatives and 130 ",
-    url: "https://mentskool.com/how-to-reduce-negative-marks-from-minus-50-to-zero-neet",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Reduce Negative Marks from -50 to Zero in NEET",
+    "description": "Stop losing 40–50 marks to negative marking in NEET. Compare smart skipping vs guessing across 180 compulsory MCQs using the 2-finger check.",
+    "url": "https://mentskool.com/how-to-reduce-negative-marks-from-minus-50-to-zero-neet",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Surgical 2-Finger Elimination Discipline",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Reduce Negative Marks from -50 to Zero in NEET: The Surgical 2-Finger Elimination Discipline"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-reduce-negative-marks-from-minus-50-to-zero-neet",
   "breadcrumbLabel": "Reduce Negative Marks in NEET",
   "examFocus": "NEET",
-  "metaTitle": "How to Reduce Negative Marks from -50 to Zero in NEET: The Surgical 2-Finger Elimination Discipline | Mentskool",
-  "metaDescription": "Negative marks are the #1 killer of government medical college dreams. A student with 140 correct and 40 incorrect scores 520; with zero negatives and 130 ",
+  "metaTitle": "How to Reduce Negative Marks from -50 to Zero in NEET",
+  "metaDescription": "Stop losing 40–50 marks to negative marking in NEET. Compare smart skipping vs guessing across 180 compulsory MCQs using the 2-finger check.",
   "keywords": [
     "how to reduce negative marks from minus 50 to zero neet",
     "reduce negative marks in neet",
@@ -45,247 +52,128 @@ const config: BookCallPageConfig = {
   "badgeText": "Accuracy Surgery • Zero Negative Marks",
   "h1Prefix": "How to Reduce Negative Marks from -50 to Zero in NEET:",
   "h1Highlight": "The Surgical 2-Finger Elimination Discipline",
-  "heroDescription": "Negative marks are the #1 killer of government medical college dreams. A student with 140 correct and 40 incorrect scores 520; with zero negatives and 130 correct, they score 520 with far less stress. Master the zero-guess discipline.",
+  "heroDescription": "Negative marks are one of the fastest drains on government medical college dreams. A student with 140 correct and 40 incorrect scores 520; with zero negatives and 130 correct, they score 520 with far less stress. Master the disciplined elimination habit.",
   "serviceTitle": "1:1 Reduce Negative Marks in NEET Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Negative marks are one of the fastest drains on government medical college dreams. A student with 140 correct and 40 incorrect scores 520; with zero negatives and 130 correct, they score 520 with far less stress. Master the disciplined elimination habit.",
   "quickStats": [
     {
-      "label": "Target Score Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college threshold"
+      "label": "True Miss Cost",
+      "value": "5 Marks",
+      "hint": "+4 lost plus -1 deducted"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Zero-Neg Equivalent",
+      "value": "130/0 = 520",
+      "hint": "Matches 140 right / 40 wrong"
     },
     {
-      "label": "Mentor Credential",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS"
+      "label": "Cutoff Reality",
+      "value": "63,296 Govt",
+      "hint": "NMC 2026 MBBS seats — every mark counts"
     },
     {
-      "label": "First Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "Diagnostic audit"
+      "label": "Target Errors",
+      "value": "<8–10 Wrong",
+      "hint": "Realistic ceiling across 180 Qs"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Reduce Negative Marks in NEET",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with reduce negative marks in neet are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that the psychology of desperation guessing, mathematical expected value of guesswork in neet (+4/-1 risk analysis), the 'two-finger rule', and marking certainty tiers (a, b, c) requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "The Hidden Arithmetic Behind -40 and -50 Mock Penalties",
+  "overviewIntro": "Getting forty questions wrong in a NEET mock does not merely subtract 40 marks—it quietly erases the extra 160 marks those questions could have earned, representing a devastating rank cliff across India's government MBBS cutoffs. Slashing careless negatives from -45 down into single digits delivers the fastest, least stressful score boost available without memorizing a single new chapter.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Detailed breakdown of negatives across subjects stem from concept failure or calculation slips."
+      "title": "Kill the 'Attempt All 180' Myth",
+      "detail": "All 180 MCQs are compulsory to face with no optional skips—yet leaving 5 genuinely unknown items blank beats gambling -5."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is impulsive bubbling in the last 10 minutes when seeing low total attempts, losing 20-30 marks that drop rank by 25,000 positions. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Use the 2-Finger Qualifier Rule",
+      "detail": "Hold one finger on 'NOT / INCORRECT / EXCEPT' in the prompt and the other on matching option words before committing."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Audit 50-50 Hunches Honestly",
+      "detail": "Track your personal hit rate on two-option guesses across three mocks—if you miss more than half, tighten the filter."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Stop Revenge Bubbling",
+      "detail": "Missing two hard Physics items in a row never justifies gambling blindly on the next five questions to 'catch up.'"
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Detailed breakdown of negatives across subjects and Three-tier question tagging protocol (? and X).",
-      "deliverables": [
-        "Itemized diagnostic audit of Reduce Negative Marks in NEET",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in The psychology of desperation guessing, mathematical expected value of guesswork in NEET (+4/-1 risk analysis), the 'Two-Finger Rule', and marking certainty tiers (A, B, C).",
-      "deliverables": [
-        "Mastery of core concepts in Detailed breakdown of negatives across subjects and Three-tier question tagging protocol (? and X)",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Reduce Negative Marks in NEET",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Detailed breakdown of negatives across subjects and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Reduce Negative Marks in NEET: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Why Leaving 6 Blank Beats Guessing 15 Recklessly",
+      "subheading": "Run your own real expected-value check across 180 questions",
       "paragraphs": [
-        "When students and parents confront challenges around reduce negative marks in neet, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by impulsive bubbling in the last 10 minutes when seeing low total attempts, losing 20-30 marks that drop rank by 25,000 positions.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Detailed breakdown of negatives across subjects, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Imagine Student A attempts 180 items with 145 correct and 35 wrong: net score = 580 - 35 = 545. Imagine Student B leaves 15 shaky items blank, hits 142 correct and just 23 wrong (say after calmer checks without rushing): net score = 568 - 23 = 545—and usually higher once relaxed accuracy rescues 4 more silly slips! Pushing errors below 10 adds a massive +25 to +40 jump right inside competitive state-quota MBBS brackets.",
+        "Of course, aiming for literal zero errors takes extraordinary mastery—think of 'zero' as banning unforced, zero-logic guesses completely rather than freezing up on well-deduced two-option splits."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Respect Personal Hit-Rate Data",
+          "detail": "Mark every 50-50 guess with a small star on mocks to measure if intuition actually pays off."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve reduce negative marks in neet until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Keep Emotional Tilt Off the OMR",
+          "detail": "Three slow blinks break frustration right after a brutal calculation block."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "The Physical 2-Finger Elimination Drill",
+      "subheading": "Slow the final 3 seconds before ink touches an OMR circle",
       "paragraphs": [
-        "Achieving a decisive turnaround in reduce negative marks in neet requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of the psychology of desperation guessing, mathematical expected value of guesswork in neet (+4/-1 risk analysis), the 'two-finger rule', and marking certainty tiers (a, b, c) into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Three-tier question tagging protocol (? and X), you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Most avoidable -1 errors happen when your eye leaps from the first three words of a question straight to a familiar phrase in Option A. Build a physical brake: keep your left index finger pinned beneath the exact question verb (incorrect / true / ascending / decreasing / ratio of A to B) while scanning options A through D sequentially with your pencil tip.",
+        "Cross out demonstrably false choices explicitly on the booklet paper before locking the surviving answer. Finally, whisper the option letter paired with its question number ('114 — C') right as your pen meets the matching OMR row to stop silent row-shift tragedies."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Always Read All Four Options",
+          "detail": "Even when Option A looks 'right,' Option D may say 'Both A and C' or 'More precisely...'"
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Physically Strike Dead Choices",
+          "detail": "Visible ink crosses cut visual confusion dramatically during tired late hours."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "A Three-Mock Ladder to Halve Negative Marks Fast",
+      "subheading": "Rewire guessing impulses step by step before May 2027",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in reduce negative marks in neet, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Detailed breakdown of negatives across subjects,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Mock 1 ('Strict Silence'): commit to zero wild guesses—leave every item blank unless at least two options are logically crossed out. Watch your total wrong count plummet and note how calm the final hour feels.",
+        "Mock 2 ('Qualifier Audit'): add physical underlining of every negative trigger word plus ratio direction ('B/A' vs 'A/B'). Mock 3 ('Precision Expansion'): gradually reintroduce high-confidence round-two solves strictly where rough-work equations verify the answer cleanly. Repeat until negative deductions stay comfortably below 8–12 marks."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Measure Penalty Drop Weekly",
+          "detail": "Track 'Wrong Count' on your wall chart right beside Total Score."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Check Final Arithmetic Twice",
+          "detail": "Estimate order of magnitude in Physics before shading exponents or decimals."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding reduce negative marks in neet for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Reduce Negative Marks in NEET?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is zero negative marking realistically possible in NEET?",
+      "answer": "Literal zero happens rarely even among toppers, though under 5–8 incorrect answers is very achievable for high scorers. The goal of the zero-guess rule is wiping out all reckless -1 guesses and sloppy reading slips."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should I guess on 50-50 eliminated options in NEET Biology?",
+      "answer": "Mathematically, a genuine 50% shot yields positive expected marks (+1.5 per question on average: 0.5×4 - 0.5×1). Just verify your mock log proves you actually hit above 50% rather than feeling overly confident."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How do I stop changing correct answers into wrong ones during review?",
+      "answer": "Follow one strict switch rule: change a bubbled/marked choice only when you spot a concrete factual error, misread word, or arithmetic flaw—never out of vague last-minute anxiety."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Do negative marks hurt more in Physics or Biology?",
+      "answer": "Biology often produces the largest volume of sneaky -1s from rushed statement reading, while Physics triggers -1s from sign flips and unit swaps. Tracking subject-wise wrong counts reveals your true culprit immediately."
     }
   ],
   "relatedLinks": [
@@ -304,6 +192,20 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "Download Free NEET Error Log Template (CSV)",
+      "url": "/downloads/neet-error-log-template.csv",
+      "note": "Track NCERT lines, statement traps, and OMR slips.",
+      "download": true
+    },
+    {
+      "label": "Download Free NEET Mock Test Tracker (CSV)",
+      "url": "/downloads/neet-mock-test-tracker-template.csv",
+      "note": "Track Bio/Chem/Physics scores, time budget, and OMR mistakes.",
+      "download": true
     }
   ]
 };

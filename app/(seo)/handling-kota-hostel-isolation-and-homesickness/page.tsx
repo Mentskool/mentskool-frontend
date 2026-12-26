@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Handling Kota & Coaching Hostel Isolation: Combating Homesickness, Mess Food Burnout & Comparison Anxiety | Mentskool",
-  description: "Living away from home in Kota, Sikar, or Hyderabad is emotionally taxing. Learn practical daily routines, boundary rules with peer groups, and weekly mento",
-  keywords: ["handling kota hostel isolation homesickness jee neet", "handling kota hostel isolation homesickness jee neet 2027", "handling kota hostel isolation and homesickness", "1 on 1 both mentorship call", "best both guidance platform", "both topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/handling-kota-hostel-isolation-and-homesickness",
-  },
-  openGraph: {
-    title: "Handling Kota & Coaching Hostel Isolation: Combating Homesickness, Mess Food Burnout & Comparison Anxiety | Mentskool",
-    description: "Living away from home in Kota, Sikar, or Hyderabad is emotionally taxing. Learn practical daily routines, boundary rules with peer groups, and weekly mento",
-    url: "https://mentskool.com/handling-kota-hostel-isolation-and-homesickness",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Handling Kota Hostel Isolation & Stress",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "handling-kota-hostel-isolation-and-homesickness",
-  "breadcrumbLabel": "Kota Hostel Isolation & Stress",
-  "examFocus": "BOTH",
-  "metaTitle": "Handling Kota & Coaching Hostel Isolation: Combating Homesickness, Mess Food Burnout & Comparison Anxiety | Mentskool",
-  "metaDescription": "Living away from home in Kota, Sikar, or Hyderabad is emotionally taxing. Learn practical daily routines, boundary rules with peer groups, and weekly mento",
+  "title": "Handling Kota & Coaching Hostel Isolation",
+  "description": "Coping with Kota, Sikar, or hostel loneliness during JEE/NEET prep. Practical daily anchors, healthy peer boundaries, and parent check-in routines.",
   "keywords": [
     "handling kota hostel isolation homesickness jee neet",
     "handling kota hostel isolation homesickness jee neet 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best both guidance platform",
     "both topper study strategy"
   ],
-  "badgeText": "Mental Health \u2022 Daily Structure",
+  "alternates": {
+    "canonical": "https://mentskool.com/handling-kota-hostel-isolation-and-homesickness"
+  },
+  "openGraph": {
+    "title": "Handling Kota & Coaching Hostel Isolation",
+    "description": "Coping with Kota, Sikar, or hostel loneliness during JEE/NEET prep. Practical daily anchors, healthy peer boundaries, and parent check-in routines.",
+    "url": "https://mentskool.com/handling-kota-hostel-isolation-and-homesickness",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Handling Kota & Coaching Hostel Isolation: Combating Homesickness, Mess Food Burnout & Comparison Anxiety"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "handling-kota-hostel-isolation-and-homesickness",
+  "breadcrumbLabel": "Kota Hostel Isolation & Stress",
+  "examFocus": "BOTH",
+  "metaTitle": "Handling Kota & Coaching Hostel Isolation",
+  "metaDescription": "Coping with Kota, Sikar, or hostel loneliness during JEE/NEET prep. Practical daily anchors, healthy peer boundaries, and parent check-in routines.",
+  "keywords": [
+    "handling kota hostel isolation homesickness jee neet",
+    "handling kota hostel isolation homesickness jee neet 2027",
+    "handling kota hostel isolation and homesickness",
+    "1 on 1 both mentorship call",
+    "best both guidance platform",
+    "both topper study strategy"
+  ],
+  "badgeText": "Mental Health • Daily Structure",
   "h1Prefix": "Handling Kota & Coaching Hostel Isolation:",
   "h1Highlight": "Combating Homesickness, Mess Food Burnout & Comparison Anxiety",
   "heroDescription": "Living away from home in Kota, Sikar, or Hyderabad is emotionally taxing. Learn practical daily routines, boundary rules with peer groups, and weekly mentor check-ins that keep your mind clear.",
   "serviceTitle": "1:1 Hostel Routine & Mindset Diagnostic Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified Verified IIT & AIIMS Rankers mentor.",
+  "serviceDescription": "Living away from home in Kota, Sikar, or Hyderabad is emotionally taxing. Learn practical daily routines, boundary rules with peer groups, and weekly mentor check-ins that keep your mind clear.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "Top 1% Percentile / GMC Seat",
-      "hint": "Top college admission bar"
+      "label": "Daily Anchor",
+      "value": "30 Min",
+      "hint": "Walk + daylight outside hostel room"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Sleep Floor",
+      "value": "7 Hours",
+      "hint": "Non-negotiable emotional buffer"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "Verified IIT & AIIMS Rankers",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Family Call Cap",
+      "value": "15–20 Min",
+      "hint": "Warm daily check-in, no rank grill"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Weekly Reset",
+      "value": "Half Day",
+      "hint": "Laundry, real talk, light recovery"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Handling Kota Hostel Isolation & Stress",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting handling kota hostel isolation & stress are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering handling kota hostel isolation & stress requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Staying Grounded While Living Alone in a Coaching Hub",
+  "overviewIntro": "Moving from home to a rented room in Kota, Sikar, or Hyderabad compresses two tough transitions into one year: intense JEE or NEET syllabus pressure and sudden independence. Empty afternoons, bland mess food, and hallway whispers about test scores quietly drain morale long before exams arrive. Building small human routines protects both your steadiness and your preparation.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated Verified IIT & AIIMS Rankers mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Handling Kota Hostel Isolation & Stress."
+      "title": "Predictable Human Contact",
+      "detail": "Ten minutes of ordinary daylight conversation with a calm roommate, shopkeeper, or family member interrupts spiraling room isolation."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Handling Kota Hostel Isolation & Stress is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Fuel and Sleep Hygiene",
+      "detail": "Skipped breakfasts, heavy late-night snacks, and 4-hour nights magnify sadness and irritability more than most students realize."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Healthy Hallway Boundaries",
+      "detail": "You can be polite to neighbors without joining midnight score comparisons or constant batch-change rumors."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Early Support Culture",
+      "detail": "Homesickness is a normal response to distance—talking openly with parents, a warden, or a counselor keeps rough weeks manageable."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Handling Kota Hostel Isolation & Stress.",
-      "deliverables": [
-        "Itemized diagnostic report for Handling Kota Hostel Isolation & Stress",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Handling Kota Hostel Isolation & Stress without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE & NEET National Entrances.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified Verified IIT & AIIMS Rankers mentor."
-    },
-    {
-      "aspect": "Approach to Self Study Guide",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Handling Kota Hostel Isolation & Stress."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Handling Kota Hostel Isolation & Stress: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Why Hostel Rooms Amplify Stress After Coaching Hours",
+      "subheading": "Break the loop of four walls, a phone screen, and silence",
       "paragraphs": [
-        "When students and parents face challenges surrounding handling kota hostel isolation & stress, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE & NEET National Entrances, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of time-management traps, syllabus backlogs, and mock score plateaus."
+        "When you finish a six-hour lecture and return to a tiny room alone, fatigue lowers your emotional filter. Scrolling reels or staring at a WhatsApp rank list feels restful, yet it actually sharpens loneliness and envy. Physical distance from home also removes the tiny background comforts—familiar voices, shared tea, small chores—that regulate your nervous system without effort.",
+        "Counter that stillness deliberately. Keep curtains open during daylight, walk outside for thirty minutes right before sunset, and alternate studying at your desk with an hour in a quiet shared reading hall so you sit beside focused peers without needing to talk."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Leave the Room Twice Daily",
+          "detail": "Step into sunlight after lunch and again in the evening, even on busy test weeks."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix handling kota hostel isolation & stress until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Separate Bed From Desk",
+          "detail": "Reserve the bed strictly for rest so sleep does not blur into anxious revision."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE & NEET National Entrances",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Designing Phone Calls With Parents That Actually Help",
+      "subheading": "Shift check-ins away from daily interrogation",
       "paragraphs": [
-        "Achieving a decisive breakthrough in handling kota hostel isolation & stress requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in PCM & PCB Core Disciplines, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Many hostel students dread evening calls because conversations swing straight to 'How many hours today?' or 'What did Sharma's son score?' When every call feels like a boardroom audit, students begin hiding bad days—which deepens isolation fastest.",
+        "Have one honest conversation early on. Tell your parents you want fifteen unhurried minutes about everyday life, health, food, and how you are feeling, and agree to share a calm Sunday summary of your test progress instead. Most families genuinely want you safe and steady; they just do not always know what questions feel supportive."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "One Honest Weekly Update",
+          "detail": "Share strengths, weak chapters, and energy levels calmly once a week."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Ask for Listening First",
+          "detail": "Let family know when you just need reassurance instead of instant advice."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Managing Mess Food, Roommates, and Tough Nights",
+      "subheading": "Small practical fixes that protect mood week after week",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to handling kota hostel isolation & stress, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Monotonous mess meals affect energy and concentration fast. Keep simple backups like roasted chana, peanuts, seasonal fruit, curd, and plenty of clean drinking water so you never study hungry or survive solely on instant noodles and tea. Fix one clean sleep window—say 11 PM to 6 AM—even when classmates brag about studying till 3 AM.",
+        "If homesickness starts feeling heavier than an occasional rough evening—persistent numbness, constant dread, losing sleep for days, or feeling unable to get through basic tasks—please reach out right away to a trusted adult, your parents, a hostel counselor, or a qualified healthcare professional. Asking for support early is practical strength, never failure, and no exam rank matters more than your well-being."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Keep Simple Nutrition Stock",
+          "detail": "Pair hydration with protein-rich snacks to prevent late-evening mood crashes."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Loop in Real Support Early",
+          "detail": "Tell a parent, mentor, or counselor the week overwhelm begins rather than bottling it up."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered JEE & NEET National Entrances and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Handling Kota Hostel Isolation & Stress."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Handling Kota Hostel Isolation & Stress?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Handling Kota Hostel Isolation & Stress, and builds a personalized daily timetable."
+      "question": "Is it normal to cry or miss home strongly during the first two months in Kota?",
+      "answer": "Completely normal. Adjusting to new food, roommates, unfamiliar city noise, and intense coaching pace takes time. Most students feel steadier once they lock in daylight walks, reliable meals, and relaxed calls home."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I change hostels if my roommate's habits constantly drain my sleep?",
+      "answer": "Yes, if calm conversation fails. Chronic sleep loss and tension quietly wreck memory and mood. Raising a polite room-change request with the warden early saves months of hidden exhaustion."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including Verified IIT & AIIMS Rankers. Every mentor's scorecard and college identity are verified by our team."
+      "question": "How do I stop comparing myself with hostel peers during tea breaks?",
+      "answer": "Keep breaks focused on non-exam topics—music, sports, home dishes—and quietly excuse yourself when marks chatter ramps up. Everyone exaggerates their study hours in hallways anyway."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "When is it worth calling a parent to visit or taking a short break home?",
+      "answer": "If exhaustion, sadness, or sleeplessness lingers past two consecutive weeks despite good routines, speak openly with your parents and a counselor or doctor. A calm reset home or professional support is far wiser than pushing silently through distress."
     }
   ],
   "relatedLinks": [
@@ -289,7 +182,7 @@ const config: BookCallPageConfig = {
       "href": "/tools/jee-neet-backlog-clearance-calculator"
     },
     {
-      "label": "Free Strategy Call (\u20b90)",
+      "label": "Free Strategy Call (₹0)",
       "href": "/free-mentorship-session"
     },
     {
@@ -301,7 +194,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

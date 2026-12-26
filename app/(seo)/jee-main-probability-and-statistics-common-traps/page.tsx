@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-probability-and-statistics-common-traps",
   "breadcrumbLabel": "Probability & Statistics Traps",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Probability & Statistics: Common Traps, Bayes Theorem & Variance Shortcuts",
+  "metaTitle": "JEE Main Probability & Statistics",
   "metaDescription": "Avoid the top 10 calculation traps in JEE Main Probability and Statistics. Master conditional probability, Bayes theorem trees, and combined variance formulas for guaranteed 8 marks.",
   "keywords": [
     "JEE Main probability common traps",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "JEE Main maths scoring chapters"
   ],
   "h1": "Probability & Statistics in JEE Main: Common Traps & Guaranteed 8-Mark Shortcuts",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "Probability and Statistics together contribute 2 to 3 high-probability questions (8–12 marks) in virtually every JEE Main shift. While Statistics is purely formulaic and easy to score, Probability is notorious for subtle wording ambiguities—replacement vs non-replacement, identical vs distinct objects, and hidden conditional dependencies. Learn how to sidestep every trap and lock full marks.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Probability & Statistics Traps",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Week 1 (Statistics Core)",
-            "Mean, Variance & Data Correction Mastery",
-            "Master sigma(x_i²) formulas, combined variance of two groups, and shortcut scaling transformations (y_i = ax_i + b).",
-            "Memorize 5 core Statistics formulas; Solve 40 JEE Main PYQs (2020-2026); Practice zero-error decimal arithmetic; Eliminate all formula sign mistakes"
-          ],
-          [
-            "Week 2 (Counting Foundations)",
-            "P&C Sample Space Consistency",
-            "Fix sample space errors in cards, dice, and ball-distribution problems by explicitly locking numerator-denominator symmetry.",
-            "Distinguish identical vs distinct cases; Master circular & grouping counting; Practice complementary counting (1 - P(not A)); Solve 50 P&C-linked probability drills"
-          ],
-          [
-            "Week 3 (Conditional & Bayes)",
-            "Probability Trees & Total Probability",
-            "Build visual branch diagrams for urn-transfer problems, biased coins, and clinical accuracy puzzles.",
-            "Draw trees for 30 Bayes problems; Master independent vs mutually exclusive checks; Verify sum of branch probabilities = 1; Achieve 90% accuracy in conditional MCQs"
-          ],
-          [
-            "Week 4 (Distributions & Audits)",
-            "Binomial Distributions & Timed Mocks",
-            "Master random variable tables, expectation, and variance under 3-minute per-question speed limits.",
-            "Solve 25 random variable JEE PYQs; Review every mock test silly mistake; Lock Statistics under 90 seconds; Final formula sheet review with mentor"
-          ]
-        ]
       }
     },
     {

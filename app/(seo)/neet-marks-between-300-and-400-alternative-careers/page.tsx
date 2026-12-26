@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Marks Between 300 and 400? Top Alternative Careers: BAMS, BHMS, BDS, BVSc & Allied Healthcare Guide | Mentskool",
-  description: "Scoring 300 to 400 marks opens legitimate, lucrative pathways across healthcare. Honest evaluation of Veterinary Science (BVSc), Ayurveda (BAMS), Dental (B",
-  keywords: ["neet marks between 300 and 400 alternative careers", "300 to 400 marks career paths", "neet exam strategy guide", "neet 2027 high score blueprint", "neet 1 on 1 personal mentor", "neet topper error reduction"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-marks-between-300-and-400-alternative-careers",
+  "title": "NEET Marks Between 300 and 400? Top Alternative Careers",
+  "description": "Scored 300–400 in NEET? Honest guide to BDS, BAMS, BHMS, BVSc & AH, BSc Nursing, Physiotherapy, Pharmacy, and when to drop vs pursue allied healthcare.",
+  "keywords": [
+    "neet marks between 300 and 400 alternative careers",
+    "300 to 400 marks career paths",
+    "neet exam strategy guide",
+    "neet 2027 high score blueprint",
+    "neet 1 on 1 personal mentor",
+    "neet topper error reduction"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-marks-between-300-and-400-alternative-careers"
   },
-  openGraph: {
-    title: "NEET Marks Between 300 and 400? Top Alternative Careers: BAMS, BHMS, BDS, BVSc & Allied Healthcare Guide | Mentskool",
-    description: "Scoring 300 to 400 marks opens legitimate, lucrative pathways across healthcare. Honest evaluation of Veterinary Science (BVSc), Ayurveda (BAMS), Dental (B",
-    url: "https://mentskool.com/neet-marks-between-300-and-400-alternative-careers",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Marks Between 300 and 400? Top Alternative Careers",
+    "description": "Scored 300–400 in NEET? Honest guide to BDS, BAMS, BHMS, BVSc & AH, BSc Nursing, Physiotherapy, Pharmacy, and when to drop vs pursue allied healthcare.",
+    "url": "https://mentskool.com/neet-marks-between-300-and-400-alternative-careers",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "BAMS, BHMS, BDS, BVSc & Allied Healthcare Guide",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Marks Between 300 and 400? Top Alternative Careers: BAMS, BHMS, BDS, BVSc & Allied Healthcare Guide"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-marks-between-300-and-400-alternative-careers",
   "breadcrumbLabel": "300 to 400 Marks Career Paths",
   "examFocus": "NEET",
-  "metaTitle": "NEET Marks Between 300 and 400? Top Alternative Careers: BAMS, BHMS, BDS, BVSc & Allied Healthcare Guide | Mentskool",
-  "metaDescription": "Scoring 300 to 400 marks opens legitimate, lucrative pathways across healthcare. Honest evaluation of Veterinary Science (BVSc), Ayurveda (BAMS), Dental (B",
+  "metaTitle": "NEET Marks Between 300 and 400? Top Alternative Careers",
+  "metaDescription": "Scored 300–400 in NEET? Honest guide to BDS, BAMS, BHMS, BVSc & AH, BSc Nursing, Physiotherapy, Pharmacy, and when to drop vs pursue allied healthcare.",
   "keywords": [
     "neet marks between 300 and 400 alternative careers",
     "300 to 400 marks career paths",
@@ -47,235 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "BAMS, BHMS, BDS, BVSc & Allied Healthcare Guide",
   "heroDescription": "Scoring 300 to 400 marks opens legitimate, lucrative pathways across healthcare. Honest evaluation of Veterinary Science (BVSc), Ayurveda (BAMS), Dental (BDS), Physiotherapy (BPT), and clinical research.",
   "serviceTitle": "1:1 300 to 400 Marks Career Paths Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Scoring 300 to 400 marks opens legitimate, lucrative pathways across healthcare. Honest evaluation of Veterinary Science (BVSc), Ayurveda (BAMS), Dental (BDS), Physiotherapy (BPT), and clinical research.",
   "quickStats": [
     {
-      "label": "Target Score Milestone",
-      "value": "650+ / 99%ile",
-      "hint": "Top college cutoff"
+      "label": "India MBBS Pool",
+      "value": "~1,36,939 Seats",
+      "hint": "823 colleges (NMC 2026 data)"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Govt MBBS Share",
+      "value": "~63,296 Seats",
+      "hint": "Private/Mgmt holds ~73,643"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS Doctors"
+      "label": "Strong Alternatives",
+      "value": "6+ Paths",
+      "hint": "BVSc, BDS, BAMS, Nursing, BPT"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Smart First Step",
+      "value": "ROI & Interest",
+      "hint": "Check fees, bonds & scope"
     }
   ],
-  "overviewHeading": "Why Traditional Methods Fail in 300 to 400 Marks Career Paths",
-  "overviewIntro": "In conventional coaching classrooms across India, students dealing with 300 to 400 marks career paths are subjected to passive lectures, mass test rankings, and public anxiety. Empirical examination of top rankers reveals that course-wise clinical scope, government job openings, clinic setup costs, private hospital salaries, and deciding between taking a drop or joining allied medicine requires personalized diagnostic analysis, rapid error correction, and step-by-step problem solving. The table below illustrates why 1-on-1 mentorship consistently yields superior outcomes.",
+  "overviewHeading": "Why 300–400 Marks Is Not a Dead End—and Demands Clear-Eyed Evaluation",
+  "overviewIntro": "With ~63,296 government MBBS seats nationwide inside ~1,36,939 total MBBS seats (NMC 2026), scoring 300–400 in UR/OBC/EWS generally misses government MBBS—and leaves only expensive private or deemed MBBS options for most families. Stepping back honestly lets you weigh respected healthcare degrees alongside whether another dedicated drop makes sense.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Mass Lectures",
-      "detail": "Mass batches assume all 120 students have identical learning bottlenecks. A dedicated AIIMS Doctor Mentor audits your exact rough work to verify whether errors in NEET Scorecard & Category Rank arise from conceptual gaps or time-pressure slips."
+      "title": "Compare Career Outcomes Honestly",
+      "detail": "Evaluate actual day-to-day practice, postgraduate demand, clinic setup cost, and international mobility—not just course acronyms."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central barrier is social embarrassment leading to hasty drop decisions without analyzing genuine aptitude for non-mbbs medical careers. Rather than superficial motivational cliches, 1-on-1 mentorship breaks this obstacle into clear daily micro-milestones."
+      "title": "Avoid Crushing Debt Traps",
+      "detail": "Paying ₹70 lakh–₹1.2 crore for a low-cutoff private/deemed MBBS seat only makes sense if family finances stay completely secure without extreme loans."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship requires you to articulate your reasoning live, cementing long-term active memory."
+      "title": "Separate Qualifying From Admission",
+      "detail": "Merely crossing the qualifying percentile unlocks counseling registration; seat allotment depends on category, state quota, and annual demand."
     },
     {
-      "title": "Continuous Accountability & Weekly Audits",
-      "detail": "Without external accountability, self-study schedules collapse into procrastination. Your mentor conducts weekly reviews of your error notebooks, study hours, and mock test post-mortems."
+      "title": "Decide Drops With Data, Not Pride",
+      "detail": "Take a repeat attempt only if clear gaps exist to fix—such as an incomplete syllabus, poor guidance, or health disruptions during Class 12."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily routine to uncover hidden vulnerabilities in NEET Scorecard & Category Rank and State AYUSH Counseling Registration Guidelines.",
-      "deliverables": [
-        "Itemized diagnostic audit of 300 to 400 Marks Career Paths",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with peak energy hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Core Reconstruction & Speed Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Course-wise clinical scope, government job openings, clinic setup costs, private hospital salaries, and deciding between taking a drop or joining allied medicine.",
-      "deliverables": [
-        "Mastery of core concepts in NEET Scorecard & Category Rank and State AYUSH Counseling Registration Guidelines",
-        "Creation of a physical Error Vault / Mistake Notebook",
-        "Timed 45-minute problem-solving sprints without solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Advanced Application & Mock Calibration",
-      "description": "Transition from single-concept practice to mixed multi-chapter questions and full-length exam simulations under strict NTA conditions.",
-      "deliverables": [
-        "Full-length timed mock tests with itemized mistake classification",
-        "Elimination of recurring calculation and reading slips",
-        "Pacing calibration: under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Peak Performance & Exam Hall Strategy",
-      "description": "Consolidation of high-frequency formulas, memorized reaction maps, and mental resilience drills to guarantee peak performance on test day.",
-      "deliverables": [
-        "Final 1-page formula summaries and NCERT exception sheets",
-        "Psychological de-escalation protocols for handling difficult question streaks",
-        "Final strategy calibration with your personal mentor"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Precision",
-      "genericCoaching": "Generic percentage scores without granular classification of conceptual, calculation, or reading errors.",
-      "mentskool1on1": "Line-by-line inspection of your rough work to pinpoint the exact failure point in NEET Scorecard & Category Rank."
-    },
-    {
-      "aspect": "Pacing & Customization",
-      "genericCoaching": "Strict syllabus schedule dictated by top batch pace, leaving behind students who fall sick or struggle.",
-      "mentskool1on1": "100% personalized pacing designed around your exact strengths, target score, and available daily hours."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Waiting in 30-student queues at coaching doubt counters for brief 2-minute formula explanations.",
-      "mentskool1on1": "Private screen-sharing video sessions where your mentor breaks down multi-step logic from first principles."
-    },
-    {
-      "aspect": "Behavioral Accountability",
-      "genericCoaching": "Zero tracking of daily study hours, phone screentime, or emotional burnout between tests.",
-      "mentskool1on1": "Weekly check-ins, study habit tracking, and direct parental alignment to maintain unshakeable focus."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Understanding the Anatomy of 300 to 400 Marks Career Paths",
-      "subheading": "Deconstructing Common Misconceptions and Exam Realities",
+      "heading": "Clinical & Traditional Pathways Accessible via NEET Counseling",
+      "subheading": "BDS, BVSc & AH, BAMS, BHMS, and BSc Nursing realities",
       "paragraphs": [
-        "In the high-stakes environment of NEET-UG, many students spend months working relentlessly without realizing that their core methodology is fundamentally flawed. When tackling 300 to 400 marks career paths, traditional advice often emphasizes brute-force memorization and passive video watching. However, top percentile rankers view this topic through an analytical lens: breaking down complex concepts into verifiable rules and systematic problem-solving heuristics.",
-        "The central bottleneck is that social embarrassment leading to hasty drop decisions without analyzing genuine aptitude for non-mbbs medical careers. When students encounter friction in NEET Scorecard & Category Rank, their natural instinct is either to avoid the chapter entirely or to copy solutions passively. In a competitive examination where single-mark differences alter college allotments by thousands of ranks, this passive approach is fatal. What is required instead is hands-on problem practice: testing assumptions, sketching flowcharts, and applying concepts under strict time limits.",
-        "Personalized 1-on-1 mentorship replaces guesswork with scientific structure. By auditing your specific problem attempts in real time, a dedicated AIIMS Doctor Mentor identifies whether your errors stem from foundational knowledge deficits, misreading of question constraints, or algebraic execution errors. This precision intervention saves dozens of hours of futile study and directly accelerates score improvement."
+        "Veterinary Science (BVSc & AH) often stands out as an underrated gem: strong demand across dairy, poultry, companion-pet clinics, livestock government services, and pharma research keeps competition healthy while offering respectable clinical autonomy. Dental Surgery (BDS) works wonderfully if you enjoy precise hands-on procedures and plan thoughtfully for MDS specialization or owning a clinic in growing tier-2/3 cities.",
+        "AYUSH routes—Ayurveda (BAMS) and Homeopathy (BHMS)—attract students genuinely passionate about integrative medicine, clinical practice, wellness centers, or government AYUSH medical officer posts. Meanwhile, BSc Nursing (accepted via NEET score by select central/state institutions and separate entrance tests) offers remarkably high domestic and global employment stability (UK, Gulf, Germany, Australia pathways with required licensing exams)."
       ],
       "keyTakeaways": [
         {
-          "title": "Active Reconstruction Over Passive Consumption",
-          "detail": "Watching lectures creates an false sense of confidence; only unassisted timed problem solving creates true neural pathways."
+          "title": "Check Official Portals",
+          "detail": "Verify authentic college recognition and seat matrices solely through mcc.nic.in, AACCC AYUSH counseling, VCI, and respective state boards."
         },
         {
-          "title": "Root Cause Diagnosis",
-          "detail": "Every mistake in NEET Scorecard & Category Rank has an identifiable trigger that can be permanently corrected with targeted drills."
+          "title": "Watch Bond Terms Closely",
+          "detail": "Inspect stipend figures, rural service bonds, and fee-hike clauses carefully before locking any private or deemed seat."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Strategic Framework for Mastery",
-      "subheading": "Building a Robust, Repeatable System for High-Pressure Exams",
+      "heading": "Non-NEET Allied Healthcare & Life-Science Options Worth Respect",
+      "subheading": "High-growth hospital and biotech ecosystems without multi-year drops",
       "paragraphs": [
-        "Achieving mastery in course-wise clinical scope, government job openings, clinic setup costs, private hospital salaries, and deciding between taking a drop or joining allied medicine requires a structured 3-stage protocol: Conceptual Stabilization, Timed Execution, and Error Surgery. During Conceptual Stabilization, you must verify that all definitions, core formulas, and boundary assumptions in NEET Scorecard & Category Rank are thoroughly understood. Rather than highlighting textbooks passively, summarize the core theorems on a single blank sheet from memory.",
-        "Once concepts are stabilized, transition immediately to Timed Execution. In NEET-UG, having 10 minutes to solve a problem is meaningless if the actual exam permits only 90 to 120 seconds. Practice with 25-question problem sprints, strictly enforcing zero-peeking at solution manuals. If you cannot make meaningful progress on a problem within 60 seconds, mark it, skip it, and return during your review cycle.",
-        "The final and most crucial pillar is Error Surgery. Every evening, spend 30 minutes transcribing incorrect and skipped questions into your Error Vault. Categorize each error: Was it a Conceptual Deficit, a Calculation Slip, a Question Misinterpretation, or Panic-Induced Guessing? By reviewing this ledger twice a week with your mentor, you systematically eliminate the exact traps that cost you marks."
+        "If you want direct patient impact without retaking NEET, look closely at Physiotherapy (BPT), Optometry, Medical Lab Technology (BMLT), Radiology/Imaging Technology, Perfusion/OT Technology, and B.Pharm / Pharm.D. Hospitals across India constantly need skilled allied clinicians in sports rehab, orthopedics, ICUs, diagnostics, and clinical trials.",
+        "Students fascinated by research, genetics, or corporate biotech can explore B.Sc. Biotechnology, Microbiology, Genetics, Bioinformatics, Neuroscience, or Psychology (via CUET and top university admissions), followed by M.Sc., MBA Healthcare Management, or global graduate fellowships. Modern medicine relies on a vast team well beyond MBBS."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Rule",
-          "detail": "If you cannot identify the governing theorem and setup within 60 seconds, skip the question immediately to preserve momentum."
+          "title": "Talk to Practicing Alumni",
+          "detail": "Spend thirty minutes speaking with a real fifth-year BPT, BVSc, or BAMS graduate before enrolling—ignore generic coaching brochures."
         },
         {
-          "title": "The Error Ledger Habit",
-          "detail": "Documenting error triggers in an Error Vault reduces recurring mistakes by up to 80% within three weeks."
+          "title": "Check Placement & Hospital Tie-Ups",
+          "detail": "In allied sciences, the attached teaching hospital patient load matters far more than campus marketing photos."
         }
       ]
     },
     {
-      "heading": "Exam-Day Psychology and Pacing Optimization",
-      "subheading": "Preventing Cognitive Fatigue and Pressure-Induced Blankouts",
+      "heading": "Take Another Drop vs Enroll Now: A Calm Three-Question Filter",
+      "subheading": "Making a family decision free of panic or regret",
       "paragraphs": [
-        "Test temperament is often the invisible differentiator between students who score at their potential and those who underperform by 40 to 60 marks. When facing NEET-UG, many test-takers experience sudden adrenaline surges, panic and tunnel vision, and racing thoughts—particularly when confronted with an unfamiliar question in 300 to 400 marks career paths.",
-        "To maintain peak cognitive state throughout the multi-hour test, adopt the 3-Round Clockwork Strategy. In Round 1, sweep through the paper solving only the direct, single-step questions you can crack with 100% certainty in under 45 seconds. In Round 2, tackle questions requiring standard 2-step calculations. Reserve Round 3 for lengthier numerical challenges. This structure ensures that easy marks are banked early, establishing calm confidence.",
-        "If you notice cognitive fatigue or panic setting in, execute the physiological sigh: two rapid nasal inhales followed by a prolonged, patient mouth exhale. This immediately reduces sympathetic nervous system arousal, restores prefrontal cortex activity, and clears mental fog within 15 seconds."
+        "First, audit why you scored 300–400: did you leave half of Physics and Chemistry unread because of school/board chaos, or did you already study ten hours daily under full coaching and hit exhaustion? The first profile holds strong jump potential with better strategy; the second risks repeating burnout.",
+        "Second, check emotional readiness honestly—can you stay disciplined and cheerful across another ten quiet months? Third, confirm financial comfort across private fees, hostel living, or coaching costs. Remember: enrolling in a respected healthcare degree now and building mastery beats drifting unhappily through three unmotivated drop years."
       ],
       "keyTakeaways": [
         {
-          "title": "3-Round Attempting Discipline",
-          "detail": "Bank high-confidence easy marks in Round 1 before investing energy into multi-step problems."
+          "title": "Set a Strict Drop Cap",
+          "detail": "If opting for a fresh attempt, tie it to a written weekly milestone plan and honest mid-year review rather than blind hope."
         },
         {
-          "title": "Physiological Reset",
-          "detail": "Two quick nasal inhales followed by a long exhale resets your heart rate and restores analytical focus during exam hall anxiety."
-        }
-      ]
-    },
-    {
-      "heading": "Long-Term Retention and Weekly Habit Architecture",
-      "subheading": "Maintaining High Energy and Consistent Output Across the Preparation Journey",
-      "paragraphs": [
-        "Competitive exam preparation is a marathon where consistency consistently defeats sporadic 14-hour study sprints. To sustain elite focus without burning out while managing 300 to 400 marks career paths, organize your study day into 90-minute focused study blocks separated by 15-minute active recovery breaks.",
-        "During focus blocks, your smartphone must be physically placed in another room with all notifications silenced. Deep problem solving in State AYUSH Counseling Registration Guidelines demands undivided working memory. When you divide attention between social media notifications and physics calculations, cognitive switching penalties degrade problem-solving speed by over 30%.",
-        "Your weekly schedule must also incorporate mandatory active recall sessions. Instead of re-reading chapters, utilize flashcards or blank-sheet retrieval drills. Schedule a weekly 1-on-1 video session with your AIIMS Doctor Mentor to review completed DPPs, audit mock score trajectories, and recalibrate goals for the upcoming week."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work in 90-minute distraction-free blocks with physical phone isolation to achieve deep cognitive engagement."
-        },
-        {
-          "title": "External Accountability",
-          "detail": "Weekly audits with a verified ranker provide the behavioral guardrails necessary to maintain relentless consistency."
+          "title": "Abroad MBBS Due Diligence",
+          "detail": "Check NMC FMGL compliance rules on nmc.org.in before considering overseas medical degrees—FMGE/NExT licensing clears matter greatly."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from premier institutes who mastered your exact target exam and match your academic learning style."
-    },
-    {
-      "step": "02",
-      "title": "Choose an Open Slot",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits seamlessly around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Upload Diagnostic Materials",
-      "description": "Share your recent mock test scorecards, rough work samples, and top 3 academic pain points for your mentor to pre-analyze."
-    },
-    {
-      "step": "04",
-      "title": "Execute Your Strategy Plan",
-      "description": "Join the private 1-on-1 video session, receive your customized 30-day comeback blueprint, and begin your score transformation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me improve in 300 to 400 Marks Career Paths?",
-      "answer": "Most students experience immediate relief and clarity during the very first 45-minute diagnostic session, as their mentor identifies hidden error triggers and establishes an exact daily study blueprint. Within 14 to 21 days of disciplined execution, students consistently report measurable score increases and reduced test anxiety."
+      "question": "Can I get a government MBBS seat in India with 350 marks?",
+      "answer": "In Unreserved, OBC, and EWS categories across most states, 350 falls well short of government MBBS cutoffs. Reserved categories in select states occasionally show different thresholds, so verify official prior-year state counseling lists and MCC notices before assuming."
     },
     {
-      "question": "Is this strategy session helpful if I am already enrolled in an offline coaching institute?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students attend offline coaching institutes (Allen, Aakash, FIITJEE). Your mentor will audit which coaching materials and lectures are truly benefiting you and which are causing unproductive fatigue, helping you optimize your self-study hours."
+      "question": "Between BDS and BAMS, which offers better career stability today?",
+      "answer": "Both require dedication, local market awareness, and often postgraduate specialization or clinic investment to stand out. Pick based on genuine interest in surgical/dental mechanics (BDS) versus traditional holistic systems and AYUSH roles (BAMS), plus check state government hiring rates."
     },
     {
-      "question": "Will I speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool never uses sales counselors or junior coordinators for academic sessions. Every 1-on-1 consultation is conducted personally by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the competitive exam."
+      "question": "Is BVSc & AH (Veterinary) available through 300–400 NEET marks?",
+      "answer": "All-India government veterinary cutoffs via VCI have climbed noticeably in recent cycles, often needing much higher marks for UR seats, though state quotas and private veterinary colleges carry varied cutoffs. Always inspect current VCI and state merit lists."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy call?",
-      "answer": "Yes, parents are warmly invited to participate, especially in the opening 10 minutes and concluding 15 minutes of the session. Your mentor will share objective insights on realistic cutoffs, marks trends, and how to create a supportive home study environment."
-    },
-    {
-      "question": "What documents or materials should I prepare before attending the session?",
-      "answer": "To get the highest value from your session, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Does a healthcare degree outside MBBS lead to strong long-term income?",
+      "answer": "Yes—skilled physiotherapists, specialized dentists, hospital administrators, pharmacists, perfusionists, clinical research associates, and international nurses build fulfilling, financially stable careers, especially when combining clinical skill with postgraduate specialization."
     }
   ],
   "relatedLinks": [

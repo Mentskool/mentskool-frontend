@@ -25,17 +25,10 @@ import { batchC1Extensions } from "@/lib/seo/extensions/batchC1";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "Mentor vs Coaching for JEE & NEET — Do You Really Need a Mentor?",
+  title: "Mentor vs Coaching for JEE & NEET",
   description:
     "Should you rely solely on coaching or do you need a 1-on-1 mentor for JEE and NEET? The definitive 10-point decision guide explaining why coaching teaches theory, but mentors guarantee daily execution and rank outcomes.",
-  keywords: [
-    "mentor vs coaching for JEE NEET",
-    "do I need a mentor for JEE",
-    "why coaching is not enough for NEET",
-    "self study with mentor vs coaching",
-    "IIT JEE personal mentorship comparison",
-    "benefits of 1 on 1 mentor for JEE NEET",
-  ],
+  keywords: ["mentor vs coaching for JEE NEET", "do I need a mentor for JEE", "why coaching is not enough for NEET", "self study with mentor vs coaching", "IIT JEE personal mentorship comparison", "benefits of 1 on 1 mentor for JEE NEET"],
   alternates: {
     canonical: "https://mentskool.com/mentor-vs-coaching-for-jee-neet",
   },

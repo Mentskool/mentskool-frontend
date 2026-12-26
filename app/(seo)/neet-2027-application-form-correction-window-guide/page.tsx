@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET UG 2027 Form Correction Window: How to Rectify Photograph, Signature, Domicile & Exam City Errors | Mentskool",
-  description: "The step-by-step procedure to fix application mistakes on the NTA NEET 2027 portal. Learn which details cannot be altered and how to upload verified thumb ",
-  keywords: ["neet 2027 application form correction window", "neet 2027 application form correction window 2027", "neet 2027 application form correction window guide", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-application-form-correction-window-guide",
-  },
-  openGraph: {
-    title: "NEET UG 2027 Form Correction Window: How to Rectify Photograph, Signature, Domicile & Exam City Errors | Mentskool",
-    description: "The step-by-step procedure to fix application mistakes on the NTA NEET 2027 portal. Learn which details cannot be altered and how to upload verified thumb ",
-    url: "https://mentskool.com/neet-2027-application-form-correction-window-guide",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET 2027 Form Correction Guide",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-2027-application-form-correction-window-guide",
-  "breadcrumbLabel": "NEET 2027 Form Correction Guide",
-  "examFocus": "NEET",
-  "metaTitle": "NEET UG 2027 Form Correction Window: How to Rectify Photograph, Signature, Domicile & Exam City Errors | Mentskool",
-  "metaDescription": "The step-by-step procedure to fix application mistakes on the NTA NEET 2027 portal. Learn which details cannot be altered and how to upload verified thumb ",
+  "title": "NEET UG 2027 Form Correction Window",
+  "description": "Prepare for the tentative NEET UG 2027 correction window: locked contact fields, re-uploading photos or thumb impressions, city edits, and fees.",
   "keywords": [
     "neet 2027 application form correction window",
     "neet 2027 application form correction window 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "NTA Discrepancy Fix \u2022 Document Re-upload",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-application-form-correction-window-guide"
+  },
+  "openGraph": {
+    "title": "NEET UG 2027 Form Correction Window",
+    "description": "Prepare for the tentative NEET UG 2027 correction window: locked contact fields, re-uploading photos or thumb impressions, city edits, and fees.",
+    "url": "https://mentskool.com/neet-2027-application-form-correction-window-guide",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET UG 2027 Form Correction Window: How to Rectify Photograph, Signature, Domicile & Exam City Errors"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-2027-application-form-correction-window-guide",
+  "breadcrumbLabel": "NEET 2027 Form Correction Guide",
+  "examFocus": "NEET",
+  "metaTitle": "NEET UG 2027 Form Correction Window",
+  "metaDescription": "Prepare for the tentative NEET UG 2027 correction window: locked contact fields, re-uploading photos or thumb impressions, city edits, and fees.",
+  "keywords": [
+    "neet 2027 application form correction window",
+    "neet 2027 application form correction window 2027",
+    "neet 2027 application form correction window guide",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "NTA Discrepancy Fix • Document Re-upload",
   "h1Prefix": "NEET UG 2027 Form Correction Window:",
   "h1Highlight": "How to Rectify Photograph, Signature, Domicile & Exam City Errors",
   "heroDescription": "The step-by-step procedure to fix application mistakes on the NTA NEET 2027 portal. Learn which details cannot be altered and how to upload verified thumb impressions correctly.",
   "serviceTitle": "1:1 NEET 2027 Application Audit & Mentorship Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "The step-by-step procedure to fix application mistakes on the NTA NEET 2027 portal. Learn which details cannot be altered and how to upload verified thumb impressions correctly.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Exam Target",
+      "value": "~May 2",
+      "hint": "2027 tentative — awaiting NTA bulletin"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Correction Access",
+      "value": "One-Time",
+      "hint": "Usually 2–3 days after registration"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Official Site",
+      "value": "neet.nta",
+      "hint": "neet.nta.nic.in (verify notices)"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Format (2027)",
+      "value": "180 Qs",
+      "hint": "180 min, 720 marks, all compulsory"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET 2027 Form Correction Guide",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet 2027 form correction guide are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet 2027 form correction guide requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Fixing Application Errors Before Your NEET Admit Card Locks",
+  "overviewIntro": "With NEET UG 2027 tentatively expected around the first Sunday of May (~May 2, 2027 pending the official NTA bulletin), application and correction dates will be announced exclusively on neet.nta.nic.in. Knowing which particulars remain editable prevents costly rejection once the brief correction window goes live.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET 2027 Form Correction Guide."
+      "title": "Wait for the Official Window Notice",
+      "detail": "NTA opens a short one-time correction link shortly after registration closes—no email-based ad-hoc edits happen outside that period."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET 2027 Form Correction Guide is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Contact Credentials Stay Locked",
+      "detail": "Registered mobile numbers, email addresses, and permanent/present addresses normally stay frozen to protect account ownership."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Re-Upload Flagged Scans Promptly",
+      "detail": "Watch your portal dashboard for red discrepancy notices covering blurred photos, faded left/right finger impressions, or illegible signatures."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Save Updated Confirmation PDF",
+      "detail": "Any category or language change finishes only after fee differences settle and a fresh confirmation sheet downloads."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET 2027 Form Correction Guide.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET 2027 Form Correction Guide",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET 2027 Form Correction Guide without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Application Guide",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET 2027 Form Correction Guide."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET 2027 Form Correction Guide: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "What You Can Typically Rectify vs What Remains Frozen",
+      "subheading": "Based on recent NTA NEET UG rules — confirm exact 2027 notice",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet 2027 form correction guide, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "During the correction phase, NTA generally locks your registered email ID, mobile number, and identity authentication anchor. Depending on whether you verified via Aadhaar or another ID, edits to candidate name, mother's name, father's name, DOB, and gender may be restricted to strictly one slot or fully locked—inspect the live fields inside neet.nta.nic.in before deciding.",
+        "Category status (UR, EWS, OBC-NCL, SC, ST), sub-category/PwBD declaration, Class 10/12 academic entries, qualifying exam codes, question-paper medium (English/regional bilingual option), and uploaded image replacements (passport photo, postcard photo, signature, left and right hand fingers/thumb impression) are typically adjustable once during the open dates."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Check Your Qualifying Exam Code Carefully",
+          "detail": "Appearing Class 12 students use a different code than droppers or B.Sc. qualifiers—verify your code against the 2027 Information Bulletin table."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet 2027 form correction guide until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Verify State/Domicile Particulars",
+          "detail": "MCC handles 15% All India Quota while state bodies run 85% State Quota, so mismatched state declarations complicate counseling later."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Re-Uploading Finger Impressions, Photos & Signatures Cleanly",
+      "subheading": "Avoiding automatic image-rejection flags",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet 2027 form correction guide requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "A top source of NEET discrepancy alerts involves rushed scans of left and right hand fingers and thumb impressions pressed unevenly onto thin lined notebook paper. Always roll all fingers gently onto a fresh blue/black ink pad, wipe excess ink lightly on tissue so ridge contours remain sharp, and press cleanly onto unlined white paper cropped tightly in even daylight.",
+        "For both passport and postcard (4×6 inch) photographs, keep a clear plain white background, visible ears, no shadows or caps, and neutral expression—verify exact pixel/KB ranges and whether NTA mandates a printed name/date line in the official 2027 bulletin before resizing."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Preview Every Thumbnail After Upload",
+          "detail": "Zoom to 100% on the preview dialog to confirm nothing rotated sideways or got clipped across the top of your head."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Check Fee Differences for Category Changes",
+          "detail": "Switching into a higher-fee tier triggers an extra online balance payment; skipping payment voids the edit entirely."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Exam City & Medium Checks Before Closing the Edit",
+      "subheading": "Preventing avoidable travel or booklet shocks in May",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet 2027 form correction guide, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "Because NEET runs in offline pen-and-paper OMR mode on a single afternoon nationwide, picking the right question-paper medium matters hugely: selecting Hindi or a regional language typically provides a bilingual booklet pairing that language with English, whereas choosing English prints English only. Verify your medium flag one final time before hitting Final Submit.",
+        "Remember also that NTA permits only ONE final submission during the correction window—review a printed checklist of every field aloud with a parent before clicking confirm."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET 2027 Form Correction Guide."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET 2027 Form Correction Guide?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET 2027 Form Correction Guide, and builds a personalized daily timetable."
+      "question": "Are NEET UG 2027 correction dates officially announced yet as of Dec 26, 2026?",
+      "answer": "No. Both the notification/application dates and the correction window remain pending official release on neet.nta.nic.in ahead of the tentative early-May 2027 exam."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Can I change my email ID or phone number during NEET form correction?",
+      "answer": "No, registered mobile numbers and email addresses stay permanently locked under standard NTA procedures—keep those SIM cards and inboxes active through counseling."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What happens if I miss the discrepancy window for a blurred photo notice?",
+      "answer": "Unresolved photo flags can place your admit card on hold. Log into neet.nta.nic.in weekly after submitting so you catch email/SMS alerts immediately."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Should I create a second NEET form if I made a big mistake?",
+      "answer": "Never. Submitting duplicate NEET applications violates NTA rules and can trigger cancellation of all entries—use the official correction window or contact NTA helpdesk instead."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA NEET-UG Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://neet.nta.nic.in/",
+      "note": "Official NTA site for NEET-UG information bulletins, applications, and results."
+    },
+    {
+      "label": "National Medical Commission (NMC) Official Website",
+      "url": "https://www.nmc.org.in/",
+      "note": "Official NEET-UG syllabus notifications and medical education regulations."
     }
   ]
 };

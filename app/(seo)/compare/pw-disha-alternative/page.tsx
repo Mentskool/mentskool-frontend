@@ -12,16 +12,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 
 export const metadata: Metadata = {
-  title: "PW Disha Alternative & Honest Review (2027/2028) — 1:1 Attention vs Mass Batches",
+  title: "PW Disha Alternative & Honest Review (2027/2028)",
   description:
     "Looking for a PW Disha mentorship alternative? Compare true 1:1 face-to-face attention from IIT & AIIMS rankers, capped 30-student cohorts, and weekly verified accountability scoring.",
-  keywords: [
-    "PW Disha mentorship review",
-    "PW Disha alternative",
-    "Physics Wallah Disha mentorship",
-    "PW Disha vs private mentor",
-    "best 1 on 1 JEE NEET mentorship",
-  ],
+  keywords: ["PW Disha mentorship review", "PW Disha alternative", "Physics Wallah Disha mentorship", "PW Disha vs private mentor", "best 1 on 1 JEE NEET mentorship"],
   alternates: {
     canonical: "https://mentskool.com/compare/pw-disha-alternative",
   },

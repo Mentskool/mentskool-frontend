@@ -26,20 +26,10 @@ import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "NEET 2027 Mentorship Program — Roadmap to 680+ & AIIMS Doctor Guidance",
+  title: "NEET 2027 Mentorship Program",
   description:
     "Targeting NEET-UG 2027? Get dedicated 1-on-1 mentorship from top AIIMS & premier GMC rankers. Month-by-month NCERT blueprint, high-yield chapter matrix, daily time-blocking timetables, and 680+ score strategy.",
-  keywords: [
-    "NEET 2027 mentorship",
-    "NEET 2027 study plan with mentor",
-    "NEET 2027 roadmap to 680",
-    "NEET 2027 high weightage chapters",
-    "NEET dropper mentorship 2027",
-    "1 on 1 NEET personal mentor",
-    "AIIMS doctor mentorship for NEET",
-    "best mentor for NEET 2027",
-    "NEET 2027 timetable for repeaters",
-  ],
+  keywords: ["NEET 2027 mentorship", "NEET 2027 study plan with mentor", "NEET 2027 roadmap to 680", "NEET 2027 high weightage chapters", "NEET dropper mentorship 2027", "1 on 1 NEET personal mentor", "AIIMS doctor mentorship for NEET", "best mentor for NEET 2027", "NEET 2027 timetable for repeaters"],
   alternates: {
     canonical: "https://mentskool.com/neet-mentorship-2027",
   },

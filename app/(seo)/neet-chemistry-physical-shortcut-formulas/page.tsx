@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchB1Extensions } from "@/lib/seo/extensions/batchB1";
 
 export const metadata: Metadata = {
-  title: "NEET Physical Chemistry Speed Formulas & Hacks: Master Mole, pH & Electrochemistry",
+  title: "NEET Physical Chemistry Speed Formulas & Hacks",
   description:
     "Master fast Physical Chemistry formulas and shortcuts for NEET UG. Rapid pH calculations for weak acids and buffers, Nernst equation $0.0591/n$ hacks, kinetics half-life relations, and solutions density conversions.",
-  keywords: [
-    "neet physical chemistry formulas",
-    "physical chemistry shortcuts neet",
-    "mole concept speed tricks",
-    "fast ph calculation tricks ionic equilibrium",
-    "nernst equation shortcut neet",
-    "chemical kinetics half life shortcut",
-    "how to solve physical chemistry fast neet",
-  ],
+  keywords: ["neet physical chemistry formulas", "physical chemistry shortcuts neet", "mole concept speed tricks", "fast ph calculation tricks ionic equilibrium", "nernst equation shortcut neet", "chemical kinetics half life shortcut", "how to solve physical chemistry fast neet"],
   alternates: {
     canonical: "https://mentskool.com/neet-chemistry-physical-shortcut-formulas",
   },
@@ -80,7 +72,7 @@ const faqs: FaqItem[] = [
   {
     question: "How many questions does Physical Chemistry typically contribute in NEET?",
     answer:
-      "Physical Chemistry accounts for 13 to 15 questions (52 to 60 marks) in NEET. In Section B (choice section), Physical Chemistry numericals often make up 8 to 10 of the 15 questions, making speed formulas essential for capitalizing on optional choices.",
+      "Physical Chemistry accounts for 13 to 15 questions (52 to 60 marks) in NEET. In the updated 180-compulsory-question NEET format (no optional Section B), Physical Chemistry numericals typically account for a substantial share of of the 15 questions, making speed formulas essential for capitalizing on optional choices.",
   },
 ];
 

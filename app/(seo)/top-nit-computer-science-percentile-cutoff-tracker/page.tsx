@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Top NIT Computer Science (CSE) Cutoffs: Percentile & Rank Required for Trichy, Surathkal, Warangal & Rourkela | Mentskool",
-  description: "What percentile guarantees CSE in premier National Institutes of Technology? Review category-wise home state and other state cutoff trends for India's top ",
-  keywords: ["top nit computer science percentile cutoff", "top nit computer science percentile cutoff 2027", "top nit computer science percentile cutoff tracker", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/top-nit-computer-science-percentile-cutoff-tracker",
-  },
-  openGraph: {
-    title: "Top NIT Computer Science (CSE) Cutoffs: Percentile & Rank Required for Trichy, Surathkal, Warangal & Rourkela | Mentskool",
-    description: "What percentile guarantees CSE in premier National Institutes of Technology? Review category-wise home state and other state cutoff trends for India's top ",
-    url: "https://mentskool.com/top-nit-computer-science-percentile-cutoff-tracker",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Top NIT Computer Science Percentile Cutoffs",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "top-nit-computer-science-percentile-cutoff-tracker",
-  "breadcrumbLabel": "Top NIT CSE Percentile Cutoffs",
-  "examFocus": "JEE",
-  "metaTitle": "Top NIT Computer Science (CSE) Cutoffs: Percentile & Rank Required for Trichy, Surathkal, Warangal & Rourkela | Mentskool",
-  "metaDescription": "What percentile guarantees CSE in premier National Institutes of Technology? Review category-wise home state and other state cutoff trends for India's top ",
+  "title": "Top NIT Computer Science (CSE) Cutoffs",
+  "description": "What percentile guarantees CSE in premier National Institutes of Technology? Review category-wise home state and other state cutoff trends for India's top.",
   "keywords": [
     "top nit computer science percentile cutoff",
     "top nit computer science percentile cutoff 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "NIT Trichy, Surathkal, Warangal \u2022 JoSAA Data",
+  "alternates": {
+    "canonical": "https://mentskool.com/top-nit-computer-science-percentile-cutoff-tracker"
+  },
+  "openGraph": {
+    "title": "Top NIT Computer Science (CSE) Cutoffs",
+    "description": "What percentile guarantees CSE in premier National Institutes of Technology? Review category-wise home state and other state cutoff trends for India's top.",
+    "url": "https://mentskool.com/top-nit-computer-science-percentile-cutoff-tracker",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Top NIT Computer Science (CSE) Cutoffs: Percentile & Rank Required for Trichy, Surathkal, Warangal & Rourkela"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "top-nit-computer-science-percentile-cutoff-tracker",
+  "breadcrumbLabel": "Top NIT CSE Percentile Cutoffs",
+  "examFocus": "JEE",
+  "metaTitle": "Top NIT Computer Science (CSE) Cutoffs",
+  "metaDescription": "What percentile guarantees CSE in premier National Institutes of Technology? Review category-wise home state and other state cutoff trends for India's top.",
+  "keywords": [
+    "top nit computer science percentile cutoff",
+    "top nit computer science percentile cutoff 2027",
+    "top nit computer science percentile cutoff tracker",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "NIT Trichy, Surathkal, Warangal • JoSAA Data",
   "h1Prefix": "Top NIT Computer Science (CSE) Cutoffs:",
   "h1Highlight": "Percentile & Rank Required for Trichy, Surathkal, Warangal & Rourkela",
   "heroDescription": "What percentile guarantees CSE in premier National Institutes of Technology? Review category-wise home state and other state cutoff trends for India's top 10 NITs.",
   "serviceTitle": "1:1 NIT Admission Target & Counseling Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "What percentile guarantees CSE in premier National Institutes of Technology? Review category-wise home state and other state cutoff trends for India's top 10 NITs.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "NIT Trichy CSE",
+      "value": "1,373 OS",
+      "hint": "2026 JoSAA Final UR"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "NIT Surathkal",
+      "value": "~1,954 OS",
+      "hint": "2026 JoSAA Final UR"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "NIT Warangal",
+      "value": "~2,581 OS",
+      "hint": "2026 JoSAA Final UR"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "NIT Fee Waiver",
+      "value": "100% / 67%",
+      "hint": "< ₹1L full; ₹1–5L 2/3rd"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Top NIT Computer Science Percentile Cutoffs",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting top nit computer science percentile cutoffs are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering top nit computer science percentile cutoffs requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Realistic Ranks, Quotas & Fee Economics for Flagship NIT CSE",
+  "overviewIntro": "High JEE Main percentiles compress fast past 99.5%. JoSAA 2026 Final benchmarks (OPEN, Gender-Neutral, OS) put NIT Trichy CSE at 1,373, Surathkal ~1,954, and Warangal ~2,581—with Rourkela typically ~3,000–4,200 OS. Verify exact archives on josaa.nic.in since seats and cutoffs shift annually.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Top NIT Computer Science Percentile Cutoffs."
+      "title": "Percentile Compression",
+      "detail": "Above 99.8%ile, a single 0.05%ile slip or two lost marks inside Session 1/2 shifts your CRL by hundreds—deciding Trichy vs Warangal."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Top NIT Computer Science Percentile Cutoffs is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Home State Swing",
+      "detail": "Home State quotas widen closing ranks significantly inside southern/eastern NITs—though competitive states sometimes push HS close to OS."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Female Supernumerary",
+      "detail": "Dedicated female-only seat pools open meaningfully wider ranks across top NIT CSE and IT programs compared with Gender-Neutral tables."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Subsidized Total Cost",
+      "detail": "Full tuition waivers (< ₹1 Lakh income) and 2/3rd waivers (₹1–5 Lakh) hold typical NIT annual outlay around ₹1.25–2.0 Lakh/yr including hostel."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Top NIT Computer Science Percentile Cutoffs.",
-      "deliverables": [
-        "Itemized diagnostic report for Top NIT Computer Science Percentile Cutoffs",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Top NIT Computer Science Percentile Cutoffs without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Cutoffs & Percentiles",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Top NIT Computer Science Percentile Cutoffs."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Top NIT Computer Science Percentile Cutoffs: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Reading 2026 Final Closing Ranks for Trichy, Surathkal, Warangal & Rourkela",
+      "subheading": "Separating Home State, Other State, and adjacent CS-track seats",
       "paragraphs": [
-        "When students and parents face challenges surrounding top nit computer science percentile cutoffs, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "NIT Tiruchirappalli (1,373 OS), NITK Surathkal (~1,954 OS), and NIT Warangal (~2,581 OS) consistently anchor the top tier of NIT+ demand—drawing even candidates who simultaneously clear mid-rank IIT non-circuit branches. Right behind sits NIT Rourkela (indicative ~3,000–4,200 OS range in recent cycles—confirm its exact finalized round PDF on josaa.nic.in), closely contested with MNIT Allahabad, MNIT Jaipur, and NIT Calicut.",
+        "If you miss core CSE narrowly, examine Information Technology (Surathkal IT), Computer Science & Engineering with AI/Data Science specializations, and Mathematics & Computing tracks. Course syllabi overlap substantially with software placements while frequently opening 500 to 1,500 ranks wider."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Verify Exact Seat Filter",
+          "detail": "Always toggle OS vs HS, OPEN vs OBC-NCL/EWS/SC/ST, and Gender-Neutral vs Female-only on josaa.nic.in."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix top nit computer science percentile cutoffs until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Check CSAB Backup",
+          "detail": "Isolated last-minute seats occasionally trickle to csab.nic.in—worth watching if you sit within ~300 ranks of closing."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Converting Rank Targets Into Safe JEE Main Session Strategy",
+      "subheading": "Why raw marks fluctuate across multi-shift normalization",
       "paragraphs": [
-        "Achieving a decisive breakthrough in top nit computer science percentile cutoffs requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Targeting under 1,500–2,500 CRL typically requires sitting roughly around 99.8–99.9+ percentile (varying with total unique applicants appearing on jeemain.nta.nic.in). Because easy shifts push 99.9 percentile sky-high in raw marks while tougher shifts compress it significantly, prepare strictly for maximum accuracy and zero unforced negative slips rather than guessing a rigid target mark like '240'.",
+        "Use Session 1 in January to lock in calm percentile insurance; if your shift yields a small surprise, Session 2 gives a clean second roll using only your strongest normalized score for final CRL computation."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Math Separates 99.5 → 99.9",
+          "detail": "Most toppers max out Chemistry and Physics swiftly; clean speed on 18–20 Math items drives top-2,000 ranks."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Cross-Compare IIITs",
+          "detail": "Keep IIIT Allahabad IT (~4,969–5,029 OS in 2026) and BITS Pilani CSE (308/390 in 2026) on your decision matrix as well."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Why Premier NITs Still Lead on Engineering ROI",
+      "subheading": "Four-year net expense versus competing private options",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to top nit computer science percentile cutoffs, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Compare net outlay calmly: flagship NITs charge ~₹1.25–2.0 Lakh/yr including hostel before waivers—dropping steeply under ₹5 Lakh (two-thirds off) and ₹1 Lakh (zero tuition). Against BITS Pilani's ~₹32–35 Lakh total (2026), families stay debt-free.",
+        "Paired with expansive alumni ecosystems and strong software recruiters, premier NIT CSE remains a standout risk-adjusted degree."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Verify Income Certificates",
+          "detail": "Carry current financial-year family income certificates during physical reporting to activate tuition remission immediately."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Compare Campus Environment",
+          "detail": "Beachfront Surathkal, expansive Trichy, and historic Warangal offer distinct climates and travel routes—visit or talk to seniors before ranking."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Top NIT Computer Science Percentile Cutoffs."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Top NIT Computer Science Percentile Cutoffs?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Top NIT Computer Science Percentile Cutoffs, and builds a personalized daily timetable."
+      "question": "Does 99.7 percentile always secure CSE at NIT Trichy or Surathkal?",
+      "answer": "Not under General Other State—with rising candidate volume, 99.7 percentile can sit past ~4,000+ CRL, whereas Trichy (1,373) and Surathkal (~1,954) require roughly 99.85–99.9+ percentile. Category and Home State pools sit wider."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Is there any fee difference between Home State and Other State NIT students?",
+      "answer": "None whatsoever. Tuition, hostel costs, and central family-income waivers (< ₹1L full, ₹1–5L two-thirds) apply identically across HS and OS entrants."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Should I rank NIT Trichy CSE above mid-tier IIT non-circuit branches?",
+      "answer": "That depends on whether you prefer immediate CS curriculum and software pipelines over the broader IIT ecosystem, branch-exploration options, and alumni network—neither choice is objectively wrong."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Where can I inspect official past-year category-wise NIT CSE cutoffs?",
+      "answer": "Review finalized Opening–Closing Rank tables directly inside https://josaa.nic.in/ and leftover vacancy rounds on https://csab.nic.in/."
     }
   ],
   "relatedLinks": [
@@ -301,8 +194,32 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JoSAA Official Counseling & Cutoff Archive",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening & closing ranks (OR-CR) for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Official Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round vacancy matrices and counseling schedules for NIT+ system seats."
+    },
+    {
+      "label": "Download Free JEE Error Log Template (CSV)",
+      "url": "/downloads/jee-error-log-template.csv",
+      "note": "Opens directly in Excel or Google Sheets for 7-day mistake tracking.",
+      "download": true
+    },
+    {
+      "label": "Download Free JEE Mock Test Analysis Sheet (CSV)",
+      "url": "/downloads/jee-mock-test-analysis-template.csv",
+      "note": "Log subject-wise accuracy, silly errors, and weekly fix chapters.",
+      "download": true
     }
   ]
 };

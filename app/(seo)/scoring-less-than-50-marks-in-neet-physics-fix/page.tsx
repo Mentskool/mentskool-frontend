@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Scoring Less Than 50 Marks in NEET Physics? Complete Fix: The 100-Mark Emergency Triage Plan | Mentskool",
-  description: "Scoring below 50 in Physics is the single biggest reason why 2nd-year droppers miss medical colleges. Follow the emergency triage that bypasses difficult m",
-  keywords: ["scoring less than 50 marks in neet physics fix", "physics less than 50 marks fix", "neet exam strategy guide", "neet 2027 high score blueprint", "neet 1 on 1 personal mentor", "neet topper error reduction"],
-  alternates: {
-    canonical: "https://mentskool.com/scoring-less-than-50-marks-in-neet-physics-fix",
+  "title": "Scoring Less Than 50 Marks in NEET Physics? Complete Fix",
+  "description": "Scoring below 50 in Physics is the single biggest reason why 2nd-year droppers miss medical colleges.",
+  "keywords": [
+    "scoring less than 50 marks in neet physics fix",
+    "physics less than 50 marks fix",
+    "neet exam strategy guide",
+    "neet 2027 high score blueprint",
+    "neet 1 on 1 personal mentor",
+    "neet topper error reduction"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/scoring-less-than-50-marks-in-neet-physics-fix"
   },
-  openGraph: {
-    title: "Scoring Less Than 50 Marks in NEET Physics? Complete Fix: The 100-Mark Emergency Triage Plan | Mentskool",
-    description: "Scoring below 50 in Physics is the single biggest reason why 2nd-year droppers miss medical colleges. Follow the emergency triage that bypasses difficult m",
-    url: "https://mentskool.com/scoring-less-than-50-marks-in-neet-physics-fix",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Scoring Less Than 50 Marks in NEET Physics? Complete Fix",
+    "description": "Scoring below 50 in Physics is the single biggest reason why 2nd-year droppers miss medical colleges.",
+    "url": "https://mentskool.com/scoring-less-than-50-marks-in-neet-physics-fix",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 100-Mark Emergency Triage Plan",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Scoring Less Than 50 Marks in NEET Physics? Complete Fix: The 100-Mark Emergency Triage Plan"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "scoring-less-than-50-marks-in-neet-physics-fix",
   "breadcrumbLabel": "Physics Less Than 50 Marks Fix",
   "examFocus": "NEET",
-  "metaTitle": "Scoring Less Than 50 Marks in NEET Physics? Complete Fix: The 100-Mark Emergency Triage Plan | Mentskool",
-  "metaDescription": "Scoring below 50 in Physics is the single biggest reason why 2nd-year droppers miss medical colleges. Follow the emergency triage that bypasses difficult m",
+  "metaTitle": "Scoring Less Than 50 Marks in NEET Physics? Complete Fix",
+  "metaDescription": "Scoring below 50 in Physics is the single biggest reason why 2nd-year droppers miss medical colleges.",
   "keywords": [
     "scoring less than 50 marks in neet physics fix",
     "physics less than 50 marks fix",
@@ -47,235 +54,116 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The 100-Mark Emergency Triage Plan",
   "heroDescription": "Scoring below 50 in Physics is the single biggest reason why 2nd-year droppers miss medical colleges. Follow the emergency triage that bypasses difficult mechanics and banks 100+ marks from high-yield topics.",
   "serviceTitle": "1:1 Physics Less Than 50 Marks Fix Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Scoring below 50 in Physics is the single biggest reason why 2nd-year droppers miss medical colleges. Follow the emergency triage that bypasses difficult mechanics and banks 100+ marks from high-yield topics.",
   "quickStats": [
     {
-      "label": "Target Score Milestone",
-      "value": "650+ / 99%ile",
-      "hint": "Top college cutoff"
+      "label": "Current Score Zone",
+      "value": "< 50 / 180",
+      "hint": "Single biggest rank killer in NEET"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Emergency Rescue Goal",
+      "value": "100–116 / 180",
+      "hint": "26–29 clean solves, ≤3 wrong"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS Doctors"
+      "label": "Safe Chapter Core",
+      "value": "10 Accessible Units",
+      "hint": "Zero heavy Rotational/Fluid drag"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "NEET 2027 Pattern",
+      "value": "45 Compulsory Qs",
+      "hint": "180 min total, +4 / -1, no Section B"
     }
   ],
-  "overviewHeading": "Why Traditional Methods Fail in Physics Less Than 50 Marks Fix",
-  "overviewIntro": "In conventional coaching classrooms across India, students dealing with physics less than 50 marks fix are subjected to passive lectures, mass test rankings, and public anxiety. Empirical examination of top rankers reveals that modern physics (atoms, nuclei, dual nature - 25 marks), current electricity (15 marks), thermal properties & thermodynamics (15 marks), semiconductors (12 marks), units & error (8 marks) requires personalized diagnostic analysis, rapid error correction, and step-by-step problem solving. The table below illustrates why 1-on-1 mentorship consistently yields superior outcomes.",
+  "overviewHeading": "Emergency Rescue for Sub-50 NEET Physics: Banking 100+ Without Heroic Mechanics",
+  "overviewIntro": "Scoring under 50/180 in Physics sinks thousands of strong droppers who already hold 325+ in Biology and 140+ in Chemistry—totaling ~510 instead of a Government MBBS seat near 630–650+. Here is the liberating truth: under NEET 2027 (180 compulsory MCQs in 180 minutes, 45 Physics Qs), you do NOT need to conquer Rotational Dynamics, tough Collisions, or AC phasor puzzles. Securing just 26–27 accurate picks out of 45—while leaving 15 hard questions blank—immediately doubles your score past 100!",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Mass Lectures",
-      "detail": "Mass batches assume all 120 students have identical learning bottlenecks. A dedicated AIIMS Doctor Mentor audits your exact rough work to verify whether errors in Direct formula sheet without complex derivations arise from conceptual gaps or time-pressure slips."
+      "title": "Why Sub-50 Happens Repeatedly",
+      "detail": "Sub-50 scorers almost always combine passive note re-reading, zero timed blank-sheet practice, and 10+ reckless -1 guesses at minute 165."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central barrier is getting bogged down in rotational motion and center of mass for 3 weeks, scoring 0 marks from them on exam day. Rather than superficial motivational cliches, 1-on-1 mentorship breaks this obstacle into clear daily micro-milestones."
+      "title": "The 10-Chapter Survival Shield",
+      "detail": "Modern Physics, Semiconductors, EM Waves, Units/Errors, Current basics, Gravitation, KTG/Thermo, Electrostatics basics, Ray Optics, SHM."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship requires you to articulate your reasoning live, cementing long-term active memory."
+      "title": "Mandatory Zero-Guess Contract",
+      "detail": "Right now, 20 right + 12 wrong scores 68; 20 right + 0 wrong scores 80! Leaving tough questions blank protects hard-won Bio/Chem marks."
     },
     {
-      "title": "Continuous Accountability & Weekly Audits",
-      "detail": "Without external accountability, self-study schedules collapse into procrastination. Your mentor conducts weekly reviews of your error notebooks, study hours, and mock test post-mortems."
+      "title": "60-Minute Sacred Physics Window",
+      "detail": "Trim sloppy Biology/Chemistry overthinking so Physics never starts at minute 145 with sweaty hands and 35 rushed seconds per prompt."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily routine to uncover hidden vulnerabilities in Direct formula sheet without complex derivations and Basic trigonometry and graph reading tools.",
-      "deliverables": [
-        "Itemized diagnostic audit of Physics Less Than 50 Marks Fix",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with peak energy hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Core Reconstruction & Speed Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Modern Physics (Atoms, Nuclei, Dual Nature - 25 marks), Current Electricity (15 marks), Thermal Properties & Thermodynamics (15 marks), Semiconductors (12 marks), Units & Error (8 marks).",
-      "deliverables": [
-        "Mastery of core concepts in Direct formula sheet without complex derivations and Basic trigonometry and graph reading tools",
-        "Creation of a physical Error Vault / Mistake Notebook",
-        "Timed 45-minute problem-solving sprints without solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Advanced Application & Mock Calibration",
-      "description": "Transition from single-concept practice to mixed multi-chapter questions and full-length exam simulations under strict NTA conditions.",
-      "deliverables": [
-        "Full-length timed mock tests with itemized mistake classification",
-        "Elimination of recurring calculation and reading slips",
-        "Pacing calibration: under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Peak Performance & Exam Hall Strategy",
-      "description": "Consolidation of high-frequency formulas, memorized reaction maps, and mental resilience drills to guarantee peak performance on test day.",
-      "deliverables": [
-        "Final 1-page formula summaries and NCERT exception sheets",
-        "Psychological de-escalation protocols for handling difficult question streaks",
-        "Final strategy calibration with your personal mentor"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Precision",
-      "genericCoaching": "Generic percentage scores without granular classification of conceptual, calculation, or reading errors.",
-      "mentskool1on1": "Line-by-line inspection of your rough work to pinpoint the exact failure point in Direct formula sheet without complex derivations."
-    },
-    {
-      "aspect": "Pacing & Customization",
-      "genericCoaching": "Strict syllabus schedule dictated by top batch pace, leaving behind students who fall sick or struggle.",
-      "mentskool1on1": "100% personalized pacing designed around your exact strengths, target score, and available daily hours."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Waiting in 30-student queues at coaching doubt counters for brief 2-minute formula explanations.",
-      "mentskool1on1": "Private screen-sharing video sessions where your mentor breaks down multi-step logic from first principles."
-    },
-    {
-      "aspect": "Behavioral Accountability",
-      "genericCoaching": "Zero tracking of daily study hours, phone screentime, or emotional burnout between tests.",
-      "mentskool1on1": "Weekly check-ins, study habit tracking, and direct parental alignment to maintain unshakeable focus."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Understanding the Anatomy of Physics Less Than 50 Marks Fix",
-      "subheading": "Deconstructing Common Misconceptions and Exam Realities",
+      "heading": "Why Re-Reading Notes Keeps Droppers Stuck Under 50—And the 10-Chapter Reset",
+      "subheading": "Escaping the 'I understand in class, blank in mock' loop permanently",
       "paragraphs": [
-        "In the high-stakes environment of NEET-UG, many students spend months working relentlessly without realizing that their core methodology is fundamentally flawed. When tackling physics less than 50 marks fix, traditional advice often emphasizes brute-force memorization and passive video watching. However, top percentile rankers view this topic through an analytical lens: breaking down complex concepts into verifiable rules and systematic problem-solving heuristics.",
-        "The central bottleneck is that getting bogged down in rotational motion and center of mass for 3 weeks, scoring 0 marks from them on exam day. When students encounter friction in Direct formula sheet without complex derivations, their natural instinct is either to avoid the chapter entirely or to copy solutions passively. In a competitive examination where single-mark differences alter college allotments by thousands of ranks, this passive approach is fatal. What is required instead is hands-on problem practice: testing assumptions, sketching flowcharts, and applying concepts under strict time limits.",
-        "Personalized 1-on-1 mentorship replaces guesswork with scientific structure. By auditing your specific problem attempts in real time, a dedicated AIIMS Doctor Mentor identifies whether your errors stem from foundational knowledge deficits, misreading of question constraints, or algebraic execution errors. This precision intervention saves dozens of hours of futile study and directly accelerates score improvement."
+        "If you read a topper's Physics notes three times and still score 42/180, your brain is confusing RECOGNITION ('oh yes, V = IR looks familiar') with EXECUTION (picking the formula unprompted and converting mA to A under a timer). Stop attending 8-hour passive marathon lectures starting today! Print ONE clean sheet listing the active formulas of just 10 ultra-accessible chapters—leaving deleted topics (Communication Systems, transistors/amplifiers, Davisson-Germer) firmly out: (1) Units, Dimensions & Vernier/Screw Gauge Errors, (2) Kinematics 1D graphs & Projectile ranges, (3) Gravitation (g variation, escape/orbital speed), (4) KTG + First-Law Thermodynamics/Carnot, (5) SHM/Pendulum + Organ Pipes.",
+        "Add the five Class 12 rescue engines: (6) Current Electricity (Ohm's, resistors, bulbs, internal resistance, Wheatstone), (7) Electrostatics & Capacitors (Coulomb/E/V point formulas + parallel-plate C), (8) Ray Optics (mirrors/lenses, prism, TIR, microscope basics), (9) EM Waves (spectrum order + c = E/B), and (10) Modern Physics + Semiconductor Diodes & Logic Gates (Dual Nature, Bohr, Nuclear binding energy, NAND/NOR truth tables). Those 10 units reliably place 24 to 28 approachable questions inside every single 45-question NEET paper!"
       ],
       "keyTakeaways": [
         {
-          "title": "Active Reconstruction Over Passive Consumption",
-          "detail": "Watching lectures creates an false sense of confidence; only unassisted timed problem solving creates true neural pathways."
+          "title": "One formula + 25 PYQs rule",
+          "detail": "For every one of those 10 chapters, close notes and solve 25 easy-to-medium 2018–2026 NEET PYQs—re-doing every mistake two days later."
         },
         {
-          "title": "Root Cause Diagnosis",
-          "detail": "Every mistake in Direct formula sheet without complex derivations has an identifiable trigger that can be permanently corrected with targeted drills."
+          "title": "Skip 3 trap chapters temporarily",
+          "detail": "Pause Rotation, Fluid Surface Tension, and tough EMI/Magnetism force-geometry until your mock Physics holds steady above 95/180!"
+        },
+        {
+          "title": "NCERT solved examples gold",
+          "detail": "NTA lifts values and phrasing almost verbatim from NCERT blue-box solved examples—finish every one inside these 10 chapters."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Strategic Framework for Mastery",
-      "subheading": "Building a Robust, Repeatable System for High-Pressure Exams",
+      "heading": "The Two-Pass Rescue Attempt Strategy to Lock 100–115 Every Sunday",
+      "subheading": "Turning 35 panicked minutes into 60 calm, high-accuracy minutes",
       "paragraphs": [
-        "Achieving mastery in modern physics (atoms, nuclei, dual nature - 25 marks), current electricity (15 marks), thermal properties & thermodynamics (15 marks), semiconductors (12 marks), units & error (8 marks) requires a structured 3-stage protocol: Conceptual Stabilization, Timed Execution, and Error Surgery. During Conceptual Stabilization, you must verify that all definitions, core formulas, and boundary assumptions in Direct formula sheet without complex derivations are thoroughly understood. Rather than highlighting textbooks passively, summarize the core theorems on a single blank sheet from memory.",
-        "Once concepts are stabilized, transition immediately to Timed Execution. In NEET-UG, having 10 minutes to solve a problem is meaningless if the actual exam permits only 90 to 120 seconds. Practice with 25-question problem sprints, strictly enforcing zero-peeking at solution manuals. If you cannot make meaningful progress on a problem within 60 seconds, mark it, skip it, and return during your review cycle.",
-        "The final and most crucial pillar is Error Surgery. Every evening, spend 30 minutes transcribing incorrect and skipped questions into your Error Vault. Categorize each error: Was it a Conceptual Deficit, a Calculation Slip, a Question Misinterpretation, or Panic-Induced Guessing? By reviewing this ledger twice a week with your mentor, you systematically eliminate the exact traps that cost you marks."
+        "Train your Sunday mock schedule strictly backwards from the 180-minute bell: finish Biology + bubbling in 45 min, Chemistry + bubbling in 45–50 min, and protect a full 65–70 min for Physics plus 15 min final review. Inside Physics, ban sequential solving! Run Pass 1 (25 min): flip briskly through all 45 questions picking ONLY conceptual statements, dimension checks, logic gates, EM wave facts, graph reads, and 1-step plugs (16–18 clean solves locked immediately!). Run Pass 2 (35 min): calmly execute 9–11 familiar two-step numericals from your 10-chapter shield, checking units (kg, m, s, K, J) twice.",
+        "Stop completely at Q27–Q29 if the remaining items look tangled or unfamiliar. Resisting the urge to gamble on the last 12 intimidating questions prevents the brutal -12 to -16 bleed that drags a 108 score down to 92—or turns 60 back into 44! Pair a steady 105–115 Physics rescue with 340+ Biology and 155+ Chemistry and you stand at 600–615+ total—reopening competitive State Quota Government MBBS doors you thought were gone."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Rule",
-          "detail": "If you cannot identify the governing theorem and setup within 60 seconds, skip the question immediately to preserve momentum."
+          "title": "Check units before bubbling",
+          "detail": "Pause 3 seconds on every numerical to confirm cm→m, g→kg, eV→J, and °C→K—catches half of sub-50 careless negatives."
         },
         {
-          "title": "The Error Ledger Habit",
-          "detail": "Documenting error triggers in an Error Vault reduces recurring mistakes by up to 80% within three weeks."
-        }
-      ]
-    },
-    {
-      "heading": "Exam-Day Psychology and Pacing Optimization",
-      "subheading": "Preventing Cognitive Fatigue and Pressure-Induced Blankouts",
-      "paragraphs": [
-        "Test temperament is often the invisible differentiator between students who score at their potential and those who underperform by 40 to 60 marks. When facing NEET-UG, many test-takers experience sudden adrenaline surges, panic and tunnel vision, and racing thoughts—particularly when confronted with an unfamiliar question in physics less than 50 marks fix.",
-        "To maintain peak cognitive state throughout the multi-hour test, adopt the 3-Round Clockwork Strategy. In Round 1, sweep through the paper solving only the direct, single-step questions you can crack with 100% certainty in under 45 seconds. In Round 2, tackle questions requiring standard 2-step calculations. Reserve Round 3 for lengthier numerical challenges. This structure ensures that easy marks are banked early, establishing calm confidence.",
-        "If you notice cognitive fatigue or panic setting in, execute the physiological sigh: two rapid nasal inhales followed by a prolonged, patient mouth exhale. This immediately reduces sympathetic nervous system arousal, restores prefrontal cortex activity, and clears mental fog within 15 seconds."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "3-Round Attempting Discipline",
-          "detail": "Bank high-confidence easy marks in Round 1 before investing energy into multi-step problems."
+          "title": "Daily 15-question floor",
+          "detail": "Never take a zero-Physics day—even 15 timed PYQs daily builds the calm numerical muscle Biology-first brains crave."
         },
         {
-          "title": "Physiological Reset",
-          "detail": "Two quick nasal inhales followed by a long exhale resets your heart rate and restores analytical focus during exam hall anxiety."
-        }
-      ]
-    },
-    {
-      "heading": "Long-Term Retention and Weekly Habit Architecture",
-      "subheading": "Maintaining High Energy and Consistent Output Across the Preparation Journey",
-      "paragraphs": [
-        "Competitive exam preparation is a marathon where consistency consistently defeats sporadic 14-hour study sprints. To sustain elite focus without burning out while managing physics less than 50 marks fix, organize your study day into 90-minute focused study blocks separated by 15-minute active recovery breaks.",
-        "During focus blocks, your smartphone must be physically placed in another room with all notifications silenced. Deep problem solving in Basic trigonometry and graph reading tools demands undivided working memory. When you divide attention between social media notifications and physics calculations, cognitive switching penalties degrade problem-solving speed by over 30%.",
-        "Your weekly schedule must also incorporate mandatory active recall sessions. Instead of re-reading chapters, utilize flashcards or blank-sheet retrieval drills. Schedule a weekly 1-on-1 video session with your AIIMS Doctor Mentor to review completed DPPs, audit mock score trajectories, and recalibrate goals for the upcoming week."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work in 90-minute distraction-free blocks with physical phone isolation to achieve deep cognitive engagement."
-        },
-        {
-          "title": "External Accountability",
-          "detail": "Weekly audits with a verified ranker provide the behavioral guardrails necessary to maintain relentless consistency."
+          "title": "Scorecard math reality",
+          "detail": "27 right + 3 wrong + 15 blank = 105/180. That simple arithmetic turns a dreaded rank-killer into a seat-saving score!"
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from premier institutes who mastered your exact target exam and match your academic learning style."
-    },
-    {
-      "step": "02",
-      "title": "Choose an Open Slot",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits seamlessly around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Upload Diagnostic Materials",
-      "description": "Share your recent mock test scorecards, rough work samples, and top 3 academic pain points for your mentor to pre-analyze."
-    },
-    {
-      "step": "04",
-      "title": "Execute Your Strategy Plan",
-      "description": "Join the private 1-on-1 video session, receive your customized 30-day comeback blueprint, and begin your score transformation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me improve in Physics Less Than 50 Marks Fix?",
-      "answer": "Most students experience immediate relief and clarity during the very first 45-minute diagnostic session, as their mentor identifies hidden error triggers and establishes an exact daily study blueprint. Within 14 to 21 days of disciplined execution, students consistently report measurable score increases and reduced test anxiety."
+      "question": "Is jumping from 40/180 to 105/180 in NEET Physics possible without mastering Mechanics?",
+      "answer": "Yes. Modern Physics, Logic Gates/Diodes, EM Waves, Units/Errors, Current Electricity, Ray Optics, KTG/Thermo, Gravitation, and basic Electrostatics/Capacitors carry 24–28 approachable questions—enough to clear 100+ with strong accuracy while skipping heavy Rotation."
     },
     {
-      "question": "Is this strategy session helpful if I am already enrolled in an offline coaching institute?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students attend offline coaching institutes (Allen, Aakash, FIITJEE). Your mentor will audit which coaching materials and lectures are truly benefiting you and which are causing unproductive fatigue, helping you optimize your self-study hours."
+      "question": "Why do I get 3–4 times more negative marks in Physics than in Biology?",
+      "answer": "Unit mismatches, sign flips, and late-exam desperation guessing around minute 165. Leaving 15 genuinely confusing Physics questions blank saves 12–15 points immediately compared to wild 50/50 guessing."
     },
     {
-      "question": "Will I speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool never uses sales counselors or junior coordinators for academic sessions. Every 1-on-1 consultation is conducted personally by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the competitive exam."
+      "question": "How long does this 10-chapter rescue blueprint take to show results in full mocks?",
+      "answer": "Most disciplined students studying 2.5–3 active problem-solving hours per day see mock scores move from 35–48 into 75–90 within 3–4 weeks, and past 100–115 within 6–8 weeks."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy call?",
-      "answer": "Yes, parents are warmly invited to participate, especially in the opening 10 minutes and concluding 15 minutes of the session. Your mentor will share objective insights on realistic cutoffs, marks trends, and how to create a supportive home study environment."
-    },
-    {
-      "question": "What documents or materials should I prepare before attending the session?",
-      "answer": "To get the highest value from your session, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Should I drop my dream of a Government MBBS seat if Physics is still my weak subject?",
+      "answer": "No! Remember India has ~63,296 Government MBBS seats (~1,36,939 total across 823 colleges per NMC 2026). Pairing 345+ Bio + 160 Chem with a steady, panic-free 110–125 Physics reaches 615–630+—keeping State Quota MBBS realistically alive!"
     }
   ],
   "relatedLinks": [
@@ -294,6 +182,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

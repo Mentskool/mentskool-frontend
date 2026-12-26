@@ -12,18 +12,10 @@ import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "MentorKhoj Alternative & Review (2027/2028) — Dedicated Rankers vs Hourly Marketplace",
+  title: "MentorKhoj Alternative & Review (2027/2028)",
   description:
     "Comparing MentorKhoj with Mentskool? See why JEE & NEET aspirants choose Mentskool for continuous 1-on-1 mentorship by IIT & AIIMS rankers with daily accountability, instead of booking one-off hourly calls.",
-  keywords: [
-    "MentorKhoj alternative",
-    "MentorKhoj review",
-    "MentorKhoj JEE",
-    "MentorKhoj NEET",
-    "MentorKhoj vs Mentskool",
-    "best 1 on 1 mentorship platform India",
-    "continuous JEE mentorship vs hourly sessions",
-  ],
+  keywords: ["MentorKhoj alternative", "MentorKhoj review", "MentorKhoj JEE", "MentorKhoj NEET", "MentorKhoj vs Mentskool", "best 1 on 1 mentorship platform India", "continuous JEE mentorship vs hourly sessions"],
   alternates: {
     canonical: "https://mentskool.com/compare/mentorkhoj-alternative",
   },

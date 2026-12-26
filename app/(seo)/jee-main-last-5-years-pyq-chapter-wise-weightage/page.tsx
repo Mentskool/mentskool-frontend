@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main Last 5 Years PYQ Chapter-Wise Weightage: The High-Yield Physics, Chem & Maths Table | Mentskool",
-  description: "Stop guessing which chapters to prioritize. Detailed analysis of 50+ NTA shift papers showing the exact question counts, marks distribution, and recurring ",
-  keywords: ["jee main last 5 years pyq chapter wise weightage", "jee main 5-year pyq weightage", "jee exam strategy guide", "jee 2027 preparation plan", "jee 1 on 1 mentor call", "jee topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-last-5-years-pyq-chapter-wise-weightage",
+  "title": "JEE Main Last 5 Years PYQ Chapter-Wise Weightage",
+  "description": "Analyze 50+ NTA JEE Main shifts: typical PCM chapter-wise question counts, post-rationalisation weight shifts, and how to turn weightage into study hours.",
+  "keywords": [
+    "jee main last 5 years pyq chapter wise weightage",
+    "jee main 5-year pyq weightage",
+    "jee exam strategy guide",
+    "jee 2027 preparation plan",
+    "jee 1 on 1 mentor call",
+    "jee topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-last-5-years-pyq-chapter-wise-weightage"
   },
-  openGraph: {
-    title: "JEE Main Last 5 Years PYQ Chapter-Wise Weightage: The High-Yield Physics, Chem & Maths Table | Mentskool",
-    description: "Stop guessing which chapters to prioritize. Detailed analysis of 50+ NTA shift papers showing the exact question counts, marks distribution, and recurring ",
-    url: "https://mentskool.com/jee-main-last-5-years-pyq-chapter-wise-weightage",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main Last 5 Years PYQ Chapter-Wise Weightage",
+    "description": "Analyze 50+ NTA JEE Main shifts: typical PCM chapter-wise question counts, post-rationalisation weight shifts, and how to turn weightage into study hours.",
+    "url": "https://mentskool.com/jee-main-last-5-years-pyq-chapter-wise-weightage",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The High-Yield Physics, Chem & Maths Table",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main Last 5 Years PYQ Chapter-Wise Weightage: The High-Yield Physics, Chem & Maths Table"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-last-5-years-pyq-chapter-wise-weightage",
   "breadcrumbLabel": "JEE Main 5-Year PYQ Weightage",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Last 5 Years PYQ Chapter-Wise Weightage: The High-Yield Physics, Chem & Maths Table | Mentskool",
-  "metaDescription": "Stop guessing which chapters to prioritize. Detailed analysis of 50+ NTA shift papers showing the exact question counts, marks distribution, and recurring ",
+  "metaTitle": "JEE Main Last 5 Years PYQ Chapter-Wise Weightage",
+  "metaDescription": "Analyze 50+ NTA JEE Main shifts: typical PCM chapter-wise question counts, post-rationalisation weight shifts, and how to turn weightage into study hours.",
   "keywords": [
     "jee main last 5 years pyq chapter wise weightage",
     "jee main 5-year pyq weightage",
@@ -47,235 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The High-Yield Physics, Chem & Maths Table",
   "heroDescription": "Stop guessing which chapters to prioritize. Detailed analysis of 50+ NTA shift papers showing the exact question counts, marks distribution, and recurring topics across PCM.",
   "serviceTitle": "1:1 JEE Main 5-Year PYQ Weightage Strategy & Guidance Call",
-  "serviceDescription": "Review your preparation and build a personalized 30-day comeback plan with an IITian Senior Mentor.",
+  "serviceDescription": "Stop guessing which chapters to prioritize. Detailed analysis of 50+ NTA shift papers showing the exact question counts, marks distribution, and recurring topics across PCM.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college cutoff"
+      "label": "Sample Pool",
+      "value": "50+ Shifts",
+      "hint": "Multi-year NTA trend lens"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Per Subject",
+      "value": "25 Qs",
+      "hint": "20 MCQ + 5 compulsory numericals"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Inflection",
+      "value": "Post-2024",
+      "hint": "Dropped units pushed weight up"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Read Mode",
+      "value": "Ranges",
+      "hint": "Single shifts swing ±2 Qs"
     }
   ],
-  "overviewHeading": "Why Most Aspirants Struggle with JEE Main 5-Year PYQ Weightage",
-  "overviewIntro": "In coaching institutes across India, students preparing for jee main 5-year pyq weightage often get overwhelmed by massive formula booklets, confusing advice, and high-pressure test series. Top rankers crack chapter weightage trends: modern physics, coordination compounds, vector 3d, and matrices leading the high-yield question charts not by solving 500 random problems, but by following a step-by-step method: identifying the exact question patterns NTA repeats, fixing silly calculation slips, and managing time efficiently. The comparison below shows how personal 1-on-1 mentorship gives you the exact blueprint you need.",
+  "overviewHeading": "Reading Chapter Weightage After Syllabus Rationalisation",
+  "overviewIntro": "Raw 5-year sums blur pre-2024 full-syllabus shifts with current rationalised papers. Use these shift-normalized ranges per 25-question subject section to weight weekly study hours accurately.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Random Lecture Watching",
-      "detail": "Watching more video lectures rarely fixes mistakes. An IITian Senior Mentor reviews your rough work to pinpoint whether slips in Class 11 & 12 NCERT PCM Syllabus come from formula confusion, calculation errors, or rushing."
+      "title": "Post-Cut Redistribution",
+      "detail": "Cutting 8+ Chemistry units shifted 2–4 extra slots toward Coordination, GOC, d/f-Block, Modern, and Optics."
     },
     {
-      "title": "Fixing the Real Obstacle",
-      "detail": "For most students, the hardest part is wasting weeks on low-weightage chapters while leaving topics that guarantee 15+ questions half-prepared. Your mentor breaks this down into simple daily tasks so you know exactly what to study every morning."
+      "title": "Zero Fixed Quotas",
+      "detail": "An average-2 chapter legitimately prints 0 in one shift and 4 in another."
     },
     {
-      "title": "Smart Problem Solving",
-      "detail": "Instead of passively copying teacher solutions, you practice solving problems out loud with your mentor, building real exam-hall speed and confidence."
+      "title": "ROI Over Raw Count",
+      "detail": "Divide expected questions by hours needed: Statistics beats sprawling chapters easily."
     },
     {
-      "title": "Weekly Tracking & Accountability",
-      "detail": "Without regular check-ins, study schedules quickly fall apart. Your mentor tracks your daily study hours, mock scores, and question logs every week to ensure steady improvement."
+      "title": "Active Bulletin Check",
+      "detail": "Confirm current unit lists via jeemain.nta.nic.in before archiving chapters."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor reviews your recent test papers, formula sheets, and study habits to find the exact gaps in Class 11 & 12 NCERT PCM Syllabus and Previous 5 Years Question Bank.",
-      "deliverables": [
-        "Itemized diagnostic review of JEE Main 5-Year PYQ Weightage",
-        "Identification of top 3 recurring error patterns",
-        "Custom daily timetable built around your most productive hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & PYQ Mastery",
-      "description": "Targeted practice of the most frequent question types in Chapter weightage trends using verified previous years' papers.",
-      "deliverables": [
-        "Mastery of high-frequency questions in Class 11 & 12 NCERT PCM Syllabus and Previous 5 Years Question Bank",
-        "Setting up your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Full Exam Timing & Accuracy Surgery",
-      "description": "Practicing full-length exam papers under real NTA timing rules to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Cutting down silly calculation and reading mistakes",
-        "Hitting a smooth pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision & Exam-Day Strategy",
-      "description": "Locking down high-yield formulas, short notes, and calm exam-hall tactics to ensure you score at your maximum potential.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple calming techniques for handling tough question streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Shows only your total marks and rank without explaining why you lost marks.",
-      "mentskool1on1": "Reviews your rough paper line by line to identify why you slipped in Class 11 & 12 NCERT PCM Syllabus."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "Rigid coaching batch schedule that leaves you behind if you get sick or have school exams.",
-      "mentskool1on1": "A completely flexible daily timetable built around your strengths and target score."
-    },
-    {
-      "aspect": "Doubt Solving",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute answer.",
-      "mentskool1on1": "Private 1-on-1 video call where your mentor walks you through the concept step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "No one checks whether you completed your daily homework or stayed on track.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Reality of JEE Main 5-Year PYQ Weightage in Competitive Exams",
-      "subheading": "What Actually Works vs What Coaching Institutes Promise",
+      "heading": "Physics & Chemistry Per-25-Question Typical Ranges",
+      "subheading": "Post-rationalisation averages across multi-shift NTA data",
       "paragraphs": [
-        "Preparing for JEE Advanced & Main is not about solving every complex reference book available in the market. In jee main 5-year pyq weightage, thousands of sincere students study 10 hours a day yet see their marks stagnate because they focus on the wrong things. They get bogged down in obscure formulas while NTA examiners repeatedly ask questions based on core concepts and standard PYQ patterns.",
-        "The main problem is that wasting weeks on low-weightage chapters while leaving topics that guarantee 15+ questions half-prepared. When students get stuck on Class 11 & 12 NCERT PCM Syllabus, they often panic and jump from one YouTube lecture to another without practicing questions on paper. In a timed examination where every single question counts toward your dream college, passive video watching will not build problem-solving speed. You need hands-on problem practice under real exam conditions.",
-        "This is where talking directly with an IITian Senior Mentor makes an enormous difference. A mentor who recently cracked the exam with an AIR < 500 can look at your test paper, show you which questions you should have skipped, and help you lock in guaranteed marks with simple, repeatable rules."
+        "Physics: Modern/Atoms/Nuclei (2–3), Current Electricity (2), Electrostatics/Capacitance (2), Magnetism/EMI/AC (2–3), Ray/Wave Optics (2–3), Mechanics core (6–8), Thermo/KTG (2), Solids/Fluids/SHM/Waves (2–3), Units/Experiments (1–2), diode/gate Semiconductors (1). Communication Systems, transistors/amplifiers, Davisson-Germer removed.",
+        "Chemistry (~8–9 each branch): Physical (Thermo, Electrochem, Kinetics, Solutions, Equilibrium, Mole/Atomic); Inorganic (Bonding, Coordination, d/f-Block, Periodicity, trimmed p-Block trends); Organic (GOC/Isomerism, Hydrocarbons, Halides, Oxygen/Nitrogen groups, Biomolecules, qualitative tests). Dropped: States, Surface, Hydrogen, s-Block, Metallurgy, Environmental, Polymers, Everyday Life."
       ],
       "keyTakeaways": [
         {
-          "title": "Focus on High-Frequency Question Models",
-          "detail": "Over 70% of NTA questions follow predictable patterns from past 5 years' papers."
+          "title": "Section B Hubs",
+          "detail": "Physical Chemistry plus Physics Circuits/Optics/Modern fill over half of compulsory numericals."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of video."
+          "title": "Weekend Floors",
+          "detail": "Units/Dimensions, Logic Gates, and Biomolecules yield 8–12 marks for minimal hours."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Scores",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Mathematics Distribution Across 25 Questions",
+      "subheading": "Spotting high-certainty anchors versus chained time sinks",
       "paragraphs": [
-        "To master chapter weightage trends, you need a simple 3-part routine: Concept Check, Timed Sprints, and Mistake Logs. First, do a rapid concept check on Class 11 & 12 NCERT PCM Syllabus. Write down the core formulas and boundary conditions on a single sheet without looking at your notes. If you can't write it from memory, you don't truly know it yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without looking at the answer key. If you cannot figure out the method within 60 seconds, circle the question, move on, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Vectors & 3D (3–4 — top standalone Maths cluster), Matrices & Determinants (2–3), Sequences (1–2), Binomial/PnC/Probability (3), Differential Calculus (3–4), Integral/Area/DE (4–5), Coordinate Lines/Circles/Conics (3–4), Quadratic/Complex/Trig/Statistics (3).",
+        "Because Maths routinely chains two chapters per question, pair weightage with speed: prioritize Vectors/3D, Matrices, Sequences, Statistics, Binomial, and linear DEs before obscure integration tricks."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you don't know the setup within 60 seconds, skip immediately. Never let one tough question steal time from easy ones."
+          "title": "Statistics Consistency",
+          "detail": "Nearly one clean mean/variance item appears every slot—master in one afternoon."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "3D Focus Shift",
+          "detail": "With planes largely cut, skew-line shortest distance and line reflection dominate."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Turning Weightage Into Weekly Study Hours",
+      "subheading": "A simple 3-tier priority score beating raw bar charts",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you don't have a clear strategy. When taking JEE Advanced & Main, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve the standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle the longer questions if time permits. This ensures you never miss out on easy marks.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Rank every chapter by Expected Qs × (1 − Current Accuracy) ÷ Hours Needed. That stops over-studying already-strong favorites while accelerating weak 3-question pillars.",
+        "Inside the final 60 days, split time 55% Tier-1 repair/PYQs, 30% Tier-2 breadth (protecting compulsory numericals), and 15% compact 1-question scorers."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "No Silent Skipping",
+          "detail": "Mandatory Section B penalizes leaving medium clusters untouched."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking JEE Advanced & Main is about daily consistency, not pulling all-nighters. To master jee main 5-year pyq weightage while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your IITian Senior Mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Weekly Refresh",
+          "detail": "Update personal accuracy figures after every Sunday mock analysis."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with JEE Main 5-Year PYQ Weightage?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in jee main 5-year pyq weightage, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Why do 2021–2023 charts disagree with 2024–2026 distributions?",
+      "answer": "Earlier papers carried 90 questions plus deleted units (Surface, Polymers, Everyday Life, s-Block, Metallurgy, Hydrogen, Communication, transistors); cuts boosted remaining cores."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Which subject varies most from shift to shift?",
+      "answer": "Physics mechanics and Organic functional groups rotate noticeably, while Vectors/3D, Modern Physics, Coordination, and Bonding remain steadier."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Should 1-question chapters be skipped automatically?",
+      "answer": "Never skip fast 1-question wins like Statistics, Units, Logic Gates, or Biomolecules—their marks-per-hour ratio tops the chart."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Does JEE Advanced share this same weightage profile?",
+      "answer": "No—IIT Delhi's JEE Advanced (May 23, 2027) blends multiple units per question with its own broader syllabus."
     }
   ],
   "relatedLinks": [
@@ -298,6 +196,23 @@ const config: BookCallPageConfig = {
     {
       "label": "Free 1:1 Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Information Bulletin & Syllabus)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Download the official JEE Main bulletin, syllabus PDF, city slip, and admit card directly from NTA."
+    },
+    {
+      "label": "NTA Official Public Notices & Calendars",
+      "url": "https://nta.ac.in/",
+      "note": "Official exam schedule circulars and updates."
+    },
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 textbooks free from NCERT."
     }
   ]
 };

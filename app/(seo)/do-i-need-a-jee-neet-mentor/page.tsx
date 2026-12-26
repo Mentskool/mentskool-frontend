@@ -21,17 +21,10 @@ import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "Do I Need a JEE/NEET Mentor? 10-Minute Honest Self-Check | Mentskool",
+  title: "Do I Need a JEE/NEET Mentor? 10-Minute Honest Self-Check",
   description:
     "Already enrolled in coaching or self-studying? Take our honest 10-minute self-check to see if a 1:1 JEE or NEET mentor will genuinely help you, or if you can safely skip it.",
-  keywords: [
-    "do i need a mentor for jee",
-    "can i crack jee without mentor",
-    "is jee mentorship worth it",
-    "mentor if already in allen or pw",
-    "do i need neet mentorship",
-    "is 1 on 1 mentorship worth the money",
-  ],
+  keywords: ["do i need a mentor for jee", "can i crack jee without mentor", "is jee mentorship worth it", "mentor if already in allen or pw", "do i need neet mentorship", "is 1 on 1 mentorship worth the money"],
   alternates: {
     canonical: "https://mentskool.com/do-i-need-a-jee-neet-mentor",
   },

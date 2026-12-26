@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-advanced-optics-common-mistakes-and-shortcuts",
   "breadcrumbLabel": "JEE Advanced Optics Guide",
   "examFocus": "JEE",
-  "metaTitle": "JEE Advanced Optics: Common Mistakes, Sign Shortcuts, Silvered Lenses & YDSE Traps",
+  "metaTitle": "JEE Advanced Optics: Common Mistakes, Sign Shortcuts",
   "metaDescription": "Master JEE Advanced Ray & Wave Optics without sign errors. Learn silvered lens power algebra, oblique incidence YDSE, thin-film phase shifts, and Newton's formula.",
   "keywords": [
     "JEE Advanced optics common mistakes",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "ray optics sign convention JEE"
   ],
   "h1": "JEE Advanced Optics: Sign Shortcuts, Silvered Lenses & Wave Traps",
-  "readTime": "12 min read",
+  "readTime": "16 min read",
   "quickSummary": "Optics (Ray + Wave) contributes 8% to 12% of total marks in JEE Advanced and is famous for heartbreaking negative marks. Why? A single flipped sign in 1/v - 1/u = 1/f, a missed π phase shift upon denser-medium reflection, or a forgotten medium refractive index in YDSE completely ruins an otherwise brilliant derivation. Master the algebraic shortcuts that lock 100% accuracy.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for JEE Advanced Optics Guide",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Week 1 (Reflection & Refraction)",
-            "Sign Convention & Curved Interfaces",
-            "Master spherical mirror equations, Newton's formula (x₁x₂ = f²), image velocity differentiation, and multi-slab apparent depth.",
-            "Lock incident-ray positive sign rule; Solve 20 moving mirror/object velocity Qs; Master μ₂/v - μ₁/u = (μ₂-μ₁)/R; Solve 15 multi-layer slab shift problems"
-          ],
-          [
-            "Week 2 (Lenses, Prisms & Silvering)",
-            "Thick Lenses, Silvered Surfaces & Prisms",
-            "Master Lens Maker's formula with different media on left/right, silvered lenses, minimum deviation, and grazing emergence.",
-            "Derive P_eq = 2P_L + P_M and verify signs; Solve different-media lens problems (μ₁ | μ₂ | μ₃); Master prism critical angle condition A > 2C; Solve 20 displacement method problems"
-          ],
-          [
-            "Week 3 (Wave Optics - YDSE)",
-            "Standard, Oblique & Slab-Shifted YDSE",
-            "Master oblique incidence (d sinα + d sinθ), bichromatic coincidence, glass slabs, and YDSE submerged in liquid.",
-            "Compute exact fringe shift (μ-1)t D/d; Solve 15 oblique-beam YDSE problems; Master Fresnel biprism & Lloyd's mirror; Verify large-angle sinθ ≠ tanθ cases"
-          ],
-          [
-            "Week 4 (Thin Films & PYQs)",
-            "Thin-Film Interference, Diffraction & PYQs",
-            "Master Stokes' phase-shift rule in soap films and Newton's rings, single-slit diffraction, and 2016–2026 JEE Advanced papers.",
-            "Master 0 vs π reflection phase jumps; Solve 15 anti-reflective coating Qs; Complete 2020-2026 Advanced Optics PYQs; Review error checklist with IITian mentor"
-          ]
-        ]
       }
     },
     {
@@ -411,6 +369,25 @@ const config: EditorialGuideConfig = {
       "label": "Claim Free Strategy Call (₹0)",
       "href": "/free-mentorship-session",
       "tag": "Free"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "Download Free JEE Error Log Template (CSV)",
+      "url": "/downloads/jee-error-log-template.csv",
+      "note": "Ready for Excel & Google Sheets — tracks error types and 7-day re-attempts.",
+      "download": true
+    },
+    {
+      "label": "Download Free JEE Mock Test Analysis Sheet (CSV)",
+      "url": "/downloads/jee-mock-test-analysis-template.csv",
+      "note": "Track subject accuracy, silly errors, and weekly revision targets.",
+      "download": true
+    },
+    {
+      "label": "JEE Advanced Official Portal (Brochure & Past Papers)",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official information brochure, syllabus PDF, and archive papers."
     }
   ]
 };

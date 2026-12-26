@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "neet-dropper-boards-reappear-compartment-effect",
   "breadcrumbLabel": "Boards Compartment & NEET Rules",
   "examFocus": "NEET",
-  "metaTitle": "NEET Dropper With Boards Compartment or Reappear: Exact NMC/NTA Eligibility Rules",
+  "metaTitle": "NEET Dropper With Boards Compartment or Reappear",
   "metaDescription": "Got a compartment or low PCB percentage in Class 12 boards? Check exact NEET 50%/40% PCB aggregate rules, NIOS validity, and reappear guidelines.",
   "keywords": [
     "boards compartment NEET eligibility",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "reappear boards for NEET dropper"
   ],
   "h1": "NEET Dropper With Boards Compartment or Reappear: Exact NMC/NTA Eligibility Rules",
-  "readTime": "11 min read",
+  "readTime": "3 min read",
   "quickSummary": "To enter MBBS/BDS via NEET-UG, you must pass Physics, Chemistry, Biology/Biotech, and English individually AND hit 50% aggregate in PCB (40% for SC/ST/OBC-NCL, 45% Gen-PwD). A pending compartment disqualifies counseling admission.",
   "sections": [
     {
@@ -76,90 +76,6 @@ const config: EditorialGuideConfig = {
         {
           "lead": "Check Biology as Additional Subject Rules",
           "text": "NMC has updated guidelines allowing Biology/Biotech as an additional subject post-Class 12—verify the latest NTA NEET Information Bulletin."
-        }
-      ]
-    },
-    {
-      "heading": "Weekly Execution Framework for Boards Compartment & NEET Rules",
-      "paragraphs": [
-        "Consistency in Boards Compartment & NEET Rules comes from daily NCERT discipline paired with timed MCQ output—not endless 8-hour lecture marathons.",
-        "Structure every week around three anchors: daily Biology NCERT active recall, sequential Chemistry/Physics MCQs, and Sunday 2:00 PM OMR testing."
-      ],
-      "table": {
-        "caption": "Weekly NEET Dropper Execution Plan (Boards Compartment & NEET Rules)",
-        "headers": [
-          "Slot",
-          "Primary Activity",
-          "Target Output"
-        ],
-        "rows": [
-          [
-            "Morning Block",
-            "Biology NCERT Line-by-Line + Diagrams",
-            "1–2 chapters + 100 NCERT MCQs"
-          ],
-          [
-            "Afternoon (2–5 PM)",
-            "Physics Numericals / OMR Practice",
-            "Train peak focus during real NEET hours"
-          ],
-          [
-            "Evening Block",
-            "Organic / Inorganic / Physical Chem",
-            "Reactions + 60 timed MCQs"
-          ],
-          [
-            "Night (30 mins)",
-            "Flashcards & Mistake Margin Review",
-            "Lock Kingdom examples & exceptions"
-          ],
-          [
-            "Sunday 2:00 PM",
-            "Timed OMR Test + 75-Min NCERT Tagging",
-            "Mark every missed line directly in NCERT"
-          ]
-        ]
-      }
-    },
-    {
-      "heading": "Why NCERT Margin Tagging Beats Thick Coaching Modules",
-      "paragraphs": [
-        "Whenever you get a Biology or Chemistry question wrong in a mock test, do not just read the answer key and move on.",
-        "Open your NCERT to that exact paragraph, underline the missed qualifier ('only', 'usually', 'except'), and write '[MOCK]' in the margin. By April, your NCERT becomes a personalized high-yield map."
-      ],
-      "formulaBox": {
-        "label": "NEET Dropper Accuracy Rule",
-        "formula": "Active NCERT Passes (6x) + 15-Yr PYQs + 25 OMR Mocks = 640+ Govt MBBS Execution",
-        "example": "Tagging missed mock lines directly in NCERT cuts repeat Biology slips by more than half."
-      },
-      "bullets": [
-        {
-          "lead": "Practice OMR Bubbling Early",
-          "text": "Always bubble answers in 10-question batches so you never lose 15 marks to shifted rows."
-        },
-        {
-          "lead": "Guard 2:00–5:00 PM Alertness",
-          "text": "Never sleep during afternoon NEET exam hours during your drop year."
-        }
-      ]
-    },
-    {
-      "heading": "3-Step Resource Priority for NEET Repeaters",
-      "paragraphs": [
-        "Avoid drowning in five coaching modules per subject. Stick to the exact three-layer stack that produces 650+ scorers every year."
-      ],
-      "bullets": [
-        {
-          "lead": "Layer 1 — NCERT Textbooks & Exemplar",
-          "text": "Read Biology and Chemistry NCERT word-for-word, including summary boxes, tables, and diagram labels."
-        },
-        {
-          "lead": "Layer 2 — 15-Year Official NEET PYQs",
-          "text": "Master every repeated concept and NTA statement/assertion twist."
-        },
-        {
-          "lead": "Layer 3 — 1:1 AIIMS/GMC Mentor Check-Ins",
-          "text": "Review mock accuracy and subject time-splits with a senior who already cleared NEET."
         }
       ]
     }

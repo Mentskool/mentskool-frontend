@@ -12,17 +12,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 
 export const metadata: Metadata = {
-  title: "JEE Society Alternative & Review (2027/2028) — 1:1 + Small Cohort Mentorship",
+  title: "JEE Society Alternative & Review (2027/2028)",
   description:
     "Comparing JEE Society vs Mentskool? Discover Mentskool's dual-mode 1:1 strategy calls plus small cohort drills, verified 94% efficiency scoring, and atomic 30-student cohort caps.",
-  keywords: [
-    "JEE Society alternative",
-    "JEE Society review",
-    "JEE Society mentorship",
-    "JEE Society vs Mentskool",
-    "IIT JEE mentorship platform",
-    "best JEE mentorship by IITians",
-  ],
+  keywords: ["JEE Society alternative", "JEE Society review", "JEE Society mentorship", "JEE Society vs Mentskool", "IIT JEE mentorship platform", "best JEE mentorship by IITians"],
   alternates: {
     canonical: "https://mentskool.com/compare/jeesociety-alternative",
   },

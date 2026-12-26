@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Tie-Breaking Rules and Age Criteria Official Update: How Equal Marks Are Resolved for All India Ranks | Mentskool",
-  description: "With multiple students scoring 720, 715, or 650 marks, tie-breakers determine government college admissions. Complete guide to the official NMC tie-break s",
-  keywords: ["neet tie breaking rules and age criteria update", "neet tie-breaking rules", "neet exam strategy guide", "neet 2027 preparation plan", "neet 1 on 1 mentor call", "neet topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-tie-breaking-rules-and-age-criteria-update",
+  "title": "NEET Tie-Breaking Rules and Age Criteria Official Update",
+  "description": "With multiple students scoring 720, 715, or 650 marks, tie-breakers determine government college admissions.",
+  "keywords": [
+    "neet tie breaking rules and age criteria update",
+    "neet tie-breaking rules",
+    "neet exam strategy guide",
+    "neet 2027 preparation plan",
+    "neet 1 on 1 mentor call",
+    "neet topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-tie-breaking-rules-and-age-criteria-update"
   },
-  openGraph: {
-    title: "NEET Tie-Breaking Rules and Age Criteria Official Update: How Equal Marks Are Resolved for All India Ranks | Mentskool",
-    description: "With multiple students scoring 720, 715, or 650 marks, tie-breakers determine government college admissions. Complete guide to the official NMC tie-break s",
-    url: "https://mentskool.com/neet-tie-breaking-rules-and-age-criteria-update",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Tie-Breaking Rules and Age Criteria Official Update",
+    "description": "With multiple students scoring 720, 715, or 650 marks, tie-breakers determine government college admissions.",
+    "url": "https://mentskool.com/neet-tie-breaking-rules-and-age-criteria-update",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "How Equal Marks Are Resolved for All India Ranks",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Tie-Breaking Rules and Age Criteria Official Update: How Equal Marks Are Resolved for All India Ranks"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-tie-breaking-rules-and-age-criteria-update",
   "breadcrumbLabel": "NEET Tie-Breaking Rules",
   "examFocus": "NEET",
-  "metaTitle": "NEET Tie-Breaking Rules and Age Criteria Official Update: How Equal Marks Are Resolved for All India Ranks | Mentskool",
-  "metaDescription": "With multiple students scoring 720, 715, or 650 marks, tie-breakers determine government college admissions. Complete guide to the official NMC tie-break s",
+  "metaTitle": "NEET Tie-Breaking Rules and Age Criteria Official Update",
+  "metaDescription": "With multiple students scoring 720, 715, or 650 marks, tie-breakers determine government college admissions.",
   "keywords": [
     "neet tie breaking rules and age criteria update",
     "neet tie-breaking rules",
@@ -47,235 +54,116 @@ const config: BookCallPageConfig = {
   "h1Highlight": "How Equal Marks Are Resolved for All India Ranks",
   "heroDescription": "With multiple students scoring 720, 715, or 650 marks, tie-breakers determine government college admissions. Complete guide to the official NMC tie-break sequence.",
   "serviceTitle": "1:1 NEET Tie-Breaking Rules Strategy & Guidance Call",
-  "serviceDescription": "Review your preparation and build a personalized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "With multiple students scoring 720, 715, or 650 marks, tie-breakers determine government college admissions. Complete guide to the official NMC tie-break sequence.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college cutoff"
+      "label": "Priority 1–3",
+      "value": "Bio→Chem→Phy",
+      "hint": "Higher marks checked in this exact order"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Priority 4",
+      "value": "Low Wrong%",
+      "hint": "Lower incorrect/correct ratio overall"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Age & App No.",
+      "value": "Scrapped",
+      "hint": "No longer used to resolve equal marks"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Final Fallback",
+      "value": "Random",
+      "hint": "Independent expert committee draw"
     }
   ],
-  "overviewHeading": "Why Most Aspirants Struggle with NEET Tie-Breaking Rules",
-  "overviewIntro": "In coaching institutes across India, students preparing for neet tie-breaking rules often get overwhelmed by massive formula booklets, confusing advice, and high-pressure test series. Top rankers crack tie-break sequence: biology marks ➔ chemistry marks ➔ physics marks ➔ negative marking error proportion ➔ application number lottery not by solving 500 random problems, but by following a step-by-step method: identifying the exact question patterns NTA repeats, fixing silly calculation slips, and managing time efficiently. The comparison below shows how personal 1-on-1 mentorship gives you the exact blueprint you need.",
+  "overviewHeading": "How Equal NEET Scores Translate Into Distinct All India Ranks",
+  "overviewIntro": "Because hundreds or even thousands of medical aspirants cluster around the same marks (650, 665, 680, or 710+ out of 720), tie-breakers decide whether a student lands a top state GMC seat or slides to the second round. Importantly, older myths about 'older students always winning' are outdated.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Random Lecture Watching",
-      "detail": "Watching more video lectures rarely fixes mistakes. An AIIMS Doctor Mentor reviews your rough work to pinpoint whether slips in NMC NEET UG Information Bulletin come from formula confusion, calculation errors, or rushing."
+      "title": "Age & Application Number Are Scrapped",
+      "detail": "Being older or applying on Day 1 of registration no longer grants any tie-break advantage under the updated NEET ranking cascade."
     },
     {
-      "title": "Fixing the Real Obstacle",
-      "detail": "For most students, the hardest part is losing out on state medical college seats due to high negative marks in biology despite identical overall test scores. Your mentor breaks this down into simple daily tasks so you know exactly what to study every morning."
+      "title": "Biology Carries Top Priority",
+      "detail": "First tie-break compares Biology (Botany + Zoology) marks, followed by Chemistry, and then Physics."
     },
     {
-      "title": "Smart Problem Solving",
-      "detail": "Instead of passively copying teacher solutions, you practice solving problems out loud with your mentor, building real exam-hall speed and confidence."
+      "title": "Accuracy Ratios Break Score Locks",
+      "detail": "If all three subjects match, NTA picks the lower ratio of incorrect to correct answers overall—then in Bio, Chem, and Phys sequentially."
     },
     {
-      "title": "Weekly Tracking & Accountability",
-      "detail": "Without regular check-ins, study schedules quickly fall apart. Your mentor tracks your daily study hours, mock scores, and question logs every week to ensure steady improvement."
+      "title": "Independent Expert Draw Last",
+      "detail": "Only if every subject score and accuracy metric stays deadlocked does random selection supervised by an independent expert committee decide order."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor reviews your recent test papers, formula sheets, and study habits to find the exact gaps in NMC NEET UG Information Bulletin and Category Rank Documentation.",
-      "deliverables": [
-        "Itemized diagnostic review of NEET Tie-Breaking Rules",
-        "Identification of top 3 recurring error patterns",
-        "Custom daily timetable built around your most productive hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & PYQ Mastery",
-      "description": "Targeted practice of the most frequent question types in Tie-break sequence using verified previous years' papers.",
-      "deliverables": [
-        "Mastery of high-frequency questions in NMC NEET UG Information Bulletin and Category Rank Documentation",
-        "Setting up your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Full Exam Timing & Accuracy Surgery",
-      "description": "Practicing full-length exam papers under real NTA timing rules to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Cutting down silly calculation and reading mistakes",
-        "Hitting a smooth pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision & Exam-Day Strategy",
-      "description": "Locking down high-yield formulas, short notes, and calm exam-hall tactics to ensure you score at your maximum potential.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple calming techniques for handling tough question streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Shows only your total marks and rank without explaining why you lost marks.",
-      "mentskool1on1": "Reviews your rough paper line by line to identify why you slipped in NMC NEET UG Information Bulletin."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "Rigid coaching batch schedule that leaves you behind if you get sick or have school exams.",
-      "mentskool1on1": "A completely flexible daily timetable built around your strengths and target score."
-    },
-    {
-      "aspect": "Doubt Solving",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute answer.",
-      "mentskool1on1": "Private 1-on-1 video call where your mentor walks you through the concept step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "No one checks whether you completed your daily homework or stayed on track.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Reality of NEET Tie-Breaking Rules in Competitive Exams",
-      "subheading": "What Actually Works vs What Coaching Institutes Promise",
+      "heading": "Complete Official NEET Tie-Breaking Ladder (Steps 1–8)",
+      "subheading": "Confirmed order from aggregate tie down to final random draw",
       "paragraphs": [
-        "Preparing for NEET-UG is not about solving every complex reference book available in the market. In neet tie-breaking rules, thousands of sincere students study 10 hours a day yet see their marks stagnate because they focus on the wrong things. They get bogged down in obscure formulas while NTA examiners repeatedly ask questions based on core concepts and standard PYQ patterns.",
-        "The main problem is that losing out on state medical college seats due to high negative marks in biology despite identical overall test scores. When students get stuck on NMC NEET UG Information Bulletin, they often panic and jump from one YouTube lecture to another without practicing questions on paper. In a timed examination where every single question counts toward your dream college, passive video watching will not build problem-solving speed. You need hands-on problem practice under real exam conditions.",
-        "This is where talking directly with an AIIMS Doctor Mentor makes an enormous difference. A mentor who recently cracked the exam with an AIR < 500 can look at your test paper, show you which questions you should have skipped, and help you lock in guaranteed marks with simple, repeatable rules."
+        "Suppose two candidates earn the exact same aggregate out of 720 across the 180 compulsory MCQs. Ranking resolves strictly top to bottom: (1) Higher marks/percentile in Biology (Botany & Zoology); (2) Higher marks/percentile in Chemistry; (3) Higher marks/percentile in Physics; (4) Lower ratio of attempted incorrect answers to attempted correct answers across the entire paper.",
+        "If scores and overall error ratio still match: (5) Lower incorrect-to-correct ratio in Biology; (6) Lower ratio in Chemistry; (7) Lower ratio in Physics. Finally, if all seven numeric measures match identically, (8) NTA applies a transparent random selection process overseen by an independent expert committee. Always re-read the exact 2027 Information Bulletin on neet.nta.nic.in upon release."
       ],
       "keyTakeaways": [
         {
-          "title": "Focus on High-Frequency Question Models",
-          "detail": "Over 70% of NTA questions follow predictable patterns from past 5 years' papers."
+          "title": "Notice Biology + Chemistry Dominate",
+          "detail": "Together Bio (360) and Chem (180) govern Steps 1, 2, 5, and 6—reinforcing why careless NCERT mistakes cost disproportionate rank swings."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of video."
+          "title": "Zero Application-Timestamp Rush",
+          "detail": "Submit forms calmly and error-free instead of frantically racing the clock on Day 1 hoping for a lower application number."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Scores",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Worked Rank-Cluster Example at 650 / 720 Marks",
+      "subheading": "How four reckless guesses push a student behind peers on identical marks",
       "paragraphs": [
-        "To master tie-break sequence, you need a simple 3-part routine: Concept Check, Timed Sprints, and Mistake Logs. First, do a rapid concept check on NMC NEET UG Information Bulletin. Write down the core formulas and boundary conditions on a single sheet without looking at your notes. If you can't write it from memory, you don't truly know it yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without looking at the answer key. If you cannot figure out the method within 60 seconds, circle the question, move on, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Take Sneha and Rohan—both score 650/720, matching identically on Biology (340), Chemistry (165), and Physics (145). Sneha attempted 170 questions (164 right, 6 wrong -> ratio 6/164 ≈ 0.037). Rohan gambled impulsively on extra unclear items—getting 165 right and 10 wrong (ratio 10/165 ≈ 0.061).",
+        "Even though Rohan solved one extra question correctly (660 − 10 = 650 vs Sneha's 656 − 6 = 650), Sneha ranks cleanly ahead via Step 4 (0.037 < 0.061). Across tightly packed 630–680 brackets, cleaner accuracy separates hundreds of AIR slots."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you don't know the setup within 60 seconds, skip immediately. Never let one tough question steal time from easy ones."
+          "title": "Eliminate Impulsive OMR Wildcards",
+          "detail": "Under +4/-1 across 180 compulsory MCQs, blindly bubbling 50/50 questions drags down both raw totals and Step 4 error ratios."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Track Ratio After Every Mock Test",
+          "detail": "Aim for incorrect/correct ratios below 0.08 in full-syllabus tests before tentative early May 2027."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Practical Preparation Takeaway for High-Scoring Aspirants",
+      "subheading": "Prioritize raw marks first, then protect cleanliness",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you don't have a clear strategy. When taking NEET-UG, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve the standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle the longer questions if time permits. This ensures you never miss out on easy marks.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
-        },
-        {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking NEET-UG is about daily consistency, not pulling all-nighters. To master neet tie-breaking rules while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your AIIMS Doctor Mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
-        }
+        "Never become overly timid and leave solvable Physics or Biology questions blank just to flaunt a 'zero negatives' mock sheet—total score out of 720 ALWAYS decides rank ahead of any tie-breaker. A candidate scoring 654 with 12 errors beats 650 with zero errors every single time.",
+        "Think of tie-break hygiene as smart finishing discipline: push hard for every genuine logical solve, double-check Assertion-Reason negations ('NOT correct', 'incorrect pair'), and walk past total guesses when zero options can be ruled out."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with NEET Tie-Breaking Rules?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in neet tie-breaking rules, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Does an older student still win a tie in NEET UG?",
+      "answer": "No. Age and application-number priority criteria were scrapped—ranking stops strictly at subject scores, error ratios, and finally independent expert-supervised random selection."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "If two students share 720/720, how does tie-breaking even matter?",
+      "answer": "Because nobody got anything wrong and all three subjects maxed out, all seven numeric criteria match identically—leading to the final independent selection procedure per NTA's official bulletin."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "If I skip a hard question instead of guessing, does it hurt my incorrect/correct ratio?",
+      "answer": "No. Unattempted questions score 0 and are completely excluded from both the numerator (incorrect) and denominator (correct)."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Why does Chemistry precede Physics in Steps 2 and 6?",
+      "answer": "NTA's official medical ranking hierarchy places Biology first, Chemistry second, and Physics third across both raw-subject marks and per-subject error ratios."
     }
   ],
   "relatedLinks": [
@@ -290,6 +178,18 @@ const config: BookCallPageConfig = {
     {
       "label": "Free 1:1 Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA NEET-UG Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://neet.nta.nic.in/",
+      "note": "Official NTA site for NEET-UG information bulletins, applications, and results."
+    },
+    {
+      "label": "National Medical Commission (NMC) Official Website",
+      "url": "https://www.nmc.org.in/",
+      "note": "Official NEET-UG syllabus notifications and medical education regulations."
     }
   ]
 };

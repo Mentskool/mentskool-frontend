@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Should I Take a Drop for NEET? Evaluating Cutoff Inflation, Mental Exhaustion & Alternate Healthcare Degrees | Mentskool",
-  description: "Taking a 2nd or 3rd drop requires honest self-reflection. An AIIMS mentor helps you audit whether your score gap is solvable within 10 months or if alterna",
-  keywords: ["should i take a drop for neet complete framework", "should i take a drop for neet complete framework 2027", "should i take a drop for neet complete decision framework", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/should-i-take-a-drop-for-neet-complete-decision-framework",
-  },
-  openGraph: {
-    title: "Should I Take a Drop for NEET? Evaluating Cutoff Inflation, Mental Exhaustion & Alternate Healthcare Degrees | Mentskool",
-    description: "Taking a 2nd or 3rd drop requires honest self-reflection. An AIIMS mentor helps you audit whether your score gap is solvable within 10 months or if alterna",
-    url: "https://mentskool.com/should-i-take-a-drop-for-neet-complete-decision-framework",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Should I Take a Drop for NEET?",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "should-i-take-a-drop-for-neet-complete-decision-framework",
-  "breadcrumbLabel": "Should I Take a Drop for NEET?",
-  "examFocus": "NEET",
-  "metaTitle": "Should I Take a Drop for NEET? Evaluating Cutoff Inflation, Mental Exhaustion & Alternate Healthcare Degrees | Mentskool",
-  "metaDescription": "Taking a 2nd or 3rd drop requires honest self-reflection. An AIIMS mentor helps you audit whether your score gap is solvable within 10 months or if alterna",
+  "title": "Should I Take a Drop for NEET? Evaluating Cutoff Inflation",
+  "description": "Deciding on a NEET drop year? Weigh rank inflation, realistic 10-month score jumps, emotional fatigue, and respected healthcare career backups.",
   "keywords": [
     "should i take a drop for neet complete framework",
     "should i take a drop for neet complete framework 2027",
@@ -42,245 +16,159 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "1st, 2nd & 3rd Drop \u2022 Medical Dilemma",
+  "alternates": {
+    "canonical": "https://mentskool.com/should-i-take-a-drop-for-neet-complete-decision-framework"
+  },
+  "openGraph": {
+    "title": "Should I Take a Drop for NEET? Evaluating Cutoff Inflation",
+    "description": "Deciding on a NEET drop year? Weigh rank inflation, realistic 10-month score jumps, emotional fatigue, and respected healthcare career backups.",
+    "url": "https://mentskool.com/should-i-take-a-drop-for-neet-complete-decision-framework",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Should I Take a Drop for NEET? Evaluating Cutoff Inflation, Mental Exhaustion & Alternate Healthcare Degrees"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "should-i-take-a-drop-for-neet-complete-decision-framework",
+  "breadcrumbLabel": "Should I Take a Drop for NEET?",
+  "examFocus": "NEET",
+  "metaTitle": "Should I Take a Drop for NEET? Evaluating Cutoff Inflation",
+  "metaDescription": "Deciding on a NEET drop year? Weigh rank inflation, realistic 10-month score jumps, emotional fatigue, and respected healthcare career backups.",
+  "keywords": [
+    "should i take a drop for neet complete framework",
+    "should i take a drop for neet complete framework 2027",
+    "should i take a drop for neet complete decision framework",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "1st, 2nd & 3rd Drop • Medical Dilemma",
   "h1Prefix": "Should I Take a Drop for NEET?",
   "h1Highlight": "Evaluating Cutoff Inflation, Mental Exhaustion & Alternate Healthcare Degrees",
   "heroDescription": "Taking a 2nd or 3rd drop requires honest self-reflection. An AIIMS mentor helps you audit whether your score gap is solvable within 10 months or if alternative options make more sense.",
   "serviceTitle": "1:1 NEET Drop Year Evaluation & Consultation Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Taking a 2nd or 3rd drop requires honest self-reflection. An AIIMS mentor helps you audit whether your score gap is solvable within 10 months or if alternative options make more sense.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Total MBBS Pool",
+      "value": "~1,36,939 Seats",
+      "hint": "~63,296 Govt across India"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "NEET UG 2027",
+      "value": "180 Qs / 720 Marks",
+      "hint": "180 min; tentative ~May 2"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Safe Jump Realism",
+      "value": "+100 to 160 Marks",
+      "hint": "Typical focused 1st drop"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "AIIMS Bhopal 2026",
+      "value": "AIR 573 (~669)",
+      "hint": "MCC UR AIQ benchmark"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Should I Take a Drop for NEET?",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting should i take a drop for neet? are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering should i take a drop for neet? requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Evaluating a NEET Drop Against Tighter Seats and Rising Cutoffs",
+  "overviewIntro": "With roughly 22–24 lakh registered contenders competing over ~63,296 government MBBS seats (~1,36,939 total including private/deemed), even strong scores sit tightly bunched near the top. Before signing up for another ten months of NCERT Biology, run an honest audit separating solvable academic gaps from sheer emotional exhaustion.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Should I Take a Drop for NEET?."
+      "title": "Score-to-Seat Compression",
+      "detail": "Between 630 and 680 marks, a single 4-mark mistake can swing thousands of ranks—meaning your repeat plan must focus ruthlessly on precision, not merely finishing reading once."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Should I Take a Drop for NEET? is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "10-Month Realistic Bandwidth",
+      "detail": "Jumping from 480 to 630+ inside one disciplined year is very doable; climbing from 240 to 660 requires rebuilding fundamentals across Physics, Chemistry, and Bio simultaneously."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Test Mental Fatigue Honestly",
+      "detail": "Ask yourself calmly whether opening Human Physiology excites you again—or triggers immediate dread and tightness in your chest."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Compare Healthcare Alternatives Openly",
+      "detail": "Modern clinical demand extends well beyond MBBS into BDS, BVSc & AH, Physiotherapy, B.Sc Nursing, Pharmacy, Clinical Psychology, and Public Health."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Should I Take a Drop for NEET?.",
-      "deliverables": [
-        "Itemized diagnostic report for Should I Take a Drop for NEET?",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Should I Take a Drop for NEET? without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Droppers Mentorship",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Should I Take a Drop for NEET?."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Should I Take a Drop for NEET?: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Reading the Real MBBS Gap With MCC 2026 Cutoffs",
+      "subheading": "Distinguishing AIQ expectations from 85% state-quota reality",
       "paragraphs": [
-        "When students and parents face challenges surrounding should i take a drop for neet?, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Anchor goals using verified MCC 2026 UR AIQ closing ranks: AIIMS Delhi closed at 52 (~695), VMMC at 124 (~690), MAMC at 129 (~690), AIIMS Jodhpur at 344 (~676), JIPMER at 407 (~675), AIIMS Bhopal at 573 (~669), and KGMU roughly 1,349–1,600+ (~650+). Home-state 85% counseling lowers thresholds in several high-seat states while staying fiercely steep in Delhi, Rajasthan, UP, and Bihar.",
+        "Because NEET UG 2027 runs strictly as 180 compulsory MCQs in 180 minutes (+4/-1, with no extra 20-minute buffer or elective choices), accuracy under speed decides everything during a drop year—every careless OMR slip hurts harder than before."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Audit Your Last Scorecard by Subject",
+          "detail": "Write exact marks out of 360/180/180; pinpointing whether Bio retention or Physics avoidance held you back guides the entire drop plan."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix should i take a drop for neet? until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Skip Obsolete Chapters Entirely",
+          "detail": "Align study strictly to active rationalized NCERT PDFs at ncert.nic.in/textbook.php—never burn drop months on deleted units."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Structuring a Winning First Drop (Without Repeating Class 12 Errors)",
+      "subheading": "Turning 10 quiet months into consistent 640+ mocks",
       "paragraphs": [
-        "Achieving a decisive breakthrough in should i take a drop for neet? requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "The classic repeater mistake is rushing into a fresh notebook set pretending they learned nothing last year. Skip passive re-transcription for chapters you already understand; invest saved hours into 40-minute daily NCERT active recall, error notebooks, and 180-minute afternoon mock papers starting earlier than you think—by November rather than March.",
+        "Keep a balanced human schedule: 7 hours of sleep, one brisk evening walk, Sunday afternoons offline, and zero toxic Telegram rank-chatter. Droppers who sustain steady 7.5-hour energy outperform panicked 14-hour sprinters who collapse in February."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Benchmark Against NTA-Style Papers",
+          "detail": "Verify mock series mirror actual NCERT wording and Assertion-Reason logic rather than irrelevant trivia."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Fix OMR & Timing Habits by December",
+          "detail": "Practice bubbling row by row on printed OMR sheets every single test."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "When Choosing an Alternate Healthcare Degree Wins Long-Term",
+      "subheading": "Dropping tunnel vision without giving up on patient impact",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to should i take a drop for neet?, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Medicine is not limited to an MBBS stethoscope. Veterinary doctors (BVSc & AH) enjoy strong government appointments and private practice upside; B.Sc Nursing opens strong global clinical pathways; Physiotherapy and Occupational Therapy serve booming rehab demand; and Biotechnology/Genetics drives modern diagnostics. Choosing one enthusiastically after an honest attempt is maturity—never failure."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Visit One Working Hospital/Clinic First",
+          "detail": "Talk to real interns, dentists, or vets about daily work rhythms before committing another year blindly."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Should I Take a Drop for NEET?."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Should I Take a Drop for NEET??",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Should I Take a Drop for NEET?, and builds a personalized daily timetable."
+      "question": "How much score jump is genuinely realistic in a focused first NEET drop?",
+      "answer": "Students starting near 400–520 who eliminate passive reading, build Physics basics, and stick strictly to active NCERT + error logs routinely gain 110 to 170 marks across 9–10 steady months."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I move away to a hostel hub like Kota for my NEET drop?",
+      "answer": "Only if your home environment lacks quiet study space or emotional calm. Many medical rankers flourish better staying at home with home food, family support, and focused online lectures plus offline test series."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What if my parents push me into a drop even though I prefer Biotechnology?",
+      "answer": "Have a calm, data-backed conversation showing specific career prospects, higher-study routes, and placement tracks inside your preferred degree alongside your genuine energy for studying it."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Is a semi-government seat worth taking instead of repeating another year?",
+      "answer": "If the fee fits your family budget comfortably without crushing debt and the college carries active NMC recognition (nmc.org.in) plus solid patient load, saving a year to start MBBS is often wise."
     }
   ],
   "relatedLinks": [
@@ -301,7 +189,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

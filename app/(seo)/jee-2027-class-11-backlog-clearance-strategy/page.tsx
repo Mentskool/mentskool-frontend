@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE 2027 Class 11 Backlog Clearance Strategy & Timetable | Mentskool",
-  description: "Systematic framework to eliminate Class 11 backlogs for JEE 2027. Learn the 70/30 dual-track study rule to clear backlog chapters alongside ongoing coaching.",
-  keywords: ["jee 2027 backlog strategy", "how to clear class 11 backlogs jee", "backlog clearance timetable jee", "clear backlogs without skipping classes", "jee 2027 study plan backlogs", "dual track study method jee"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2027-class-11-backlog-clearance-strategy",
+  "title": "JEE 2027 Class 11 Backlog Clearance Strategy & Timetable",
+  "description": "Clear Class 11 JEE backlogs without wrecking current classes. Apply the 70/30 dual-track split, prerequisite triage, and realistic weekend recovery.",
+  "keywords": [
+    "jee 2027 backlog strategy",
+    "how to clear class 11 backlogs jee",
+    "backlog clearance timetable jee",
+    "clear backlogs without skipping classes",
+    "jee 2027 study plan backlogs",
+    "dual track study method jee"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2027-class-11-backlog-clearance-strategy"
   },
-  openGraph: {
-    title: "JEE 2027 Class 11 Backlog Clearance Strategy & Timetable | Mentskool",
-    description: "Systematic framework to eliminate Class 11 backlogs for JEE 2027. Learn the 70/30 dual-track study rule to clear backlog chapters alongside ongoing coaching.",
-    url: "https://mentskool.com/jee-2027-class-11-backlog-clearance-strategy",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE 2027 Class 11 Backlog Clearance Strategy & Timetable",
+    "description": "Clear Class 11 JEE backlogs without wrecking current classes. Apply the 70/30 dual-track split, prerequisite triage, and realistic weekend recovery.",
+    "url": "https://mentskool.com/jee-2027-class-11-backlog-clearance-strategy",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Dual-Track Daily Execution Framework",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Class 11 Backlog Elimination: The Dual-Track Daily Execution Framework"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2027-class-11-backlog-clearance-strategy",
   "breadcrumbLabel": "Class 11 Backlog Clearance",
   "examFocus": "JEE",
-  "metaTitle": "JEE 2027 Class 11 Backlog Clearance Strategy & Timetable | Mentskool",
-  "metaDescription": "Systematic framework to eliminate Class 11 backlogs for JEE 2027. Learn the 70/30 dual-track study rule to clear backlog chapters alongside ongoing coaching.",
+  "metaTitle": "JEE 2027 Class 11 Backlog Clearance Strategy & Timetable",
+  "metaDescription": "Clear Class 11 JEE backlogs without wrecking current classes. Apply the 70/30 dual-track split, prerequisite triage, and realistic weekend recovery.",
   "keywords": [
     "jee 2027 backlog strategy",
     "how to clear class 11 backlogs jee",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Work with an IIT mentor to map your pending lectures and modules into an automated 70/30 daily time split that eliminates backlogs without dropping ongoing test scores.",
   "quickStats": [
     {
-      "label": "Time Allocation",
-      "value": "70% Current / 30% Backlog",
-      "hint": "Prevents compounding errors"
+      "label": "Daily Dual-Track Split",
+      "value": "70/30",
+      "hint": "70% live syllabus, 30% backlog"
     },
     {
-      "label": "Weekly Target",
-      "value": "1.5 Chapters",
-      "hint": "Theory + 60 PYQs"
+      "label": "Prerequisite Clusters",
+      "value": "3 Chains",
+      "hint": "Mechanics, Stoich, Basic Algebra"
     },
     {
-      "label": "Backlog Half-Life",
-      "value": "45 Days",
-      "hint": "For moderate backlogs"
+      "label": "Sunday Recovery Block",
+      "value": "4-5 Hrs",
+      "hint": "Zero new lectures, pure clearing"
     },
     {
-      "label": "Burnout Prevention",
-      "value": "1 Rest Slot",
-      "hint": "Sunday evening reset"
+      "label": "Triage Status Tags",
+      "value": "3 Tiers",
+      "hint": "Critical, Deferrable, Deleted"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Class 11 Backlog Clearance",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with class 11 backlog clearance are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that dual-track time division and selective problem filtering to eliminate backlogs without falling behind in active batches requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Pausing Current Classes Creates an Infinite Backlog Loop",
+  "overviewIntro": "Watching ten days of pending lectures pile up tempts almost every student to pause live coaching and 'catch up completely first.' Almost inevitably, that gamble backfires—by the time older chapters end, fresh Class 12 units have piled twice as high. The dual-track system resolves backlogs quietly while keeping current tests intact.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Vectors & Calculus stem from concept failure or calculation slips."
+      "title": "Protect the Present First",
+      "detail": "Giving 70 percent of daily energy to ongoing lectures ensures today's syllabus never quietly joins next month's backlog pile."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is continuous distraction by old pending tasks while active classes pile up new homework. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Sort by Prerequisite Links",
+      "detail": "Vectors, Mole Concept, and Quadratic Inequalities unlock future chapters immediately; standalone chapters can wait for dedicated revision sprints."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Cut Deleted Chapters Cleanly",
+      "detail": "Delete States of Matter, Hydrogen, s-Block, Environmental Chemistry, and Communication Systems from your backlog panic list immediately."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Minimum Viable Theory",
+      "detail": "Clear backlog chapters using crisp one-shot summaries plus 30 solved PYQs instead of re-watching 18 hours of slow classroom recordings."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Vectors & Calculus and Periodic Properties.",
-      "deliverables": [
-        "Itemized diagnostic audit of Class 11 Backlog Clearance",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Dual-track time division and selective problem filtering to eliminate backlogs without falling behind in active batches.",
-      "deliverables": [
-        "Mastery of core concepts in Vectors & Calculus and Periodic Properties",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to Class 11 Backlog Clearance",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Vectors & Calculus and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Class 11 Backlog Clearance: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Building Your Prerequisite Triage Sheet in Twenty Minutes",
+      "subheading": "Not every skipped chapter carries equal damage",
       "paragraphs": [
-        "When students and parents confront challenges around class 11 backlog clearance, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by continuous distraction by old pending tasks while active classes pile up new homework.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Vectors & Calculus, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "List every unfinished Class 11 chapter on a single page and tag it Red, Amber, or Grey. Red covers mandatory dependency gates: Vectors, Kinematics, Newton's Laws, Work-Energy-Power, Basic Maths, Mole Concept, Atomic Structure, Chemical Bonding, General Organic Chemistry (GOC), Sets/Functions, Trigonometry, and Quadratic Equations. Missing these cripples Class 12 comprehension directly.",
+        "Amber covers heavy standalone Class 11 units like Rotational Motion, Fluid Mechanics, Thermodynamics, Conic Sections, and Waves—high-value eventually, yet safe to attack sequentially once Red gates are unlocked. Grey covers officially deleted NTA topics (Surface Chemistry, Metallurgy, Polymers, potentiometer, Davisson-Germer, transistors) or very low-yield sub-topics you should skip completely until core exams finish."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "One Red Gate at a Time",
+          "detail": "Never juggle three backlog chapters concurrently; finish one dependency link from summary to PYQs before opening the next."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve class 11 backlog clearance until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Skip Full-Length Replay",
+          "detail": "Watch 1.5x conceptual recordings only for sticky derivations—spend 60 percent of backlog time working questions."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Cross Off Deleted Units",
+          "detail": "Check the current NTA JEE Main syllabus before putting a single hour into older coaching handouts."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Running the Daily 70/30 Split Without Sleeping Less",
+      "subheading": "Exact clock allocation for school-going and self-study students",
       "paragraphs": [
-        "Achieving a decisive turnaround in class 11 backlog clearance requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of dual-track time division and selective problem filtering to eliminate backlogs without falling behind in active batches into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Periodic Properties, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Suppose you have five honest self-study hours after school or coaching. Lock three and a half hours strictly to current topics—rewriting rough lecture takeaways, clearing assigned DPPs, and reviewing class doubts. Assign the remaining ninety minutes to exactly one backlog chapter from your Red list. Protect Sunday morning as a four-hour backlog marathon with zero fresh videos.",
+        "This modest weekly budget yields roughly twelve to fourteen focused backlog hours every single week—enough to clear an entire medium-length chapter like Chemical Bonding or Work-Energy in five days while staying fully alive in live tests. Resist the emotional urge to shave sleep below seven hours; fatigue converts both tracks into half-baked retention."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Fixed Clock Trigger",
+          "detail": "Run the 30 percent backlog slot at the exact same hour daily so willpower friction disappears."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Exit Criteria Defined",
+          "detail": "A chapter leaves the backlog sheet once you solve 25–30 JEE Main PYQs cleanly with notes summarized on two pages."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Celebrate Cleared Rows",
+          "detail": "Visually crossing finished chapters off paper builds tangible momentum faster than any motivational clip."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Using Vacation Windows and Post-Session Breaks Strategically",
+      "subheading": "Realistic expectations for clearing deep gaps ahead of 2027 exams",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in class 11 backlog clearance, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Vectors & Calculus,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "If you are a JEE 2027 aspirant carrying Class 11 holes right now in late December 2026—with Session 1 starting January 20–28—be ruthlessly selective: clear only high-frequency scoring Red/Amber units (Modern-ready Basics, GOC, Bonding, Mole, Vectors/3D, Electrostatics prereqs) before Session 1, then dedicate February–March ahead of Session 2 (April 2–7) to repairing remaining medium-yield holes.",
+        "For Class 11 students targeting JEE 2028, term holidays and winter/summer breaks let you temporarily flip to 40/60 because live school lectures pause. Use those quiet fortnights to seal every Red dependency cleanly so Class 12 starts completely unburdened."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "No Perfectionism Trap",
+          "detail": "Solving 70 percent of a backlog chapter's PYQs cleanly beats delaying forever for 100 percent textbook mastery."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Avoid Multi-Book Sprawl",
+          "detail": "Stick to NCERT plus one curated PYQ sheet for every backlog rescue chapter."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Review Weekly Delta",
+          "detail": "Count completed PYQs—not video watch-hours—every Sunday night to measure honest progress."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding class 11 backlog clearance for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Class 11 Backlog Clearance?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Should I watch detailed 12-hour full-length lectures to clear Class 11 backlogs?",
+      "answer": "Only for truly foundational chapters like Chemical Bonding, GOC, or Newton's Laws if they feel completely blank. For most backlog chapters, concise 2–3 hour concept reviews followed immediately by worked examples and PYQs recover retention much faster."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "How do I decide whether to clear Rotational Motion or Chemical Bonding first?",
+      "answer": "Always clear Chemical Bonding first. Bonding feeds directly into Organic chemistry, Coordination Compounds, p-Block trends, and Molecular Orbital questions across Class 12, whereas Rotational Motion is heavy and relatively self-contained—better tackled once prerequisite chains are solid."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "My coaching has moved far ahead—can I skip live tests until my backlogs finish?",
+      "answer": "Keep attending live tests even if scores look ugly initially. Skipping tests removes feedback, hides silly mistakes, and kills exam-hall pacing stamina. Score only the chapters you prepared cleanly and ignore guilt over unstudied ones."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Are backlog chapters safe to defer until after JEE Main Session 1?",
+      "answer": "If Session 1 is only weeks away, defer low-weightage or slow-return chapters like complex rigid-body combinations and focus on finishing high-return NCERT Chemistry, Electrostatics/Modern Physics, and crisp Maths PYQs first, revisiting tougher gaps before Session 2."
     }
   ],
   "relatedLinks": [

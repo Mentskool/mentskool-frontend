@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Changing Coaching Centers Mid-Session: Is It Worth It? When to Switch Institutes and When to Supplement with Personal Mentorship | Mentskool",
-  description: "Feeling dissatisfied with your current batch? Discover why changing institutes mid-year often results in double backlogs and why 1:1 personal ranker guidan",
-  keywords: ["changing coaching centers mid session worth it", "changing coaching centers mid session worth it 2027", "changing coaching centers mid session worth it", "1 on 1 both mentorship call", "best both guidance platform", "both topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/changing-coaching-centers-mid-session-worth-it",
+  "title": "Changing Coaching Centers Mid-Session",
+  "description": "Thinking of switching coaching mid-year? An honest decision matrix comparing double-backlog risks, fee refunds, red flags, and staying with 1:1 help.",
+  "keywords": [
+    "changing coaching centers mid session worth it",
+    "changing coaching centers mid session worth it 2027",
+    "1 on 1 both mentorship call",
+    "best both guidance platform",
+    "both topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/changing-coaching-centers-mid-session-worth-it"
   },
-  openGraph: {
-    title: "Changing Coaching Centers Mid-Session: Is It Worth It? When to Switch Institutes and When to Supplement with Personal Mentorship | Mentskool",
-    description: "Feeling dissatisfied with your current batch? Discover why changing institutes mid-year often results in double backlogs and why 1:1 personal ranker guidan",
-    url: "https://mentskool.com/changing-coaching-centers-mid-session-worth-it",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Changing Coaching Centers Mid-Session",
+    "description": "Thinking of switching coaching mid-year? An honest decision matrix comparing double-backlog risks, fee refunds, red flags, and staying with 1:1 help.",
+    "url": "https://mentskool.com/changing-coaching-centers-mid-session-worth-it",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Changing Coaching Centers Mid-Session",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Changing Coaching Centers Mid-Session: Is It Worth It? When to Switch Institutes and When to Supplement with Personal Mentorship"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "changing-coaching-centers-mid-session-worth-it",
   "breadcrumbLabel": "Changing Coaching Mid-Session",
   "examFocus": "BOTH",
-  "metaTitle": "Changing Coaching Centers Mid-Session: Is It Worth It? When to Switch Institutes and When to Supplement with Personal Mentorship | Mentskool",
-  "metaDescription": "Feeling dissatisfied with your current batch? Discover why changing institutes mid-year often results in double backlogs and why 1:1 personal ranker guidan",
+  "metaTitle": "Changing Coaching Centers Mid-Session",
+  "metaDescription": "Thinking of switching coaching mid-year? An honest decision matrix comparing double-backlog risks, fee refunds, red flags, and staying with 1:1 help.",
   "keywords": [
     "changing coaching centers mid session worth it",
     "changing coaching centers mid session worth it 2027",
-    "changing coaching centers mid session worth it",
     "1 on 1 both mentorship call",
     "best both guidance platform",
     "both topper study strategy"
   ],
-  "badgeText": "Coaching Switch Evaluation \u2022 Honest Truth",
+  "badgeText": "Coaching Switch Evaluation • Honest Truth",
   "h1Prefix": "Changing Coaching Centers Mid-Session: Is It Worth It?",
   "h1Highlight": "When to Switch Institutes and When to Supplement with Personal Mentorship",
   "heroDescription": "Feeling dissatisfied with your current batch? Discover why changing institutes mid-year often results in double backlogs and why 1:1 personal ranker guidance is a faster fix.",
   "serviceTitle": "1:1 Coaching Strategy & Academic Transition Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified Verified IIT & AIIMS Rankers mentor.",
+  "serviceDescription": "Feeling dissatisfied with your current batch? Discover why changing institutes mid-year often results in double backlogs and why 1:1 personal ranker guidance is a faster fix.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "Top 1% Percentile / GMC Seat",
-      "hint": "Top college admission bar"
+      "label": "Backlog Risk",
+      "value": "High",
+      "hint": "Sequence mismatch creates 4–6 skipped chapters"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Refund Reality",
+      "value": "Low / Partial",
+      "hint": "Most institutes deduct heavy mid-term charges"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "Verified IIT & AIIMS Rankers",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Fix First Window",
+      "value": "3 weeks",
+      "hint": "Trial targeted self-study before exiting"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Better Alternative",
+      "value": "Hybrid Fix",
+      "hint": "Keep seat for tests; patch weak subjects outside"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Changing Coaching Centers Mid-Session",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting changing coaching centers mid-session are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering changing coaching centers mid-session requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Switching Coaching in August or October Usually Backfires",
+  "overviewIntro": "When lectures feel confusing and test marks dip, switching from Institute A to Institute B promises a clean fresh start. Unfortunately, every coaching institute sequences chapters differently—so leaving mid-session frequently leaves you repeating familiar topics while missing entire foundational blocks permanently.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated Verified IIT & AIIMS Rankers mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Changing Coaching Centers Mid-Session."
+      "title": "Sequence Mismatch Doubles Your Debt",
+      "detail": "One institute teaches Rotational Motion in July while another pushes it to October; switching leaves you holding half-built notes in both."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Changing Coaching Centers Mid-Session is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Fresh Start Euphoria Fades in Two Weeks",
+      "detail": "New rooms also race through tough Class 11/12 chapters—if weak self-study habits caused the struggle, the exact same panic returns."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Fee Structures Trap Families Financially",
+      "detail": "Post-dated installments, non-refundable registration fees, and new module costs easily burn ₹40,000–₹80,000 without fixing marks."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Selective Use Often Outperforms Quitting",
+      "detail": "Keeping your current test series while patching one weak subject via focused videos or 1:1 guidance costs far less disruption."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Changing Coaching Centers Mid-Session.",
-      "deliverables": [
-        "Itemized diagnostic report for Changing Coaching Centers Mid-Session",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Changing Coaching Centers Mid-Session without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE & NEET National Entrances.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified Verified IIT & AIIMS Rankers mentor."
-    },
-    {
-      "aspect": "Approach to Self Study Guide",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Changing Coaching Centers Mid-Session."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Changing Coaching Centers Mid-Session: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Three Red Flags That Truly Justify Leaving",
+      "subheading": "Rare situations where staying harms you more than switching",
       "paragraphs": [
-        "When students and parents face challenges surrounding changing coaching centers mid-session, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE & NEET National Entrances, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of time-management traps, syllabus backlogs, and mock score plateaus."
+        "Do not cling blindly out of sunk-cost guilt if the environment itself is broken. First, leave if basic delivery collapses: chronically canceled classes, rapid unplanned faculty turnover leaving chapters unfinished near exam season, or syllabus speeds that mathematically cannot finish before November mocks.",
+        "Second, leave for health or safety: a grueling three-hour daily commute draining sleep below six hours, persistent bullying or hostile classroom mockery, or severe mental distress triggered specifically by walking into that building. Third, leave if you discover you enrolled in the wrong exam depth entirely—such as a NEET aspirant stuck inside an aggressive JEE-Advanced-heavy blended classroom."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Audit Teaching Stability",
+          "detail": "One confusing chapter does not mean broken coaching; three abandoned chapters with zero doubt support is a genuine red flag."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix changing coaching centers mid-session until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Protect Physical Safety & Sleep",
+          "detail": "Moving to a closer branch or structured online format solely to recover 2.5 commute hours daily can be transformative."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE & NEET National Entrances",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Run a 21-Day Diagnostic Before Paying New Fees",
+      "subheading": "Test whether the bottleneck is the teacher or your desk system",
       "paragraphs": [
-        "Achieving a decisive breakthrough in changing coaching centers mid-session requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in PCM & PCB Core Disciplines, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Most mid-session switching urges trace back to one subject—often Rotational Physics, Ionic Equilibrium, or Organic mechanisms—rather than total institute failure. Before requesting a transfer, run a calm 21-day experiment while staying enrolled: pre-read tomorrow's topic for 15 minutes, solve only Exercise 1 cleanly, and watch concise single-topic explainers exclusively for the two concepts that felt muddy in class.",
+        "Track evening phone-free problem hours honestly for three weeks. If your comprehension jumps and the next minor test improves noticeably, the institute was never the real blocker—and you just saved your family substantial money and chaotic transition weeks."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Patch One Subject, Keep the Rest",
+          "detail": "You can stay for strong Chemistry and test discipline while using a single targeted video/mentor bridge for weak Physics."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Keep Offline Test Stamina",
+          "detail": "Sitting proctored 180-minute tests with peers remains valuable even if you learn concepts independently at home."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "How to Transition Cleanly If You Decide to Switch",
+      "subheading": "Checklist to prevent falling between two syllabi",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to changing coaching centers mid-session, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "When you genuinely must move, inspect the new batch's exact completed-chapter list and upcoming three-month planner before signing anything. Compare side by side against your notebook: list every chapter missing at the new institute that your old batch has not reached yet, and verify whether recorded catch-up lectures or weekend bridge classes actually exist.",
+        "Secure written confirmation of any refund or installment cancellation first. Finally, commit to moving forward strictly once—promise yourself and your parents that you will execute one steady routine for the next 90 days instead of eyeing a third center the moment the syllabus gets demanding again."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Demand the Syllabus Calendar First",
+          "detail": "Never switch purely on brochure promises or a friend's rave review about a single star faculty member."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Use Online Flexibility Selectively",
+          "detail": "For mature self-starters, switching to recorded online pacing plus offline test series beats jumping into another rushed mid-year hall."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered JEE & NEET National Entrances and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Changing Coaching Centers Mid-Session."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Changing Coaching Centers Mid-Session?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Changing Coaching Centers Mid-Session, and builds a personalized daily timetable."
+      "question": "Will switching to an online batch mid-session save me from backlogs?",
+      "answer": "Only if you already have strong daily self-discipline. Recorded libraries make it tempting to hit 2x speed, pause constantly, and fall behind quietly without peer accountability. Pair any online switch with strict daily timeblocks and proctored weekend mocks."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Can I keep attending coaching only for tests while learning at home?",
+      "answer": "In many institutes yes, though verify attendance and ID rules so scholarship or test-series access stays active. If the institute forbids self-study attendance skips, buying an independent national test series gives clean exam discipline without wasted commute hours."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including Verified IIT & AIIMS Rankers. Every mentor's scorecard and college identity are verified by our team."
+      "question": "I understand everything from a YouTube teacher but nothing in class. Should I quit?",
+      "answer": "Not automatically. Often class moves faster than video pausing allows. Try watching a quick 20-minute preview the evening before offline class; suddenly live lectures click, letting you stay enrolled for structured doubt resolution and peer mock tests."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "How do I convince hesitant parents who already paid full annual coaching fees?",
+      "answer": "Show data, not frustration. Present a 21-day self-study log, side-by-side syllabus maps comparing remaining months, and—if switching is genuinely needed—a realistic lower-cost hybrid option rather than demanding a second massive fee outlay."
     }
   ],
   "relatedLinks": [
@@ -289,7 +180,7 @@ const config: BookCallPageConfig = {
       "href": "/tools/jee-neet-backlog-clearance-calculator"
     },
     {
-      "label": "Free Strategy Call (\u20b90)",
+      "label": "Free Strategy Call (₹0)",
       "href": "/free-mentorship-session"
     },
     {
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

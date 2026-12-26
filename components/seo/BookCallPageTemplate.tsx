@@ -51,6 +51,13 @@ export interface CallDeepDiveSection {
   keyTakeaways?: { title: string; detail: string }[];
 }
 
+export interface OfficialResourceLink {
+  label: string;
+  url: string;
+  note?: string;
+  download?: boolean;
+}
+
 export interface BookCallPageConfig {
   slug: string;
   breadcrumbLabel: string;
@@ -73,6 +80,7 @@ export interface BookCallPageConfig {
   comparisonSubtitle: string;
   comparisonRows: CallComparisonRow[];
   sections: CallDeepDiveSection[];
+  officialResources?: OfficialResourceLink[];
   bookingSteps?: { step: string; title: string; description: string }[];
   faqs: FaqItem[];
   relatedLinks: { label: string; href: string; badge?: string }[];
@@ -110,21 +118,11 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "EducationalOrganization",
-        name: "Mentskool Technologies",
-        url: "https://mentskool.com",
-        logo: "https://mentskool.com/logo.png",
-        description:
-          "India's premier 1-on-1 JEE & NEET mentorship platform connecting IITians, NITians, and AIIMS doctors with serious aspirants for private video strategy sessions.",
-      },
-      {
         "@type": "Service",
         name: config.serviceTitle,
         description: config.serviceDescription,
         provider: {
-          "@type": "EducationalOrganization",
-          name: "Mentskool Technologies",
-          url: "https://mentskool.com",
+          "@id": "https://mentskool.com/#organization",
         },
         serviceType: "1-on-1 Academic Mentorship Video Consultation",
         areaServed: {
@@ -145,17 +143,21 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
           ],
         },
       },
-      {
-        "@type": "FAQPage",
-        mainEntity: config.faqs.map((faq) => ({
-          "@type": "Question",
-          name: faq.question,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: faq.answer,
-          },
-        })),
-      },
+      ...(config.faqs && config.faqs.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: config.faqs.map((faq) => ({
+                "@type": "Question",
+                name: faq.question,
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: faq.answer,
+                },
+              })),
+            },
+          ]
+        : []),
     ],
   };
 
@@ -215,6 +217,7 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
           </div>
 
           {/* Quick Stats Grid */}
+          {config.quickStats && config.quickStats.length > 0 && (
           <section className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-14">
             {config.quickStats.map((stat, idx) => (
               <div
@@ -231,26 +234,33 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
               </div>
             ))}
           </section>
+          )}
 
-          {/* Quick Answer Box (Google Featured Snippet Position 0 Target) */}
-          <QuickAnswerBox
-            title={config.h1Highlight}
-            summary={config.heroDescription}
-            keyBullets={config.overviewPoints.slice(0, 3).map((pt) => `${pt.title}: ${pt.detail}`)}
-          />
+          {/* Quick Answer Box (only when overview points exist, avoids duplicating hero copy) */}
+          {config.overviewPoints && config.overviewPoints.length > 0 && (
+            <QuickAnswerBox
+              title={config.h1Highlight}
+              summary={config.heroDescription}
+              keyBullets={config.overviewPoints.slice(0, 3).map((pt) => `${pt.title}: ${pt.detail}`)}
+            />
+          )}
 
-          {/* Table of Contents for Google Sitelinks */}
-          <TableOfContents />
+          {/* Table of Contents (only when body sections exist, avoids dead anchors) */}
+          {config.sections && config.sections.length > 0 && <TableOfContents />}
 
           {/* Executive Overview & Diagnostic Purpose */}
+          {(config.overviewIntro || (config.overviewPoints && config.overviewPoints.length > 0)) && (
           <section id="overview" className="my-12 p-6 sm:p-8 rounded-3xl bg-slate-900/90 border border-blue-500/30 shadow-elevated">
             <div className="flex items-center gap-2 text-xs font-black uppercase tracking-widest text-blue-400 mb-3">
               <Sparkles className="w-4 h-4 text-blue-400" />
               <span>{config.overviewHeading}</span>
             </div>
-            <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-medium mb-6">
-              {renderAutoLinkedParagraph(config.overviewIntro, config.slug)}
-            </p>
+            {config.overviewIntro && (
+              <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-medium mb-6">
+                {renderAutoLinkedParagraph(config.overviewIntro, config.slug)}
+              </p>
+            )}
+            {config.overviewPoints && config.overviewPoints.length > 0 && (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-300">
               {config.overviewPoints.map((pt, i) => (
                 <div
@@ -264,7 +274,9 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
                 </div>
               ))}
             </div>
+            )}
           </section>
+          )}
 
           {/* Early Conversion Touchpoint: Instant Diagnostic Booking */}
           <section className="my-8 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-blue-950/70 via-slate-900 to-emerald-950/60 border border-blue-500/30 flex flex-col md:flex-row items-center justify-between gap-4">
@@ -307,6 +319,7 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
           </section>
 
           {/* Session Architecture: What Happens in 45 Minutes */}
+          {config.timelinePhases && config.timelinePhases.length > 0 && (
           <section id="call-protocol" className="my-14">
             <div className="text-center max-w-3xl mx-auto mb-10">
               <span className="text-xs font-bold text-sky-400 uppercase tracking-widest">
@@ -353,8 +366,10 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
               ))}
             </div>
           </section>
+          )}
 
           {/* Comparison Matrix: Coaching Doubt Desk vs Mentskool 1:1 Video Call */}
+          {config.comparisonRows && config.comparisonRows.length > 0 && (
           <section id="comparison" className="my-14">
             <div className="text-center max-w-3xl mx-auto mb-8">
               <span className="text-xs font-bold text-teal-400 uppercase tracking-widest">
@@ -400,8 +415,10 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
               </table>
             </div>
           </section>
+          )}
 
-          {/* Deep Dive Editorial Chapters (Ensuring >1200+ words per page) */}
+          {/* Deep Dive Editorial Chapters */}
+          {config.sections && config.sections.length > 0 && (
           <section id="blueprint-sections" className="my-14 space-y-10">
             {config.sections.map((sec, i) => (
               <React.Fragment key={i}>
@@ -454,8 +471,45 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
               </React.Fragment>
             ))}
           </section>
+          )}
+
+          {/* Official Portals, PDFs & Downloadable Templates */}
+          {config.officialResources && config.officialResources.length > 0 && (
+            <section
+              id="official-resources"
+              className="my-12 p-6 sm:p-8 rounded-3xl bg-blue-950/30 border border-blue-500/30"
+            >
+              <div className="flex items-center gap-2 text-xs font-black uppercase tracking-widest text-blue-400 mb-4">
+                <BookOpen className="w-4 h-4" />
+                <span>Official PDFs, Portals &amp; Downloadable Templates</span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                {config.officialResources.map((res, rIdx) => (
+                  <a
+                    key={rIdx}
+                    href={res.url}
+                    target={res.download ? undefined : "_blank"}
+                    rel={res.download ? undefined : "noopener noreferrer"}
+                    download={res.download ? true : undefined}
+                    className="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-blue-500/50 transition-all flex items-center justify-between gap-3 group"
+                  >
+                    <div className="min-w-0">
+                      <div className="text-sm font-bold text-white group-hover:text-blue-300 transition-colors">
+                        {res.label}
+                      </div>
+                      {res.note && (
+                        <div className="text-xs text-slate-400 mt-1">{res.note}</div>
+                      )}
+                    </div>
+                    <ArrowRight className="w-4 h-4 text-blue-400 shrink-0 group-hover:translate-x-0.5 transition-transform" />
+                  </a>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* 4-Step Booking Roadmap */}
+          {config.bookingSteps && config.bookingSteps.length > 0 && (
           <section className="my-14 p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900/80 to-blue-950/40 border border-blue-500/25">
             <div className="text-center max-w-2xl mx-auto mb-8">
               <span className="text-xs font-bold text-blue-400 uppercase tracking-widest">
@@ -499,6 +553,7 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
               </Link>
             </div>
           </section>
+          )}
 
           {/* Real Ranker Mentors Showcase */}
           <div className="my-14">
@@ -516,17 +571,19 @@ export function BookCallPageTemplate({ config }: { config: BookCallPageConfig })
           </div>
 
           {/* FAQ Accordion */}
+          {config.faqs && config.faqs.length > 0 && (
           <section className="my-14">
             <div className="text-center max-w-2xl mx-auto mb-8">
               <span className="text-xs font-bold text-blue-400 uppercase tracking-widest">
                 Got Questions?
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white mt-1">
-                Frequently Asked Questions About 1:1 Calls
+                Frequently Asked Questions
               </h2>
             </div>
             <SeoFaqAccordion items={config.faqs} />
           </section>
+          )}
 
           {/* Bottom CTA Banner */}
           <SeoCtaBanner

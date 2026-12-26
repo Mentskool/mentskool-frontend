@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Genetics & Biotechnology Mastery Guide: High-Yield Protocol | Mentskool",
-  description: "Master Mendelian crosses, molecular basis of inheritance, DNA replication, transcription, restriction enzymes, and PCR for NEET Biology. 100% NCERT lock.",
-  keywords: ["neet genetics and biotechnology mastery guide", "principles of inheritance neet questions", "molecular basis of inheritance ncert notes", "biotechnology principles and processes tricks neet", "pedigree analysis shortcuts neet", "how to solve genetics numericals neet"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-genetics-and-biotechnology-mastery-guide",
+  "title": "NEET Genetics & Biotechnology Mastery Guide",
+  "description": "Master Mendelian crosses, molecular basis of inheritance, DNA replication, transcription, restriction enzymes, and PCR for NEET Biology. 100% NCERT lock.",
+  "keywords": [
+    "neet genetics and biotechnology mastery guide",
+    "principles of inheritance neet questions",
+    "molecular basis of inheritance ncert notes",
+    "biotechnology principles and processes tricks neet",
+    "pedigree analysis shortcuts neet",
+    "how to solve genetics numericals neet"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-genetics-and-biotechnology-mastery-guide"
   },
-  openGraph: {
-    title: "NEET Genetics & Biotechnology Mastery Guide: High-Yield Protocol | Mentskool",
-    description: "Master Mendelian crosses, molecular basis of inheritance, DNA replication, transcription, restriction enzymes, and PCR for NEET Biology. 100% NCERT lock.",
-    url: "https://mentskool.com/neet-genetics-and-biotechnology-mastery-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Genetics & Biotechnology Mastery Guide",
+    "description": "Master Mendelian crosses, molecular basis of inheritance, DNA replication, transcription, restriction enzymes, and PCR for NEET Biology. 100% NCERT lock.",
+    "url": "https://mentskool.com/neet-genetics-and-biotechnology-mastery-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The High-Yield Mastery Blueprint",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Genetics & Biotech: The High-Yield Mastery Blueprint"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-genetics-and-biotechnology-mastery-guide",
   "breadcrumbLabel": "Genetics & Biotech Mastery",
   "examFocus": "NEET",
-  "metaTitle": "NEET Genetics & Biotechnology Mastery Guide: High-Yield Protocol | Mentskool",
+  "metaTitle": "NEET Genetics & Biotechnology Mastery Guide",
   "metaDescription": "Master Mendelian crosses, molecular basis of inheritance, DNA replication, transcription, restriction enzymes, and PCR for NEET Biology. 100% NCERT lock.",
   "keywords": [
     "neet genetics and biotechnology mastery guide",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 NEET Mentorship Call",
       "href": "/book-1-on-1-neet-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

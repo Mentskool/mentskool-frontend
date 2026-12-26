@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "nit-mca-admission-after-bca-or-bsc-process-2027",
   "breadcrumbLabel": "NIT MCA via NIMCET 2027",
   "examFocus": "JEE",
-  "metaTitle": "NIT MCA Admission After BCA or B.Sc (NIMCET 2027): Eligibility, Syllabus & Placements",
+  "metaTitle": "NIT MCA Admission After BCA or B.Sc (NIMCET 2027)",
   "metaDescription": "Didn't get NIT CSE via JEE? Enter NIT Trichy, Surathkal, Warangal, and Allahabad for MCA via NIMCET after BCA or B.Sc! Full process and salary guide.",
   "keywords": [
     "NIT MCA admission after BCA BSc",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "NIT Trichy MCA placements"
   ],
   "h1": "NIT MCA Admission After BCA or B.Sc (NIMCET 2027): Eligibility, Syllabus & Placements",
-  "readTime": "11 min read",
+  "readTime": "3 min read",
   "quickSummary": "NIMCET is India's cleanest second chance at an NIT CSE-level tech career. After a 3-year BCA or B.Sc (with Maths/Stats), clearing NIMCET puts you into NIT Trichy, Surathkal, Warangal, or MNNIT Allahabad for a 3-year MCA with top SDE placements.",
   "sections": [
     {
@@ -76,86 +76,6 @@ const config: EditorialGuideConfig = {
         {
           "lead": "Ensure Maths/Stats Was Studied",
           "text": "NIMCET requires Mathematics or Statistics as one of the subjects either in Class 12 or graduation (check latest NIMCET brochure)."
-        }
-      ]
-    },
-    {
-      "heading": "How to Evaluate NIT MCA via NIMCET 2027 Without Parental or Peer Pressure",
-      "paragraphs": [
-        "When weighing NIT MCA via NIMCET 2027, look past short-term social prestige and evaluate three concrete numbers: total degree cost (including living expenses), time to first independent paycheck, and 5-year skill growth.",
-        "Talking to one working professional or senior currently 3–5 years ahead in that exact field gives you clearer insight than 50 anonymous forum threads."
-      ],
-      "table": {
-        "caption": "5-Point Career Evaluation Checklist for NIT MCA via NIMCET 2027",
-        "headers": [
-          "Decision Factor",
-          "What to Check",
-          "Red Flag to Avoid"
-        ],
-        "rows": [
-          [
-            "1. Degree Accreditation",
-            "AICTE / UGC / NMC / PCI / ICAR / DGCA approval",
-            "Unaccredited private colleges promising '100% placement'"
-          ],
-          [
-            "2. Fee-to-Starting-Pay Ratio",
-            "Total 4-yr cost vs realistic fresher package",
-            "Taking ₹25L–₹80L loans for low-starting-pay degrees"
-          ],
-          [
-            "3. Skill Compounding",
-            "Clear PG/skill/exam ladder (GATE, NIMCET, CAT, NORCET)",
-            "Degrees with zero clear next step after graduation"
-          ],
-          [
-            "4. Daily Work Fit",
-            "Lab vs hospital vs software vs fieldwork reality",
-            "Choosing solely on someone else's salary screenshot"
-          ],
-          [
-            "5. Backup Mobility",
-            "Can you pivot into MBA, Data, or Global Masters?",
-            "Dead-end niche diplomas with narrow hiring"
-          ]
-        ]
-      }
-    },
-    {
-      "heading": "90-Day Action Plan After Choosing Your Path",
-      "paragraphs": [
-        "Once you pick your direction, commit fully for the first year: lock your college admission cleanly, learn the foundational toolkit early (coding/SQL, research methods, or clinical/exam prep), and build a strong semester-1 GPA.",
-        "Most regret happens not from picking an alternative path—it happens from drifting through Year 1 without a plan."
-      ],
-      "formulaBox": {
-        "label": "Long-Term Career Compounding",
-        "formula": "Clean Accredited Degree + Early High-Demand Skills + Strong Mentorship = Outperforms Exam Rank by Year 4",
-        "example": "Five years after Class 12, your execution and portfolio matter infinitely more than your entrance rank."
-      },
-      "bullets": [
-        {
-          "lead": "Verify Official Deadlines Early",
-          "text": "Track CUET, state CETs, NIMCET, JAM, NORCET, or DGCA timelines on official portals—never trust unverified agents."
-        },
-        {
-          "lead": "Keep Upskilling Continuously",
-          "text": "Combine domain knowledge with communication, data literacy, and real internships."
-        }
-      ]
-    },
-    {
-      "heading": "Talk to a Senior Mentor Before Locking Your 4-Year Decision",
-      "paragraphs": [
-        "Choosing a college branch, backup degree, or career pivot after JEE or NEET affects your next 4–5 years. A 15-minute conversation with an IITian or AIIMS/medical senior on Mentskool helps you compare real placements, workloads, and next-step exams calmly."
-      ],
-      "bullets": [
-        {
-          "lead": "Compare Real 5-Year Trajectories",
-          "text": "Look at where graduates are at age 26, not just Week-1 campus hype."
-        },
-        {
-          "lead": "Protect Financial Health",
-          "text": "Avoid crushing education loans when affordable government or high-ROI alternatives exist."
         }
       ]
     }

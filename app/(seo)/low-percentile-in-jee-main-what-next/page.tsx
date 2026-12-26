@@ -24,17 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "Low Percentile in JEE Main (Under 85): What Next? Complete Decision Roadmap & College Options",
+  title: "Low Percentile in JEE Main (Under 85)",
   description:
     "Scored under 85 percentile in JEE Main? Explore your 5 strategic next steps: Session 2 turnaround plan, state entrance exams (MHT-CET, WBJEE, COMEDK), private colleges, and drop year decision framework.",
-  keywords: [
-    "low percentile in jee main what next",
-    "scored 70 percentile in jee main what to do",
-    "low marks in jee main options",
-    "state entrance exams after low jee percentile",
-    "should i take drop after low jee score",
-    "best career options low jee main score",
-  ],
+  keywords: ["low percentile in jee main what next", "scored 70 percentile in jee main what to do", "low marks in jee main options", "state entrance exams after low jee percentile", "should i take drop after low jee score", "best career options low jee main score"],
   alternates: {
     canonical: "https://mentskool.com/low-percentile-in-jee-main-what-next",
   },

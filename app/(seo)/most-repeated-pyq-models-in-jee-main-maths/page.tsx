@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Most Repeated PYQ Models in JEE Main Mathematics: The 15 Predictable Problem Templates for 40+ Marks | Mentskool",
-  description: "You don't need to attempt 25 math questions. Secure 40+ marks by mastering the 15 most repeated question formats across Vector 3D, Matrices, Sequences, and",
-  keywords: ["most repeated pyq models in jee main maths", "repeated maths pyq models", "jee exam strategy guide", "jee 2027 preparation plan", "jee 1 on 1 mentor call", "jee topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/most-repeated-pyq-models-in-jee-main-maths",
+  "title": "Most Repeated PYQ Models in JEE Main Mathematics",
+  "description": "Secure 40+ marks in JEE Main Maths by mastering 15 repeated problem templates across Vectors, 3D Geometry, Matrices, Sequences, and Calculus.",
+  "keywords": [
+    "most repeated pyq models in jee main maths",
+    "repeated maths pyq models",
+    "jee exam strategy guide",
+    "jee 2027 preparation plan",
+    "jee 1 on 1 mentor call",
+    "jee topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/most-repeated-pyq-models-in-jee-main-maths"
   },
-  openGraph: {
-    title: "Most Repeated PYQ Models in JEE Main Mathematics: The 15 Predictable Problem Templates for 40+ Marks | Mentskool",
-    description: "You don't need to attempt 25 math questions. Secure 40+ marks by mastering the 15 most repeated question formats across Vector 3D, Matrices, Sequences, and",
-    url: "https://mentskool.com/most-repeated-pyq-models-in-jee-main-maths",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Most Repeated PYQ Models in JEE Main Mathematics",
+    "description": "Secure 40+ marks in JEE Main Maths by mastering 15 repeated problem templates across Vectors, 3D Geometry, Matrices, Sequences, and Calculus.",
+    "url": "https://mentskool.com/most-repeated-pyq-models-in-jee-main-maths",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 15 Predictable Problem Templates for 40+ Marks",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Most Repeated PYQ Models in JEE Main Mathematics: The 15 Predictable Problem Templates for 40+ Marks"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "most-repeated-pyq-models-in-jee-main-maths",
   "breadcrumbLabel": "Repeated Maths PYQ Models",
   "examFocus": "JEE",
-  "metaTitle": "Most Repeated PYQ Models in JEE Main Mathematics: The 15 Predictable Problem Templates for 40+ Marks | Mentskool",
-  "metaDescription": "You don't need to attempt 25 math questions. Secure 40+ marks by mastering the 15 most repeated question formats across Vector 3D, Matrices, Sequences, and",
+  "metaTitle": "Most Repeated PYQ Models in JEE Main Mathematics",
+  "metaDescription": "Secure 40+ marks in JEE Main Maths by mastering 15 repeated problem templates across Vectors, 3D Geometry, Matrices, Sequences, and Calculus.",
   "keywords": [
     "most repeated pyq models in jee main maths",
     "repeated maths pyq models",
@@ -47,235 +54,116 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The 15 Predictable Problem Templates for 40+ Marks",
   "heroDescription": "You don't need to attempt 25 math questions. Secure 40+ marks by mastering the 15 most repeated question formats across Vector 3D, Matrices, Sequences, and Differential Equations.",
   "serviceTitle": "1:1 Repeated Maths PYQ Models Strategy & Guidance Call",
-  "serviceDescription": "Review your preparation and build a personalized 30-day comeback plan with an IITian Senior Mentor.",
+  "serviceDescription": "You don't need to attempt 25 math questions. Secure 40+ marks by mastering the 15 most repeated question formats across Vector 3D, Matrices, Sequences, and Differential Equations.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college cutoff"
+      "label": "Target Raw Score",
+      "value": "40–52 / 100",
+      "hint": "11–14 accurate solves out of 25"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Paper Pattern (2027)",
+      "value": "20 MCQ + 5 Num",
+      "hint": "All 25 compulsory, +4 / -1"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Core Weightage Core",
+      "value": "~55% Paper",
+      "hint": "Vectors/3D, Algebra, Calc templates"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Safe Time Cap",
+      "value": "65–70 min",
+      "hint": "Leave heavy algebra for round two"
     }
   ],
-  "overviewHeading": "Why Most Aspirants Struggle with Repeated Maths PYQ Models",
-  "overviewIntro": "In coaching institutes across India, students preparing for repeated maths pyq models often get overwhelmed by massive formula booklets, confusing advice, and high-pressure test series. Top rankers crack shortest distance between skew lines, characteristic polynomial of matrices, sum of special series, and linear differential equations not by solving 500 random problems, but by following a step-by-step method: identifying the exact question patterns NTA repeats, fixing silly calculation slips, and managing time efficiently. The comparison below shows how personal 1-on-1 mentorship gives you the exact blueprint you need.",
+  "overviewHeading": "Why Pattern Recognition Beats Full-Syllabus Heroics in Maths",
+  "overviewIntro": "JEE Main 2027 Mathematics runs 25 compulsory questions—20 MCQs plus 5 mandatory numerical-value items with zero optional choices and a +4/-1 marking scheme. Trying to finish all 25 inside one hour triggers arithmetic panics. Across recent NTA shifts, roughly 10 to 13 questions recycle nearly identical structural templates where only coefficients, angles, or boundary constants shift.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Random Lecture Watching",
-      "detail": "Watching more video lectures rarely fixes mistakes. An IITian Senior Mentor reviews your rough work to pinpoint whether slips in Vector 3D Formula Sheet come from formula confusion, calculation errors, or rushing."
+      "title": "Vectors & 3D Line-Plane Classics",
+      "detail": "Shortest distance between skew lines, foot of perpendicular, and line-image reflections show up across nearly every shift."
     },
     {
-      "title": "Fixing the Real Obstacle",
-      "detail": "For most students, the hardest part is getting stuck in 15-minute calculus integration problems instead of solving straightforward vector and algebra questions. Your mentor breaks this down into simple daily tasks so you know exactly what to study every morning."
+      "title": "Determinant & Adjoint Identities",
+      "detail": "Problems built on |adj(adj A)| = |A|^((n−1)²), Cayley-Hamilton substitution, and Cramer's infinite-solution condition stay formula-fast."
     },
     {
-      "title": "Smart Problem Solving",
-      "detail": "Instead of passively copying teacher solutions, you practice solving problems out loud with your mentor, building real exam-hall speed and confidence."
+      "title": "Definite Integral Symmetry",
+      "detail": "King's property ∫f(a+b−x)dx, periodic split reductions, and Newton-Leibniz differentiation cut 12-line integrals to 3 lines."
     },
     {
-      "title": "Weekly Tracking & Accountability",
-      "detail": "Without regular check-ins, study schedules quickly fall apart. Your mentor tracks your daily study hours, mock scores, and question logs every week to ensure steady improvement."
+      "title": "Linear DE & Series Telescoping",
+      "detail": "Finding the integrating factor e^(∫P dx) and splitting rational terms into V_n − V_(n−1) differences deliver predictable marks."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor reviews your recent test papers, formula sheets, and study habits to find the exact gaps in Vector 3D Formula Sheet and Matrix Properties Cheat Sheet.",
-      "deliverables": [
-        "Itemized diagnostic review of Repeated Maths PYQ Models",
-        "Identification of top 3 recurring error patterns",
-        "Custom daily timetable built around your most productive hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & PYQ Mastery",
-      "description": "Targeted practice of the most frequent question types in Shortest distance between skew lines, characteristic polynomial of matrices, sum of special series, and linear differential equations using verified previous years' papers.",
-      "deliverables": [
-        "Mastery of high-frequency questions in Vector 3D Formula Sheet and Matrix Properties Cheat Sheet",
-        "Setting up your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Full Exam Timing & Accuracy Surgery",
-      "description": "Practicing full-length exam papers under real NTA timing rules to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Cutting down silly calculation and reading mistakes",
-        "Hitting a smooth pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision & Exam-Day Strategy",
-      "description": "Locking down high-yield formulas, short notes, and calm exam-hall tactics to ensure you score at your maximum potential.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple calming techniques for handling tough question streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Shows only your total marks and rank without explaining why you lost marks.",
-      "mentskool1on1": "Reviews your rough paper line by line to identify why you slipped in Vector 3D Formula Sheet."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "Rigid coaching batch schedule that leaves you behind if you get sick or have school exams.",
-      "mentskool1on1": "A completely flexible daily timetable built around your strengths and target score."
-    },
-    {
-      "aspect": "Doubt Solving",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute answer.",
-      "mentskool1on1": "Private 1-on-1 video call where your mentor walks you through the concept step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "No one checks whether you completed your daily homework or stayed on track.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Reality of Repeated Maths PYQ Models in Competitive Exams",
-      "subheading": "What Actually Works vs What Coaching Institutes Promise",
+      "heading": "Algebra & Coordinate Templates You Can Solve in Under Three Minutes",
+      "subheading": "Six predictable JEE Main models where clean algebraic steps lock in +4 marks",
       "paragraphs": [
-        "Preparing for JEE Advanced & Main is not about solving every complex reference book available in the market. In repeated maths pyq models, thousands of sincere students study 10 hours a day yet see their marks stagnate because they focus on the wrong things. They get bogged down in obscure formulas while NTA examiners repeatedly ask questions based on core concepts and standard PYQ patterns.",
-        "The main problem is that getting stuck in 15-minute calculus integration problems instead of solving straightforward vector and algebra questions. When students get stuck on Vector 3D Formula Sheet, they often panic and jump from one YouTube lecture to another without practicing questions on paper. In a timed examination where every single question counts toward your dream college, passive video watching will not build problem-solving speed. You need hands-on problem practice under real exam conditions.",
-        "This is where talking directly with an IITian Senior Mentor makes an enormous difference. A mentor who recently cracked the exam with an AIR < 500 can look at your test paper, show you which questions you should have skipped, and help you lock in guaranteed marks with simple, repeatable rules."
+        "Start your Mathematics round by scanning for three-line algebra structures rather than geometric figures. Template 1 is system-consistency in Matrices and Determinants: set Δ = 0 for non-unique solutions, then check Δx, Δy, and Δz to separate infinite solutions from inconsistency. Template 2 tests adjoint powers, trace sums, or A⁻¹ using the matrix's own characteristic polynomial—never invert a 3×3 matrix element by element when A³ − kA² + mA = cI yields the answer immediately.",
+        "Templates 3 through 6 come from Sequences, Binomial Theorem, Statistics, and Quadratics. Watch for telescoping series where the r-th term splits by partial fractions into differences that cancel sequentially, leaving only the first and last terms. In Binomial expansion, NTA repeatedly requests the remainder of (a^m + b^n) divided by a small integer, or the coefficient of x^k via the general term T_(r+1). In Statistics, shifting every observation by +c keeps variance unchanged while scaling by k multiplies variance by k²—memorising that single invariance saves four minutes of table arithmetic. Finally, for Quadratic equations, Newton's sum recurrence S_n = α^n + β^n converts high-power root expressions into simple linear steps."
       ],
       "keyTakeaways": [
         {
-          "title": "Focus on High-Frequency Question Models",
-          "detail": "Over 70% of NTA questions follow predictable patterns from past 5 years' papers."
+          "title": "Telescoping trigger",
+          "detail": "Look for factorisable denominators like (2r−1)(2r+1)(2r+3) or square-root differences before expanding terms."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of video."
+          "title": "Binomial remainder shortcut",
+          "detail": "Rewrite the base near a multiple of the divisor, such as 7² = 49 = 50 − 1, so only the final binomial term survives mod 25."
+        },
+        {
+          "title": "Variance scaling check",
+          "detail": "σ²_new = k² σ²_old; adding a constant shifts only the mean, never spread."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Scores",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Calculus, Vector-3D & Probability Blueprints That Dominate Recent Shifts",
+      "subheading": "How to extract clean marks from the remaining nine high-repeat structures",
       "paragraphs": [
-        "To master shortest distance between skew lines, characteristic polynomial of matrices, sum of special series, and linear differential equations, you need a simple 3-part routine: Concept Check, Timed Sprints, and Mistake Logs. First, do a rapid concept check on Vector 3D Formula Sheet. Write down the core formulas and boundary conditions on a single sheet without looking at your notes. If you can't write it from memory, you don't truly know it yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without looking at the answer key. If you cannot figure out the method within 60 seconds, circle the question, move on, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Vector Algebra and 3D Geometry routinely supply 3 to 4 questions in a single shift because their formulas verify cleanly. Master Template 7 (shortest distance between skew lines using |(a₂ − a₁)·(b₁ × b₂)| / |b₁ × b₂|), Template 8 (coplanarity and scalar triple product volume ratios), and Template 9 (projection of a vector and foot/image of a point on a line with parameter λ). Check every cross-product sign twice before dividing; a flipped j-component sign is the single most common -1 leak in 3D geometry.",
+        "In Calculus, Template 10 applies King's property to combine I + I when trig functions cancel in the numerator. Template 11 differentiates an integral with variable limits using Leibniz's rule. Template 12 solves first-order linear differential equations (dy/dx + Py = Q) or exact differentials like d(xy) = xdy + ydx and d(y/x). Template 13 computes bounded area between a parabola and a line via standard symmetry. Rounding out the list, Template 14 applies Bayes' theorem to two-urn or defective-item problems, and Template 15 resolves complex-number modulus-argument loci such as |z − z₁| = |z − z₂| perpendicular bisectors or |z − z₀| = r circles. Remember Session 1 runs Jan 20–28, 2027 and Session 2 runs Apr 2–7, 2027—drilling these 15 models across 50 timed questions beats reading three thick coaching books."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you don't know the setup within 60 seconds, skip immediately. Never let one tough question steal time from easy ones."
+          "title": "Linear DE spotting",
+          "detail": "If an equation contains both x and y awkwardly, try flipping to dx/dy + P(y)x = Q(y) immediately."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
-        }
-      ]
-    },
-    {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
-      "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you don't have a clear strategy. When taking JEE Advanced & Main, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve the standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle the longer questions if time permits. This ensures you never miss out on easy marks.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Two-pass compulsory rule",
+          "detail": "Because all 5 numericals are compulsory, flag lengthy integer calculations for minute 160 instead of stalling on one question."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking JEE Advanced & Main is about daily consistency, not pulling all-nighters. To master repeated maths pyq models while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your IITian Senior Mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Sign verification habit",
+          "detail": "Plug your foot-of-perpendicular coordinates back into the line equation and check dot product with direction vector equals zero."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with Repeated Maths PYQ Models?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in repeated maths pyq models, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Is 40 to 48 marks in JEE Main Maths enough for a strong overall percentile?",
+      "answer": "In moderate 2025–2026 shifts, Maths has been the lengthiest section, so scoring 40–48/100 alongside 75+ in Physics and 65+ in Chemistry pushes your total into the 180–190+ zone—comfortably around the 99 percentile mark on a moderate paper."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Are the 5 numerical questions in JEE Main 2027 Maths still optional out of 10?",
+      "answer": "No. NTA removed the optional choices in Section B. JEE Main 2027 has 75 compulsory questions total—20 MCQs and 5 mandatory numerical-value items per subject—all carrying +4 for correct answers and -1 for wrong attempts."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Which single template should I master first if I currently score under 15 in Maths?",
+      "answer": "Start with 3D Geometry shortest distance and image of a point, followed by Cramer's rule/adjoint determinant properties and first-order linear differential equations. Together those three models take roughly 6 hours to drill and routinely appear every shift."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "How many years of Maths PYQs are needed to internalise these 15 models?",
+      "answer": "Solve all questions matching these 15 templates from 2022–2026 papers first—about 35 to 40 problems per model—recording every algebraic trick that saved time in a single thin mistake notebook."
     }
   ],
   "relatedLinks": [
@@ -284,12 +172,29 @@ const config: BookCallPageConfig = {
       "href": "/maths-high-weightage-chapters-for-40-marks-jee"
     },
     {
-      "label": "Section B Numerical Strategy",
+      "label": "Compulsory Numerical Strategy",
       "href": "/jee-main-numerical-section-selection-strategy"
     },
     {
       "label": "Free 1:1 Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Information Bulletin & Syllabus)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Download the official JEE Main bulletin, syllabus PDF, city slip, and admit card directly from NTA."
+    },
+    {
+      "label": "NTA Official Public Notices & Calendars",
+      "url": "https://nta.ac.in/",
+      "note": "Official exam schedule circulars and updates."
+    },
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 textbooks free from NCERT."
     }
   ]
 };

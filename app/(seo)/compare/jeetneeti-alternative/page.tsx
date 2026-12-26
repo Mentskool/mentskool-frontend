@@ -12,17 +12,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 
 export const metadata: Metadata = {
-  title: "JeetNeeti Alternative & Review (2027/2028) — Pricing & Features Compared",
+  title: "JeetNeeti Alternative & Review (2027/2028)",
   description:
     "Comparing JeetNeeti vs Mentskool for JEE & NEET mentorship? See why students prefer Mentskool's verified task checkpoints, 94% efficiency scoring, and transparent monthly pricing.",
-  keywords: [
-    "JeetNeeti alternative",
-    "JeetNeeti review",
-    "JeetNeeti pricing",
-    "JeetNeeti vs Mentskool",
-    "IIT JEE mentorship by IITians",
-    "best JEE mentorship platform",
-  ],
+  keywords: ["JeetNeeti alternative", "JeetNeeti review", "JeetNeeti pricing", "JeetNeeti vs Mentskool", "IIT JEE mentorship by IITians", "best JEE mentorship platform"],
   alternates: {
     canonical: "https://mentskool.com/compare/jeetneeti-alternative",
   },

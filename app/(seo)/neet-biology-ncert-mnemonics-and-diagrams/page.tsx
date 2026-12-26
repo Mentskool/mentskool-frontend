@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC3Extensions } from "@/lib/seo/extensions/batchC3";
 
 export const metadata: Metadata = {
-  title: "NEET Biology 360/360 Guide: NCERT Mnemonics, Diagrams & Morphology Hacks",
+  title: "NEET Biology 360/360 Guide",
   description:
     "Master the complete NEET Biology 360/360 blueprint. Proven NCERT mnemonics for Plant Morphology families, Cell Division prophase I sub-stages, Animal Kingdom examples, and the 40 essential NCERT diagrams checklist.",
-  keywords: [
-    "neet biology mnemonics",
-    "ncert biology diagrams checklist",
-    "neet biology 360 guide",
-    "morphology of flowering plants examples tricks",
-    "prophase 1 mnemonics cell division",
-    "animal kingdom examples shortcuts",
-    "how to score 360 in neet biology",
-  ],
+  keywords: ["neet biology mnemonics", "ncert biology diagrams checklist", "neet biology 360 guide", "morphology of flowering plants examples tricks", "prophase 1 mnemonics cell division", "animal kingdom examples shortcuts", "how to score 360 in neet biology"],
   alternates: {
     canonical: "https://mentskool.com/neet-biology-ncert-mnemonics-and-diagrams",
   },

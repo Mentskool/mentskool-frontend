@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "Best Engineering Colleges for 80 to 90 Percentile in JEE Main: GFTIs, State Govt & Top Private",
+  title: "Best Engineering Colleges for 80 to 90 Percentile in JEE Main",
   description:
     "Complete admission guide for 80 to 90 percentile in JEE Main. Discover top GFTIs, premier state government colleges (YMCA, IET, SGSITS), IPU top institutes (MAIT, MSIT), LNMIIT, and Thapar cutoff criteria.",
-  keywords: [
-    "colleges for 80 to 90 percentile in jee main",
-    "best engineering colleges at 85 percentile",
-    "gfti cutoff for 85 percentile",
-    "mait msit cutoff 80 to 90 percentile",
-    "can i get thapar or lnmiit at 85 percentile",
-    "engineering colleges under 2 lakh rank",
-    "state government engineering colleges jee main",
-  ],
+  keywords: ["colleges for 80 to 90 percentile in jee main", "best engineering colleges at 85 percentile", "gfti cutoff for 85 percentile", "mait msit cutoff 80 to 90 percentile", "can i get thapar or lnmiit at 85 percentile", "engineering colleges under 2 lakh rank", "state government engineering colleges jee main"],
   alternates: {
     canonical: "https://mentskool.com/jee-main-colleges-for-80-to-90-percentile",
   },

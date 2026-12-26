@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Attempt NEET Paper in 3 Hours 20 Minutes: The 4-Block Clockwork Strategy for 700+ Marks | Mentskool",
-  description: "The 200-minute NEET exam tests composure and time allocation as much as biology. Master the exact minute-by-minute protocol: Bio (45m) ➔ Chem (45m) ➔ Phys ",
-  keywords: ["how to attempt neet paper in 3 hours 20 minutes", "attempt neet in 200 minutes", "neet main exam strategy", "neet 2027 preparation guide", "neet 1 on 1 mentorship call", "neet topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-attempt-neet-paper-in-3-hours-20-minutes",
-  },
-  openGraph: {
-    title: "How to Attempt NEET Paper in 3 Hours 20 Minutes: The 4-Block Clockwork Strategy for 700+ Marks | Mentskool",
-    description: "The 200-minute NEET exam tests composure and time allocation as much as biology. Master the exact minute-by-minute protocol: Bio (45m) ➔ Chem (45m) ➔ Phys ",
-    url: "https://mentskool.com/how-to-attempt-neet-paper-in-3-hours-20-minutes",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 4-Block Clockwork Strategy for 700+ Marks",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "how-to-attempt-neet-paper-in-3-hours-20-minutes",
-  "breadcrumbLabel": "Attempt NEET in 200 Minutes",
-  "examFocus": "NEET",
-  "metaTitle": "How to Attempt NEET Paper in 3 Hours 20 Minutes: The 4-Block Clockwork Strategy for 700+ Marks | Mentskool",
-  "metaDescription": "The 200-minute NEET exam tests composure and time allocation as much as biology. Master the exact minute-by-minute protocol: Bio (45m) ➔ Chem (45m) ➔ Phys ",
+  "title": "How to Attempt NEET Paper in 180 Minutes (Updated Pattern)",
+  "description": "Updated 180-minute NEET UG paper attempt strategy (180 compulsory MCQs, no Section B). Calibrated Bio, Chem, Physics, and OMR minute-by-minute plan.",
   "keywords": [
     "how to attempt neet paper in 3 hours 20 minutes",
     "attempt neet in 200 minutes",
@@ -42,250 +16,164 @@ const config: BookCallPageConfig = {
     "neet 1 on 1 mentorship call",
     "neet topper study routine"
   ],
-  "badgeText": "Time Management • 200-Minute Protocol",
-  "h1Prefix": "How to Attempt NEET Paper in 3 Hours 20 Minutes:",
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-attempt-neet-paper-in-3-hours-20-minutes"
+  },
+  "openGraph": {
+    "title": "How to Attempt NEET Paper in 180 Minutes (Updated Pattern)",
+    "description": "Updated 180-minute NEET UG paper attempt strategy (180 compulsory MCQs, no Section B). Calibrated Bio, Chem, Physics, and OMR minute-by-minute plan.",
+    "url": "https://mentskool.com/how-to-attempt-neet-paper-in-3-hours-20-minutes",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Attempt NEET Paper in 180 Minutes (Updated Pattern): The 4-Block Clockwork Strategy for 700+ Marks"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "how-to-attempt-neet-paper-in-3-hours-20-minutes",
+  "breadcrumbLabel": "Attempt NEET in 180 Minutes",
+  "examFocus": "NEET",
+  "metaTitle": "How to Attempt NEET Paper in 180 Minutes (Updated Pattern)",
+  "metaDescription": "Updated 180-minute NEET UG paper attempt strategy (180 compulsory MCQs, no Section B). Calibrated Bio, Chem, Physics, and OMR minute-by-minute plan.",
+  "keywords": [
+    "how to attempt neet paper in 3 hours 20 minutes",
+    "attempt neet in 200 minutes",
+    "neet main exam strategy",
+    "neet 2027 preparation guide",
+    "neet 1 on 1 mentorship call",
+    "neet topper study routine"
+  ],
+  "badgeText": "Time Management • 180-Minute Protocol",
+  "h1Prefix": "How to Attempt NEET Paper in 180 Minutes (Updated Pattern):",
   "h1Highlight": "The 4-Block Clockwork Strategy for 700+ Marks",
-  "heroDescription": "The 200-minute NEET exam tests composure and time allocation as much as biology. Master the exact minute-by-minute protocol: Bio (45m) ➔ Chem (45m) ➔ Phys (65m) ➔ OMR & Section B Review (45m).",
-  "serviceTitle": "1:1 Attempt NEET in 200 Minutes Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "heroDescription": "The updated 180-minute NEET UG exam (180 compulsory MCQs with no optional Section B) tests composure and pacing as much as knowledge. Use a calibrated time split: Biology (45m) → Chemistry (45m) → Physics (65m) → OMR & Flagged Review (25m).",
+  "serviceTitle": "1:1 Attempt NEET in 180 Minutes Strategy & Diagnostic Call",
+  "serviceDescription": "The updated 180-minute NEET UG exam (180 compulsory MCQs with no optional Section B) tests composure and pacing as much as knowledge. Use a calibrated time split: Biology (45m) → Chemistry (45m) → Physics (65m) → OMR & Flagged Review (25m).",
   "quickStats": [
     {
-      "label": "Target Score Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college threshold"
+      "label": "Current Duration",
+      "value": "180 Min",
+      "hint": "No 200-min buffer anymore"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Compulsory Items",
+      "value": "180 MCQs",
+      "hint": "Zero optional Section B choice"
     },
     {
-      "label": "Mentor Credential",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS"
+      "label": "Avg Time Per Q",
+      "value": "60 Sec",
+      "hint": "45m Bio • 45m Chem • 65m Phys"
     },
     {
-      "label": "First Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "Diagnostic audit"
+      "label": "OMR & Review",
+      "value": "25 Min",
+      "hint": "Built-in buffer + final check"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Attempt NEET in 200 Minutes",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with attempt neet in 200 minutes are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that dividing the 200 minutes into strict functional blocks, handling section b 10-out-of-15 selection in 2 minutes, and stopping the panic clock when physics appears difficult requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Adapting Legacy 200-Minute Advice to the 180-Minute NEET Pattern",
+  "overviewIntro": "Older videos still talk about '3 hours 20 minutes' and skipping five tough questions per subject inside Section B. Those rules no longer apply. Current NEET UG gives exactly 180 minutes for 180 compulsory MCQs—90 Biology (360 marks), 45 Chemistry (180 marks), and 45 Physics (180 marks). Every single extra second spent staring at a stubborn numerical now steals directly from solvable questions elsewhere.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Stopwatch or exam hall analog watch habits stem from concept failure or calculation slips."
+      "title": "One Minute Ceiling Overall",
+      "detail": "Think in sharp 45-45-65-25 time blocks so OMR bubbling never gets pushed into the panicked final four minutes."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is spending 75 minutes on biology, leaving insufficient time for physics calculations, and making frantic rushing errors in section b. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Two-Round Discipline",
+      "detail": "Solve confident first-sight items rapidly across all three subjects before returning to calculation-heavy or ambiguous statements."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Bubble in Safe Batches",
+      "detail": "Fill OMR circles immediately after each subject block—not question by question and not all 180 at the very end."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "No Optional Bailout",
+      "detail": "With zero Section B selection, broad baseline coverage across NCERT beats leaving whole chapters untouched."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Stopwatch or exam hall analog watch habits and 200-question practice mock test papers.",
-      "deliverables": [
-        "Itemized diagnostic audit of Attempt NEET in 200 Minutes",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Dividing the 200 minutes into strict functional blocks, handling Section B 10-out-of-15 selection in 2 minutes, and stopping the panic clock when physics appears difficult.",
-      "deliverables": [
-        "Mastery of core concepts in Stopwatch or exam hall analog watch habits and 200-question practice mock test papers",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Attempt NEET in 200 Minutes",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Stopwatch or exam hall analog watch habits and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Attempt NEET in 200 Minutes: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Minute-by-Minute 180-Minute Execution Plan",
+      "subheading": "Four crisp checkpoints to watch on the exam-hall clock",
       "paragraphs": [
-        "When students and parents confront challenges around attempt neet in 200 minutes, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by spending 75 minutes on biology, leaving insufficient time for physics calculations, and making frantic rushing errors in section b.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Stopwatch or exam hall analog watch habits, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Minutes 0–45 (Biology, 90 MCQs + quick mark): breeze through crisp NCERT recalls, diagrams, and taxonomy matches first, underlining qualifiers like 'incorrect,' 'not,' or 'both.' Circle questionable multi-statement prompts for round two rather than freezing for ninety seconds on one item. Spend the final 5 minutes inside this block carefully bubbling confirmed Biology rows.",
+        "Minutes 45–90 (Chemistry, 45 MCQs): clear Inorganic and direct Organic mechanism recalls first to preserve clock margin for Physical Chemistry arithmetic. Bubble Chemistry answers at minute 90. Minutes 90–155 (Physics, 45 MCQs): target direct formula and graph questions before tackling multi-step calculations, bubbling confirmed rows at minute 155."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Respect Hard Checkpoints",
+          "detail": "At minute 45 and minute 90, finish bubbling and move forward even if 3–4 items remain flagged."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve attempt neet in 200 minutes until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Use 25-Min Endgame Wisely",
+          "detail": "Minutes 155–180 absorb flagged Physics problems, re-reads, and blank-row verification."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Handling the Final 25 Minutes Calmly",
+      "subheading": "Where composed candidates gain 20–35 marks without rushing",
       "paragraphs": [
-        "Achieving a decisive turnaround in attempt neet in 200 minutes requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of dividing the 200 minutes into strict functional blocks, handling section b 10-out-of-15 selection in 2 minutes, and stopping the panic clock when physics appears difficult into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in 200-question practice mock test papers, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Reaching minute 155 with confirmed OMR circles already filled removes frantic dread. Spend minutes 155–173 reopening only your circled questions—usually eight to twelve doable items across Physics calculations and statement-based Biology. Pick off the easiest arithmetic first and bubble each new decision right away.",
+        "Reserve minutes 173–180 strictly for hygiene: verify your roll number, booklet code match, and scan columns for double-filled circles or accidental line shifts. Leave genuinely blank wild guesses untouched so negative marking never erases earned marks."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Never Batch 180 Bubbles Late",
+          "detail": "One skipped row in minute 176 can silently cascade across twenty answers."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Use Rough Space Neatly",
+          "detail": "Number each Physics calculation clearly so checking back takes seconds, not a full redo."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Rehearsing the 180-Minute Clock Before Exam Day",
+      "subheading": "Test tweaks inside full mocks—never invent order changes on May 2",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in attempt neet in 200 minutes, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Stopwatch or exam hall analog watch habits,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Because NEET UG 2027 is expected around May 2, 2027 in offline pen-and-paper mode (confirm exact notices on neet.nta.nic.in), practice your exact sequence during at least ten 2:00 PM – 5:00 PM full-length mock tests using printed OMR sheets.",
+        "If Chemistry consistently takes you 52 minutes while Biology ends in 38, shift 7 minutes inside practice cleanly—as long as your combined subject passes plus final review never cross 180 total minutes. Consistent dry runs make exam-hall pacing feel automatic."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Practice Real OMR Shading",
+          "detail": "Black ballpoint bubbling takes roughly 12–15 real minutes across 180 rows; never ignore it."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Personalize Within Boundaries",
+          "detail": "Keep at least 18–20 buffer minutes untouched for round-two review."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding attempt neet in 200 minutes for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Attempt NEET in 200 Minutes?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is NEET UG still 3 hours 20 minutes (200 minutes) with optional Section B?",
+      "answer": "No. The format reverted to 180 minutes for 180 compulsory MCQs (90 Biology, 45 Chemistry, 45 Physics) with no optional Section B choice. Always check neet.nta.nic.in for the latest official bulletin."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "What is the safest subject order for 180 minutes?",
+      "answer": "Most top scorers start with Biology (fast confidence and momentum), move to Chemistry, and enter Physics with ~90 minutes still on the clock. Stick to whichever order consistently beats your best mock score."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How many minutes does bubbling 180 OMR circles actually take?",
+      "answer": "Careful, complete shading typically consumes 12 to 15 minutes total. Splitting bubbling into three 4-to-5-minute checkpoints prevents both hand fatigue and catastrophic row shifts."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What if I get stuck early on a tough Biology statement question?",
+      "answer": "Mark a neat dot beside the question number, skip it after 45 seconds, and protect your pace for the next 30 straightforward lines. Fresh eyes in the final 25 minutes often spot the trap immediately."
     }
   ],
   "relatedLinks": [

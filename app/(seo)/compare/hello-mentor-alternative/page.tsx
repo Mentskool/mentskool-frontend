@@ -12,18 +12,10 @@ import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "Hello Mentor Alternative & Review (2027/2028) — Complete NEET Academic Prep vs Counselling",
+  title: "Hello Mentor Alternative & Review (2027/2028)",
   description:
     "Comparing Hello Mentor with Mentskool? Discover why NEET aspirants choose Mentskool for comprehensive 1:1 academic mentorship by AIIMS doctors, daily study tracking, and mock audits, not just admission counselling.",
-  keywords: [
-    "Hello Mentor alternative",
-    "Hello Mentor review",
-    "Hello Mentor NEET",
-    "Hello Mentor vs Mentskool",
-    "best NEET mentorship platform",
-    "NEET personal mentor AIIMS",
-    "1 on 1 NEET preparation mentorship",
-  ],
+  keywords: ["Hello Mentor alternative", "Hello Mentor review", "Hello Mentor NEET", "Hello Mentor vs Mentskool", "best NEET mentorship platform", "NEET personal mentor AIIMS", "1 on 1 NEET preparation mentorship"],
   alternates: {
     canonical: "https://mentskool.com/compare/hello-mentor-alternative",
   },

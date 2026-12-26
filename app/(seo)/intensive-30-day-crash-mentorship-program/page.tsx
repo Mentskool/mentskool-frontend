@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Intensive 30-Day Exam Sprint Mentorship Program: High-Yield Prioritization, Mock Error Post-Mortems & Anxiety Cures | Mentskool",
-  description: "When only 30 days remain before JEE or NEET, panic destroys scores. Work directly with a senior mentor to triage chapters, eliminate negative marks, and ga",
-  keywords: ["30 day crash mentorship program jee neet", "30 day crash mentorship program jee neet 2027", "intensive 30 day crash mentorship program", "1 on 1 both mentorship call", "best both guidance platform", "both topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/intensive-30-day-crash-mentorship-program",
-  },
-  openGraph: {
-    title: "Intensive 30-Day Exam Sprint Mentorship Program: High-Yield Prioritization, Mock Error Post-Mortems & Anxiety Cures | Mentskool",
-    description: "When only 30 days remain before JEE or NEET, panic destroys scores. Work directly with a senior mentor to triage chapters, eliminate negative marks, and ga",
-    url: "https://mentskool.com/intensive-30-day-crash-mentorship-program",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Intensive 30-Day Crash Mentorship Program",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "intensive-30-day-crash-mentorship-program",
-  "breadcrumbLabel": "Intensive 30-Day Crash Mentorship",
-  "examFocus": "BOTH",
-  "metaTitle": "Intensive 30-Day Exam Sprint Mentorship Program: High-Yield Prioritization, Mock Error Post-Mortems & Anxiety Cures | Mentskool",
-  "metaDescription": "When only 30 days remain before JEE or NEET, panic destroys scores. Work directly with a senior mentor to triage chapters, eliminate negative marks, and ga",
+  "title": "Intensive 30-Day Exam Sprint Mentorship Program",
+  "description": "When 30 days remain before JEE or NEET, panic erodes scores. Work 1:1 with a senior mentor to triage chapters, trim negative marks, and stay steady.",
   "keywords": [
     "30 day crash mentorship program jee neet",
     "30 day crash mentorship program jee neet 2027",
@@ -42,245 +16,168 @@ const config: BookCallPageConfig = {
     "best both guidance platform",
     "both topper study strategy"
   ],
-  "badgeText": "Last-Month Sprint \u2022 Emergency Score Recovery",
+  "alternates": {
+    "canonical": "https://mentskool.com/intensive-30-day-crash-mentorship-program"
+  },
+  "openGraph": {
+    "title": "Intensive 30-Day Exam Sprint Mentorship Program",
+    "description": "When 30 days remain before JEE or NEET, panic erodes scores. Work 1:1 with a senior mentor to triage chapters, trim negative marks, and stay steady.",
+    "url": "https://mentskool.com/intensive-30-day-crash-mentorship-program",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Intensive 30-Day Exam Sprint Mentorship Program: High-Yield Prioritization, Mock Error Post-Mortems & Anxiety Cures"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "intensive-30-day-crash-mentorship-program",
+  "breadcrumbLabel": "Intensive 30-Day Crash Mentorship",
+  "examFocus": "BOTH",
+  "metaTitle": "Intensive 30-Day Exam Sprint Mentorship Program",
+  "metaDescription": "When 30 days remain before JEE or NEET, panic erodes scores. Work 1:1 with a senior mentor to triage chapters, trim negative marks, and stay steady.",
+  "keywords": [
+    "30 day crash mentorship program jee neet",
+    "30 day crash mentorship program jee neet 2027",
+    "intensive 30 day crash mentorship program",
+    "1 on 1 both mentorship call",
+    "best both guidance platform",
+    "both topper study strategy"
+  ],
+  "badgeText": "Last-Month Sprint • Emergency Score Recovery",
   "h1Prefix": "Intensive 30-Day Exam Sprint Mentorship Program:",
   "h1Highlight": "High-Yield Prioritization, Mock Error Post-Mortems & Anxiety Cures",
-  "heroDescription": "When only 30 days remain before JEE or NEET, panic destroys scores. Work directly with a senior mentor to triage chapters, eliminate negative marks, and gain 40\u201380 emergency marks.",
+  "heroDescription": "When only 30 days remain before JEE or NEET, panic destroys scores. Work directly with a senior mentor to triage chapters, eliminate negative marks, and gain 40–80 emergency marks.",
   "serviceTitle": "1:1 30-Day Emergency Exam Sprint Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified Verified IIT & AIIMS Rankers mentor.",
+  "serviceDescription": "When only 30 days remain before JEE or NEET, panic destroys scores. Work directly with a senior mentor to triage chapters, eliminate negative marks, and gain 40–80 emergency marks.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "Top 1% Percentile / GMC Seat",
-      "hint": "Top college admission bar"
+      "label": "Sprint Horizon",
+      "value": "30 Days",
+      "hint": "High-yield lock & mock cadence"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "New Chapter Rule",
+      "value": "Frozen",
+      "hint": "Focus on salvaging known 80%"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "Verified IIT & AIIMS Rankers",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Mock Frequency",
+      "value": "Alt. Days",
+      "hint": "Full-length timed simulations"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Sleep Floor",
+      "value": "7 Hours",
+      "hint": "Protects recall & calmness"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Intensive 30-Day Crash Mentorship Program",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting intensive 30-day crash mentorship program are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering intensive 30-day crash mentorship program requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Emergency Score Protection When the Countdown Hits Four Weeks",
+  "overviewIntro": "Thirty days out, opening a bulky new textbook or ten untouched chapters destroys scores faster than it builds them. Rescue marks through sharp triage: lock volatile facts, plug negative guesses, and protect exam-morning sleep.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated Verified IIT & AIIMS Rankers mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Intensive 30-Day Crash Mentorship Program."
+      "title": "Red-Amber-Green Triage",
+      "detail": "Sort every syllabus chapter into Secure, Rusty, or Skip within 48 hours so zero time leaks into low-return monsters."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Intensive 30-Day Crash Mentorship Program is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Zero Fresh Heavy Books",
+      "detail": "Switch strictly to formula sheets, marked error registers, NCERT highlights, and recent five-year papers."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Alternate-Day Post-Mortems",
+      "detail": "Review every timed mock the same afternoon, isolating guessing traps and repeated formula blanks."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Cortisol & Sleep Guardrails",
+      "detail": "Restore a strict 11 PM–6 AM sleep schedule so exam-morning focus stops blacking out easy recall."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Intensive 30-Day Crash Mentorship Program.",
-      "deliverables": [
-        "Itemized diagnostic report for Intensive 30-Day Crash Mentorship Program",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Intensive 30-Day Crash Mentorship Program without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE & NEET National Entrances.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified Verified IIT & AIIMS Rankers mentor."
-    },
-    {
-      "aspect": "Approach to Mentorship Program",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Intensive 30-Day Crash Mentorship Program."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Intensive 30-Day Crash Mentorship Program: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Week-by-Week Emergency Triage Across Your Final Month",
+      "subheading": "Deciding calmly what to rescue, what to polish, and what to leave behind",
       "paragraphs": [
-        "When students and parents face challenges surrounding intensive 30-day crash mentorship program, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE & NEET National Entrances, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of time-management traps, syllabus backlogs, and mock score plateaus."
+        "Days 1–10 rebuild 'Amber' chapters—topics learned once whose formulas slipped. Brief 45-minute sweeps plus 25 recent PYQs revive speed cleanly without bloated marathons.",
+        "Days 11–23 run alternate-day timed mocks matching actual CBT or OMR setups, repairing only the top three recurring errors surfaced each paper."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Freeze 'Red' Monsters",
+          "detail": "If you never grasped Rotational Dynamics or Complex Numbers, stop sinking four days into them right before the exam."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix intensive 30-day crash mentorship program until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Milk Easy Anchors",
+          "detail": "Lock Semiconductors, Biomolecules, Polymers/d-f Block, Modern Physics, and Ecology lines for swift dependable points."
         },
         {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Same-Day Audits",
+          "detail": "A test reviewed three days later loses emotional context; inspect wrong answers while memory is still sharp."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE & NEET National Entrances",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Eliminating Panic-Driven Negative Marks in Final Mocks",
+      "subheading": "Stopping impulsive guessing when two options look painfully close",
       "paragraphs": [
-        "Achieving a decisive breakthrough in intensive 30-day crash mentorship program requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in PCM & PCB Core Disciplines, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Countdown fear pushes reckless guesses to avoid blanks. Under +4/-1 grading, four misses and one hit stall total marks completely—or sink percentile ranks sharply.",
+        "Mentors split every doubtful attempt into 'two-option elimination' versus 'blind hunch.' Blind hunches stop immediately; logical eliminations remain allowed only with rough-work proof."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Track Net Bleeding",
+          "detail": "Count total negative marks in red on the cover of every mock sheet—cutting 16 wrong guesses often beats learning two new chapters."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Two-Minute Escape Valve",
+          "detail": "Stuck calculations get circled and abandoned immediately rather than starving easy tail-end questions."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Final Seven Days: Recall Sheets, Light Mocks, and Exam-Morning Calm",
+      "subheading": "Preventing last-week burnout that turns prepared minds blank inside the hall",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to intensive 30-day crash mentorship program, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Fifteen-hour last-week marathons spike cortisol and scramble short-term recall. After Day 24, taper heavy mocks and run calm half-day sweeps of error logs and NCERT exceptions.",
+        "Use Days 28–29 strictly for admit-card checks, normal meals, and single-page formula cards so you walk in rested."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "No New Mocks on Eve",
+          "detail": "Taking a brutal mock 24 hours before the real exam serves zero training purpose and invites needless self-doubt."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Anchor Morning Routine",
+          "detail": "Wake up at your actual exam-day hour throughout the final fortnight so alertness switches on automatically."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered JEE & NEET National Entrances and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Intensive 30-Day Crash Mentorship Program."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Intensive 30-Day Crash Mentorship Program?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Intensive 30-Day Crash Mentorship Program, and builds a personalized daily timetable."
+      "question": "Can thirty sprint days realistically recover 40 to 80 marks?",
+      "answer": "No fixed jump is promised because starting bases vary. Still, students holding 60–75% syllabus familiarity regularly reclaim dozens of marks by stabilizing rusty formulas, dropping wild guesses, and reordering questions cleanly."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "How many full-length mock tests should I attempt during the final thirty days?",
+      "answer": "Aim for 8 to 11 properly audited papers rather than cramming 25 rushed mocks back-to-back. Every mock deserves two full hours of honest error classification before you touch the next test."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including Verified IIT & AIIMS Rankers. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Should I watch marathon one-shot videos covering twelve hours straight?",
+      "answer": "Avoid passive 12-hour marathons unless repairing one specific visual gap at 1.5x speed for 45 minutes. Active recall off short notes and solving previous-year questions rebuild exam reflexes far faster than watching someone else solve them."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "What happens if severe anxiety disrupts my mock timing midway through the sprint?",
+      "answer": "Message your mentor directly and use the next 1:1 call to scale back daily load, practice controlled 4-4-4 breathing resets before mocks, and shift to an ultra-safe first-pass sequence starting with your strongest subject to rebuild early momentum."
     }
   ],
   "relatedLinks": [
@@ -289,7 +186,7 @@ const config: BookCallPageConfig = {
       "href": "/tools/jee-neet-backlog-clearance-calculator"
     },
     {
-      "label": "Free Strategy Call (\u20b90)",
+      "label": "Free Strategy Call (₹0)",
       "href": "/free-mentorship-session"
     },
     {
@@ -301,7 +198,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

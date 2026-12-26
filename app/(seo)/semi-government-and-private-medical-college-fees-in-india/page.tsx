@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Semi-Government & Private Medical College Fees in India: Tuition, Hidden Charges & Bond Realities | Mentskool",
-  description: "Private MBBS fees range from 40 lakhs to over 1.2 crores. Discover state fee regulation committees, semi-government government quota seats, hostel charges,",
-  keywords: ["semi government and private medical college fees in india", "private & semi-govt mbbs fees", "neet exam strategy guide", "neet 2027 high score blueprint", "neet 1 on 1 personal mentor", "neet topper error reduction"],
-  alternates: {
-    canonical: "https://mentskool.com/semi-government-and-private-medical-college-fees-in-india",
+  "title": "Semi-Government & Private Medical College Fees in India",
+  "description": "Private & semi-govt MBBS fee breakdown in India: total 5.5-year tuition, hostel/mess extras, hidden charges, fee regulation rules, and loan planning.",
+  "keywords": [
+    "semi government and private medical college fees in india",
+    "private & semi-govt mbbs fees",
+    "neet exam strategy guide",
+    "neet 2027 high score blueprint",
+    "neet 1 on 1 personal mentor",
+    "neet topper error reduction"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/semi-government-and-private-medical-college-fees-in-india"
   },
-  openGraph: {
-    title: "Semi-Government & Private Medical College Fees in India: Tuition, Hidden Charges & Bond Realities | Mentskool",
-    description: "Private MBBS fees range from 40 lakhs to over 1.2 crores. Discover state fee regulation committees, semi-government government quota seats, hostel charges,",
-    url: "https://mentskool.com/semi-government-and-private-medical-college-fees-in-india",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Semi-Government & Private Medical College Fees in India",
+    "description": "Private & semi-govt MBBS fee breakdown in India: total 5.5-year tuition, hostel/mess extras, hidden charges, fee regulation rules, and loan planning.",
+    "url": "https://mentskool.com/semi-government-and-private-medical-college-fees-in-india",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Tuition, Hidden Charges & Bond Realities",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Semi-Government & Private Medical College Fees in India: Tuition, Hidden Charges & Bond Realities"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "semi-government-and-private-medical-college-fees-in-india",
   "breadcrumbLabel": "Private & Semi-Govt MBBS Fees",
   "examFocus": "NEET",
-  "metaTitle": "Semi-Government & Private Medical College Fees in India: Tuition, Hidden Charges & Bond Realities | Mentskool",
-  "metaDescription": "Private MBBS fees range from 40 lakhs to over 1.2 crores. Discover state fee regulation committees, semi-government government quota seats, hostel charges,",
+  "metaTitle": "Semi-Government & Private Medical College Fees in India",
+  "metaDescription": "Private & semi-govt MBBS fee breakdown in India: total 5.5-year tuition, hostel/mess extras, hidden charges, fee regulation rules, and loan planning.",
   "keywords": [
     "semi government and private medical college fees in india",
     "private & semi-govt mbbs fees",
@@ -47,235 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "Tuition, Hidden Charges & Bond Realities",
   "heroDescription": "Private MBBS fees range from 40 lakhs to over 1.2 crores. Discover state fee regulation committees, semi-government government quota seats, hostel charges, and compulsory service bonds.",
   "serviceTitle": "1:1 Private & Semi-Govt MBBS Fees Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Private MBBS fees range from 40 lakhs to over 1.2 crores. Discover state fee regulation committees, semi-government government quota seats, hostel charges, and compulsory service bonds.",
   "quickStats": [
     {
-      "label": "Target Score Milestone",
-      "value": "650+ / 99%ile",
-      "hint": "Top college cutoff"
+      "label": "Private MBBS Range",
+      "value": "₹40L – ₹1.2 Cr+",
+      "hint": "Total 5.5-year course cost"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Govt-Quota in Private",
+      "value": "₹50K – ₹8L/yr",
+      "hint": "Varies sharply by state"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS Doctors"
+      "label": "Deemed Tuition Span",
+      "value": "₹15L – ₹25L/yr",
+      "hint": "Plus hostel & NRI tiers"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Hidden Annual Extras",
+      "value": "₹2L – ₹5L/yr",
+      "hint": "Hostel, mess, exams, caution"
     }
   ],
-  "overviewHeading": "Why Traditional Methods Fail in Private & Semi-Govt MBBS Fees",
-  "overviewIntro": "In conventional coaching classrooms across India, students dealing with private & semi-govt mbbs fees are subjected to passive lectures, mass test rankings, and public anxiety. Empirical examination of top rankers reveals that government quota seats in private colleges (low fees), deemed university fee structures, hidden examination/hostel surcharges, and education loan limits requires personalized diagnostic analysis, rapid error correction, and step-by-step problem solving. The table below illustrates why 1-on-1 mentorship consistently yields superior outcomes.",
+  "overviewHeading": "Reading the Real 5.5-Year Invoice Before Locking Any MBBS Seat",
+  "overviewIntro": "Families browsing counseling PDFs often multiply the advertised 'annual tuition fee' by 4.5 years and assume they know the full bill—only to get blindsided by mandatory AC hostel fees, annual 5–10% tuition escalation clauses, caution deposits, exam fees, and university registration charges. Checking EVERY cost component upfront protects families from crippling loans midway through MBBS.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Mass Lectures",
-      "detail": "Mass batches assume all 120 students have identical learning bottlenecks. A dedicated AIIMS Doctor Mentor audits your exact rough work to verify whether errors in State Private Medical College Fee Circulars arise from conceptual gaps or time-pressure slips."
+      "title": "Multiply Beyond Headline Tuition",
+      "detail": "Private colleges charge tuition for 4.5 academic years (often 5 installments in practice), yet hostel/mess, library, sports, and clinical fees apply across the full stay."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central barrier is enrolling in private colleges without factoring in 10-15% annual tuition fee escalation and mandatory hostel charges. Rather than superficial motivational cliches, 1-on-1 mentorship breaks this obstacle into clear daily micro-milestones."
+      "title": "Check Fee-Escalation Clauses",
+      "detail": "State Fee Regulatory Committees (FRC) periodically revise tuition slabs—verify whether a college freezes your admission-year fee or bills revised annual hikes."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship requires you to articulate your reasoning live, cementing long-term active memory."
+      "title": "Mandatory Hostel & Mess Bundles",
+      "detail": "Many private and deemed campuses require compulsory on-campus living costing ₹1.5–₹3.5 lakh yearly, sometimes billed upfront without installment flexibility."
     },
     {
-      "title": "Continuous Accountability & Weekly Audits",
-      "detail": "Without external accountability, self-study schedules collapse into procrastination. Your mentor conducts weekly reviews of your error notebooks, study hours, and mock test post-mortems."
+      "title": "Refundable vs Non-Refundable Deposits",
+      "detail": "Caution deposits (₹50K–₹3L), admission fees, and seat-discontinuation bonds add immediate Year-1 cash flow strain outside education loan caps."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily routine to uncover hidden vulnerabilities in State Private Medical College Fee Circulars and Bank Education Loan Eligibility Guidelines.",
-      "deliverables": [
-        "Itemized diagnostic audit of Private & Semi-Govt MBBS Fees",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with peak energy hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Core Reconstruction & Speed Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Government quota seats in private colleges (low fees), deemed university fee structures, hidden examination/hostel surcharges, and education loan limits.",
-      "deliverables": [
-        "Mastery of core concepts in State Private Medical College Fee Circulars and Bank Education Loan Eligibility Guidelines",
-        "Creation of a physical Error Vault / Mistake Notebook",
-        "Timed 45-minute problem-solving sprints without solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Advanced Application & Mock Calibration",
-      "description": "Transition from single-concept practice to mixed multi-chapter questions and full-length exam simulations under strict NTA conditions.",
-      "deliverables": [
-        "Full-length timed mock tests with itemized mistake classification",
-        "Elimination of recurring calculation and reading slips",
-        "Pacing calibration: under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Peak Performance & Exam Hall Strategy",
-      "description": "Consolidation of high-frequency formulas, memorized reaction maps, and mental resilience drills to guarantee peak performance on test day.",
-      "deliverables": [
-        "Final 1-page formula summaries and NCERT exception sheets",
-        "Psychological de-escalation protocols for handling difficult question streaks",
-        "Final strategy calibration with your personal mentor"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Precision",
-      "genericCoaching": "Generic percentage scores without granular classification of conceptual, calculation, or reading errors.",
-      "mentskool1on1": "Line-by-line inspection of your rough work to pinpoint the exact failure point in State Private Medical College Fee Circulars."
-    },
-    {
-      "aspect": "Pacing & Customization",
-      "genericCoaching": "Strict syllabus schedule dictated by top batch pace, leaving behind students who fall sick or struggle.",
-      "mentskool1on1": "100% personalized pacing designed around your exact strengths, target score, and available daily hours."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Waiting in 30-student queues at coaching doubt counters for brief 2-minute formula explanations.",
-      "mentskool1on1": "Private screen-sharing video sessions where your mentor breaks down multi-step logic from first principles."
-    },
-    {
-      "aspect": "Behavioral Accountability",
-      "genericCoaching": "Zero tracking of daily study hours, phone screentime, or emotional burnout between tests.",
-      "mentskool1on1": "Weekly check-ins, study habit tracking, and direct parental alignment to maintain unshakeable focus."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Understanding the Anatomy of Private & Semi-Govt MBBS Fees",
-      "subheading": "Deconstructing Common Misconceptions and Exam Realities",
+      "heading": "Breaking Down India's Four Real MBBS Fee Tiers",
+      "subheading": "Comparing government, semi-govt, private state, and deemed bills",
       "paragraphs": [
-        "In the high-stakes environment of NEET-UG, many students spend months working relentlessly without realizing that their core methodology is fundamentally flawed. When tackling private & semi-govt mbbs fees, traditional advice often emphasizes brute-force memorization and passive video watching. However, top percentile rankers view this topic through an analytical lens: breaking down complex concepts into verifiable rules and systematic problem-solving heuristics.",
-        "The central bottleneck is that enrolling in private colleges without factoring in 10-15% annual tuition fee escalation and mandatory hostel charges. When students encounter friction in State Private Medical College Fee Circulars, their natural instinct is either to avoid the chapter entirely or to copy solutions passively. In a competitive examination where single-mark differences alter college allotments by thousands of ranks, this passive approach is fatal. What is required instead is hands-on problem practice: testing assumptions, sketching flowcharts, and applying concepts under strict time limits.",
-        "Personalized 1-on-1 mentorship replaces guesswork with scientific structure. By auditing your specific problem attempts in real time, a dedicated AIIMS Doctor Mentor identifies whether your errors stem from foundational knowledge deficits, misreading of question constraints, or algebraic execution errors. This precision intervention saves dozens of hours of futile study and directly accelerates score improvement."
+        "Tier 1 comprises pure government medical colleges (~63,296 seats inside India's ~1,36,939 total MBBS pool), charging minimal annual tuition—often ₹10,000 to ₹1,00,000 per year depending on state—making total 5.5-year spend roughly ₹1–₹6 lakh including hostel. Tier 2 covers semi-government societies and government-quota seats inside private colleges, frequently ranging from under ₹1 lakh to ₹6–8 lakh per year for domicile candidates.",
+        "Tier 3 covers private management seats inside state-regulated colleges, generally ₹10–₹18 lakh annually (₹50–₹85 lakh+ total). Tier 4 encompasses Deemed Universities counseled centrally via MCC (mcc.nic.in) plus NRI quotas, where annual tuition often spans ₹15–₹25 lakh+ (or USD-denominated NRI sums), easily exceeding ₹90 lakh–₹1.3 crore across the full degree."
       ],
       "keyTakeaways": [
         {
-          "title": "Active Reconstruction Over Passive Consumption",
-          "detail": "Watching lectures creates an false sense of confidence; only unassisted timed problem solving creates true neural pathways."
+          "title": "Confirm NMC 50% Fee-Regulation Status",
+          "detail": "Check the latest official state FRC and NMC (nmc.org.in) notices—fee regulation litigation varies year by year across states."
         },
         {
-          "title": "Root Cause Diagnosis",
-          "detail": "Every mistake in State Private Medical College Fee Circulars has an identifiable trigger that can be permanently corrected with targeted drills."
+          "title": "Always Demand Official College Fee PDF",
+          "detail": "Never rely on counselor spreadsheets or 2-year-old blog posts; download the signed fee annexure straight from counseling portals."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Strategic Framework for Mastery",
-      "subheading": "Building a Robust, Repeatable System for High-Pressure Exams",
+      "heading": "Hidden Charges Families Routinely Miss During Round 1 Rush",
+      "subheading": "Auditing every line item before signing a bank DD",
       "paragraphs": [
-        "Achieving mastery in government quota seats in private colleges (low fees), deemed university fee structures, hidden examination/hostel surcharges, and education loan limits requires a structured 3-stage protocol: Conceptual Stabilization, Timed Execution, and Error Surgery. During Conceptual Stabilization, you must verify that all definitions, core formulas, and boundary assumptions in State Private Medical College Fee Circulars are thoroughly understood. Rather than highlighting textbooks passively, summarize the core theorems on a single blank sheet from memory.",
-        "Once concepts are stabilized, transition immediately to Timed Execution. In NEET-UG, having 10 minutes to solve a problem is meaningless if the actual exam permits only 90 to 120 seconds. Practice with 25-question problem sprints, strictly enforcing zero-peeking at solution manuals. If you cannot make meaningful progress on a problem within 60 seconds, mark it, skip it, and return during your review cycle.",
-        "The final and most crucial pillar is Error Surgery. Every evening, spend 30 minutes transcribing incorrect and skipped questions into your Error Vault. Categorize each error: Was it a Conceptual Deficit, a Calculation Slip, a Question Misinterpretation, or Panic-Induced Guessing? By reviewing this ledger twice a week with your mentor, you systematically eliminate the exact traps that cost you marks."
+        "Look closely for six frequently overlooked charges: annual university examination/affiliation fees (₹25K–₹75K/year), compulsory internship/clinical equipment charges, laundry/utility surcharges separate from hostel room rent, bank-guarantee requirements for remaining course years (demanded by certain private colleges if paying year by year), late-payment penalties, and steep seat-leaving penalties if upgraded during mop-up/stray rounds.",
+        "Add ₹1–₹1.5 lakh over the degree for medical textbooks (Gray's, Robbins, Harrison's), stethoscope/aprons, laptop/question-bank subscriptions, and travel home—small individually, noticeable alongside tight loan budgets."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Rule",
-          "detail": "If you cannot identify the governing theorem and setup within 60 seconds, skip the question immediately to preserve momentum."
+          "title": "Ask Specifically About Bank Guarantees",
+          "detail": "Some private trusts demand post-dated cheques or collateralized bank guarantees covering full remaining tuition on joining day."
         },
         {
-          "title": "The Error Ledger Habit",
-          "detail": "Documenting error triggers in an Error Vault reduces recurring mistakes by up to 80% within three weeks."
+          "title": "Calculate Stipend Reality Honestly",
+          "detail": "Confirm exact mandatory internship stipend paid in year 5—several private colleges pay zero or nominal stipends vs ₹20K–₹30K+ in government hospitals."
         }
       ]
     },
     {
-      "heading": "Exam-Day Psychology and Pacing Optimization",
-      "subheading": "Preventing Cognitive Fatigue and Pressure-Induced Blankouts",
+      "heading": "Education Loans, ROI Math, and When to Say No",
+      "subheading": "Protecting family retirement savings from unsustainable debt",
       "paragraphs": [
-        "Test temperament is often the invisible differentiator between students who score at their potential and those who underperform by 40 to 60 marks. When facing NEET-UG, many test-takers experience sudden adrenaline surges, panic and tunnel vision, and racing thoughts—particularly when confronted with an unfamiliar question in private & semi-govt mbbs fees.",
-        "To maintain peak cognitive state throughout the multi-hour test, adopt the 3-Round Clockwork Strategy. In Round 1, sweep through the paper solving only the direct, single-step questions you can crack with 100% certainty in under 45 seconds. In Round 2, tackle questions requiring standard 2-step calculations. Reserve Round 3 for lengthier numerical challenges. This structure ensures that easy marks are banked early, establishing calm confidence.",
-        "If you notice cognitive fatigue or panic setting in, execute the physiological sigh: two rapid nasal inhales followed by a prolonged, patient mouth exhale. This immediately reduces sympathetic nervous system arousal, restores prefrontal cortex activity, and clears mental fog within 15 seconds."
+        "Funding ₹70 lakh–₹1 crore through a high-interest collateral loan creates heavy post-MBBS pressure: junior doctor starting pay in India rarely clears large monthly EMIs comfortably without family support, especially while preparing for NEET PG. Most families borrowing over ₹35–₹40 lakh should run clear 10-year repayment math alongside parents' retirement goals.",
+        "Also verify scholarship schemes in your home state (minority, EWS, OBC/SC/ST tuition reimbursement, or state education credit cards) strictly via official government portals—never through middlemen promising fee waivers."
       ],
       "keyTakeaways": [
         {
-          "title": "3-Round Attempting Discipline",
-          "detail": "Bank high-confidence easy marks in Round 1 before investing energy into multi-step problems."
+          "title": "Compare Total Repayment, Not Principal",
+          "detail": "A ₹50 lakh education loan at 9.5–10.5% compounded through 5.5 years of study grows steeply before your first EMI starts."
         },
         {
-          "title": "Physiological Reset",
-          "detail": "Two quick nasal inhales followed by a long exhale resets your heart rate and restores analytical focus during exam hall anxiety."
-        }
-      ]
-    },
-    {
-      "heading": "Long-Term Retention and Weekly Habit Architecture",
-      "subheading": "Maintaining High Energy and Consistent Output Across the Preparation Journey",
-      "paragraphs": [
-        "Competitive exam preparation is a marathon where consistency consistently defeats sporadic 14-hour study sprints. To sustain elite focus without burning out while managing private & semi-govt mbbs fees, organize your study day into 90-minute focused study blocks separated by 15-minute active recovery breaks.",
-        "During focus blocks, your smartphone must be physically placed in another room with all notifications silenced. Deep problem solving in Bank Education Loan Eligibility Guidelines demands undivided working memory. When you divide attention between social media notifications and physics calculations, cognitive switching penalties degrade problem-solving speed by over 30%.",
-        "Your weekly schedule must also incorporate mandatory active recall sessions. Instead of re-reading chapters, utilize flashcards or blank-sheet retrieval drills. Schedule a weekly 1-on-1 video session with your AIIMS Doctor Mentor to review completed DPPs, audit mock score trajectories, and recalibrate goals for the upcoming week."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work in 90-minute distraction-free blocks with physical phone isolation to achieve deep cognitive engagement."
-        },
-        {
-          "title": "External Accountability",
-          "detail": "Weekly audits with a verified ranker provide the behavioral guardrails necessary to maintain relentless consistency."
+          "title": "Keep Clinical Exposure Ahead of Building Gloss",
+          "detail": "Before paying private fees, check real outpatient/inpatient hospital footfall—shiny hostels never replace hands-on patient volume."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from premier institutes who mastered your exact target exam and match your academic learning style."
-    },
-    {
-      "step": "02",
-      "title": "Choose an Open Slot",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits seamlessly around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Upload Diagnostic Materials",
-      "description": "Share your recent mock test scorecards, rough work samples, and top 3 academic pain points for your mentor to pre-analyze."
-    },
-    {
-      "step": "04",
-      "title": "Execute Your Strategy Plan",
-      "description": "Join the private 1-on-1 video session, receive your customized 30-day comeback blueprint, and begin your score transformation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me improve in Private & Semi-Govt MBBS Fees?",
-      "answer": "Most students experience immediate relief and clarity during the very first 45-minute diagnostic session, as their mentor identifies hidden error triggers and establishes an exact daily study blueprint. Within 14 to 21 days of disciplined execution, students consistently report measurable score increases and reduced test anxiety."
+      "question": "Why are private MBBS tuition fees much higher in some states than others?",
+      "answer": "Education sits under state regulatory control, so Fee Regulatory Committees in states like Karnataka, Kerala, or Tamil Nadu negotiate distinct cost caps compared to deemed universities or states with minimal subsidy structures."
     },
     {
-      "question": "Is this strategy session helpful if I am already enrolled in an offline coaching institute?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students attend offline coaching institutes (Allen, Aakash, FIITJEE). Your mentor will audit which coaching materials and lectures are truly benefiting you and which are causing unproductive fatigue, helping you optimize your self-study hours."
+      "question": "Can I switch from a high-fee Deemed seat in Round 1 to a cheaper state seat in Round 2?",
+      "answer": "Usually yes if you exit Round 1 cleanly under MCC free-exit rules before reporting/locking later rounds. Once Round 2+ is joined, document release and security-deposit forfeiture rules get far stricter—read official brochures first."
     },
     {
-      "question": "Will I speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool never uses sales counselors or junior coordinators for academic sessions. Every 1-on-1 consultation is conducted personally by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the competitive exam."
+      "question": "Do private colleges charge fees for 4.5 years or 5 full years?",
+      "answer": "Many state-regulated colleges bill strictly 4.5 academic tuition installments (with the final year as internship), yet some deemed/private institutions collect 5 equal annual payments or bill half-year add-ons—verify your college's exact installment schedule."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy call?",
-      "answer": "Yes, parents are warmly invited to participate, especially in the opening 10 minutes and concluding 15 minutes of the session. Your mentor will share objective insights on realistic cutoffs, marks trends, and how to create a supportive home study environment."
-    },
-    {
-      "question": "What documents or materials should I prepare before attending the session?",
-      "answer": "To get the highest value from your session, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Are low-fee private colleges always lower quality than ₹25L/year deemed campuses?",
+      "answer": "Not at all. Several decades-old trust-run private medical colleges operate busy charity hospitals with stronger clinical exposure than newer, expensive campuses."
     }
   ],
   "relatedLinks": [
@@ -294,6 +192,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "All India Quota (15%), AIIMS, JIPMER, BHU, AMU, and Deemed University counseling notices."
     }
   ]
 };

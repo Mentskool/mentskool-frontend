@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Score 680+ in NEET 2027 in First Attempt | Mentskool",
-  description: "The definitive first-attempt strategy for NEET 2027. Learn how Class 12 students outscore repeaters, balance boards, and secure AIIMS MBBS seats.",
-  keywords: ["how to score 680 plus in neet first attempt", "crack neet in first attempt 2027", "can 12th class student beat repeaters neet", "score 700 in neet first attempt", "first attempt timetable for neet 2027", "aiims first attempt strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-how-to-score-680-plus-in-first-attempt",
+  "title": "How to Score 680+ in NEET 2027 in First Attempt",
+  "description": "The definitive first-attempt strategy for NEET 2027. Learn how Class 12 students outscore repeaters, balance boards, and secure AIIMS MBBS seats.",
+  "keywords": [
+    "how to score 680 plus in neet first attempt",
+    "crack neet in first attempt 2027",
+    "can 12th class student beat repeaters neet",
+    "score 700 in neet first attempt",
+    "first attempt timetable for neet 2027",
+    "aiims first attempt strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-how-to-score-680-plus-in-first-attempt"
   },
-  openGraph: {
-    title: "How to Score 680+ in NEET 2027 in First Attempt | Mentskool",
-    description: "The definitive first-attempt strategy for NEET 2027. Learn how Class 12 students outscore repeaters, balance boards, and secure AIIMS MBBS seats.",
-    url: "https://mentskool.com/neet-2027-how-to-score-680-plus-in-first-attempt",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Score 680+ in NEET 2027 in First Attempt",
+    "description": "The definitive first-attempt strategy for NEET 2027. Learn how Class 12 students outscore repeaters, balance boards, and secure AIIMS MBBS seats.",
+    "url": "https://mentskool.com/neet-2027-how-to-score-680-plus-in-first-attempt",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "How 12thies Beat Repeaters & Secure AIIMS",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Scoring 680+ in NEET 2027 in Your First Attempt: How 12thies Beat Repeaters & Secure AIIMS"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-2027-how-to-score-680-plus-in-first-attempt",
   "breadcrumbLabel": "Score 680+ in First Attempt",
   "examFocus": "NEET",
-  "metaTitle": "How to Score 680+ in NEET 2027 in First Attempt | Mentskool",
+  "metaTitle": "How to Score 680+ in NEET 2027 in First Attempt",
   "metaDescription": "The definitive first-attempt strategy for NEET 2027. Learn how Class 12 students outscore repeaters, balance boards, and secure AIIMS MBBS seats.",
   "keywords": [
     "how to score 680 plus in neet first attempt",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Learn how an AIIMS New Delhi doctor cleared NEET in their very first attempt while attending regular school, and design your weekly milestone plan.",
   "quickStats": [
     {
-      "label": "Target Marks",
-      "value": "680 - 705 Marks",
-      "hint": "Top 500 All India Rank"
+      "label": "Score Target",
+      "value": "680+ / 720",
+      "hint": "Requires ~171–174 clean hits"
     },
     {
-      "label": "Biology Benchmark",
-      "value": "355 / 360",
-      "hint": "NCERT photographic recall"
+      "label": "Error Budget",
+      "value": "≤ 6 Wrong",
+      "hint": "Across 180 compulsory MCQs"
     },
     {
-      "label": "Physics Threshold",
-      "value": "160+ Marks",
-      "hint": "90% accuracy in numericals"
+      "label": "Bio Anchor",
+      "value": "345–360",
+      "hint": "Completed inside 45–50 min"
     },
     {
-      "label": "Advantage Factor",
-      "value": "Mental Freshness",
-      "hint": "No dropper burnout baggage"
+      "label": "Attempts Split",
+      "value": "Fresh 12th",
+      "hint": "Advantage: zero fatigue baggage"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Score 680+ in First Attempt",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with score 680+ in first attempt are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that leveraging cognitive momentum, avoiding the perfectionism traps of droppers, and building balanced accuracy across pcb requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "First-Attempt Top-Bracket Execution",
+  "overviewIntro": "Repeaters enjoy open days without school exams, yet first-attempt Class 12 students carry two underrated edges: fresh momentum without previous-failure scar tissue, and clean linear mastery of NCERT written straight for Boards plus NEET UG 2027 simultaneously. Reaching 680+ (out of 720 under the 180 compulsory MCQ / 180-minute format) hinges on razor-tight curriculum purity and near-zero negative bleed rather than out-studying droppers in raw hours.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Current marks trajectory stem from concept failure or calculation slips."
+      "title": "Exploit Dual Board-NEET Overlap",
+      "detail": "Every Class 12 NCERT line, Physics derivation, and Organic mechanism feeds both your Board score and May 2027 objective accuracy directly."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is feeling intimidated by repeaters who have solved the syllabus twice, falsely assuming first-timers cannot compete. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Eliminate Non-NCERT Bloat",
+      "detail": "Skip encyclopedic coaching side-notes and deleted syllabus chapters—clarity on core rationalized NCERT unlocks 95%+ of the paper."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Guard an Ultra-Low Wrong Count",
+      "detail": "Scoring 680+ allows virtually zero reckless guesses: roughly 172 right and 8 left/blank/wrong max across all 180 compulsory questions."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Close Class 12 Fresh by Dec/Jan",
+      "detail": "Protect 3–4 full months for OMR conditioning, Class 11-12 mixed mocks, and iterative error-log destruction."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Current marks trajectory and Board exam schedule.",
-      "deliverables": [
-        "Itemized diagnostic audit of Score 680+ in First Attempt",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Leveraging cognitive momentum, avoiding the perfectionism traps of droppers, and building balanced accuracy across PCB.",
-      "deliverables": [
-        "Mastery of core concepts in Current marks trajectory and Board exam schedule",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Score 680+ in First Attempt",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Current marks trajectory and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Score 680+ in First Attempt: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Why Focused Freshers Regularly Outscore 12-Hour Repeaters",
+      "subheading": "Curriculum efficiency and emotional freshness beat stale repetition.",
       "paragraphs": [
-        "When students and parents confront challenges around score 680+ in first attempt, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by feeling intimidated by repeaters who have solved the syllabus twice, falsely assuming first-timers cannot compete.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Current marks trajectory, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Many repeaters unintentionally accumulate toxic habits during a second year: over-analyzing obscure coaching traps, switching teachers mid-stream, memorizing answers to familiar mock PDFs without reading prompts fully, and fighting comparison fatigue. By contrast, a disciplined fresher who studies each active chapter cleanly once through NCERT, consolidates it immediately with timed PYQs, and keeps Class 11 warm via one weekly review block enters May 2027 crisp and unburdened.",
+        "Treat Board exams (February–March 2027) as your final structured subjective revision pass rather than an interruption. Writing clean mechanisms in Chemistry, labeling diagrams cleanly in Biology, and mastering standard derivations in Physics locks conceptual nuances deeply right before peak April mock cycles."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Zero Repeat Fatigue",
+          "detail": "Channel fresher energy into clean first-principles understanding instead of endlessly rewriting neat decorative notes."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve score 680+ in first attempt until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Board-NEET Synergy",
+          "detail": "Treat March Class 12 NCERT preparation as mandatory high-yield consolidation—keeping 60 min daily for objective MCQs."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Active Syllabus Trim",
+          "detail": "Check current official NEET syllabus scope at https://www.nmc.org.in/ so zero Board/coaching hours leak into deleted chapters."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "The Subject Precision Math Behind 680+ (Under 180 Compulsory Minutes)",
+      "subheading": "Tiny leakages in any single subject cap your ceiling—balance all three ruthlessly.",
       "paragraphs": [
-        "Achieving a decisive turnaround in score 680+ in first attempt requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of leveraging cognitive momentum, avoiding the perfectionism traps of droppers, and building balanced accuracy across pcb into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Board exam schedule, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Realistic top-bracket distributions inside 180 compulsory MCQs usually resemble Biology 345–360 (at most 1–3 errors), Chemistry 165–175 (at most 1–3 errors), and Physics 165–175 (at most 2–3 errors). Notice what disappears completely at 680+: you cannot afford to treat Physics as a 'weak backup' or shrug off 10 Biology statement traps as 'bad luck.'",
+        "Because NEET UG 2027 carries zero Section B choice and zero extra 20-minute buffer, speed under accuracy pressure decides the top band. Target Biology in 45–50 minutes (bubbling smoothly page-by-page or subject-by-subject), Chemistry in 45–50 minutes, Physics in 65–70 minutes, holding 10–15 minutes strictly to double-check tricky marked calculations and confirm zero blank/offset OMR rows."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "No Weak-Subject Excuse",
+          "detail": "At 680+, losing 25 marks in Physics mechanics or optics requires perfection everywhere else—build balanced reliability early."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Under-6-Error Ceiling",
+          "detail": "Shift focus during March–April mocks from 'attempt all 180 fast' to 'flag and verify every questionable clause.'"
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Protect Bio Speed",
+          "detail": "Clean NCERT line mastery clears 90 Biology MCQs swiftly without rushing Physics arithmetic later."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Converting Mock Errors Into Permanent Gains Across Your Final 16 Weeks",
+      "subheading": "Build an ultra-thin '680+ Trap Register' you revise the day before every test.",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in score 680+ in first attempt, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Current marks trajectory,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Once fresh syllabus finishes, stop adding giant new question books and switch 70% of your energy to authentic full-length 2:00–5:00 PM OMR tests plus surgical error review. Maintain one slim notebook capturing exclusively the questions you missed OR guessed nervously: the exact NCERT line violated, the flipped qualifier ('not/except'), the Physics formula unit mistake, or the Physical Chemistry approximation drift.",
+        "Re-read that notebook every Friday evening before Saturday/Sunday mocks. Freshers who plateau around 610–635 almost always break past 660–680 not by discovering secret theory, but by systematically extinguishing the 8–10 personal mistake patterns repeating silently across every test paper. Remember, exact AIIMS/GMC cutoffs fluctuate slightly each year with paper toughness—keep execution habits rock solid regardless of paper style."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Log Nervous Right Guesses",
+          "detail": "Track lucky guesses beside wrong answers—fixing shaky concepts before May keeps exam-day variance tiny."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Mix Old Tough Papers",
+          "detail": "Run several slightly tougher coaching/PYQ papers in April so unexpected numerical phrasing never sparks mid-hall shock."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Stay Rested & Steady",
+          "detail": "Guard 7 hours of sleep during Boards and April; sharp working memory separates 680+ accuracy from 645 fatigue slips."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding score 680+ in first attempt for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Score 680+ in First Attempt?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Can a regular-school Class 12 student genuinely crack 680+ without dummy school?",
+      "answer": "Yes—many first-attempt top-rankers come directly from regular CBSE/state schools by merging NCERT classroom hours seamlessly with JEE/NEET-style evening MCQ sprints, keeping zero homework spillover, and executing strong weekend full-length OMR tests."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "When should a first-attempt student finish the entire Class 11 & 12 syllabus?",
+      "answer": "Aim to finish fresh Class 12 topics by late December 2026 or mid-January 2027, leaving roughly 14 to 16 solid weeks for Boards overlap, full-syllabus OMR mocks, and multiple active NCERT revision cycles before May 2027."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How risky is leaving 4–5 confusing Physics questions blank on exam day?",
+      "answer": "Far wiser than forcing blind guesses when aiming high—yet for 680+, you should aim to solve those questions calmly through conceptual clarity. Leaving 2 genuinely brutal unknowns blank still leaves 712 marks intact, whereas reckless guessing drains -5 swings."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What single habit separates 620 scorers from 680+ first-attempt scorers?",
+      "answer": "Honest, relentless error tracking on NCERT lines and Physics misreads combined with zero wild negative-mark gambling under timed 180-minute OMR pressure."
     }
   ],
   "relatedLinks": [

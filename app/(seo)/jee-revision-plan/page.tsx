@@ -26,17 +26,10 @@ import { batchB1Extensions } from "@/lib/seo/extensions/batchB1";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "JEE Revision Plan with Personal Mentor — 45-Day Spaced Repetition Blueprint",
+  title: "JEE Revision Plan with Personal Mentor",
   description:
     "How to revise for JEE Main & Advanced without forgetting older chapters. Master the 45-Day Spaced Repetition Revision Cycle, short-notes compilation, and active recall with verified IIT Bombay & Delhi mentors.",
-  keywords: [
-    "JEE revision plan with mentor",
-    "how to revise for JEE Main",
-    "JEE revision timetable 45 days",
-    "spaced repetition for JEE Advanced",
-    "JEE short notes compilation",
-    "best JEE revision strategy",
-  ],
+  keywords: ["JEE revision plan with mentor", "how to revise for JEE Main", "JEE revision timetable 45 days", "spaced repetition for JEE Advanced", "JEE short notes compilation", "best JEE revision strategy"],
   alternates: {
     canonical: "https://mentskool.com/jee-revision-plan",
   },

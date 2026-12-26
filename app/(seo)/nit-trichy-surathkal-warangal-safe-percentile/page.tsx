@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NIT Trichy, Surathkal & Warangal Safe Percentile & Marks Guide | Mentskool",
-  description: "Category-wise safe percentiles, home state vs other state quotas, marks required, and branch cutoffs for Computer Science and top branches at NIT Trichy, Surathkal, and Warangal.",
-  keywords: ["nit trichy surathkal warangal safe percentile", "marks required for nit trichy cse", "nit surathkal computer science cutoff percentile", "nit warangal safe score jee main", "top 3 nit cutoff home state vs other state", "jee main marks vs percentile for top nits"],
-  alternates: {
-    canonical: "https://mentskool.com/nit-trichy-surathkal-warangal-safe-percentile",
+  "title": "NIT Trichy, Surathkal & Warangal Safe Percentile & Marks Guide",
+  "description": "Category-wise safe percentiles, home state vs other state quotas, marks required, and branch cutoffs for Computer Science and top branches at NIT Trichy, Surathkal, and Warangal.",
+  "keywords": [
+    "nit trichy surathkal warangal safe percentile",
+    "marks required for nit trichy cse",
+    "nit surathkal computer science cutoff percentile",
+    "nit warangal safe score jee main",
+    "top 3 nit cutoff home state vs other state",
+    "jee main marks vs percentile for top nits"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/nit-trichy-surathkal-warangal-safe-percentile"
   },
-  openGraph: {
-    title: "NIT Trichy, Surathkal & Warangal Safe Percentile & Marks Guide | Mentskool",
-    description: "Category-wise safe percentiles, home state vs other state quotas, marks required, and branch cutoffs for Computer Science and top branches at NIT Trichy, Surathkal, and Warangal.",
-    url: "https://mentskool.com/nit-trichy-surathkal-warangal-safe-percentile",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NIT Trichy, Surathkal & Warangal Safe Percentile & Marks Guide",
+    "description": "Category-wise safe percentiles, home state vs other state quotas, marks required, and branch cutoffs for Computer Science and top branches at NIT Trichy, Surathkal, and Warangal.",
+    "url": "https://mentskool.com/nit-trichy-surathkal-warangal-safe-percentile",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Safe Percentile Guide",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NIT Trichy, Surathkal & Warangal: The Safe Percentile Guide"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "nit-trichy-surathkal-warangal-safe-percentile",
   "breadcrumbLabel": "Top NIT Safe Percentile Guide",
   "examFocus": "JEE",
-  "metaTitle": "NIT Trichy, Surathkal & Warangal Safe Percentile & Marks Guide | Mentskool",
+  "metaTitle": "NIT Trichy, Surathkal & Warangal Safe Percentile & Marks Guide",
   "metaDescription": "Category-wise safe percentiles, home state vs other state quotas, marks required, and branch cutoffs for Computer Science and top branches at NIT Trichy, Surathkal, and Warangal.",
   "keywords": [
     "nit trichy surathkal warangal safe percentile",

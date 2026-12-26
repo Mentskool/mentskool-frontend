@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "Top Engineering Colleges for 70 to 80 Percentile in JEE Main: Complete Cutoff & Admission Guide",
+  title: "Top Engineering Colleges for 70 to 80 Percentile in JEE Main",
   description:
     "Explore the best engineering colleges accepting 70 to 80 percentile in JEE Main. Detailed cutoff list for State Government colleges, IPU Delhi, AKTU, REAP, top private universities, and branch-selection strategies.",
-  keywords: [
-    "colleges for 70 to 80 percentile in jee main",
-    "jee main 75 percentile colleges",
-    "best engineering colleges at 70 percentile",
-    "ipu colleges cutoff for 70 percentile",
-    "aktu colleges for 75 percentile",
-    "can i get cse at 75 percentile",
-    "engineering admission low percentile jee main",
-  ],
+  keywords: ["colleges for 70 to 80 percentile in jee main", "jee main 75 percentile colleges", "best engineering colleges at 70 percentile", "ipu colleges cutoff for 70 percentile", "aktu colleges for 75 percentile", "can i get cse at 75 percentile", "engineering admission low percentile jee main"],
   alternates: {
     canonical: "https://mentskool.com/jee-main-colleges-for-70-to-80-percentile",
   },

@@ -6,35 +6,47 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Semi-Government MBBS Cutoffs & Rural Service Bonds by State | Mentskool",
-  description: "Complete analysis of semi-government (GMERS, KEA, RUHS) medical seats, 1-to-5 year rural bond penalties, and cutoff scores across major Indian states.",
-  keywords: ["semi government mbbs cutoff", "rural service bond mbbs states", "gmers medical college fees cutoff", "semi govt medical college admission", "neet marks for semi govt mbbs"],
-  alternates: {
-    canonical: "https://mentskool.com/semi-government-mbbs-cutoff-and-bonds-by-state",
+  "title": "Semi-Government MBBS Cutoffs & Rural Service Bonds by State",
+  "description": "State-by-state look at semi-government MBBS seats (GMERS, KEA, RUHS, etc.), realistic cutoff gaps, mandatory rural service bonds, and exit penalties.",
+  "keywords": [
+    "semi government mbbs cutoff",
+    "rural service bond mbbs states",
+    "gmers medical college fees cutoff",
+    "semi govt medical college admission",
+    "neet marks for semi govt mbbs"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/semi-government-mbbs-cutoff-and-bonds-by-state"
   },
-  openGraph: {
-    title: "Semi-Government MBBS Cutoffs & Rural Service Bonds by State | Mentskool",
-    description: "Complete analysis of semi-government (GMERS, KEA, RUHS) medical seats, 1-to-5 year rural bond penalties, and cutoff scores across major Indian states.",
-    url: "https://mentskool.com/semi-government-mbbs-cutoff-and-bonds-by-state",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Semi-Government MBBS Cutoffs & Rural Service Bonds by State",
+    "description": "State-by-state look at semi-government MBBS seats (GMERS, KEA, RUHS, etc.), realistic cutoff gaps, mandatory rural service bonds, and exit penalties.",
+    "url": "https://mentskool.com/semi-government-mbbs-cutoff-and-bonds-by-state",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "State-Wise Marks Requirement, Fees & Mandatory Service",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Semi-Government MBBS Cutoffs & Rural Service Bonds: State-Wise Marks Requirement, Fees & Mandatory Service"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "semi-government-mbbs-cutoff-and-bonds-by-state",
   "breadcrumbLabel": "Semi-Government MBBS Cutoffs & State Bonds",
   "examFocus": "NEET",
-  "metaTitle": "Semi-Government MBBS Cutoffs & Rural Service Bonds by State | Mentskool",
-  "metaDescription": "Complete analysis of semi-government (GMERS, KEA, RUHS) medical seats, 1-to-5 year rural bond penalties, and cutoff scores across major Indian states.",
-  "keywords": ["semi government mbbs cutoff", "rural service bond mbbs states", "gmers medical college fees cutoff", "semi govt medical college admission", "neet marks for semi govt mbbs"],
+  "metaTitle": "Semi-Government MBBS Cutoffs & Rural Service Bonds by State",
+  "metaDescription": "State-by-state look at semi-government MBBS seats (GMERS, KEA, RUHS, etc.), realistic cutoff gaps, mandatory rural service bonds, and exit penalties.",
+  "keywords": [
+    "semi government mbbs cutoff",
+    "rural service bond mbbs states",
+    "gmers medical college fees cutoff",
+    "semi govt medical college admission",
+    "neet marks for semi govt mbbs"
+  ],
   "badgeText": "Medical Counseling • State Quota Realities",
   "h1Prefix": "Semi-Government MBBS Cutoffs & Rural Service Bonds:",
   "h1Highlight": "State-Wise Marks Requirement, Fees & Mandatory Service",
@@ -43,248 +55,146 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Evaluate state semi-government medical seats and rural bond commitments with a senior medical mentor.",
   "quickStats": [
     {
-      "label": "Target Score / Rank",
-      "value": "Top 1%ile / Top Med",
-      "hint": "Proven roadmap"
+      "label": "Bond Service Span",
+      "value": "1 to 5 Years",
+      "hint": "Varies sharply across states"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Exit Penalty Range",
+      "value": "₹5L – ₹40L+",
+      "hint": "If skipping rural posting"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Major Hubs",
+      "value": "GJ, KA, MH, RJ",
+      "hint": "Distinct domicile rules"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Seat-Leaving Fines",
+      "value": "₹1L – ₹25L",
+      "hint": "Mid-course discontinuation"
     }
   ],
-  "overviewHeading": "Why Most Students Struggle with Semi-Government MBBS Cutoffs & State Bonds",
-  "overviewIntro": "In coaching institutes across India, students dealing with semi-government MBBS cutoffs, fee subsidies, and rural service bond rules frequently get lost in generalized advice, massive problem sheets, and confusing peer discussions. Top rankers approach semi-government MBBS cutoffs, fee subsidies, and rural service bond rules not by brute-force memorization, but through a structured, repeatable methodology: recognizing recurring problem patterns, managing time with surgical precision, and eliminating silly mistakes. The comparison below illustrates why personal 1-on-1 mentorship with someone who has actually cracked the exam produces immediate, measurable score gains.",
+  "overviewHeading": "Why Ignoring the Service Bond PDF Can Cost Lakhs After Graduation",
+  "overviewIntro": "Applicants comparing semi-government colleges like Gujarat's GMERS, Karnataka's KEA private-govt pool, Rajasthan's RUHS/management tiers, or Maharashtra/MP trust colleges often obsess over Round 2 cutoffs while skimming the rural service bond clause in thirty seconds. Every state enforces its own combination of subsidized fees, compulsory post-MBBS posting, and steep financial penalties—knowing them BEFORE choice-locking prevents painful surprises at age 23.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Passive Lecture Watching",
-      "detail": "Watching another 3-hour marathon lecture will not fix your test-hall slips. A senior mentor inspects your rough work sheets line-by-line to diagnose whether mistakes in State DME Counseling Bulletins & Bond Undertaking Proformas stem from conceptual gaps, calculation errors, or time panic."
+      "title": "Two Completely Different Bond Types",
+      "detail": "Seat-discontinuation bonds penalize quitting mid-MBBS; compulsory rural/government service bonds apply AFTER completing internship."
     },
     {
-      "title": "Overcoming the Primary Obstacle",
-      "detail": "The most common issue students face is accepting a seat without understanding the mandatory rural service bond duration or high financial penalty for early exit. Your mentor deconstructs this challenge into clear, actionable daily drills so you know exactly what to execute every morning."
+      "title": "Domicile Protects Lower Cutoffs",
+      "detail": "Subsidized semi-govt seats largely belong to valid state-domicile students; non-domicile applicants usually face higher open-management tuition slabs."
     },
     {
-      "title": "Systematic Problem-Solving Speed",
-      "detail": "Rather than copying teacher solutions passively, you practice active problem deconstruction out loud with your mentor, mastering evaluating state-by-state bond affidavits and comparing semi-government tuition fees against bond liabilities under timed exam conditions."
+      "title": "Bond Buyout ≠ Automatic PG Freedom",
+      "detail": "Verify whether your state lets you defer rural bond until after MD/MS specialization or insists on serving immediately after internship."
     },
     {
-      "title": "Weekly Accountability & Score Tracking",
-      "detail": "Without weekly check-ins, study plans collapse into backlogs. Your mentor audits your daily question logs, mock percentiles, and revision notebooks every 7 days to keep you on track."
+      "title": "Cutoffs Track Seat Density Annually",
+      "detail": "Marks fluctuate heavily with NEET paper toughness—always evaluate closing state merit ranks from the last two official counseling PDFs."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Diagnostic Paper Audit & Gap Identification",
-      "description": "Your mentor analyzes your recent mock papers, study routine, and rough notes to map out the exact deficiencies in State DME Counseling Bulletins & Bond Undertaking Proformas.",
-      "deliverables": [
-        "Itemized diagnostic review of Semi-Government MBBS Cutoffs & State Bonds",
-        "Pinpointing your top 3 recurring mistake patterns",
-        "Personalized daily timetable tailored to your peak focus hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & Pattern Mastery",
-      "description": "Focused problem-solving sprints targeting recurring questions using verified previous years' papers and exam frameworks.",
-      "deliverables": [
-        "Mastering high-yield concepts and recurring formats in State DME Counseling Bulletins & Bond Undertaking Proformas",
-        "Setting up and organizing your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Speed Optimization & Negative Marking Control",
-      "description": "Simulating full-length test papers under strict exam conditions to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Eliminating silly calculation, reading, and unit conversion slips",
-        "Hitting a consistent solving pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision Vault & Exam-Day Strategy",
-      "description": "Consolidating core formulas, short revision notes, and exam-hall calming techniques to ensure peak performance on exam day.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple breathing and refocusing techniques for handling tough streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Gives you a total score and batch rank without diagnosing why you lost marks.",
-      "mentskool1on1": "Examines your rough sheets line by line to identify exactly why you slipped in State DME Counseling Bulletins & Bond Undertaking Proformas."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "One rigid schedule for 150 students that leaves you behind if you miss a topic.",
-      "mentskool1on1": "A custom daily timetable built around your personal strengths, weaknesses, and target score."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video call where your mentor walks you through core concepts step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "Zero follow-up on whether you completed homework or retained previous chapters.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Practical Reality of Semi-Government MBBS Cutoffs & State Bonds",
-      "subheading": "What Actually Drives High Ranks vs Common Coaching Myths",
+      "heading": "Major State Ecosystems: GMERS, KEA, RUHS, and Maharashtra",
+      "subheading": "How subsidized medical seat models differ across India",
       "paragraphs": [
-        "Preparing for national entrance exams like JEE and NEET is fundamentally an exercise in precision and consistency, not endless book collecting. When dealing with semi-government MBBS cutoffs, fee subsidies, and rural service bond rules, thousands of sincere students study 10 to 12 hours every day yet see their test scores stagnate. They spend weeks reading heavy reference volumes while examiners repeatedly test core fundamentals, standard question templates, and clean conceptual execution.",
-        "The primary bottleneck that holds students back is accepting a seat without understanding the mandatory rural service bond duration or high financial penalty for early exit. When faced with difficult questions or complex mock scores, many students panic and cycle between random YouTube lectures, Telegram channels, and new books without solving problems on paper. In a timed competitive examination where every mark determines college allotment, passive video watching will never build exam-hall speed. You need active, timed problem practice under realistic exam conditions.",
-        "Connecting directly with an IITian Senior Mentor or AIIMS Doctor transforms your entire preparation trajectory. A verified mentor who recently scored in the top 1% can inspect your test papers, show you which questions to attempt first and which to skip, and help you lock in consistent marks through simple, proven protocols."
+        "Gujarat's GMERS (Gujarat Medical Education & Research Society) runs society-managed colleges blending government-style teaching hospitals with moderate annual fees higher than legacy state GMCs yet sharply lower than private trusts—historically closing noticeably after older BJMC/Baroda GMCs for Gujarat domicile candidates, paired with a defined rural bond commitment. Karnataka (KEA) allocates subsidized government-quota seats inside private medical colleges for domicile candidates at markedly controlled tuition compared to private-open/NRI slabs, though rural-service obligations remain critical to verify annually.",
+        "Rajasthan mixes RUHS-linked/society seats with steeper 'payment/management' seats inside newer government societies—requiring careful separation during choice filling so families do not accidentally lock ₹8–₹9 lakh+/year payment seats expecting ₹50K government fees. Maharashtra and Madhya Pradesh similarly enforce structured rural service obligations alongside separate fee categories for merit-scholarship recipients."
       ],
       "keyTakeaways": [
         {
-          "title": "Master Predictable Question Formats",
-          "detail": "Over 70% of exam questions follow recognizable patterns from past 5 years' papers."
+          "title": "Distinguish 'Free' vs 'Payment' Society Seats",
+          "detail": "Inside states like Rajasthan, the exact same college building can house both nominal government seats and multi-lakh management/payment seats under separate codes."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of lectures."
+          "title": "Check Official State Portals Exclusively",
+          "detail": "Verify updated bond values directly from your state counseling directorate brochure (e.g., KEA, DMER, MedAdm Gujarat, RUHS)—rules amend regularly."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Performance",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Evaluating Rural Service Bonds and Post-MBBS Career Timing",
+      "subheading": "Reading fine print on duration, posting location, and NEET PG impact",
       "paragraphs": [
-        "To truly conquer semi-government MBBS cutoffs, fee subsidies, and rural service bond rules, you need a simple 3-part routine: Concept Verification, Timed Sprints, and Mistake Audits. First, verify your foundational concepts from State DME Counseling Bulletins & Bond Undertaking Proformas. Write down key equations, boundary conditions, and definitions on a single blank sheet without consulting your books. If you cannot write them from memory, you do not truly own them yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without peeking at the solutions. If you cannot identify the solving pathway within 60 seconds, circle the question, move to the next one immediately, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time on exam day.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "A 1-year paid rural medical officer posting (often ₹40K–₹75K+/month) gives young doctors genuine independent clinical confidence and can even earn valuable in-service weightage marks for postgraduate seats in certain states. By contrast, a 2-to-5-year bond in remote districts with limited study leave or a ₹20–₹40 lakh buyout clause directly affects when you finish specialization.",
+        "Ask three concrete questions on every state brochure: What is the exact bond period? What is the exact rupee penalty plus interest if skipped? And does the state retain original Class 10/12 and MBBS degree certificates until service or payment clears?"
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you do not see the method within 60 seconds, skip immediately. Never let one difficult problem steal time from three easy ones."
+          "title": "Original Document Retention Is Real",
+          "detail": "Several states hold original marksheets/degree certificates during bond tenure unless excused via bank guarantee or PG deferral permission."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Compare Bond vs Private Fee Savings",
+          "detail": "Saving ₹60 lakh in tuition while committing 1 year of paid rural service is an outstanding financial trade-off for most families."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Cutoff Strategy When Choosing Between Two Borderline States",
+      "subheading": "Smart preference ordering using verified merit lists",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you do not have a battle-tested strategy. When taking high-stakes papers, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle longer numericals or complex problems if time permits. This ensures you never leave easy marks unattempted.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Do not rely purely on raw NEET score tables circulating on social media—remember MCC 2026 UR AIQ benchmarks shifted tightly around paper difficulty (AIIMS Bhopal AIR 573/~669, KGMU ~1,349–1,600+/~650+). For semi-government planning, map your actual All India Rank and State Merit Rank onto Round 2 and Mop-Up PDFs rather than Round 1 alone, because upgrades free meaningful seats late in the cycle.",
+        "If you hold dual eligibility (e.g., birth/domicile rules in one state and Class 11–12 schooling in another), verify legal single-state declaration affidavits carefully—claiming duplicate state domiciles violates counseling norms and risks immediate seat cancellation."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Study Round 2 & Mop-Up Shifts Separately",
+          "detail": "New seat additions and MCC upgrades routinely loosen semi-govt ranks between July and September."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking national competitive exams is about daily consistency, not pulling all-nighters. To master semi-government MBBS cutoffs, fee subsidies, and rural service bond rules while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Factor Travel, Language & Hospital Patient Load",
+          "detail": "Learning local patient language during MBBS clinic postings is doable—just verify safe hostel connectivity and patient flow."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian and AIIMS Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with Semi-Government MBBS Cutoffs & State Bonds?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in semi-government MBBS cutoffs, fee subsidies, and rural service bond rules, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Do students from other states qualify for Gujarat GMERS or Karnataka KEA government-quota seats?",
+      "answer": "No—subsidized government-quota/semi-govt seats are generally reserved for eligible state domicile candidates, while outsiders can typically compete only in open private management seats (in open states like Karnataka) or 15% AIQ/Deemed via MCC."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Is a rural service bond legally enforceable even if I clear NEET PG right after internship?",
+      "answer": "Rules differ by state: some grant temporary deferral upon executing a fresh surety bond to finish PG and serve afterward, whereas others require completing service or paying the stated penalty first. Read the current bond proforma verbatim."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Do AIIMS or JIPMER impose heavy rural service bonds like some state colleges?",
+      "answer": "Central institutions like AIIMS and JIPMER historically do not enforce state-style mandatory rural posting bonds after MBBS, though seat-leaving penalties during the course still apply per prospectus rules."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Are semi-government MBBS degrees recognized identically to pure government GMCs?",
+      "answer": "Yes, provided the college carries active NMC recognition (verify at nmc.org.in). Your MBBS degree holds identical legal validity for NEET PG, NEXT, and medical licensing across India."
     }
   ],
   "relatedLinks": [
     {
-        "label": "Private & Semi-Govt Medical Fees",
-        "href": "/semi-government-and-private-medical-college-fees-in-india"
+      "label": "Private & Semi-Govt Medical Fees",
+      "href": "/semi-government-and-private-medical-college-fees-in-india"
     },
     {
-        "label": "MCC NEET Counseling AIQ vs State",
-        "href": "/mcc-neet-ug-counseling-rounds-explained-aiq-vs-state"
+      "label": "MCC NEET Counseling AIQ vs State",
+      "href": "/mcc-neet-ug-counseling-rounds-explained-aiq-vs-state"
     },
     {
-        "label": "Free 1:1 Strategy Session",
-        "href": "/free-mentorship-session"
+      "label": "Free 1:1 Strategy Session",
+      "href": "/free-mentorship-session"
     }
-]
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "All India Quota (15%), AIIMS, JIPMER, BHU, AMU, and Deemed University counseling notices."
+    }
+  ]
 };
 
 export default function Page() {

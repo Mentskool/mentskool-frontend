@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book a 1:1 Video Call with an IITian for JEE Strategy | Mentskool",
-  description: "Talk directly to verified IIT Bombay, Delhi, and Madras rankers. Book a 1:1 video call to audit your JEE Advanced problem-solving, book selection, and daily timetable.",
-  keywords: ["book call with iitian", "talk to iitian for jee strategy", "video call with iit ranker", "iitian guidance session online", "iit jee video counseling", "iit topper call booking"],
-  alternates: {
-    canonical: "https://mentskool.com/book-call-with-iitian-for-jee",
+  "title": "Book a 1:1 Video Call with an IITian for JEE Strategy",
+  "description": "Talk directly to verified IIT Bombay, Delhi, and Madras rankers. Book a 1:1 video call to audit your JEE Advanced problem-solving, book selection, and daily timetable.",
+  "keywords": [
+    "book call with iitian",
+    "talk to iitian for jee strategy",
+    "video call with iit ranker",
+    "iitian guidance session online",
+    "iit jee video counseling",
+    "iit topper call booking"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/book-call-with-iitian-for-jee"
   },
-  openGraph: {
-    title: "Book a 1:1 Video Call with an IITian for JEE Strategy | Mentskool",
-    description: "Talk directly to verified IIT Bombay, Delhi, and Madras rankers. Book a 1:1 video call to audit your JEE Advanced problem-solving, book selection, and daily timetable.",
-    url: "https://mentskool.com/book-call-with-iitian-for-jee",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book a 1:1 Video Call with an IITian for JEE Strategy",
+    "description": "Talk directly to verified IIT Bombay, Delhi, and Madras rankers. Book a 1:1 video call to audit your JEE Advanced problem-solving, book selection, and daily timetable.",
+    "url": "https://mentskool.com/book-call-with-iitian-for-jee",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 Strategy Consultation with Verified IITian",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a Private 1:1 Video Call with an IITian for JEE Strategy"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "book-call-with-iitian-for-jee",
   "breadcrumbLabel": "Book Call with an IITian",
   "examFocus": "JEE",
-  "metaTitle": "Book a 1:1 Video Call with an IITian for JEE Strategy | Mentskool",
+  "metaTitle": "Book a 1:1 Video Call with an IITian for JEE Strategy",
   "metaDescription": "Talk directly to verified IIT Bombay, Delhi, and Madras rankers. Book a 1:1 video call to audit your JEE Advanced problem-solving, book selection, and daily timetable.",
   "keywords": [
     "book call with iitian",
@@ -92,7 +99,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Aspirant Background & Current Trajectory",
       "description": "The IITian reviews your academic profile, coaching affiliation (Kota, Hyderabad, online), and target IITs and branches.",
       "deliverables": [
@@ -102,7 +109,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Problem-Solving Technique Audit",
       "description": "Screen-share a difficult JEE Advanced question to inspect how you read problem statements, draw free-body diagrams, or set up equations.",
       "deliverables": [
@@ -112,7 +119,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Syllabus & Test Series Strategy",
       "description": "Analyze your test series performance and establish a weekly cycle for solving past 10 years of JEE Advanced official papers.",
       "deliverables": [
@@ -122,7 +129,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Action Plan & Mentorship Roadmap",
       "description": "Co-author a high-impact roadmap for the next 4 weeks, with clear metrics to evaluate whether your preparation is back on track.",
       "deliverables": [
@@ -143,7 +150,7 @@ const config: BookCallPageConfig = {
     {
       "aspect": "Exam Experience",
       "genericCoaching": "Never cracked JEE Advanced; relies on generic talking points.",
-      "mentskool1on1": "Personally scored in the top 1 percentile of JEE Advanced within the last 1\u20133 years."
+      "mentskool1on1": "Personally scored in the top 1 percentile of JEE Advanced within the last 1–3 years."
     },
     {
       "aspect": "Depth of Discussion",
@@ -166,7 +173,7 @@ const config: BookCallPageConfig = {
       "heading": "Deconstructing Multi-Concept JEE Advanced Problems",
       "subheading": "How Top 500 Rankers Approach Unseen Questions",
       "paragraphs": [
-        "In JEE Main, questions test direct formula recall and algebraic manipulation. In JEE Advanced, however, virtually every question weaves two or three distinct chapters together\u2014such as combining Rotational Dynamics with Electromagnetic Induction, or Thermodynamics with Chemical Kinetics. Students who memorize formulas inevitably freeze when facing these problems.",
+        "In JEE Main, questions test direct formula recall and algebraic manipulation. In JEE Advanced, however, virtually every question weaves two or three distinct chapters together—such as combining Rotational Dynamics with Electromagnetic Induction, or Thermodynamics with Chemical Kinetics. Students who memorize formulas inevitably freeze when facing these problems.",
         "During your 1:1 call with an IITian, you will learn the mental architecture toppers use to solve unseen questions. You will discover how to identify the governing conservation law first (energy, momentum, charge), strip away distracting narrative text, and formulate clean mathematical boundary conditions."
       ],
       "keyTakeaways": [
@@ -188,7 +195,7 @@ const config: BookCallPageConfig = {
       "heading": "Curating the Essential 20% Study Material",
       "subheading": "Why Hoarding 20 Books Guarantees a Mediocre Rank",
       "paragraphs": [
-        "The average JEE aspirant owns two coaching modules, DC Pandey, HC Verma, Irodov, MS Chouhan, Narendra Awasthi, Cengage, and five telegram channels full of pirated PDFs. When study time begins, cognitive overload sets in\u2014they spend 30 minutes deciding what to solve and end up solving nothing.",
+        "The average JEE aspirant owns two coaching modules, DC Pandey, HC Verma, Irodov, MS Chouhan, Narendra Awasthi, Cengage, and five telegram channels full of pirated PDFs. When study time begins, cognitive overload sets in—they spend 30 minutes deciding what to solve and end up solving nothing.",
         "Your IITian mentor helps you prune your material down to a lean, lethal core. For 95% of candidates, mastering coaching modules, past 10 years of official JEE Advanced papers, and one standard numerical collection produces far higher retention than skimming 10 books superficially. Your mentor tells you exactly which problems to solve and which to discard."
       ],
       "keyTakeaways": [

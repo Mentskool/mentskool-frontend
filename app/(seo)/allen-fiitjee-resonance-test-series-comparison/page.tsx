@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Allen vs FIITJEE vs Resonance vs MathonGo: JEE Test Series Comparison | Mentskool",
-  description: "Detailed comparison of Allen Leader/Enthusiast, FIITJEE AITS, Resonance, and MathonGo test series for JEE Main and Advanced. Difficulty calibration and error analysis.",
-  keywords: ["allen vs fiitjee vs resonance test series comparison", "best test series for jee main and advanced", "is fiitjee aits too tough and irrelevant", "mathongo test series review jee main", "allen leader test series difficulty level", "which mock test series to buy for jee"],
-  alternates: {
-    canonical: "https://mentskool.com/allen-fiitjee-resonance-test-series-comparison",
+  "title": "Allen vs FIITJEE vs Resonance vs MathonGo",
+  "description": "Detailed comparison of Allen Leader/Enthusiast, FIITJEE AITS, Resonance, and MathonGo test series for JEE Main and Advanced. Difficulty calibration and error analysis.",
+  "keywords": [
+    "allen vs fiitjee vs resonance test series comparison",
+    "best test series for jee main and advanced",
+    "is fiitjee aits too tough and irrelevant",
+    "mathongo test series review jee main",
+    "allen leader test series difficulty level",
+    "which mock test series to buy for jee"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/allen-fiitjee-resonance-test-series-comparison"
   },
-  openGraph: {
-    title: "Allen vs FIITJEE vs Resonance vs MathonGo: JEE Test Series Comparison | Mentskool",
-    description: "Detailed comparison of Allen Leader/Enthusiast, FIITJEE AITS, Resonance, and MathonGo test series for JEE Main and Advanced. Difficulty calibration and error analysis.",
-    url: "https://mentskool.com/allen-fiitjee-resonance-test-series-comparison",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Allen vs FIITJEE vs Resonance vs MathonGo",
+    "description": "Detailed comparison of Allen Leader/Enthusiast, FIITJEE AITS, Resonance, and MathonGo test series for JEE Main and Advanced. Difficulty calibration and error analysis.",
+    "url": "https://mentskool.com/allen-fiitjee-resonance-test-series-comparison",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Honest Test Series Audit",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Allen vs FIITJEE vs Resonance: The Honest Test Series Audit"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "allen-fiitjee-resonance-test-series-comparison",
   "breadcrumbLabel": "Test Series Comparison",
   "examFocus": "JEE",
-  "metaTitle": "Allen vs FIITJEE vs Resonance vs MathonGo: JEE Test Series Comparison | Mentskool",
+  "metaTitle": "Allen vs FIITJEE vs Resonance vs MathonGo",
   "metaDescription": "Detailed comparison of Allen Leader/Enthusiast, FIITJEE AITS, Resonance, and MathonGo test series for JEE Main and Advanced. Difficulty calibration and error analysis.",
   "keywords": [
     "allen vs fiitjee vs resonance test series comparison",

@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "mbbs-in-georgia-fee-and-nmc-approval-status-2027",
   "breadcrumbLabel": "MBBS in Georgia Reality",
   "examFocus": "NEET",
-  "metaTitle": "MBBS in Georgia 2027: Total Fees, ECTS Credits, NMC Approval & FMGE Pass Rate",
+  "metaTitle": "MBBS in Georgia 2027: Total Fees, ECTS Credits, NMC Approval",
   "metaDescription": "Complete 2027 guide to MBBS in Georgia for Indian NEET students. Check 6-year total costs (₹35L–₹48L), NMC FMGL 360-ECTS compliance, USMLE alignment, and FMGE pass rates.",
   "keywords": [
     "MBBS in Georgia fee structure 2027",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "MBBS Georgia vs Russia"
   ],
   "h1": "MBBS in Georgia 2027: Fees, NMC Approval Status & Clinical Reality",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "Georgia has surged in popularity among Indian NEET aspirants seeking a clean, safe, European-standard English-medium medical degree without the harsh freezing winters of Siberia or the BS-course ambiguity of the Philippines. However, Georgia is noticeably more expensive than Russia or Kyrgyzstan (₹35L–₹48L total), and only specific NMC-compliant 360-ECTS universities satisfy India's strict licensing rules.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for MBBS in Georgia Reality",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Years 1 - 2 (Pre-Clinical)",
-            "Foundations, Anatomy & Georgian Basics",
-            "Master Anatomy, Histology, Biochemistry, and Physiology in English while learning basic conversational Georgian for future patient interaction.",
-            "Confirm WDOMS & NMC 360-ECTS status; Build strong Anatomy/Physio base; Start First Aid USMLE / Indian standard texts; Keep visa & residence permit (TRC) valid"
-          ],
-          [
-            "Years 3 - 4 (Para-Clinical)",
-            "Pathology, Pharmacology & Clinical Intro",
-            "Transition into USMLE-style organ-system modules alongside dedicated Indian NExT/FMGE MCQ banks (Marrow/PrepLadder).",
-            "Complete Robbins Pathology & Katzung Pharma; Join summer clinical observership in India; Maintain >80% attendance across modules; Master Indian PSM & Forensic Medicine gaps"
-          ],
-          [
-            "Years 5 - 6 (Clinical Clerkship)",
-            "Hospital Rotations & 12-Month Internship",
-            "Complete 60-ECTS continuous clinical rotations in Surgery, Internal Medicine, OBGYN, and Pediatrics in Tbilisi teaching hospitals.",
-            "Complete 12-month continuous clinical rotation; Verify apostilled Georgian diploma & license; Take FMGE/NExT mock exams regularly; Clear Georgian graduation OSCEs"
-          ],
-          [
-            "Years 7 - 8 (India Licensing)",
-            "FMGE / NExT Step 1 & 1-Year Indian CRMI",
-            "Return to India, clear the NBE screening/NExT exam, and complete the mandatory 12-month Compulsory Rotating Medical Internship.",
-            "Pass FMGE / NExT Step 1 on attempt 1; Complete 12-month Indian CRMI; Receive permanent NMC registration; Apply for NEET PG, USMLE, or PLAB"
-          ]
-        ]
       }
     },
     {

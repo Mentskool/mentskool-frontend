@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Score 360/360 in NEET Biology: The NCERT Line-by-Line Blueprint | Mentskool",
-  description: "The definitive strategy to score a perfect 360/360 in NEET Biology. Diagram labelling, Assertion-Reason mastery, footnote traps, and active recall schedules.",
-  keywords: ["how to score 360 in neet biology ncert", "neet biology 360 marks strategy", "ncert line by line biology questions neet", "assertion reason questions biology neet tricks", "best way to revise ncert biology for neet", "how to avoid negative marking in neet biology"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-score-360-in-neet-biology-ncert",
+  "title": "How to Score 360/360 in NEET Biology",
+  "description": "The definitive strategy to score a perfect 360/360 in NEET Biology. Diagram labelling, Assertion-Reason mastery, footnote traps, and active recall schedules.",
+  "keywords": [
+    "how to score 360 in neet biology ncert",
+    "neet biology 360 marks strategy",
+    "ncert line by line biology questions neet",
+    "assertion reason questions biology neet tricks",
+    "best way to revise ncert biology for neet",
+    "how to avoid negative marking in neet biology"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-score-360-in-neet-biology-ncert"
   },
-  openGraph: {
-    title: "How to Score 360/360 in NEET Biology: The NCERT Line-by-Line Blueprint | Mentskool",
-    description: "The definitive strategy to score a perfect 360/360 in NEET Biology. Diagram labelling, Assertion-Reason mastery, footnote traps, and active recall schedules.",
-    url: "https://mentskool.com/how-to-score-360-in-neet-biology-ncert",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Score 360/360 in NEET Biology",
+    "description": "The definitive strategy to score a perfect 360/360 in NEET Biology. Diagram labelling, Assertion-Reason mastery, footnote traps, and active recall schedules.",
+    "url": "https://mentskool.com/how-to-score-360-in-neet-biology-ncert",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Blueprint to a Perfect 360/360",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Biology Masterclass: The Blueprint to a Perfect 360/360"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-score-360-in-neet-biology-ncert",
   "breadcrumbLabel": "Score 360 in NEET Biology",
   "examFocus": "NEET",
-  "metaTitle": "How to Score 360/360 in NEET Biology: The NCERT Line-by-Line Blueprint | Mentskool",
+  "metaTitle": "How to Score 360/360 in NEET Biology",
   "metaDescription": "The definitive strategy to score a perfect 360/360 in NEET Biology. Diagram labelling, Assertion-Reason mastery, footnote traps, and active recall schedules.",
   "keywords": [
     "how to score 360 in neet biology ncert",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 NEET Mentorship Call",
       "href": "/book-1-on-1-neet-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

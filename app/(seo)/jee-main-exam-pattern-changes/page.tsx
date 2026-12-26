@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "JEE Main Exam Pattern Changes: Section B Compulsory Numericals & Marking Rules",
+  title: "JEE Main Exam Pattern Changes",
   description:
     "Authoritative analysis of NTA's permanent JEE Main exam pattern changes. The discontinuation of optional questions in Section B, 75 compulsory questions, negative marking penalty math, and time allocation strategy.",
-  keywords: [
-    "jee main exam pattern changes",
-    "jee main section b optional questions removed",
-    "jee main marking scheme",
-    "jee main compulsory numerical questions",
-    "jee main 75 questions total marks",
-    "negative marking in jee main section b",
-    "nta latest notification jee pattern",
-  ],
+  keywords: ["jee main exam pattern changes", "jee main section b optional questions removed", "jee main marking scheme", "jee main compulsory numerical questions", "jee main 75 questions total marks", "negative marking in jee main section b", "nta latest notification jee pattern"],
   alternates: {
     canonical: "https://mentskool.com/jee-main-exam-pattern-changes",
   },

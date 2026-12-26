@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "biotechnology-at-iits-and-nits-career-and-cutoff-guide",
   "breadcrumbLabel": "Biotech at IITs & NITs",
   "examFocus": "JEE",
-  "metaTitle": "Biotechnology at IITs & NITs (2027): Cutoffs, Placement Salary & Higher Studies Scope",
+  "metaTitle": "Biotechnology at IITs & NITs (2027)",
   "metaDescription": "Exhaustive guide to Biotechnology & Biochemical Engineering at IITs and NITs: Closing ranks, core vs non-core placements, pharma-biotech startups, and MS/PhD abroad pathways.",
   "keywords": [
     "biotechnology at IITs",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "career in biotechnology after JEE"
   ],
   "h1": "Biotechnology at IITs & NITs: Cutoffs, Placements & Career Scope (2027)",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "Biotechnology and Biochemical Engineering at premier Indian institutes represent a thriving nexus between biological systems, computational algorithms, and industrial scale-up. Understand closing ranks, campus placement realities, non-core flexibility, and prestigious research career tracks.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Biotech at IITs & NITs",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Year 1 (Sem 1-2)",
-            "Core Science Foundations & Algorithmic Basics",
-            "Build rigorous fundamentals in calculus, organic chemistry, physics, and introductory programming while establishing a strong 8.5+ GPA.",
-            "Complete first-year common courses; Learn C++ and Python fundamentals; Explore bioinformatics computing labs; Target academic minor requirements"
-          ],
-          [
-            "Year 2 (Sem 3-4)",
-            "Molecular Biology, Thermodynamics & Data Science",
-            "Study cell biology, enzyme kinetics, bioprocess thermodynamics, and integrate Python data science libraries (NumPy, Pandas, BioPython).",
-            "Master bioprocess calculations; Build bioinformatics sequence projects; Complete 250+ algorithm problems; Apply for summer research internships"
-          ],
-          [
-            "Year 3 (Sem 5-6)",
-            "Genetic Engineering & Campus Internship Drives",
-            "Tackle recombinant DNA technology, metabolic engineering, and compete in August-October campus internship drives for software, consulting, or biotech labs.",
-            "Undergraduate research project (UGP); Secure summer internship offer; Prepare system design or case study frameworks; Publish paper or open-source repo"
-          ],
-          [
-            "Year 4 (Sem 7-8)",
-            "Final Placements & Global Graduate Applications",
-            "Participate in Day 1/2 campus placement hiring or submit funded MS/PhD applications to premier global universities (US/Europe).",
-            "Accept final placement offer or fellowship; Complete B.Tech thesis; Network with industry alumni; Graduate with B.Tech/Dual degree"
-          ]
-        ]
       }
     },
     {
@@ -391,6 +349,18 @@ const config: EditorialGuideConfig = {
       "label": "IIT Branch Change Policy",
       "href": "/iit-branch-change-policy-cgpa-cutoff-all-iits-2027",
       "tag": "Rules Guide"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JoSAA Official Counseling & Cutoff Ranks",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening and closing ranks for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round schedules and seat vacancy data."
     }
   ]
 };

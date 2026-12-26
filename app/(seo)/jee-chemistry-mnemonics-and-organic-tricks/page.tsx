@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchB1Extensions } from "@/lib/seo/extensions/batchB1";
 
 export const metadata: Metadata = {
-  title: "JEE Chemistry Mnemonics & Organic Reaction Tricks: Score 80+ in 40 Minutes",
+  title: "JEE Chemistry Mnemonics & Organic Reaction Tricks",
   description:
     "Master powerful JEE Chemistry mnemonics, organic reaction mechanism shortcuts, spectrochemical series memory aids, coordination isomerism hacks, and reagent conversion roadmaps.",
-  keywords: [
-    "jee chemistry mnemonics",
-    "organic chemistry shortcuts jee",
-    "inorganic chemistry memory tricks",
-    "spectrochemical series mnemonic",
-    "coordination isomerism shortcuts",
-    "aldol vs cannizzaro shortcut",
-    "grignard reagent conversion flowchart",
-  ],
+  keywords: ["jee chemistry mnemonics", "organic chemistry shortcuts jee", "inorganic chemistry memory tricks", "spectrochemical series mnemonic", "coordination isomerism shortcuts", "aldol vs cannizzaro shortcut", "grignard reagent conversion flowchart"],
   alternates: {
     canonical: "https://mentskool.com/jee-chemistry-mnemonics-and-organic-tricks",
   },

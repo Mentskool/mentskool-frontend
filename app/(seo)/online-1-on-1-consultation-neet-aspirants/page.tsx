@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Online 1-on-1 Video Consultation for NEET Aspirants | Mentskool",
-  description: "Get comprehensive 1-on-1 virtual guidance for NEET UG 2027/2028. Audit coaching institutes, NCERT mastery strategies, and study routines with AIIMS doctors.",
-  keywords: ["online 1 on 1 consultation neet aspirants", "neet video consultation doctor mentor", "virtual 1 to 1 neet guidance", "aiims medical entrance consultation", "neet preparation strategy video call"],
-  alternates: {
-    canonical: "https://mentskool.com/online-1-on-1-consultation-neet-aspirants",
+  "title": "Online 1-on-1 Video Consultation for NEET Aspirants",
+  "description": "Get comprehensive 1-on-1 virtual guidance for NEET UG 2027/2028. Audit coaching institutes, NCERT mastery strategies, and study routines with AIIMS doctors.",
+  "keywords": [
+    "online 1 on 1 consultation neet aspirants",
+    "neet video consultation doctor mentor",
+    "virtual 1 to 1 neet guidance",
+    "aiims medical entrance consultation",
+    "neet preparation strategy video call"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/online-1-on-1-consultation-neet-aspirants"
   },
-  openGraph: {
-    title: "Online 1-on-1 Video Consultation for NEET Aspirants | Mentskool",
-    description: "Get comprehensive 1-on-1 virtual guidance for NEET UG 2027/2028. Audit coaching institutes, NCERT mastery strategies, and study routines with AIIMS doctors.",
-    url: "https://mentskool.com/online-1-on-1-consultation-neet-aspirants",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Online 1-on-1 Video Consultation for NEET Aspirants",
+    "description": "Get comprehensive 1-on-1 virtual guidance for NEET UG 2027/2028. Audit coaching institutes, NCERT mastery strategies, and study routines with AIIMS doctors.",
+    "url": "https://mentskool.com/online-1-on-1-consultation-neet-aspirants",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Online 1-on-1 Comprehensive NEET Preparation Consultation",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Online 1-on-1 Video Consultation for NEET UG 2027 & 2028 Aspirants"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "online-1-on-1-consultation-neet-aspirants",
   "breadcrumbLabel": "Online 1:1 Consultation for NEET",
   "examFocus": "NEET",
-  "metaTitle": "Online 1-on-1 Video Consultation for NEET Aspirants | Mentskool",
+  "metaTitle": "Online 1-on-1 Video Consultation for NEET Aspirants",
   "metaDescription": "Get comprehensive 1-on-1 virtual guidance for NEET UG 2027/2028. Audit coaching institutes, NCERT mastery strategies, and study routines with AIIMS doctors.",
   "keywords": [
     "online 1 on 1 consultation neet aspirants",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Medical Aspirant Diagnostic",
       "description": "Assess academic background, current school/coaching schedule, target government medical colleges, and state quota.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "NCERT & Material Optimization",
       "description": "Examine current textbooks and modules; establish the 100% NCERT rule for Biology, Organic, and Inorganic Chemistry.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "PCB Time-Share & Timetable",
       "description": "Construct an hour-by-hour daily timetable balancing school, coaching, and active numerical practice.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Master Roadmap & Parent Discussion",
       "description": "Synthesize a 6-month milestone plan and answer all parental questions regarding admissions and well-being.",
       "deliverables": [

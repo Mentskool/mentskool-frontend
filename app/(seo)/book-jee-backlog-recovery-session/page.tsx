@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 JEE Backlog Clearance & Schedule Recovery Call | Mentskool",
-  description: "Drowning in Class 11 or 12 JEE backlogs? Book a 1-on-1 video session with an IITian to build a 4-week recovery roadmap without falling behind in current coaching.",
-  keywords: ["book jee backlog recovery session", "clear class 11 jee backlogs call", "jee backlog clearance strategy 1 on 1", "how to clear jee backlogs fast", "iit jee backlog planning session"],
-  alternates: {
-    canonical: "https://mentskool.com/book-jee-backlog-recovery-session",
+  "title": "Book 1:1 JEE Backlog Clearance & Schedule Recovery Call",
+  "description": "Drowning in Class 11 or 12 JEE backlogs? Book a 1-on-1 video session with an IITian to build a 4-week recovery roadmap without falling behind in current coaching.",
+  "keywords": [
+    "book jee backlog recovery session",
+    "clear class 11 jee backlogs call",
+    "jee backlog clearance strategy 1 on 1",
+    "how to clear jee backlogs fast",
+    "iit jee backlog planning session"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/book-jee-backlog-recovery-session"
   },
-  openGraph: {
-    title: "Book 1:1 JEE Backlog Clearance & Schedule Recovery Call | Mentskool",
-    description: "Drowning in Class 11 or 12 JEE backlogs? Book a 1-on-1 video session with an IITian to build a 4-week recovery roadmap without falling behind in current coaching.",
-    url: "https://mentskool.com/book-jee-backlog-recovery-session",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 JEE Backlog Clearance & Schedule Recovery Call",
+    "description": "Drowning in Class 11 or 12 JEE backlogs? Book a 1-on-1 video session with an IITian to build a 4-week recovery roadmap without falling behind in current coaching.",
+    "url": "https://mentskool.com/book-jee-backlog-recovery-session",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 JEE Backlog Clearance & Schedule Recovery Consultation",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 Backlog Clearance & Recovery Session with an IITian Ranker"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "book-jee-backlog-recovery-session",
   "breadcrumbLabel": "JEE Backlog Recovery Session",
   "examFocus": "JEE",
-  "metaTitle": "Book 1:1 JEE Backlog Clearance & Schedule Recovery Call | Mentskool",
+  "metaTitle": "Book 1:1 JEE Backlog Clearance & Schedule Recovery Call",
   "metaDescription": "Drowning in Class 11 or 12 JEE backlogs? Book a 1-on-1 video session with an IITian to build a 4-week recovery roadmap without falling behind in current coaching.",
   "keywords": [
     "book jee backlog recovery session",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Backlog Inventory & Triage",
       "description": "Catalog all pending chapters across Physics, Chemistry, and Mathematics into Critical, High-Yield, and Optional.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Weekly Schedule Architecture",
       "description": "Carve out 12-15 protected auxiliary hours per week from your existing timetable without touching school or coaching.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Resource & Material Pruning",
       "description": "Select exactly one concise theory source (concise lecture notes) and 35 curated PYQs per backlog chapter.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "30-Day Recovery Roadmap",
       "description": "Finalize a day-by-day 4-week backlog elimination calendar with clear completion milestones.",
       "deliverables": [
@@ -188,7 +194,7 @@ const config: BookCallPageConfig = {
       "subheading": "Why Aiming for 100% Advanced Mastery on Backlogs Guarantees Failure",
       "paragraphs": [
         "The primary reason students fail to clear backlogs is perfectionism. They open a backlog chapter like Thermodynamics and resolve to solve Level-1, Level-2, Level-3, and past 40 years of Advanced questions. After 4 days, they have completed only 20% of the chapter, current coaching has moved two chapters ahead, and they give up in despair.",
-        "Your mentor enforces the '70% Rule': when clearing a backlog, your objective is not Olympiad mastery\u2014it is achieving 70% competence (thorough theory comprehension and solving past 5 years of JEE Main PYQs). This converts the chapter from a 'terrifying black hole' into a usable scoring asset in just 8 to 10 hours."
+        "Your mentor enforces the '70% Rule': when clearing a backlog, your objective is not Olympiad mastery—it is achieving 70% competence (thorough theory comprehension and solving past 5 years of JEE Main PYQs). This converts the chapter from a 'terrifying black hole' into a usable scoring asset in just 8 to 10 hours."
       ],
       "keyTakeaways": [
         {

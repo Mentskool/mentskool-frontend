@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE 2027 Mock Test Analysis Protocol & Excel Template | Mentskool",
-  description: "How to analyze JEE mock tests like an IIT ranker. Download the structured post-mortem framework to eliminate calculation slips and increase test scores by 40+ marks.",
-  keywords: ["jee 2027 mock test analysis excel template", "how to analyze jee mock tests", "jee test error tracking spreadsheet", "reduce negative marks in jee mocks", "post mortem analysis of mock test", "jee score improvement framework"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2027-mock-test-analysis-template-excel",
+  "title": "JEE 2027 Mock Test Analysis Protocol & Excel Template",
+  "description": "Turn every JEE mock into score growth with a structured Excel error log. Classify concept, calculation, and time mistakes with a 7-day retest loop.",
+  "keywords": [
+    "jee 2027 mock test analysis excel template",
+    "how to analyze jee mock tests",
+    "jee test error tracking spreadsheet",
+    "reduce negative marks in jee mocks",
+    "post mortem analysis of mock test",
+    "jee score improvement framework"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2027-mock-test-analysis-template-excel"
   },
-  openGraph: {
-    title: "JEE 2027 Mock Test Analysis Protocol & Excel Template | Mentskool",
-    description: "How to analyze JEE mock tests like an IIT ranker. Download the structured post-mortem framework to eliminate calculation slips and increase test scores by 40+ marks.",
-    url: "https://mentskool.com/jee-2027-mock-test-analysis-template-excel",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE 2027 Mock Test Analysis Protocol & Excel Template",
+    "description": "Turn every JEE mock into score growth with a structured Excel error log. Classify concept, calculation, and time mistakes with a 7-day retest loop.",
+    "url": "https://mentskool.com/jee-2027-mock-test-analysis-template-excel",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Excel Tracking Template Used by Rankers",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE 2027 Mock Test Analysis Protocol: The Excel Tracking Template Used by Rankers"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2027-mock-test-analysis-template-excel",
   "breadcrumbLabel": "Mock Test Analysis Template",
   "examFocus": "JEE",
-  "metaTitle": "JEE 2027 Mock Test Analysis Protocol & Excel Template | Mentskool",
-  "metaDescription": "How to analyze JEE mock tests like an IIT ranker. Download the structured post-mortem framework to eliminate calculation slips and increase test scores by 40+ marks.",
+  "metaTitle": "JEE 2027 Mock Test Analysis Protocol & Excel Template",
+  "metaDescription": "Turn every JEE mock into score growth with a structured Excel error log. Classify concept, calculation, and time mistakes with a 7-day retest loop.",
   "keywords": [
     "jee 2027 mock test analysis excel template",
     "how to analyze jee mock tests",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Walk through your last test paper question-by-question with an IITian mentor and set up your customized Excel error tracking template.",
   "quickStats": [
     {
-      "label": "Analysis Time",
-      "value": "2.5 Hours / Mock",
-      "hint": "Mandatory post-exam slot"
+      "label": "Analysis-to-Test Ratio",
+      "value": "1 : 1.5",
+      "hint": "Spend 2-3h auditing a 3h mock"
     },
     {
-      "label": "Error Categories",
-      "value": "3 Distinct Types",
-      "hint": "Concept, Math, Time Panic"
+      "label": "Core Mistake Tags",
+      "value": "4 Codes",
+      "hint": "Concept, Calc, Misread, Time"
     },
     {
-      "label": "Immediate Score Gain",
-      "value": "+35 Marks",
-      "hint": "Within 3 analyzed mocks"
+      "label": "Retest Memory Loop",
+      "value": "7 Days",
+      "hint": "Re-solve misses completely blind"
     },
     {
-      "label": "Negative Mark Drop",
-      "value": "70% Reduction",
-      "hint": "Stops wild uncalculated guesses"
+      "label": "Free CSV Templates",
+      "value": "2 Sheets",
+      "hint": "Error log & mock tracker linked"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Mock Test Analysis Template",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with mock test analysis template are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that establishing quantitative feedback loops using spreadsheet tracking to turn every lost mark into a documented behavioural guardrail requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Taking More Mocks Without Structured Logs Flatlines Scores",
+  "overviewIntro": "Students routinely complete thirty full-length tests yet watch totals hover awkwardly in the same 20-mark band. Testing only measures current ability—structured post-mortem auditing is what actually builds future marks. A lean spreadsheet turns messy emotional disappointment into repeatable engineering metrics.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Last 2 mock test scorecards & questions stem from concept failure or calculation slips."
+      "title": "Tag Every Lost Mark",
+      "detail": "Log wrong, unattempted, and lucky-guess questions under clear error codes so hidden patterns jump out after three papers."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is glancing at the test result for 2 minutes, feeling depressed about the score, and moving on without diagnosing why marks were lost. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Audit Lucky Guesses Too",
+      "detail": "Correct answers built on shaky intuition silently fail in the real exam hall—treat them identically to misses during analysis."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Pinpoint Chapter ROI",
+      "detail": "Sorting your sheet by Chapter + Error Count reveals the exact three units leaking 20+ marks every single fortnight."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Download Ready CSVs",
+      "detail": "Import the free JEE Error Log and Mock Analysis CSV templates linked below directly into Excel or Google Sheets."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Last 2 mock test scorecards & questions and Rough work sheets from test hall.",
-      "deliverables": [
-        "Itemized diagnostic audit of Mock Test Analysis Template",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Establishing quantitative feedback loops using spreadsheet tracking to turn every lost mark into a documented behavioural guardrail.",
-      "deliverables": [
-        "Mastery of core concepts in Last 2 mock test scorecards & questions and Rough work sheets from test hall",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to Mock Test Analysis Template",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Last 2 mock test scorecards & questions and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Mock Test Analysis Template: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Setting Up the Seven Essential Spreadsheet Columns",
+      "subheading": "Keep it lean enough that you actually fill it out after every exam",
       "paragraphs": [
-        "When students and parents confront challenges around mock test analysis template, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by glancing at the test result for 2 minutes, feeling depressed about the score, and moving on without diagnosing why marks were lost.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Last 2 mock test scorecards & questions, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Over-engineered dashboards with twenty-five columns get abandoned by mock number four. Build just seven practical fields: Test Date & Name, Subject, Chapter, Question Type (MCQ vs Compulsory Numerical), Time Spent (estimate fast/normal/slow), Root Error Code (C = Concept Gap, S = Silly/Sign/Rounding Slip, R = Misread Prompt, T = Time Crunch/Ego Trap), and Single-Line Corrective Rule plus a Retest Date column seven days forward.",
+        "Maintain a tiny summary tab tracking subject-wise Attempted, Correct, Wrong, Net Score, and Accuracy Percentage (Correct ÷ Attempted × 100). Remember every JEE Main paper carries 75 compulsory questions (300 marks, +4/-1, zero optional numerical choice). Watching Accuracy climb from 72% to 88% matters more early on than chasing raw attempts while bleeding negative marks."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Separate Unattempted",
+          "detail": "Split skipped questions into 'Never Studied' versus 'Knew It, Ran Out of Time'—only the second signals pacing trouble."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve mock test analysis template until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Numerical Decimal Log",
+          "detail": "Explicitly note rounding or sign slips inside the 5 compulsory numericals per subject where careless precision erases 4 marks."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "5-Minute Rule Check",
+          "detail": "Use conditional formatting to flag any single question absorbing more than four minutes on your CBT report."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Running a Clinical 150-Minute Post-Mortem After Every Mock",
+      "subheading": "Exact sequence directly after exam exhaustion cools down",
       "paragraphs": [
-        "Achieving a decisive turnaround in mock test analysis template requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of establishing quantitative feedback loops using spreadsheet tracking to turn every lost mark into a documented behavioural guardrail into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Rough work sheets from test hall, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Step away for sixty minutes after submitting a three-hour mock—grab lunch, hydrate, let adrenaline settle. Return with fresh paper and re-attempt every wrong and skipped question inside your studied syllabus BEFORE peeking at the official answer key. Notice how frequently you solve half of them effortlessly with zero clock stress; those immediately diagnose panic or sloppy arithmetic rather than weak knowledge.",
+        "Only after your independent second try should you read the official solution and write a concrete one-sentence preventive trigger inside your spreadsheet—for instance, 'Always check SI unit of epsilon-naught before multiplying powers of ten' or 'Underline NOT/INCORRECT before selecting options.' Vague reminders like 'be careful next time' never stop repeated mistakes."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Blind Retry First",
+          "detail": "Re-solving misses before viewing keys exposes true conceptual holes cleanly."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Specific Action Verbs",
+          "detail": "Write testable behavioral rules, never generic slogans like 'revise better' or 'focus more'."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Cap Weekly Fix Targets",
+          "detail": "Pick strictly two top-leaking chapters to repair before your next mock paper—ignore minor outliers."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "The Seven-Day Retest Loop That Converts Mistakes Into Permanent Marks",
+      "subheading": "Closing the feedback circle ahead of Session 1 and Session 2",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in mock test analysis template, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Last 2 mock test scorecards & questions,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Entering rows into Excel changes nothing if you never reopen the sheet. Every Sunday evening, filter your sheet by Retest Date due this week, hide the Corrective Rule column, and solve those ten to fifteen flagged traps completely blind. Only delete or color a row green after solving it cleanly twice across separate weeks.",
+        "By mock number ten, your spreadsheet becomes the highest-yield personalized textbook imaginable—fifty tailored bugs that used to cost you twenty-five to forty marks in real CBT shifts, systematically neutralized right before JEE Main Session 1 (Jan 20–28, 2027) and Session 2 (Apr 2–7, 2027)."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "No Screenshot Hoarding",
+          "detail": "Screenshots buried in phone galleries never get reviewed; active retest sheets force real recall."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Track Trendlines Calmly",
+          "detail": "Judge progress using rolling 3-mock averages rather than panicking over one unusually tough coaching paper."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Pre-Exam Fast Scan",
+          "detail": "Reading only your Red-flagged Corrective Rules takes 25 minutes on Jan 18–19—zero syllabus stress."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding mock test analysis template for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Mock Test Analysis Template?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "How long should full mock analysis take relative to the test itself?",
+      "answer": "Expect roughly two to three hours to analyze a three-hour mock thoroughly—including blind re-attempts, logging spreadsheet tags, and writing specific rules. Running fewer mocks with complete analysis beats taking daily tests with zero review."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Where do I track questions I guessed correctly?",
+      "answer": "Log them under a dedicated tag such as 'G = Lucky Guess' inside the same sheet. Treating fragile intuition with the same retest discipline prevents nasty surprises when exam options get trickier."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Can I use Google Sheets or a paper notebook instead of Microsoft Excel?",
+      "answer": "Absolutely. Both CSV templates linked on this page open seamlessly in Google Sheets, Excel, or LibreOffice. If screens distract you, mirror the exact seven columns across a ruled A4 notebook—filtering simply takes an extra minute."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What accuracy percentage should I target across JEE Main mocks?",
+      "answer": "Most strong 95-to-99 percentile performers sustain roughly 82 to 90 percent accuracy across attempted items, balancing bold execution on sure questions with disciplined restraint against wild guesses that trigger -1 penalties."
     }
   ],
   "relatedLinks": [
@@ -304,6 +204,20 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "Download Free JEE Error Log Template (CSV)",
+      "url": "/downloads/jee-error-log-template.csv",
+      "note": "Opens directly in Excel or Google Sheets for 7-day mistake tracking.",
+      "download": true
+    },
+    {
+      "label": "Download Free JEE Mock Test Analysis Sheet (CSV)",
+      "url": "/downloads/jee-mock-test-analysis-template.csv",
+      "note": "Log subject-wise accuracy, silly errors, and weekly fix chapters.",
+      "download": true
     }
   ]
 };

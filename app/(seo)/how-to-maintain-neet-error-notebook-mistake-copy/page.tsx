@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Maintain a NEET Error Notebook (Mistake Copy Guide) | Mentskool",
-  description: "The definitive guide to creating and maintaining a NEET error notebook. Learn how AIIMS doctors categorize mistakes and review them before exams to prevent mark loss.",
-  keywords: ["how to make error notebook for neet", "neet mistake copy format", "how to analyze neet mock tests", "prevent repeated mistakes neet", "high yield revision notes neet", "aiims topper error notebook strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-maintain-neet-error-notebook-mistake-copy",
+  "title": "How to Maintain a NEET Error Notebook (Mistake Copy Guide)",
+  "description": "Build a high-yield NEET Mistake Copy that turns mock blunders into recoverable marks. Simple 3-section layout, revision cadence, and pruning rules.",
+  "keywords": [
+    "how to make error notebook for neet",
+    "neet mistake copy format",
+    "how to analyze neet mock tests",
+    "prevent repeated mistakes neet",
+    "high yield revision notes neet",
+    "aiims topper error notebook strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-maintain-neet-error-notebook-mistake-copy"
   },
-  openGraph: {
-    title: "How to Maintain a NEET Error Notebook (Mistake Copy Guide) | Mentskool",
-    description: "The definitive guide to creating and maintaining a NEET error notebook. Learn how AIIMS doctors categorize mistakes and review them before exams to prevent mark loss.",
-    url: "https://mentskool.com/how-to-maintain-neet-error-notebook-mistake-copy",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Maintain a NEET Error Notebook (Mistake Copy Guide)",
+    "description": "Build a high-yield NEET Mistake Copy that turns mock blunders into recoverable marks. Simple 3-section layout, revision cadence, and pruning rules.",
+    "url": "https://mentskool.com/how-to-maintain-neet-error-notebook-mistake-copy",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The High-Yield 'Mistake Copy' Protocol",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Maintain a NEET Error Notebook: The High-Yield 'Mistake Copy' Protocol"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-maintain-neet-error-notebook-mistake-copy",
   "breadcrumbLabel": "NEET Error Notebook Guide",
   "examFocus": "NEET",
-  "metaTitle": "How to Maintain a NEET Error Notebook (Mistake Copy Guide) | Mentskool",
-  "metaDescription": "The definitive guide to creating and maintaining a NEET error notebook. Learn how AIIMS doctors categorize mistakes and review them before exams to prevent mark loss.",
+  "metaTitle": "How to Maintain a NEET Error Notebook (Mistake Copy Guide)",
+  "metaDescription": "Build a high-yield NEET Mistake Copy that turns mock blunders into recoverable marks. Simple 3-section layout, revision cadence, and pruning rules.",
   "keywords": [
     "how to make error notebook for neet",
     "neet mistake copy format",
@@ -45,247 +52,128 @@ const config: BookCallPageConfig = {
   "badgeText": "High-Yield Revision • Error Register",
   "h1Prefix": "How to Maintain a NEET Error Notebook:",
   "h1Highlight": "The High-Yield 'Mistake Copy' Protocol",
-  "heroDescription": "Solving 10,000 MCQs is worthless if you repeat the same mistakes in the actual exam. Every single AIIMS ranker maintains a dedicated physical 'Mistake Copy' that acts as their personal cheat sheet before the exam. Discover the exact 3-category formatting system that turns mock test blunders into guaranteed marks.",
+  "heroDescription": "Solving 10,000 MCQs is worthless if you repeat the same mistakes in the actual exam. Every single AIIMS ranker maintains a dedicated physical 'Mistake Copy' that acts as their personal cheat sheet before the exam. Discover the exact 3-category formatting system that turns mock test blunders into recoverable marks.",
   "serviceTitle": "1:1 Error Notebook Audit & Calibration Session",
   "serviceDescription": "Show your current notebook or error log to an AIIMS mentor to format it into high-impact categories: Conceptual Leaks, Factual Slips, and Behavioral Traps.",
   "quickStats": [
     {
-      "label": "Mark Recovery",
-      "value": "+40 to 60 Marks",
-      "hint": "Prevents repeat blunders"
+      "label": "Notebook Sections",
+      "value": "3 Tabs",
+      "hint": "Conceptual • Factual • Behavioral"
     },
     {
-      "label": "Entry Time",
-      "value": "45 Mins / Mock Test",
-      "hint": "Post-exam analysis slot"
+      "label": "Target Thickness",
+      "value": "120–160 Pages",
+      "hint": "Slim enough to finish in 4 hrs"
     },
     {
-      "label": "Review Frequency",
-      "value": "Twice a Week",
-      "hint": "Wednesday & Saturday review"
+      "label": "Entry Rule",
+      "value": "≤3 Lines",
+      "hint": "Core trigger, never full question"
     },
     {
-      "label": "Pre-Exam Value",
-      "value": "Ultimate Cheat Sheet",
-      "hint": "Re-read 48h before NEET"
+      "label": "Pre-Mock Scan",
+      "value": "30 Min",
+      "hint": "Read strictly night before tests"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET Error Notebook Guide",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with neet error notebook guide are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that methodology for capturing, categorizing, and reviewing mock test errors to permanently eliminate repeat mistakes requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Designing a Personal 'Mistake Copy' You Will Actually Re-Read",
+  "overviewIntro": "Most NEET error notebooks die inside three weeks for one boring reason: students copy entire wordy MCQ stems and four options verbatim until the notebook turns into a bloated 400-page monster nobody wants to touch in April. An effective Mistake Copy behaves like a surgical warning list—concise, scannable in half an hour, and tailored strictly to your blind spots.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Hardbound 200-page notebook stem from concept failure or calculation slips."
+      "title": "Split Into Three Physical Tabs",
+      "detail": "Divide one ruled A4 register with sticky tabs: Conceptual Leaks (Physics/Phys Chem), Factual Slips (Bio/Inorg), and Behavioral Traps."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is writing down entire questions word-for-word instead of capturing the precise cognitive reason for the error. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Log Triggers, Not Stems",
+      "detail": "Capture the one overlooked condition, exception line, or unit conversion in two crisp lines instead of rewriting whole paragraphs."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Date & Tally Repeats",
+      "detail": "Place a small red dot beside any rule you break a second time—three dots means mandatory targeted practice immediately."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Prune Outgrown Entries",
+      "detail": "Cross out reminders you have answered cleanly across three straight mocks so final-month pages stay laser lean."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Hardbound 200-page notebook and 3 colored highlighters (Red, Yellow, Green).",
-      "deliverables": [
-        "Itemized diagnostic audit of NEET Error Notebook Guide",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Methodology for capturing, categorizing, and reviewing mock test errors to permanently eliminate repeat mistakes.",
-      "deliverables": [
-        "Mastery of core concepts in Hardbound 200-page notebook and 3 colored highlighters (Red, Yellow, Green)",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to NEET Error Notebook Guide",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Hardbound 200-page notebook and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET Error Notebook Guide: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "What Belongs Inside Each of the Three Tabs",
+      "subheading": "Keep entries sharp so every page saves real marks",
       "paragraphs": [
-        "When students and parents confront challenges around neet error notebook guide, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by writing down entire questions word-for-word instead of capturing the precise cognitive reason for the error.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Hardbound 200-page notebook, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Tab 1 — Conceptual Leaks (back-to-front or 50 pages): write only the exact Physics/Physical Chemistry principle missed—for example, 'Work done by friction depends on path; check if normal force varies on curved track,' paired with a tiny clean diagram and the single correct equation. Leave solved multi-page derivations out.",
+        "Tab 2 — Factual Slips (60 pages): direct NCERT Biology phrases, floral formulas, hormone sources, enzyme cofactors, d/f-block oxidation anomalies, and Organic reagent stereochemistry traps. Tab 3 — Behavioral Traps (20 pages): repeating personal habits like 'forgot to underline NOT,' 'multiplied molar mass twice,' or 'rushed OMR bubbling after Physics stall.'"
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Use Color Coding Sparingly",
+          "detail": "Blue for the missed rule, red solely for the trap word (NOT, EXCEPT, SI unit, sign)."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve neet error notebook guide until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Leave White Space",
+          "detail": "Two-finger spacing lets you paste follow-up exceptions beside the same chapter later."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "The Weekly Maintenance and Active-Quiz Ritual",
+      "subheading": "Stop writing entries you never test yourself against",
       "paragraphs": [
-        "Achieving a decisive turnaround in neet error notebook guide requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of methodology for capturing, categorizing, and reviewing mock test errors to permanently eliminate repeat mistakes into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in 3 colored highlighters (Red, Yellow, Green), you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Add new lines strictly during post-mock review and weekend PYQ audits—about fifteen to twenty-five lines per week maximum. If you try logging every minor homework wobble, the register loses focus immediately.",
+        "Every Friday evening, take twenty minutes to quiz yourself backward: fold a sheet over the right half of a page, read only the prompt cue on the left ('Isoelectronic ions order trap?' or 'ADH target tubule?'), and speak the rule aloud before peeking. Anything recalled instantly twice in a row earns a subtle grey tick."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Cap Weekly Entries",
+          "detail": "Prioritize recurring high-yield blunders over obscure one-off coaching questions."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Cover-and-Recall Drill",
+          "detail": "Testing yourself actively cements fixes five times faster than silent skimming."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Turning Your Mistake Copy Into Final-Week Gold",
+      "subheading": "The slim, personalized weapon no commercial book can match",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in neet error notebook guide, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Hardbound 200-page notebook,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "By late April ahead of NEET UG 2027, your Mistake Copy becomes infinitely more valuable than any store-bought 'Last Minute Formula Digest,' because every single page reflects mistakes your own mind actually tends to commit. Two friends reading the same mock paper will produce completely different registers.",
+        "During the final 72 hours before the exam, scanning your pruned 40–50 active pages takes under three calm hours—reinforcing sharp accuracy across all 180 compulsory MCQs without cluttering memory with chapters you already nail effortlessly."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Cross Out Mastered Traps",
+          "detail": "Shrink the notebook visually each month so April feels light and conquerable."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Carry It to Exam City",
+          "detail": "It is the single compact notebook worth slipping inside your bag for calm pre-exam reading."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding neet error notebook guide for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in NEET Error Notebook Guide?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Should I maintain separate Mistake Copies for Physics, Chemistry, and Biology?",
+      "answer": "One sturdy A4 notebook divided into three tabbed sections works much better for quick pre-mock revision than juggling three half-empty registers."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "What if my Mistake Copy feels empty after an easy mock?",
+      "answer": "Add guessed-right items and borderline 50-50 eliminations too. Easy papers often disguise thin knowledge behind lucky choices."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Is a physical notebook always better than phone screenshots?",
+      "answer": "Usually yes—handwriting slows attention enough to encode the correction, and screenshots get buried under thousands of random photos where you rarely revisit them systematically."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How late is too late to start a NEET Mistake Copy?",
+      "answer": "Never too late. Even starting eight weeks before May 2027 captures roughly 60–100 high-frequency personal traps across your final full-length mock series."
     }
   ],
   "relatedLinks": [
@@ -304,6 +192,20 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "Download Free NEET Error Log Template (CSV)",
+      "url": "/downloads/neet-error-log-template.csv",
+      "note": "Track NCERT lines, statement traps, and OMR slips.",
+      "download": true
+    },
+    {
+      "label": "Download Free NEET Mock Test Tracker (CSV)",
+      "url": "/downloads/neet-mock-test-tracker-template.csv",
+      "note": "Track Bio/Chem/Physics scores, time budget, and OMR mistakes.",
+      "download": true
     }
   ]
 };

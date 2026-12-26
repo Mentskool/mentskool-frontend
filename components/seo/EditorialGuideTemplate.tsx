@@ -51,6 +51,13 @@ export interface EditorialFaq {
   answer: string;
 }
 
+export interface EditorialOfficialResource {
+  label: string;
+  url: string;
+  note?: string;
+  download?: boolean;
+}
+
 export interface EditorialGuideConfig {
   slug: string;
   breadcrumbLabel: string;
@@ -64,6 +71,7 @@ export interface EditorialGuideConfig {
   readTime?: string;
   quickSummary: string;
   sections: EditorialSection[];
+  officialResources?: EditorialOfficialResource[];
   faqs: EditorialFaq[];
   relatedGuides: {
     label: string;
@@ -138,14 +146,19 @@ export function EditorialGuideTemplate({
         "@type": "Article",
         headline: config.h1,
         description: config.metaDescription,
+        image: "https://mentskool.com/logo.png",
+        datePublished: "2026-11-28",
+        dateModified: config.updatedDate || "2026-12-26",
+        mainEntityOfPage: {
+          "@type": "WebPage",
+          "@id": `https://mentskool.com/${config.slug}`,
+        },
         author: {
           "@type": "Organization",
           name: author,
         },
         publisher: {
-          "@type": "Organization",
-          name: "Mentskool",
-          url: "https://mentskool.com",
+          "@id": "https://mentskool.com/#organization",
         },
       },
       {
@@ -517,10 +530,10 @@ export function EditorialGuideTemplate({
                                     Book 1:1 →
                                   </Link>
                                   <Link
-                                    href="/cohort"
+                                    href="/mentors"
                                     className="px-2.5 py-1 rounded-lg border border-blue-200 bg-blue-50/70 hover:bg-blue-100 text-[#2B3A67] text-[11px] font-bold transition-colors"
                                   >
-                                    Cohort
+                                    Mentors
                                   </Link>
                                 </div>
                               </div>
@@ -561,10 +574,10 @@ export function EditorialGuideTemplate({
                               Book 1:1 Call (₹0) →
                             </Link>
                             <Link
-                              href="/cohort"
+                              href="/mentors"
                               className="px-4 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-[#2B3A67] text-xs font-bold text-center transition-colors"
                             >
-                              Explore Mentor Cohorts →
+                              Browse Verified Mentors →
                             </Link>
                           </div>
                         </div>
@@ -574,6 +587,41 @@ export function EditorialGuideTemplate({
                 );
               })}
             </div>
+
+            {/* Official Portals, PDFs & Downloadable Templates */}
+            {config.officialResources && config.officialResources.length > 0 && (
+              <section
+                id="official-resources"
+                className="mt-12 rounded-2xl border border-blue-200 bg-blue-50/40 p-6 scroll-mt-24"
+              >
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#2563EB] mb-3">
+                  <BookOpen className="w-4 h-4" />
+                  <span>Official PDFs, Portals &amp; Downloads</span>
+                </div>
+                <div className="space-y-3">
+                  {config.officialResources.map((res, rIdx) => (
+                    <a
+                      key={rIdx}
+                      href={res.url}
+                      target={res.download ? undefined : "_blank"}
+                      rel={res.download ? undefined : "noopener noreferrer"}
+                      download={res.download ? true : undefined}
+                      className="flex items-center justify-between gap-4 p-4 rounded-xl bg-white border border-slate-200 hover:border-[#2563EB]/50 hover:shadow-sm transition-all group"
+                    >
+                      <div className="min-w-0">
+                        <p className="text-sm font-bold text-[#14181F] group-hover:text-[#2563EB] transition-colors">
+                          {res.label}
+                        </p>
+                        {res.note && (
+                          <p className="text-xs text-slate-600 mt-0.5">{res.note}</p>
+                        )}
+                      </div>
+                      <ArrowRight className="w-4 h-4 text-[#2563EB] shrink-0 group-hover:translate-x-0.5 transition-transform" />
+                    </a>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {/* FAQs Section */}
             <section id="faqs" className="mt-14 pt-10 border-t border-slate-200 scroll-mt-24">
@@ -624,7 +672,7 @@ export function EditorialGuideTemplate({
                   href="/resources"
                   className="text-xs sm:text-sm font-semibold text-[#2563EB] hover:underline flex items-center gap-1"
                 >
-                  <span>All 630+ Guides</span>
+                  <span>All Guides &amp; Hubs</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>

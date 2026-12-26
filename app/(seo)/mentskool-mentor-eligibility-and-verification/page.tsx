@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Mentskool Mentor Eligibility & Verification: Ranks, IDs & Approval Guide",
+  title: "Mentskool Mentor Eligibility & Verification",
   description:
     "Exact eligibility criteria to become a verified JEE or NEET mentor on Mentskool: required JEE Main/Adv ranks, NEET scores, acceptable college IDs, and 24–48 hr approval process.",
-  keywords: [
-    "Mentskool mentor eligibility",
-    "how to get verified as mentor on Mentskool",
-    "required JEE rank for Mentskool mentor",
-    "required NEET score for Mentskool mentor",
-    "Mentskool mentor onboarding documents",
-  ],
+  keywords: ["Mentskool mentor eligibility", "how to get verified as mentor on Mentskool", "required JEE rank for Mentskool mentor", "required NEET score for Mentskool mentor", "Mentskool mentor onboarding documents"],
   alternates: {
     canonical: "https://mentskool.com/mentskool-mentor-eligibility-and-verification",
   },

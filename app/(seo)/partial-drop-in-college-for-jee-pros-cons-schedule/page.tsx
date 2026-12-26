@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Partial Drop in College for JEE: How to Balance Engineering Semester 1 with JEE Mains & Advanced | Mentskool",
-  description: "Thinking of taking a partial drop while attending college? Understand attendance realities, laboratory workload, and how to carve out 5 focused self-study ",
-  keywords: ["partial drop in college for jee schedule pros cons", "partial drop in college for jee schedule pros cons 2027", "partial drop in college for jee pros cons schedule", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/partial-drop-in-college-for-jee-pros-cons-schedule",
-  },
-  openGraph: {
-    title: "Partial Drop in College for JEE: How to Balance Engineering Semester 1 with JEE Mains & Advanced | Mentskool",
-    description: "Thinking of taking a partial drop while attending college? Understand attendance realities, laboratory workload, and how to carve out 5 focused self-study ",
-    url: "https://mentskool.com/partial-drop-in-college-for-jee-pros-cons-schedule",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Partial Drop in College for JEE",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "partial-drop-in-college-for-jee-pros-cons-schedule",
-  "breadcrumbLabel": "Partial Drop in College for JEE",
-  "examFocus": "JEE",
-  "metaTitle": "Partial Drop in College for JEE: How to Balance Engineering Semester 1 with JEE Mains & Advanced | Mentskool",
-  "metaDescription": "Thinking of taking a partial drop while attending college? Understand attendance realities, laboratory workload, and how to carve out 5 focused self-study ",
+  "title": "Partial Drop in College for JEE",
+  "description": "Balancing B.Tech Semester 1 with JEE Main & Advanced? Audit attendance rules, lab load, daily 4–5 hour study blocks, and realistic IIT/NIT odds.",
   "keywords": [
     "partial drop in college for jee schedule pros cons",
     "partial drop in college for jee schedule pros cons 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "College Semester 1 Balance \u2022 Honest Truth",
+  "alternates": {
+    "canonical": "https://mentskool.com/partial-drop-in-college-for-jee-pros-cons-schedule"
+  },
+  "openGraph": {
+    "title": "Partial Drop in College for JEE",
+    "description": "Balancing B.Tech Semester 1 with JEE Main & Advanced? Audit attendance rules, lab load, daily 4–5 hour study blocks, and realistic IIT/NIT odds.",
+    "url": "https://mentskool.com/partial-drop-in-college-for-jee-pros-cons-schedule",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Partial Drop in College for JEE: How to Balance Engineering Semester 1 with JEE Mains & Advanced"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "partial-drop-in-college-for-jee-pros-cons-schedule",
+  "breadcrumbLabel": "Partial Drop in College for JEE",
+  "examFocus": "JEE",
+  "metaTitle": "Partial Drop in College for JEE",
+  "metaDescription": "Balancing B.Tech Semester 1 with JEE Main & Advanced? Audit attendance rules, lab load, daily 4–5 hour study blocks, and realistic IIT/NIT odds.",
+  "keywords": [
+    "partial drop in college for jee schedule pros cons",
+    "partial drop in college for jee schedule pros cons 2027",
+    "partial drop in college for jee pros cons schedule",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "College Semester 1 Balance • Honest Truth",
   "h1Prefix": "Partial Drop in College for JEE:",
   "h1Highlight": "How to Balance Engineering Semester 1 with JEE Mains & Advanced",
   "heroDescription": "Thinking of taking a partial drop while attending college? Understand attendance realities, laboratory workload, and how to carve out 5 focused self-study hours daily.",
   "serviceTitle": "1:1 Partial Drop Schedule & Strategy Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Thinking of taking a partial drop while attending college? Understand attendance realities, laboratory workload, and how to carve out 5 focused self-study hours daily.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Daily JEE Slot",
+      "value": "4–5 Deep Hours",
+      "hint": "Early morning + evening split"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "JEE Main 2027",
+      "value": "Jan 20–28 / Apr 2–7",
+      "hint": "Session 1 hits near sem exams"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "NIT Trichy CSE 2026",
+      "value": "AIR 1,373 (OS)",
+      "hint": "JoSAA final Gen OS benchmark"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Adv Attempt Limit",
+      "value": "2 Consecutive Yrs",
+      "hint": "Class 12 year + next year"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Partial Drop in College for JEE",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting partial drop in college for jee are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering partial drop in college for jee requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "When a College Partial Drop Makes Sense (and When It Backfires)",
+  "overviewIntro": "Entering a B.Tech college while preparing for JEE Main 2027 and Advanced (May 23, 2027, IIT Delhi) protects your career timeline—yet clashes head-on with engineering labs, workshop files, mid-sems, and late-night hostel chatter. Partial droppers who actually upgrade into top IITs, NITs, or IIITs almost always enter college already scoring near 93–97+ percentile and execute ruthless time protection.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Partial Drop in College for JEE."
+      "title": "Check JEE Main vs Sem 1 Calendar",
+      "detail": "Odd-semester university finals frequently land in December or early January—dangerously close to JEE Main Session 1 (Jan 20–28, 2027)—making advance chapter locking non-negotiable."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Partial Drop in College for JEE is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "First-Year Syllabus Partial Overlap",
+      "detail": "Engineering Mathematics I (calculus, matrices) and Applied Physics lightly reinforce JEE concepts, freeing time for Chemistry retention and multi-concept Maths speed."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Strict Hostel Boundary Challenge",
+      "detail": "Late-night gaming, freshers' events, and peer gossip quietly evaporate evenings unless you claim a silent library corner or single study routine from week one."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Protect CGPA Around Safe 7.5+",
+      "detail": "Never fail a semester course gambling on an upgrade; keeping solid standing preserves your backup if April ranks stay flat."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Partial Drop in College for JEE.",
-      "deliverables": [
-        "Itemized diagnostic report for Partial Drop in College for JEE",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Partial Drop in College for JEE without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Droppers Mentorship",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Partial Drop in College for JEE."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Partial Drop in College for JEE: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Realistic Evaluation: Should You Target Main Upgrade or Advanced?",
+      "subheading": "Aligning hours available with JoSAA 2026 closing benchmarks",
       "paragraphs": [
-        "When students and parents face challenges surrounding partial drop in college for jee, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Start by checking how far your current baseline sits from your upgrade goal. Under JoSAA 2026 General Other-State closing ranks, IIT Bombay CSE sat at 67, IIT Delhi EE at 612, NIT Trichy CSE at 1,373, NIT Surathkal CSE near 1,954, NIT Warangal CSE near 2,581, and IIIT Allahabad IT near 4,969–5,029. Moving from 94 percentile to 99.2 percentile (~170–195+ marks in a moderate shift) with 4.5 focused daily hours is realistic when revising existing notes; rebuilding zero-level chapters across all three subjects usually is not.",
+        "Also review your current institute's fee refund and discontinuation terms before withdrawing later. While JoSAA and CSAB (josaa.nic.in, csab.nic.in) govern new central seats cleanly, some private universities retain full first-year tuition or demand clearance certificates upon exit."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Verify Remaining JEE Advanced Attempts",
+          "detail": "You may attempt JEE Advanced in two consecutive years only—your Class 12 passing year and the immediately following year."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix partial drop in college for jee until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Skip New Heavy Reference Books",
+          "detail": "Use PYQs from 2019–2026 and your own short notes; bulky textbooks crush limited weekday hours."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Structuring a High-Yield 5-Hour Weekday Schedule in Hostel or Home",
+      "subheading": "Working around 9-to-5 lectures and lab sheets",
       "paragraphs": [
-        "Achieving a decisive breakthrough in partial drop in college for jee requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Treat mornings before campus as sacred JEE time. Sleeping by 11:00 PM and waking at 5:30 AM yields an uninterrupted 5:45–8:00 AM deep session—ideal for timed Maths PYQs or JEE Main Physics drills before anyone else wakes up in the hostel wing. Zero notifications, zero corridor interruptions.",
+        "Handle engineering drawing sheets, lab records, and C-programming assignments inside spare daytime breaks or right after classes (4:30–5:30 PM) with classmates so they never bleed into night prep. After dinner, run a crisp 7:30–10:15 PM block alternating Organic/Inorganic NCERT reading with 30-question timed CBT practice sets."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Study in the College Library, Not the Bed",
+          "detail": "Hostel roommates rarely share JEE hours; quiet reading rooms cut scrolling urges dramatically."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Front-Load Attendance Early",
+          "detail": "Stay comfortably above 80% attendance in September–October so you can reserve short leave windows before Session 1 and Session 2."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Surviving Mid-Sems, End-Sems, and Session 2 Pivot",
+      "subheading": "Keeping momentum alive when college tests collide with JEE",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to partial drop in college for jee, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Do not pull frantic all-nighters trying to top Semester 1. Attend standard lectures attentively, grab concise senior notes two weeks before mid-sems, and allocate 6–7 focused evening slots to clear exams cleanly—leaving mornings pinned to JEE formula revision. Once odd-semester ends, use winter break aggressively for full 3-hour CBT mock papers matching Session 1 shifts.",
+        "Between January and April, evaluate honestly: if Session 1 jumps past 98 percentile or your dream branch opens up, lock heavily into JEE Advanced (May 23) and Session 2 refinement. If scores stagnate despite earnest effort, pivot energy back into coding, projects, and climbing branch CGPA—zero shame and a full year saved."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Use College Vacation Exclusively for Full Mocks",
+          "detail": "Winter break can house 10 to 12 full CBT papers plus meticulous error analysis."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Keep Plans Quiet on Campus",
+          "detail": "Only inform one trusted friend if needed for lecture notes; broadcasting partial-drop plans invites unnecessary teasing and pressure."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Partial Drop in College for JEE."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Partial Drop in College for JEE?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Partial Drop in College for JEE, and builds a personalized daily timetable."
+      "question": "Can I withdraw from an NIT or IIIT after Semester 1 if I get an IIT next year?",
+      "answer": "Yes. Current NIT/IIIT students remain eligible to re-appear for JEE Main/Advanced within attempt limits and resign their earlier seat through proper institute procedures once a new JoSAA seat is secured. Always verify IIT re-admission rules—if you already accepted an IIT seat and joined, you cannot retake JEE Advanced."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "How many hours per week should go strictly to JEE mock tests?",
+      "answer": "One full 3-hour mock plus 90 minutes of error review every Sunday during September–November, scaling to two mocks weekly during winter break and March."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Should I tell professors I am preparing for JEE?",
+      "answer": "Usually no. Complete assignments reliably, respect lab deadlines, and maintain cordial grades without creating friction with faculty who grade internal marks."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "What is the biggest mistake partial droppers make in August?",
+      "answer": "Getting swept up in clubs, hackathons, and hostel social life for six weeks 'just to settle in', then realizing December exams are right around the corner with zero PYQ revision done."
     }
   ],
   "relatedLinks": [
@@ -301,8 +194,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JoSAA Official Counseling & Cutoff Archive",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening & closing ranks (OR-CR) for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Official Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round vacancy matrices and counseling schedules for NIT+ system seats."
     }
   ]
 };

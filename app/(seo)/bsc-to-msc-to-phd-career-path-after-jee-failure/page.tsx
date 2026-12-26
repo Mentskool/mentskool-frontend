@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "bsc-to-msc-to-phd-career-path-after-jee-failure",
   "breadcrumbLabel": "B.Sc to M.Sc & PhD Research Path",
   "examFocus": "JEE",
-  "metaTitle": "B.Sc to M.Sc to PhD Career Path After JEE: Enter IITs, IISc & Global Labs Without B.Tech",
+  "metaTitle": "B.Sc to M.Sc to PhD Career Path After JEE",
   "metaDescription": "Missed IIT via JEE? Enter IITs, IISc, TIFR, and global PhDs through the B.Sc -> IIT JAM / GATE -> M.Sc / PhD research and industry pathway.",
   "keywords": [
     "BSc to MSc to PhD after JEE",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "enter IIT after BSc without JEE"
   ],
   "h1": "B.Sc to M.Sc to PhD Career Path After JEE: Enter IITs, IISc & Global Labs Without B.Tech",
-  "readTime": "11 min read",
+  "readTime": "3 min read",
   "quickSummary": "Missing JEE Advanced is NOT the end of your IIT or IISc dream. Thousands of students enter IITs and IISc every year via IIT JAM after a 3-year B.Sc, opening doors to global fully funded PhDs, Data Science, Quant, and R&D.",
   "sections": [
     {
@@ -76,86 +76,6 @@ const config: EditorialGuideConfig = {
         {
           "lead": "Learn Python & LaTeX in B.Sc Year 1",
           "text": "Coding turns pure science graduates into highly employable researchers and analysts."
-        }
-      ]
-    },
-    {
-      "heading": "How to Evaluate B.Sc to M.Sc & PhD Research Path Without Parental or Peer Pressure",
-      "paragraphs": [
-        "When weighing B.Sc to M.Sc & PhD Research Path, look past short-term social prestige and evaluate three concrete numbers: total degree cost (including living expenses), time to first independent paycheck, and 5-year skill growth.",
-        "Talking to one working professional or senior currently 3–5 years ahead in that exact field gives you clearer insight than 50 anonymous forum threads."
-      ],
-      "table": {
-        "caption": "5-Point Career Evaluation Checklist for B.Sc to M.Sc & PhD Research Path",
-        "headers": [
-          "Decision Factor",
-          "What to Check",
-          "Red Flag to Avoid"
-        ],
-        "rows": [
-          [
-            "1. Degree Accreditation",
-            "AICTE / UGC / NMC / PCI / ICAR / DGCA approval",
-            "Unaccredited private colleges promising '100% placement'"
-          ],
-          [
-            "2. Fee-to-Starting-Pay Ratio",
-            "Total 4-yr cost vs realistic fresher package",
-            "Taking ₹25L–₹80L loans for low-starting-pay degrees"
-          ],
-          [
-            "3. Skill Compounding",
-            "Clear PG/skill/exam ladder (GATE, NIMCET, CAT, NORCET)",
-            "Degrees with zero clear next step after graduation"
-          ],
-          [
-            "4. Daily Work Fit",
-            "Lab vs hospital vs software vs fieldwork reality",
-            "Choosing solely on someone else's salary screenshot"
-          ],
-          [
-            "5. Backup Mobility",
-            "Can you pivot into MBA, Data, or Global Masters?",
-            "Dead-end niche diplomas with narrow hiring"
-          ]
-        ]
-      }
-    },
-    {
-      "heading": "90-Day Action Plan After Choosing Your Path",
-      "paragraphs": [
-        "Once you pick your direction, commit fully for the first year: lock your college admission cleanly, learn the foundational toolkit early (coding/SQL, research methods, or clinical/exam prep), and build a strong semester-1 GPA.",
-        "Most regret happens not from picking an alternative path—it happens from drifting through Year 1 without a plan."
-      ],
-      "formulaBox": {
-        "label": "Long-Term Career Compounding",
-        "formula": "Clean Accredited Degree + Early High-Demand Skills + Strong Mentorship = Outperforms Exam Rank by Year 4",
-        "example": "Five years after Class 12, your execution and portfolio matter infinitely more than your entrance rank."
-      },
-      "bullets": [
-        {
-          "lead": "Verify Official Deadlines Early",
-          "text": "Track CUET, state CETs, NIMCET, JAM, NORCET, or DGCA timelines on official portals—never trust unverified agents."
-        },
-        {
-          "lead": "Keep Upskilling Continuously",
-          "text": "Combine domain knowledge with communication, data literacy, and real internships."
-        }
-      ]
-    },
-    {
-      "heading": "Talk to a Senior Mentor Before Locking Your 4-Year Decision",
-      "paragraphs": [
-        "Choosing a college branch, backup degree, or career pivot after JEE or NEET affects your next 4–5 years. A 15-minute conversation with an IITian or AIIMS/medical senior on Mentskool helps you compare real placements, workloads, and next-step exams calmly."
-      ],
-      "bullets": [
-        {
-          "lead": "Compare Real 5-Year Trajectories",
-          "text": "Look at where graduates are at age 26, not just Week-1 campus hype."
-        },
-        {
-          "lead": "Protect Financial Health",
-          "text": "Avoid crushing education loans when affordable government or high-ROI alternatives exist."
         }
       ]
     }

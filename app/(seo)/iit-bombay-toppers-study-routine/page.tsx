@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "IIT Bombay CSE Toppers' Daily Study Routine & Problem-Solving Method | Mentskool",
-  description: "Deconstructing the exact daily schedule, sleep hygiene, problem-solving cycles, and revision loops of top 50 rankers at IIT Bombay Computer Science.",
-  keywords: ["iit bombay toppers study routine", "air 1 to 50 jee study schedule", "how iit bombay cse rankers study", "daily routine of iit topper", "jee advanced problem solving method", "iit jee topper timetable droppers 12th"],
-  alternates: {
-    canonical: "https://mentskool.com/iit-bombay-toppers-study-routine",
+  "title": "IIT Bombay CSE Toppers' Daily Study Routine & Problem-Solving",
+  "description": "Deconstructing the exact daily schedule, sleep hygiene, problem-solving cycles, and revision loops of top 50 rankers at IIT Bombay Computer Science.",
+  "keywords": [
+    "iit bombay toppers study routine",
+    "air 1 to 50 jee study schedule",
+    "how iit bombay cse rankers study",
+    "daily routine of iit topper",
+    "jee advanced problem solving method",
+    "iit jee topper timetable droppers 12th"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/iit-bombay-toppers-study-routine"
   },
-  openGraph: {
-    title: "IIT Bombay CSE Toppers' Daily Study Routine & Problem-Solving Method | Mentskool",
-    description: "Deconstructing the exact daily schedule, sleep hygiene, problem-solving cycles, and revision loops of top 50 rankers at IIT Bombay Computer Science.",
-    url: "https://mentskool.com/iit-bombay-toppers-study-routine",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "IIT Bombay CSE Toppers' Daily Study Routine & Problem-Solving",
+    "description": "Deconstructing the exact daily schedule, sleep hygiene, problem-solving cycles, and revision loops of top 50 rankers at IIT Bombay Computer Science.",
+    "url": "https://mentskool.com/iit-bombay-toppers-study-routine",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Blueprint to AIR < 100",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "IIT Bombay Rankers' Routine: The Blueprint to AIR < 100"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "iit-bombay-toppers-study-routine",
   "breadcrumbLabel": "IIT Bombay Topper Routine",
   "examFocus": "JEE",
-  "metaTitle": "IIT Bombay CSE Toppers' Daily Study Routine & Problem-Solving Method | Mentskool",
+  "metaTitle": "IIT Bombay CSE Toppers' Daily Study Routine & Problem-Solving",
   "metaDescription": "Deconstructing the exact daily schedule, sleep hygiene, problem-solving cycles, and revision loops of top 50 rankers at IIT Bombay Computer Science.",
   "keywords": [
     "iit bombay toppers study routine",

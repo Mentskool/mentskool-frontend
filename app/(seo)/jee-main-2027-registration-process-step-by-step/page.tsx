@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main 2027 Registration: Step-by-Step Portal Guide, Photo Specs & Document Rules | Mentskool",
-  description: "Avoid form rejection with this complete walkthrough of the NTA JEE Main 2027 registration portal. Learn exact photograph dimensions, category certificate f",
-  keywords: ["jee main 2027 registration process", "jee main 2027 registration process 2027", "jee main 2027 registration process step by step", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-2027-registration-process-step-by-step",
-  },
-  openGraph: {
-    title: "JEE Main 2027 Registration: Step-by-Step Portal Guide, Photo Specs & Document Rules | Mentskool",
-    description: "Avoid form rejection with this complete walkthrough of the NTA JEE Main 2027 registration portal. Learn exact photograph dimensions, category certificate f",
-    url: "https://mentskool.com/jee-main-2027-registration-process-step-by-step",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "JEE Main 2027 Registration Guide",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "jee-main-2027-registration-process-step-by-step",
-  "breadcrumbLabel": "JEE Main 2027 Registration Guide",
-  "examFocus": "JEE",
-  "metaTitle": "JEE Main 2027 Registration: Step-by-Step Portal Guide, Photo Specs & Document Rules | Mentskool",
-  "metaDescription": "Avoid form rejection with this complete walkthrough of the NTA JEE Main 2027 registration portal. Learn exact photograph dimensions, category certificate f",
+  "title": "JEE Main 2027 Registration",
+  "description": "Avoid form rejection with this complete walkthrough of the NTA JEE Main 2027 registration portal.",
   "keywords": [
     "jee main 2027 registration process",
     "jee main 2027 registration process 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "NTA Portal Walkthrough \u2022 Zero Mistakes",
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-2027-registration-process-step-by-step"
+  },
+  "openGraph": {
+    "title": "JEE Main 2027 Registration",
+    "description": "Avoid form rejection with this complete walkthrough of the NTA JEE Main 2027 registration portal.",
+    "url": "https://mentskool.com/jee-main-2027-registration-process-step-by-step",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main 2027 Registration: Step-by-Step Portal Guide, Photo Specs & Document Rules"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "jee-main-2027-registration-process-step-by-step",
+  "breadcrumbLabel": "JEE Main 2027 Registration Guide",
+  "examFocus": "JEE",
+  "metaTitle": "JEE Main 2027 Registration",
+  "metaDescription": "Avoid form rejection with this complete walkthrough of the NTA JEE Main 2027 registration portal.",
+  "keywords": [
+    "jee main 2027 registration process",
+    "jee main 2027 registration process 2027",
+    "jee main 2027 registration process step by step",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "NTA Portal Walkthrough • Zero Mistakes",
   "h1Prefix": "JEE Main 2027 Registration:",
   "h1Highlight": "Step-by-Step Portal Guide, Photo Specs & Document Rules",
   "heroDescription": "Avoid form rejection with this complete walkthrough of the NTA JEE Main 2027 registration portal. Learn exact photograph dimensions, category certificate formats, and signature standards.",
   "serviceTitle": "1:1 JEE 2027 Registration & Strategy Audit Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Avoid form rejection with this complete walkthrough of the NTA JEE Main 2027 registration portal. Learn exact photograph dimensions, category certificate formats, and signature standards.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "S2 Reg Window",
+      "value": "Jan 5–Feb 3",
+      "hint": "2027 regular portal dates"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Late Fee Slot",
+      "value": "Feb 4–7",
+      "hint": "₹500 extra above base fee"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Gen Male Fee",
+      "value": "₹1,000",
+      "hint": "1 paper/session inside India"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Official Portal",
+      "value": "jeemain",
+      "hint": "jeemain.nta.nic.in ONLY"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Main 2027 Registration Guide",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting jee main 2027 registration guide are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering jee main 2027 registration guide requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "End-to-End Portal Guide for Fresh Applicants",
+  "overviewIntro": "Session 1 registration closed in November 2026, so fresh first-time applicants now enter during the Session 2 window (January 5 to February 3, 2027, with a late-fee buffer from February 4 to February 7 at ₹500 extra). Follow this sequence carefully to submit a clean, conflict-free form on the first try.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in JEE Main 2027 Registration Guide."
+      "title": "Use Only One Application Number",
+      "detail": "If you already applied for Session 1, do NOT register again here—simply log in with your existing credentials and add Session 2."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in JEE Main 2027 Registration Guide is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Keep Active Family Credentials",
+      "detail": "Use a personal mobile number and email address you will retain through JoSAA counseling in summer 2027, because all OTPs arrive there."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Verify Class 10 Names Letter-for-Letter",
+      "detail": "Candidate, mother, and father spellings must match your Class 10 board certificate identically—avoid informal nicknames."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Archive Three Backup Copies",
+      "detail": "Save the final Confirmation Page PDF, payment receipt, and exact uploaded image files in cloud storage right after payment completes."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in JEE Main 2027 Registration Guide.",
-      "deliverables": [
-        "Itemized diagnostic report for JEE Main 2027 Registration Guide",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in JEE Main 2027 Registration Guide without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Application Guide",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in JEE Main 2027 Registration Guide."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Main 2027 Registration Guide: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Five Stages Inside the NTA Registration Workflow",
+      "subheading": "Moving cleanly from initial sign-up to confirmation PDF",
       "paragraphs": [
-        "When students and parents face challenges surrounding jee main 2027 registration guide, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Stage 1 starts at jeemain.nta.nic.in under 'New Candidate Registration' (for non-Session-1 applicants only). Read the information bulletin download, select your authentication route (Aadhaar, DigiLocker, passport, or PAN where offered), enter identity fields, and generate a strong password tied to a permanent email and phone. Save the newly assigned 12-digit application number immediately.",
+        "Stages 2 through 4 capture personal details, State Code of Eligibility (the state of your Class 12 school—never your birth state), four preferred exam cities ranked by convenience, paper selection (B.E./B.Tech Paper 1 vs B.Arch/B.Planning), and Class 10/12 academic entries. Stage 4 prompts document uploads; verify exact dimensions, background rules, and KB limits displayed on the live 2027 upload screen before clicking submit."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Clean Scans Beat Phone Glare",
+          "detail": "Photograph your signature in dark ink on crisp unlined white paper under even daylight—blurry crops delay verification."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix jee main 2027 registration guide until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Double-Check Question Paper Medium",
+          "detail": "Ensure regional language booklets match what you practice at home; English remains included alongside regional selections."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Photograph, Signature & Category Certificate Prep",
+      "subheading": "Documents worth preparing before opening the browser",
       "paragraphs": [
-        "Achieving a decisive breakthrough in jee main 2027 registration guide requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Prepare a recent front-facing color photograph against a plain white background showing your full face and both ears clearly—skip caps, tinted spectacles, and harsh shadows. Keep the exact same print stack handy later because you will paste an identical copy onto your exam-day admit card attendance sheet.",
+        "Keep your Class 10 passing certificate (for DOB and spelling verification), Class 12 marksheet or appearing-year school details, valid government photo ID, and—if claiming EWS, OBC-NCL, SC, ST, or PwD status—official certificate particulars issued per central government norms. Always check the current Session 2 bulletin for exact pixel ratios and file sizes before compressing images."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Do Not Wait for the Final 48 Hours",
+          "detail": "Portal traffic surges sharply on February 2–3, causing OTP delays and stuck bank handshakes."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Match Appearing vs Passed Status",
+          "detail": "Current Class 12 students must choose 'Appearing' for 2027 with the correct board code, leaving marks fields blank until board results arrive."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Paying Fees Safely and Confirming Final Submission",
+      "subheading": "Verified 2027 fee slabs for one paper in India",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to jee main 2027 registration guide, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "India single-paper registration fees for JEE Main 2027 are: General Male ₹1,000, General Female ₹800, OBC-NCL/EWS Male ₹900, OBC-NCL/EWS Female ₹800, and SC/ST/PwD/Third Gender ₹500. Selecting the late-fee period (February 4–7, 2027) adds ₹500 extra on top of your category slab.",
+        "Never close the tab immediately after UPI or card debit succeeds. Wait for redirect back to NTA's status dashboard confirming 'Fee Paid' and generating the downloadable Confirmation Page. If money leaves your bank while status shows pending, wait briefly and log back in before paying twice—contact the bank or NTA helpdesk with the transaction reference rather than making hasty duplicate charges."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in JEE Main 2027 Registration Guide."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with JEE Main 2027 Registration Guide?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in JEE Main 2027 Registration Guide, and builds a personalized daily timetable."
+      "question": "Can someone who missed Session 1 still register fresh for JEE Main 2027?",
+      "answer": "Yes. New applicants can submit a fresh registration during Session 2 from January 5 to February 3, 2027 (or February 4–7 with a ₹500 late fee) to appear in the April 2–7 exams."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "What happens if I lose my laptop or forget my NTA password?",
+      "answer": "Use the 'Forgot Password' recovery link on jeemain.nta.nic.in via OTP sent to your registered mobile number/email or your pre-set security question."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Should my photo include a printed name and date plate below the face?",
+      "answer": "Check the live 2027 Information Bulletin upload instructions directly before cropping; while white-background clarity and visible ears are mandatory every year, exact caption expectations can be specified year by year."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Which state counts as State Code of Eligibility if my family moved after Class 10?",
+      "answer": "Only the state or union territory where you complete (or are currently completing) Class 12 counts—your earlier Class 10 school or hometown address does not override it."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
     }
   ]
 };

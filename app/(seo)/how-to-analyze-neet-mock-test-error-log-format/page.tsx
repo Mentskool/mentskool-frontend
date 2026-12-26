@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Analyze NEET Mock Test: Step-by-Step Error Log: The 4-Category Mistake Notebook System | Mentskool",
-  description: "Simply checking your total score after a 3-hour test is a waste of time. Discover the 4-category detailed question-by-question analysis system (Conceptual, Silly, Reading, Pani",
-  keywords: ["how to analyze neet mock test error log format", "neet mock test error log format", "neet exam strategy guide", "neet 2027 high score blueprint", "neet 1 on 1 personal mentor", "neet topper error reduction"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-analyze-neet-mock-test-error-log-format",
+  "title": "How to Analyze NEET Mock Test",
+  "description": "Simply checking your total score after a 3-hour test is a waste of time. Discover the 4-category detailed question-by-question analysis system.",
+  "keywords": [
+    "how to analyze neet mock test error log format",
+    "neet mock test error log format",
+    "neet exam strategy guide",
+    "neet 2027 high score blueprint",
+    "neet 1 on 1 personal mentor",
+    "neet topper error reduction"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-analyze-neet-mock-test-error-log-format"
   },
-  openGraph: {
-    title: "How to Analyze NEET Mock Test: Step-by-Step Error Log: The 4-Category Mistake Notebook System | Mentskool",
-    description: "Simply checking your total score after a 3-hour test is a waste of time. Discover the 4-category detailed question-by-question analysis system (Conceptual, Silly, Reading, Pani",
-    url: "https://mentskool.com/how-to-analyze-neet-mock-test-error-log-format",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Analyze NEET Mock Test",
+    "description": "Simply checking your total score after a 3-hour test is a waste of time. Discover the 4-category detailed question-by-question analysis system.",
+    "url": "https://mentskool.com/how-to-analyze-neet-mock-test-error-log-format",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 4-Category Mistake Notebook System",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Analyze NEET Mock Test: Step-by-Step Error Log: The 4-Category Mistake Notebook System"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-analyze-neet-mock-test-error-log-format",
   "breadcrumbLabel": "NEET Mock Test Error Log Format",
   "examFocus": "NEET",
-  "metaTitle": "How to Analyze NEET Mock Test: Step-by-Step Error Log: The 4-Category Mistake Notebook System | Mentskool",
-  "metaDescription": "Simply checking your total score after a 3-hour test is a waste of time. Discover the 4-category detailed question-by-question analysis system (Conceptual, Silly, Reading, Pani",
+  "metaTitle": "How to Analyze NEET Mock Test",
+  "metaDescription": "Simply checking your total score after a 3-hour test is a waste of time. Discover the 4-category detailed question-by-question analysis system.",
   "keywords": [
     "how to analyze neet mock test error log format",
     "neet mock test error log format",
@@ -47,235 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The 4-Category Mistake Notebook System",
   "heroDescription": "Simply checking your total score after a 3-hour test is a waste of time. Discover the 4-category detailed question-by-question analysis system (Conceptual, Silly, Reading, Panic) used by 680+ scorers.",
   "serviceTitle": "1:1 NEET Mock Test Error Log Format Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Simply checking your total score after a 3-hour test is a waste of time. Discover the 4-category detailed question-by-question analysis system (Conceptual, Silly, Reading, Panic) used by 680+ scorers.",
   "quickStats": [
     {
-      "label": "Target Score Milestone",
-      "value": "650+ / 99%ile",
-      "hint": "Top college cutoff"
+      "label": "Review Window",
+      "value": "90–120 Min",
+      "hint": "Completed same day or next morning"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Error Buckets",
+      "value": "4 Types",
+      "hint": "Concept, NCERT, Reading, Time/OMR"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS Doctors"
+      "label": "Test Format",
+      "value": "180 Qs",
+      "hint": "Compulsory in 180 min (+4/-1)"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Weekly Payoff",
+      "value": "+15–30 Marks",
+      "hint": "Typical recoverable repeat slips"
     }
   ],
-  "overviewHeading": "Why Traditional Methods Fail in NEET Mock Test Error Log Format",
-  "overviewIntro": "In conventional coaching classrooms across India, students dealing with neet mock test error log format are subjected to passive lectures, mass test rankings, and public anxiety. Empirical examination of top rankers reveals that itemized post-test audit: documenting question numbers, exact error causes, chapter tags, and writing corrective rules to review before the next mock requires personalized diagnostic analysis, rapid error correction, and step-by-step problem solving. The table below illustrates why 1-on-1 mentorship consistently yields superior outcomes.",
+  "overviewHeading": "Turning Every 3-Hour Mock Into a Diagnostic Blueprint",
+  "overviewIntro": "Checking your total NEET score, sighing, and tossing the paper into a drawer wastes half the value of taking a mock test. Two students both scoring 560 often have completely different bottlenecks—one lacks Physics mechanics clarity while the other drops 45 marks to rushed reading and OMR bubbles. A disciplined four-category error log exposes exact leaks within ninety minutes.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Mass Lectures",
-      "detail": "Mass batches assume all 120 students have identical learning bottlenecks. A dedicated AIIMS Doctor Mentor audits your exact rough work to verify whether errors in Bound physical Error Notebook / Mistake Copy arise from conceptual gaps or time-pressure slips."
+      "title": "Classify Every Wrong & Skipped Q",
+      "detail": "Assign each miss to exactly one primary root cause instead of writing vague notes like 'silly mistake'."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central barrier is immediately checking the rank and percentile, getting upset about the result, and never looking at the paper again. Rather than superficial motivational cliches, 1-on-1 mentorship breaks this obstacle into clear daily micro-milestones."
+      "title": "Inspect Lucky Guesses Too",
+      "detail": "Flag questions you got right only by a 50-50 hunch; luck hides fragile concepts that break on real exam day."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship requires you to articulate your reasoning live, cementing long-term active memory."
+      "title": "Quantify Marks Lost Per Bucket",
+      "detail": "Add the 5-mark penalty (+4 missed, -1 deducted) inside each bucket so priority fixes jump off the page."
     },
     {
-      "title": "Continuous Accountability & Weekly Audits",
-      "detail": "Without external accountability, self-study schedules collapse into procrastination. Your mentor conducts weekly reviews of your error notebooks, study hours, and mock test post-mortems."
+      "title": "Feed Errors Back Into Practice",
+      "detail": "Pick the top two leaking chapters and re-test twenty targeted MCQs before your next full paper."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily routine to uncover hidden vulnerabilities in Bound physical Error Notebook / Mistake Copy and Question paper with circled rough work.",
-      "deliverables": [
-        "Itemized diagnostic audit of NEET Mock Test Error Log Format",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with peak energy hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Core Reconstruction & Speed Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Itemized post-test audit.",
-      "deliverables": [
-        "Mastery of core concepts in Bound physical Error Notebook / Mistake Copy and Question paper with circled rough work",
-        "Creation of a physical Error Vault / Mistake Notebook",
-        "Timed 45-minute problem-solving sprints without solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Advanced Application & Mock Calibration",
-      "description": "Transition from single-concept practice to mixed multi-chapter questions and full-length exam simulations under strict NTA conditions.",
-      "deliverables": [
-        "Full-length timed mock tests with itemized mistake classification",
-        "Elimination of recurring calculation and reading slips",
-        "Pacing calibration: under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Peak Performance & Exam Hall Strategy",
-      "description": "Consolidation of high-frequency formulas, memorized reaction maps, and mental resilience drills to guarantee peak performance on test day.",
-      "deliverables": [
-        "Final 1-page formula summaries and NCERT exception sheets",
-        "Psychological de-escalation protocols for handling difficult question streaks",
-        "Final strategy calibration with your personal mentor"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Precision",
-      "genericCoaching": "Generic percentage scores without granular classification of conceptual, calculation, or reading errors.",
-      "mentskool1on1": "Line-by-line inspection of your rough work to pinpoint the exact failure point in Bound physical Error Notebook / Mistake Copy."
-    },
-    {
-      "aspect": "Pacing & Customization",
-      "genericCoaching": "Strict syllabus schedule dictated by top batch pace, leaving behind students who fall sick or struggle.",
-      "mentskool1on1": "100% personalized pacing designed around your exact strengths, target score, and available daily hours."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Waiting in 30-student queues at coaching doubt counters for brief 2-minute formula explanations.",
-      "mentskool1on1": "Private screen-sharing video sessions where your mentor breaks down multi-step logic from first principles."
-    },
-    {
-      "aspect": "Behavioral Accountability",
-      "genericCoaching": "Zero tracking of daily study hours, phone screentime, or emotional burnout between tests.",
-      "mentskool1on1": "Weekly check-ins, study habit tracking, and direct parental alignment to maintain unshakeable focus."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Understanding the Anatomy of NEET Mock Test Error Log Format",
-      "subheading": "Deconstructing Common Misconceptions and Exam Realities",
+      "heading": "The Four-Category NEET Error Classification Grid",
+      "subheading": "Pinpoint why a mark slipped rather than just what the answer was",
       "paragraphs": [
-        "In the high-stakes environment of NEET-UG, many students spend months working relentlessly without realizing that their core methodology is fundamentally flawed. When tackling neet mock test error log format, traditional advice often emphasizes brute-force memorization and passive video watching. However, top percentile rankers view this topic through an analytical lens: breaking down complex concepts into verifiable rules and systematic problem-solving heuristics.",
-        "The central bottleneck is that immediately checking the rank and percentile, getting upset about the result, and never looking at the paper again. When students encounter friction in Bound physical Error Notebook / Mistake Copy, their natural instinct is either to avoid the chapter entirely or to copy solutions passively. In a competitive examination where single-mark differences alter college allotments by thousands of ranks, this passive approach is fatal. What is required instead is hands-on problem practice: testing assumptions, sketching flowcharts, and applying concepts under strict time limits.",
-        "Personalized 1-on-1 mentorship replaces guesswork with scientific structure. By auditing your specific problem attempts in real time, a dedicated AIIMS Doctor Mentor identifies whether your errors stem from foundational knowledge deficits, misreading of question constraints, or algebraic execution errors. This precision intervention saves dozens of hours of futile study and directly accelerates score improvement."
+        "Category A — Conceptual Gap: you genuinely could not derive the Physics formula, apply chemical equilibrium, or connect a physiological mechanism. Action: reopen notes/NCERT, derive it once on blank paper, and solve five fresh drills.",
+        "Category B — Forgotten NCERT Fact: a direct Biology line, exception table, Inorganic trend, or reagent condition slipped your mind. Action: copy just the missed clause verbatim into your error notebook and underline the matching line in NCERT. Category C — Question-Reading / Statement Trap: you missed 'incorrect,' 'not,' 'except,' or inverted an Assertion-Reason link. Category D — Time Pressure or OMR Slip: misbubbled row, hurried arithmetic, or ran out of minutes during Physics."
       ],
       "keyTakeaways": [
         {
-          "title": "Active Reconstruction Over Passive Consumption",
-          "detail": "Watching lectures creates an false sense of confidence; only unassisted timed problem solving creates true neural pathways."
+          "title": "Separate Fact vs Concept",
+          "detail": "Memorizing fixes Category B; working fresh derivations fixes Category A."
         },
         {
-          "title": "Root Cause Diagnosis",
-          "detail": "Every mistake in Bound physical Error Notebook / Mistake Copy has an identifiable trigger that can be permanently corrected with targeted drills."
+          "title": "Track Net Opportunity Cost",
+          "detail": "Every wrong MCQ really costs 5 marks relative to answering it correctly."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Strategic Framework for Mastery",
-      "subheading": "Building a Robust, Repeatable System for High-Pressure Exams",
+      "heading": "Exact Step-by-Step Review Workflow (90 Minutes)",
+      "subheading": "Complete the audit while your exam-hall thinking is still fresh",
       "paragraphs": [
-        "Achieving mastery in itemized post-test audit requires a structured 3-stage protocol: Conceptual Stabilization, Timed Execution, and Error Surgery. During Conceptual Stabilization, you must verify that all definitions, core formulas, and boundary assumptions in Bound physical Error Notebook / Mistake Copy are thoroughly understood. Rather than highlighting textbooks passively, summarize the core theorems on a single blank sheet from memory.",
-        "Once concepts are stabilized, transition immediately to Timed Execution. In NEET-UG, having 10 minutes to solve a problem is meaningless if the actual exam permits only 90 to 120 seconds. Practice with 25-question problem sprints, strictly enforcing zero-peeking at solution manuals. If you cannot make meaningful progress on a problem within 60 seconds, mark it, skip it, and return during your review cycle.",
-        "The final and most crucial pillar is Error Surgery. Every evening, spend 30 minutes transcribing incorrect and skipped questions into your Error Vault. Categorize each error: Was it a Conceptual Deficit, a Calculation Slip, a Question Misinterpretation, or Panic-Induced Guessing? By reviewing this ledger twice a week with your mentor, you systematically eliminate the exact traps that cost you marks."
+        "Minute 0–15: tally subject totals for Biology (out of 360), Chemistry (out of 180), and Physics (out of 180), plus count unattempted and wrongly bubbled questions. Minute 15–55: walk strictly through incorrect and guessed items, jotting the question number, chapter, root-cause letter (A/B/C/D), and a crisp one-line takeaway into your spreadsheet or CSV log.",
+        "Minute 55–90: re-solve blank Physics and Physical Chemistry questions completely untimed without peeking at the answer key first. Notice which ones you suddenly solve cleanly—those confirm time-pressure leaks rather than missing knowledge."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Rule",
-          "detail": "If you cannot identify the governing theorem and setup within 60 seconds, skip the question immediately to preserve momentum."
+          "title": "Re-Attempt Before Reading Keys",
+          "detail": "Reading solutions immediately creates false comfort without exposing where you stalled."
         },
         {
-          "title": "The Error Ledger Habit",
-          "detail": "Documenting error triggers in an Error Vault reduces recurring mistakes by up to 80% within three weeks."
+          "title": "Use a Clean Columns Format",
+          "detail": "Columns: Test Date | Subject | Chapter | Code (A–D) | Exact Trigger | Re-Check Date."
         }
       ]
     },
     {
-      "heading": "Exam-Day Psychology and Pacing Optimization",
-      "subheading": "Preventing Cognitive Fatigue and Pressure-Induced Blankouts",
+      "heading": "Closing the Loop Before the Next Mock",
+      "subheading": "Analysis only counts when future scores stop bleeding the same way",
       "paragraphs": [
-        "Test temperament is often the invisible differentiator between students who score at their potential and those who underperform by 40 to 60 marks. When facing NEET-UG, many test-takers experience sudden adrenaline surges, panic and tunnel vision, and racing thoughts—particularly when confronted with an unfamiliar question in neet mock test error log format.",
-        "To maintain peak cognitive state throughout the multi-hour test, adopt the 3-Round Clockwork Strategy. In Round 1, sweep through the paper solving only the direct, single-step questions you can crack with 100% certainty in under 45 seconds. In Round 2, tackle questions requiring standard 2-step calculations. Reserve Round 3 for lengthier numerical challenges. This structure ensures that easy marks are banked early, establishing calm confidence.",
-        "If you notice cognitive fatigue or panic setting in, execute the physiological sigh: two rapid nasal inhales followed by a prolonged, patient mouth exhale. This immediately reduces sympathetic nervous system arousal, restores prefrontal cortex activity, and clears mental fog within 15 seconds."
+        "Forty-eight hours before your next scheduled 180-minute mock, spend twenty-five minutes scanning only the previous three tests' error rows. Circle any chapter or habit appearing twice—say, forgetting sign conventions in ray optics or missing 'incorrect' in Botany statements—and write one physical reminder at the top of your rough sheet.",
+        "Over six to eight consecutive tests, watching Category C and D shrink dramatically teaches calmer execution far better than taking extra random tests back-to-back."
       ],
       "keyTakeaways": [
         {
-          "title": "3-Round Attempting Discipline",
-          "detail": "Bank high-confidence easy marks in Round 1 before investing energy into multi-step problems."
+          "title": "Two-Fix Rule Per Week",
+          "detail": "Fixing two recurring leak habits weekly compounds faster than promising to fix twenty."
         },
         {
-          "title": "Physiological Reset",
-          "detail": "Two quick nasal inhales followed by a long exhale resets your heart rate and restores analytical focus during exam hall anxiety."
-        }
-      ]
-    },
-    {
-      "heading": "Long-Term Retention and Weekly Habit Architecture",
-      "subheading": "Maintaining High Energy and Consistent Output Across the Preparation Journey",
-      "paragraphs": [
-        "Competitive exam preparation is a marathon where consistency consistently defeats sporadic 14-hour study sprints. To sustain elite focus without burning out while managing neet mock test error log format, organize your study day into 90-minute focused study blocks separated by 15-minute active recovery breaks.",
-        "During focus blocks, your smartphone must be physically placed in another room with all notifications silenced. Deep problem solving in Question paper with circled rough work demands undivided working memory. When you divide attention between social media notifications and physics calculations, cognitive switching penalties degrade problem-solving speed by over 30%.",
-        "Your weekly schedule must also incorporate mandatory active recall sessions. Instead of re-reading chapters, utilize flashcards or blank-sheet retrieval drills. Schedule a weekly 1-on-1 video session with your AIIMS Doctor Mentor to review completed DPPs, audit mock score trajectories, and recalibrate goals for the upcoming week."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work in 90-minute distraction-free blocks with physical phone isolation to achieve deep cognitive engagement."
-        },
-        {
-          "title": "External Accountability",
-          "detail": "Weekly audits with a verified ranker provide the behavioral guardrails necessary to maintain relentless consistency."
+          "title": "Audit Official Exam Format",
+          "detail": "Ensure every mock enforces 180 compulsory MCQs in 180 minutes with zero optional skips."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from premier institutes who mastered your exact target exam and match your academic learning style."
-    },
-    {
-      "step": "02",
-      "title": "Choose an Open Slot",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits seamlessly around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Upload Diagnostic Materials",
-      "description": "Share your recent mock test scorecards, rough work samples, and top 3 academic pain points for your mentor to pre-analyze."
-    },
-    {
-      "step": "04",
-      "title": "Execute Your Strategy Plan",
-      "description": "Join the private 1-on-1 video session, receive your customized 30-day comeback blueprint, and begin your score transformation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me improve in NEET Mock Test Error Log Format?",
-      "answer": "Most students experience immediate relief and clarity during the very first 45-minute diagnostic session, as their mentor identifies hidden error triggers and establishes an exact daily study blueprint. Within 14 to 21 days of disciplined execution, students consistently report measurable score increases and reduced test anxiety."
+      "question": "How long should analyzing a 180-question NEET mock take?",
+      "answer": "Usually 90 to 120 minutes for a thorough paper, tapering down toward 60 minutes once your accuracy improves and fewer questions land in the error pile."
     },
     {
-      "question": "Is this strategy session helpful if I am already enrolled in an offline coaching institute?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students attend offline coaching institutes (Allen, Aakash, FIITJEE). Your mentor will audit which coaching materials and lectures are truly benefiting you and which are causing unproductive fatigue, helping you optimize your self-study hours."
+      "question": "Should I copy entire questions into my error log?",
+      "answer": "Never—that wastes hours. Write the test code, chapter, root cause letter, and the exact single line, formula trap, or reading oversight that tripped you up."
     },
     {
-      "question": "Will I speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool never uses sales counselors or junior coordinators for academic sessions. Every 1-on-1 consultation is conducted personally by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the competitive exam."
+      "question": "Why should I log guessed-right answers too?",
+      "answer": "A lucky guess in practice hides an unreliable concept that flips into -1 under exam stress. Marking guesses with a small 'G' during the test keeps audits brutally honest."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy call?",
-      "answer": "Yes, parents are warmly invited to participate, especially in the opening 10 minutes and concluding 15 minutes of the session. Your mentor will share objective insights on realistic cutoffs, marks trends, and how to create a supportive home study environment."
-    },
-    {
-      "question": "What documents or materials should I prepare before attending the session?",
-      "answer": "To get the highest value from your session, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Is a physical notebook or CSV spreadsheet better for error logging?",
+      "answer": "Either works well. Physical notebooks feel faster for pre-exam revision and diagrams, while CSV sheets (like the downloadable template above) help filter recurring weak chapters across ten or more tests."
     }
   ],
   "relatedLinks": [
@@ -294,6 +192,20 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "Download Free NEET Error Log Template (CSV)",
+      "url": "/downloads/neet-error-log-template.csv",
+      "note": "Track NCERT lines, statement traps, and OMR slips.",
+      "download": true
+    },
+    {
+      "label": "Download Free NEET Mock Test Tracker (CSV)",
+      "url": "/downloads/neet-mock-test-tracker-template.csv",
+      "note": "Track Bio/Chem/Physics scores, time budget, and OMR mistakes.",
+      "download": true
     }
   ]
 };

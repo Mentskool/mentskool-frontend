@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-question-paper-sequence-should-i-go-serial",
   "breadcrumbLabel": "JEE Question Attempt Sequence",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Question Paper Sequence: Should You Attempt Serially or Subject-Wise?",
+  "metaTitle": "JEE Main Question Paper Sequence",
   "metaDescription": "Should you solve JEE Main Q1 to Q75 in order or jump between Chemistry, Physics, and Maths? Compare the exact time-split sequences toppers use.",
   "keywords": [
     "JEE Main question paper sequence",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "should I solve JEE serially"
   ],
   "h1": "JEE Main Question Paper Sequence: Should You Attempt Serially or Subject-Wise?",
-  "readTime": "11 min read",
+  "readTime": "6 min read",
   "quickSummary": "Solving JEE Main strictly serially from Q1 to Q75 without skipping traps is one of the fastest ways to run out of time on easy questions. Use a 2-round subject-first sequence instead.",
   "sections": [
     {

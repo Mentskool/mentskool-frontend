@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Managing 75% School Attendance with JEE Preparation | Mentskool",
-  description: "How to crack JEE from a regular school with strict 75% attendance. Master travel study hacks, classroom stealth revision, and weekend deep-work blocks.",
-  keywords: ["managing school attendance and jee", "how to prepare for jee with regular school", "75 percent attendance rule jee", "time management for regular school jee", "crack iit jee from regular school", "study hacks for school students jee"],
-  alternates: {
-    canonical: "https://mentskool.com/managing-school-attendance-and-jee-preparation",
+  "title": "Managing 75% School Attendance with JEE Preparation",
+  "description": "How to crack JEE from a regular school with strict 75% attendance. Master travel study hacks, classroom stealth revision, and weekend deep-work blocks.",
+  "keywords": [
+    "managing school attendance and jee",
+    "how to prepare for jee with regular school",
+    "75 percent attendance rule jee",
+    "time management for regular school jee",
+    "crack iit jee from regular school",
+    "study hacks for school students jee"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/managing-school-attendance-and-jee-preparation"
   },
-  openGraph: {
-    title: "Managing 75% School Attendance with JEE Preparation | Mentskool",
-    description: "How to crack JEE from a regular school with strict 75% attendance. Master travel study hacks, classroom stealth revision, and weekend deep-work blocks.",
-    url: "https://mentskool.com/managing-school-attendance-and-jee-preparation",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Managing 75% School Attendance with JEE Preparation",
+    "description": "How to crack JEE from a regular school with strict 75% attendance. Master travel study hacks, classroom stealth revision, and weekend deep-work blocks.",
+    "url": "https://mentskool.com/managing-school-attendance-and-jee-preparation",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Regular Schooler's Competitive Survival Guide",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Managing 75% School Attendance with JEE Prep: The Regular Schooler's Competitive Survival Guide"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "managing-school-attendance-and-jee-preparation",
   "breadcrumbLabel": "School Attendance & JEE Preparation",
   "examFocus": "JEE",
-  "metaTitle": "Managing 75% School Attendance with JEE Preparation | Mentskool",
+  "metaTitle": "Managing 75% School Attendance with JEE Preparation",
   "metaDescription": "How to crack JEE from a regular school with strict 75% attendance. Master travel study hacks, classroom stealth revision, and weekend deep-work blocks.",
   "keywords": [
     "managing school attendance and jee",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Work with an IITian who cleared JEE Advanced from a strict regular school to structure your commute, free periods, and evening hours into an ultra-productive routine.",
   "quickStats": [
     {
-      "label": "Available Weekday Hours",
-      "value": "5.5 Hours",
-      "hint": "Strict evening optimization"
+      "label": "Attendance Rule",
+      "value": "75%",
+      "hint": "Mandatory for CBSE/board eligibility"
     },
     {
-      "label": "Weekend Deep Work",
-      "value": "11 Hours/Day",
-      "hint": "Saturday & Sunday sprint"
+      "label": "Weekly Deficit",
+      "value": "~25–30 hrs",
+      "hint": "Compared with non-attending peers"
     },
     {
-      "label": "Free Period Utility",
-      "value": "1.5 Hours/Day",
-      "hint": "Solving DPPs in school library"
+      "label": "Stealth Recall",
+      "value": "45–60 min",
+      "hint": "Harvested inside commutes & free periods"
     },
     {
-      "label": "Success Benchmark",
-      "value": "AIR < 500",
-      "hint": "Proven by regular schoolers annually"
+      "label": "Weekend Anchor",
+      "value": "16–18 hrs",
+      "hint": "Deep CBT & tough-chapter blocks"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in School Attendance & JEE Preparation",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with school attendance & jee preparation are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that ruthless time optimization for students enrolled in demanding cbse/icse schools: leveraging free periods, bus transit, and weekend sprints requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Regular-School JEE Efficiency Playbook",
+  "overviewIntro": "Balancing a strict 75% regular school attendance mandate alongside JEE Main and Advanced preparation looks unfair when dummy-school peers boast open mornings. Yet structured school schedules also prevent loneliness, enforce Board practical readiness, and force high focus—allowing disciplined regular schoolers to compete strongly across Session 1 (Jan 20–28, 2027) and Session 2 (Apr 2–7, 2027) by turning school hours into aligned revision.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in School daily bell timetable stem from concept failure or calculation slips."
+      "title": "Overlap Board & JEE Syllabi",
+      "detail": "Master NCERT Physics, Chemistry derivations, and Maths proofs right inside classroom periods rather than treating boards as a separate world."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is coming home exhausted from school at 4 pm and having zero energy left for coaching homework and problem solving. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Weaponize Commute Windows",
+      "detail": "Use bus or metro minutes strictly for Inorganic flashcards, formula recitation, and Organic reagent recall—no scrolling."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Reserve Evenings for Hard Output",
+      "detail": "Come home, eat, rest 30 minutes, and spend 3.5–4 distraction-free hours on high-difficulty problem sets and PYQs."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Exploit Saturday & Sunday Fully",
+      "detail": "Pack full 180-minute CBT mocks, backlog patching, and deep Mechanics/Calculus practice into uninterrupted weekend mornings."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in School daily bell timetable and Commute travel time log.",
-      "deliverables": [
-        "Itemized diagnostic audit of School Attendance & JEE Preparation",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Ruthless time optimization for students enrolled in demanding CBSE/ICSE schools.",
-      "deliverables": [
-        "Mastery of core concepts in School daily bell timetable and Commute travel time log",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to School Attendance & JEE Preparation",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in School daily bell timetable and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing School Attendance & JEE Preparation: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Converting Classroom & Commute Hours Into Active JEE Assets",
+      "subheading": "Stop mentally checking out during six hours of school every weekday.",
       "paragraphs": [
-        "When students and parents confront challenges around school attendance & jee preparation, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by coming home exhausted from school at 4 pm and having zero energy left for coaching homework and problem solving.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in School daily bell timetable, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Treating school hours as dead wasted time guarantees exhaustion by 4 PM. Instead, align with the syllabus purposefully: during Board-level Physics and Chemistry lectures, sit up front and verify every NCERT line, exception table, and unit derivation—direct preparation for JEE Main's conceptual Statement MCQs as well as your 12th Boards. For mandatory languages, English, or Computer Science periods, finish neat notes cleanly in class so zero homework spills into precious night hours.",
+        "During school-bus commutes, assembly waits, or substitute-teacher periods, pull a pocket notebook containing 30 condensed Organic name reactions, Coordination crystal-field splits, or integral substitutions. Twenty-five silent commute minutes twice daily quietly unlocks five extra focused revision hours every single school week."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Finish Assignments On Campus",
+          "detail": "Complete lab journals and routine school copywork during lunch or free bells so evenings stay pure JEE time."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve school attendance & jee preparation until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Zero Homework Spillover",
+          "detail": "Build polite speed with teachers—neatly written concise answers earn full school credit without eating night hours."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Pocket Flashcard Loop",
+          "detail": "Rotate compact 5-minute cards covering Biomolecules, d- & f-block colors, and Maths derivative identities."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Weekday Evening vs Weekend Time-Blocking Architecture",
+      "subheading": "Protect energy ruthlessly instead of surviving on four hours of sleep.",
       "paragraphs": [
-        "Achieving a decisive turnaround in school attendance & jee preparation requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of ruthless time optimization for students enrolled in demanding cbse/icse schools: leveraging free periods, bus transit, and weekend sprints into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Commute travel time log, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "An unsustainable 2 AM routine breaks immune health and ruins school concentration by Wednesday. Aim for a repeatable rhythm: arrive home by 2:45–3:15 PM, eat and lie down strictly for a 25-minute power nap (alarm set!), then run Block 1 (4:00–6:00 PM) on your highest-friction subject (usually Maths problem sets or Physics numericals). Break for evening dinner, light exercise, and family talk before Block 2 (7:30–9:30 PM) covering Chemistry PYQs and class lecture reinforcement.",
+        "Saturdays and Sundays become your equalizer against non-attending peers: wake at 6:45 AM for a full 180-minute JEE Main CBT mock (75 compulsory Qs, +4/-1) or 4-hour deep backlog sprint, analyze mistakes right after lunch, and finish Sunday afternoon preparing the upcoming week's practicals or unit tests cleanly in one batch. Sleep at least 6.5–7 hours nightly so long-term consolidation sticks."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Cap Weeknight Sleep Debt",
+          "detail": "Chronically sleeping under 6 hours slows mental algebra dramatically and forces silly sign flips on mocks."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Batch School Admin",
+          "detail": "Group records, charts, and uniform tasks into one 60-minute Sunday evening window rather than bleeding weekdays."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Skip Coaching Overload",
+          "detail": "Avoid stacking 4-hour daily offline coaching on top of 6-hour school unless travel is minimal; focused self-study beats passive double lectures."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Managing School Exams, Practicals & Pre-Boards Without Derailing January",
+      "subheading": "Treat school assessments as structured NCERT checkpoints instead of enemies.",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in school attendance & jee preparation, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in School daily bell timetable,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Midterms, pre-boards, and practical vivas hit right inside your late-2026 run-up to JEE Main 2027 Session 1 (Jan 20–28, 2027). Rather than panicking and halting JEE altogether for three weeks, shift smoothly to NCERT subjective writing practice 3–4 days before each core PCM exam—those derivations reinforce fundamentals while safeguarding your 75% board aggregate eligibility for IITs/NITs. Keep 60 minutes daily dedicated to timed JEE MCQs even during exam weeks so calculation reflexes never go cold.",
+        "Remember to use legitimate planned leave sparingly within the 75% attendance ceiling—say clustering 2–3 days right ahead of major full-syllabus mock runs or Board practical prep—and maintain good rapport with teachers through respectful behavior and neat notebooks; cooperative faculty regularly make attendance tracking smoother."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Safeguard 75% Aggregate",
+          "detail": "Double-check exact JEE/JoSAA Class 12 eligibility rules on https://jeemain.nta.nic.in/ and https://jeeadv.ac.in/ so Boards stay safely strong."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Keep Attendance Math Exact",
+          "detail": "Track monthly present/total days in a simple sheet so unexpected fever never accidentally dips you beneath 75%."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "60-Min MCQ Floor",
+          "detail": "Even during pre-board week, solve 15–20 timed mixed PYQs nightly to keep objective switching speed alive."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding school attendance & jee preparation for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in School Attendance & JEE Preparation?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Can I realistically hit 99 percentile in JEE Main while attending regular school every day?",
+      "answer": "Yes—thousands of regular schoolers achieve 98–99.5+ percentile each year by maintaining 3.5–4 high-focus weekday hours plus strong 8-hour weekend blocks and eliminating phone distractions, passive lecture duplication, and unfinished school-work spillover."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should I stay silent about preparing for JEE around regular school teachers?",
+      "answer": "No need to hide or boast. Simply demonstrate respectful attentiveness in class, submit neat labs on time, and score well on internal unit tests—teachers are usually far more supportive once they see consistent board commitment."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How do I balance English and the 5th optional Board subject with PCM prep?",
+      "answer": "Pay full attention inside school lectures, read summaries concisely before internal exams, and avoid letting English essays consume weekend mornings. Reserve structured final pushes for the weeks immediately after JEE Main Session 1."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What should I skip during weekday evenings if I only have 3.5 free hours?",
+      "answer": "Skip multi-hour redundant video lectures covering chapters your school teacher already explained adequately, and skip obsolete deleted chapters (like Polymers, Metallurgy, or Communication Systems). Spend those hours actively solving JEE Main PYQs and revising NCERT trends."
     }
   ],
   "relatedLinks": [

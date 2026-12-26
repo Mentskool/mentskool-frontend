@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC2Extensions } from "@/lib/seo/extensions/batchC2";
 
 export const metadata: Metadata = {
-  title: "JEE Main Low Marks vs Percentile Table: 40 to 120 Marks Shift-by-Shift Analysis",
+  title: "JEE Main Low Marks vs Percentile Table",
   description:
     "Complete JEE Main low marks vs percentile analysis for scores between 40 and 120 marks. Shift difficulty variations, expected percentiles for 50, 70, 90, 100 marks, and the fastest 40-mark leap strategy.",
-  keywords: [
-    "jee main low marks vs percentile",
-    "40 marks in jee main percentile",
-    "50 marks in jee main percentile",
-    "70 marks in jee main percentile",
-    "80 marks in jee main percentile",
-    "100 marks in jee main percentile",
-    "shift wise marks vs percentile low marks",
-  ],
+  keywords: ["jee main low marks vs percentile", "40 marks in jee main percentile", "50 marks in jee main percentile", "70 marks in jee main percentile", "80 marks in jee main percentile", "100 marks in jee main percentile", "shift wise marks vs percentile low marks"],
   alternates: {
     canonical: "https://mentskool.com/jee-main-low-marks-vs-percentile-table",
   },

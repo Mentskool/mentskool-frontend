@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "BITSAT vs JEE Advanced Dual Preparation: Speed vs Depth Masterplan | Mentskool",
-  description: "How to balance BITSAT's 130-question speed sprint with JEE Advanced's deep multi-concept problem solving. Bonus question strategy, English/LR preparation, and Pilani CSE.",
-  keywords: ["bitsat vs jee advanced dual preparation", "how to balance bitsat and jee advanced", "bitsat bonus questions strategy", "bits pilani cse cutoff marks", "bitsat english and logical reasoning preparation", "speed vs accuracy bitsat jee advanced"],
-  alternates: {
-    canonical: "https://mentskool.com/bitsat-vs-jee-advanced-dual-preparation",
+  "title": "BITSAT vs JEE Advanced Dual Preparation",
+  "description": "How to balance BITSAT's 130-question speed sprint with JEE Advanced's deep multi-concept problem solving. Bonus question strategy, English/LR preparation, and Pilani CSE.",
+  "keywords": [
+    "bitsat vs jee advanced dual preparation",
+    "how to balance bitsat and jee advanced",
+    "bitsat bonus questions strategy",
+    "bits pilani cse cutoff marks",
+    "bitsat english and logical reasoning preparation",
+    "speed vs accuracy bitsat jee advanced"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/bitsat-vs-jee-advanced-dual-preparation"
   },
-  openGraph: {
-    title: "BITSAT vs JEE Advanced Dual Preparation: Speed vs Depth Masterplan | Mentskool",
-    description: "How to balance BITSAT's 130-question speed sprint with JEE Advanced's deep multi-concept problem solving. Bonus question strategy, English/LR preparation, and Pilani CSE.",
-    url: "https://mentskool.com/bitsat-vs-jee-advanced-dual-preparation",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "BITSAT vs JEE Advanced Dual Preparation",
+    "description": "How to balance BITSAT's 130-question speed sprint with JEE Advanced's deep multi-concept problem solving. Bonus question strategy, English/LR preparation, and Pilani CSE.",
+    "url": "https://mentskool.com/bitsat-vs-jee-advanced-dual-preparation",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Dual-Track Masterplan",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "BITSAT vs JEE Advanced: The Dual-Track Masterplan"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "bitsat-vs-jee-advanced-dual-preparation",
   "breadcrumbLabel": "BITSAT vs JEE Advanced Dual Strategy",
   "examFocus": "JEE",
-  "metaTitle": "BITSAT vs JEE Advanced Dual Preparation: Speed vs Depth Masterplan | Mentskool",
+  "metaTitle": "BITSAT vs JEE Advanced Dual Preparation",
   "metaDescription": "How to balance BITSAT's 130-question speed sprint with JEE Advanced's deep multi-concept problem solving. Bonus question strategy, English/LR preparation, and Pilani CSE.",
   "keywords": [
     "bitsat vs jee advanced dual preparation",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 JEE Mentorship Call",
       "href": "/book-1-on-1-jee-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JEE Advanced Official Website",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official JEE Advanced information brochure, past papers, and eligibility rules."
     }
   ]
 };

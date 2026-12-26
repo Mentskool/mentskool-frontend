@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "PCM vs PCB vs PCMB: Stream Selection Guide for Class 10 | Mentskool",
-  description: "Confused between PCM, PCB, and PCMB after Class 10? Read this honest breakdown of syllabus volume, career opportunities, and why PCMB can be a dangerous trap.",
-  keywords: ["pcm vs pcb vs pcmb class 10", "should i take pcmb in class 11", "stream selection after 10th", "pcm or pcb which is better", "pcmb pros and cons", "career options after pcm and pcb"],
-  alternates: {
-    canonical: "https://mentskool.com/pcm-vs-pcb-vs-pcmb-confusion-class-10-guide",
+  "title": "PCM vs PCB vs PCMB: Stream Selection Guide for Class 10",
+  "description": "PCM vs PCB vs PCMB after Class 10: honest breakdown of syllabus load, board practicals, non-MBBS options, and how to avoid the double-prep trap.",
+  "keywords": [
+    "pcm vs pcb vs pcmb class 10",
+    "should i take pcmb in class 11",
+    "stream selection after 10th",
+    "pcm or pcb which is better",
+    "pcmb pros and cons",
+    "career options after pcm and pcb"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/pcm-vs-pcb-vs-pcmb-confusion-class-10-guide"
   },
-  openGraph: {
-    title: "PCM vs PCB vs PCMB: Stream Selection Guide for Class 10 | Mentskool",
-    description: "Confused between PCM, PCB, and PCMB after Class 10? Read this honest breakdown of syllabus volume, career opportunities, and why PCMB can be a dangerous trap.",
-    url: "https://mentskool.com/pcm-vs-pcb-vs-pcmb-confusion-class-10-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "PCM vs PCB vs PCMB: Stream Selection Guide for Class 10",
+    "description": "PCM vs PCB vs PCMB after Class 10: honest breakdown of syllabus load, board practicals, non-MBBS options, and how to avoid the double-prep trap.",
+    "url": "https://mentskool.com/pcm-vs-pcb-vs-pcmb-confusion-class-10-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Honest Decision Guide for Class 10 Students",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "PCM vs PCB vs PCMB for Class 11: The Honest Decision Guide for Class 10 Students"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "pcm-vs-pcb-vs-pcmb-confusion-class-10-guide",
   "breadcrumbLabel": "PCM vs PCB vs PCMB Guide",
   "examFocus": "BOTH",
-  "metaTitle": "PCM vs PCB vs PCMB: Stream Selection Guide for Class 10 | Mentskool",
-  "metaDescription": "Confused between PCM, PCB, and PCMB after Class 10? Read this honest breakdown of syllabus volume, career opportunities, and why PCMB can be a dangerous trap.",
+  "metaTitle": "PCM vs PCB vs PCMB: Stream Selection Guide for Class 10",
+  "metaDescription": "PCM vs PCB vs PCMB after Class 10: honest breakdown of syllabus load, board practicals, non-MBBS options, and how to avoid the double-prep trap.",
   "keywords": [
     "pcm vs pcb vs pcmb class 10",
     "should i take pcmb in class 11",
@@ -50,242 +57,123 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Sit down for an objective 1-on-1 counseling session with a senior mentor to evaluate your mathematical aptitude, biology interest, and long-term career aspirations.",
   "quickStats": [
     {
-      "label": "PCMB Trap Rate",
-      "value": "75% Drop One",
-      "hint": "Overwhelmed by dual pressure"
+      "label": "Core Subject Load",
+      "value": "5 vs 6 Papers",
+      "hint": "PCMB adds heavy 6th core subject"
     },
     {
-      "label": "Engineering Alignment",
-      "value": "PCM + Comp/PE",
-      "hint": "Maximum self-study time"
+      "label": "Best JEE Option",
+      "value": "PCM + Light 5th",
+      "hint": "CS/PE frees Maths practice hrs"
     },
     {
-      "label": "Medical Alignment",
-      "value": "PCB + Psych/PE",
-      "hint": "Maximum focus on NEET"
+      "label": "Best NEET Option",
+      "value": "PCB (+ Math?)",
+      "hint": "Optional Math only if calm"
     },
     {
-      "label": "Career Clarity",
-      "value": "100% Decision",
-      "hint": "Zero regrets in Class 12"
+      "label": "Decision Anchor",
+      "value": "Aptitude + Interest",
+      "hint": "Not peer hype or parent ego"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in PCM vs PCB vs PCMB Guide",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with pcm vs pcb vs pcmb guide are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that aptitude evaluation, workload reality checks, and long-term career outcome analysis between engineering and medical paths requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why 'Keeping All Doors Open' With PCMB Often Closes Both",
+  "overviewIntro": "Choosing Class 11 streams after Class 10 boards creates massive anxiety—especially when relatives nudge uncertain students toward PCMB 'just to keep engineering and medicine both open'. On paper it sounds safe; in practice, balancing Calculus, Organic Chemistry, Physics, full NCERT Biology, double practical records, and competitive mocks quietly stretches top students thin unless planned with brutal clarity.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian / AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Class 9 and 10 marks in Math & Science stem from concept failure or calculation slips."
+      "title": "PCM Fits Builders & Quantitative Thinkers",
+      "detail": "Ideal if you enjoy solving puzzles from first principles, spotting algebraic patterns, and exploring CS, engineering, architecture, data science, finance, or research."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is parents wanting medical and student wanting engineering (or vice-versa), resulting in taking pcmb and burning out. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "PCB Fits Patient Readers & Clinical Minds",
+      "detail": "Best suited when living systems, physiology, laboratory inquiry, and patient care energize you enough to embrace high-volume factual revision and longer training paths."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "PCMB Works in Narrow Cases Only",
+      "detail": "Reasonable if you enjoy both Maths and Bio deeply AND target one primary competitive exam—using the fourth subject lightly for board eligibility (e.g., biotech/ISI/IISER flexibility)."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Avoid Fear-Based Stream Picking",
+      "detail": "Picking PCB solely to dodge Maths—or PCM solely to escape Biology—often backfires because Physics and Physical Chemistry still demand solid algebra and graphs in both streams."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Class 9 and 10 marks in Math & Science and List of career interests.",
-      "deliverables": [
-        "Itemized diagnostic audit of PCM vs PCB vs PCMB Guide",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Aptitude evaluation, workload reality checks, and long-term career outcome analysis between engineering and medical paths.",
-      "deliverables": [
-        "Mastery of core concepts in Class 9 and 10 marks in Math & Science and List of career interests",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE & NEET.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian / AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to PCM vs PCB vs PCMB Guide",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Class 9 and 10 marks in Math & Science and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing PCM vs PCB vs PCMB Guide: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Testing Your Genuine Fit Beyond Class 10 Board Percentages",
+      "subheading": "Three realistic aptitude signals Class 10 marks hide",
       "paragraphs": [
-        "When students and parents confront challenges around pcm vs pcb vs pcmb guide, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE & NEET, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by parents wanting medical and student wanting engineering (or vice-versa), resulting in taking pcmb and burning out.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Class 9 and 10 marks in Math & Science, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Class 10 Science and Maths reward neat presentation and predictable textbook questions, masking how differently Class 11 subjects behave. Take two quiet afternoons to read free NCERT Class 11 PDFs (ncert.nic.in/textbook.php): browse one chapter of Complex Numbers/Trigonometric Equations alongside one dense unit of Biological Classification or Cell Division. Notice which page pulls you back out of curiosity rather than dread.",
+        "Also ask honestly about time horizons and work environments. Medicine typically takes 5.5 years of MBBS followed by postgraduate specialization and demanding clinical shifts, rewarding steady service stamina. Engineering/quantitative tracks open full-time careers after a 4-year degree with wider lateral mobility across software, core industry, design, and analytics."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Read 1 Real Chapter Before Deciding",
+          "detail": "One hour previewing actual Class 11 Trigonometry and Plant Diversity reveals more than ten online quizzes."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve pcm vs pcb vs pcmb guide until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Never Escape Maths via PCB Blindly",
+          "detail": "NEET Physics still relies heavily on quadratic equations, basic calculus, logarithms, vectors, and graphs."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "The Reality of Preparing for Both JEE and NEET Simultaneously",
+      "subheading": "Why dual-coaching PCMB students burn out by October",
       "paragraphs": [
-        "Achieving a decisive turnaround in pcm vs pcb vs pcmb guide requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of aptitude evaluation, workload reality checks, and long-term career outcome analysis between engineering and medical paths into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in List of career interests, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Taking PCMB inside school boards alone is demanding yet doable for disciplined learners; attending full JEE AND full NEET coaching simultaneously almost always fails. You end up juggling two test calendars, incompatible depth levels (multi-step Maths derivations vs crisp NCERT line recall), and zero recovery weekends—rarely reaching competitive cutoffs in either.",
+        "If you genuinely love Biotechnology, Biomedical Engineering, or IISER/NISER research, PCMB becomes a smart strategic bridge—provided you commit 85% of competitive energy to ONE exam (say NEET) while keeping Maths at clean 80%+ board level, or vice versa for JEE."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "One Primary Competitive Target Rule",
+          "detail": "Even with PCMB on your report card, choose either JEE or NEET as your coaching focus—never split both 50/50."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Consider Smart 5th Subjects",
+          "detail": "Pure PCM or PCB students who pair a lighter 5th subject (like Physical Education) reclaim 6–8 hours weekly for core revision."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Strong Career Pathways Inside Both Streams (Beyond IIT & AIIMS)",
+      "subheading": "Removing tunnel-vision pressure from 15-year-olds",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in pcm vs pcb vs pcmb guide, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Class 9 and 10 marks in Math & Science,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Choosing PCB does not lock you strictly into MBBS—pharmacy, veterinary medicine (BVSc), dentistry, physiotherapy, clinical nutrition, genetics, public health, forensic science, and biomedical research offer respected, growing paths. Similarly, PCM extends well past IT engineering into aerospace, economics, actuarial science, quantitative finance, architecture, industrial design, and pure sciences via IISER/CMI/ISI.",
+        "Sit down with parents and evaluate three factors calmly: which subject makes an hour disappear fastest, what daily work rhythm feels appealing at age 25, and whether your preferred school allows a clean stream change inside the first 30 days of Class 11 if the initial match feels wrong."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Confirm Early Stream-Switch Window",
+          "detail": "Ask your school before admission how late switching PCMB down to PCM or PCB stays open without losing board registration."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Decide With Facts, Not Friend Groups",
+          "detail": "Copying a best friend's stream choices ignores differences in study pace, career interests, and numerical comfort."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian / AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding pcm vs pcb vs pcmb guide for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in PCM vs PCB vs PCMB Guide?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is Maths compulsory in Class 11 if I want to study Biotechnology or Genetics later?",
+      "answer": "Requirements vary by degree: B.Tech Biotechnology at IITs/NITs usually requires Maths (PCM/PCMB), whereas B.Sc Biotechnology, Microbiology, or Genetics accepts PCB at most universities. Check target university brochures early."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Can a PCM student switch into MBBS later?",
+      "answer": "Generally no—NMC eligibility requires Physics, Chemistry, and Biology/Biotechnology with English at Class 12 level (or approved additional Biology papers per current NMC rules). Check nmc.org.in for the latest eligibility notice."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Is PCMB hard to score 90%+ in CBSE Class 12 boards?",
+      "answer": "It is noticeably heavier because you prepare six full-credit academic/practical subjects instead of five with an easier elective, though top-5 scoring rules at some institutes buffer aggregate percentages slightly."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How long do CBSE schools usually permit dropping a 6th subject from PCMB?",
+      "answer": "Many schools allow adjusting subjects up to early Class 11 registration deadlines, well before final LOC submission. Always confirm directly with your school coordinator before assuming a later drop is easy."
     }
   ],
   "relatedLinks": [

@@ -27,17 +27,10 @@ import { batchB1Extensions } from "@/lib/seo/extensions/batchB1";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "NEET Accountability Mentor — Daily Discipline & Habit Tracking with Doctors",
+  title: "NEET Accountability Mentor",
   description:
     "Struggling with study inconsistency or procrastination in NEET prep? Partner with an AIIMS doctor accountability mentor. Daily problem quotas across Biology, Physics & Chemistry, 94% verified dashboard efficiency, and weekly 1:1 strategy calls.",
-  keywords: [
-    "NEET accountability mentor",
-    "study accountability partner for NEET",
-    "stop procrastination in NEET prep",
-    "daily study discipline for NEET UG",
-    "NEET habit tracking mentor",
-    "AIIMS doctor accountability coach",
-  ],
+  keywords: ["NEET accountability mentor", "study accountability partner for NEET", "stop procrastination in NEET prep", "daily study discipline for NEET UG", "NEET habit tracking mentor", "AIIMS doctor accountability coach"],
   alternates: {
     canonical: "https://mentskool.com/neet-accountability-mentor",
   },

@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-physics-chapter-wise-weightage-last-3-years",
   "breadcrumbLabel": "JEE Main Physics Chapter Weightage",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Physics Chapter-Wise Weightage (Last 3 Years Analysis): Scoring Priorities",
+  "metaTitle": "JEE Main Physics Chapter-Wise Weightage (Last 3 Years",
   "metaDescription": "Exhaustive 3-year JEE Main Physics chapter weightage analysis across all NTA shifts: Modern Physics, Current Electricity, Mechanics, Optics question counts and 80+ marks roadmap.",
   "keywords": [
     "JEE Main physics chapter wise weightage",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "how to score 80 in JEE Main physics"
   ],
   "h1": "JEE Main Physics Weightage: 3-Year Chapter Frequency & 80+ Score Plan (2025–2027)",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "Physics in JEE Main has transitioned into the most scoring, predictable, and formula-direct section of the entire exam. Based on comprehensive analysis of 60+ NTA question papers over the last three years, discover exact chapter question frequencies, direct formula trends, and a systematic roadmap to secure 80+ marks in 45 minutes.",
   "sections": [
     {
@@ -83,48 +83,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for JEE Main Physics Chapter Weightage",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Month 1",
-            "Modern Physics & Current Electricity Mastery",
-            "Lock 30+ guaranteed marks by mastering de Broglie wavelength, Bohr model transitions, radioactive half-life, logic gates, semiconductors, and Kirchhoff's laws.",
-            "Solve 250+ recent NTA pyqs; Master semiconductor energy band diagrams; Kirchhoff circuit reduction drills; Score 35+ on unit tests"
-          ],
-          [
-            "Month 2",
-            "Electrodynamics & Magnetism Consolidation",
-            "Conquer Gauss's law, capacitance combinations, Biot-Savart law, Ampere's circuital law, Faraday's EMI, and AC resonant circuits.",
-            "Derive all standard magnetic field formulas; Master LCR resonance & quality factor; Solve 200+ electrodynamics questions; Score 55+ on cumulative mocks"
-          ],
-          [
-            "Month 3",
-            "Mechanics, Waves & Thermodynamics",
-            "Master Work-Energy theorem, center of mass collisions, moment of inertia formulas, SHM equations, Doppler effect, and first/second law of thermodynamics.",
-            "Memorize standard moments of inertia tables; Carnot engine efficiency & PV diagrams; SHM phase difference relationships; Score 70+ on full mocks"
-          ],
-          [
-            "Month 4 (Final 30 Days)",
-            "Optics, Experimental Skills & Rapid Pacing",
-            "Consolidate Ray Optics lens-mirror combinations, Wave Optics YDSE fringe shifts, Vernier/Screw gauge zero errors, and timed 45-minute sprints.",
-            "Complete 20 timed 45-minute physics tests; Zero errors in instrument zero-error signs; Memorize all 180 standard physics formulas; Consistent 85+ mock score"
-          ]
-        ]
       }
     },
     {

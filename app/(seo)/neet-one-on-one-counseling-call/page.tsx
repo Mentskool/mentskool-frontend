@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET 1-on-1 Academic Counseling & Score Audit Call | Mentskool",
-  description: "Stuck in the 480-550 NEET score trap? Book a private 1-on-1 counseling call with an AIIMS doctor to audit your preparation, eliminate test panic, and plan a 650+ comeback.",
-  keywords: ["neet 1 on 1 counseling call", "neet medical counseling call online", "neet score stagnation counseling", "talk to aiims medical student", "neet drop year decision call"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-one-on-one-counseling-call",
+  "title": "NEET 1-on-1 Academic Counseling & Score Audit Call",
+  "description": "Stuck in the 480-550 NEET score trap? Book a private 1-on-1 counseling call with an AIIMS doctor to audit your preparation, eliminate test panic, and plan a 650+ comeback.",
+  "keywords": [
+    "neet 1 on 1 counseling call",
+    "neet medical counseling call online",
+    "neet score stagnation counseling",
+    "talk to aiims medical student",
+    "neet drop year decision call"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-one-on-one-counseling-call"
   },
-  openGraph: {
-    title: "NEET 1-on-1 Academic Counseling & Score Audit Call | Mentskool",
-    description: "Stuck in the 480-550 NEET score trap? Book a private 1-on-1 counseling call with an AIIMS doctor to audit your preparation, eliminate test panic, and plan a 650+ comeback.",
-    url: "https://mentskool.com/neet-one-on-one-counseling-call",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET 1-on-1 Academic Counseling & Score Audit Call",
+    "description": "Stuck in the 480-550 NEET score trap? Book a private 1-on-1 counseling call with an AIIMS doctor to audit your preparation, eliminate test panic, and plan a 650+ comeback.",
+    "url": "https://mentskool.com/neet-one-on-one-counseling-call",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 NEET Academic Counseling & Score Audit",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 Academic Counseling Call for NEET UG Aspirants & Droppers"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-one-on-one-counseling-call",
   "breadcrumbLabel": "NEET 1-on-1 Counseling Call",
   "examFocus": "NEET",
-  "metaTitle": "NEET 1-on-1 Academic Counseling & Score Audit Call | Mentskool",
+  "metaTitle": "NEET 1-on-1 Academic Counseling & Score Audit Call",
   "metaDescription": "Stuck in the 480-550 NEET score trap? Book a private 1-on-1 counseling call with an AIIMS doctor to audit your preparation, eliminate test panic, and plan a 650+ comeback.",
   "keywords": [
     "neet 1 on 1 counseling call",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Score History & Error Audit",
       "description": "Review score progression over the last 6 months across Biology, Chemistry, and Physics.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Psychological & Test Temperament Review",
       "description": "Examine panic triggers, rapid heart rate in test halls, and why simple questions were marked wrong.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Strategic Study Plan Calibration",
       "description": "Re-engineer daily study routines to enforce active question solving over passive theory skimming.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Action Plan & Parent Discussion",
       "description": "Present the strategic comeback plan to student and parents, answering all cutoff and college questions.",
       "deliverables": [
@@ -187,7 +193,7 @@ const config: BookCallPageConfig = {
       "heading": "Eliminating Exam Hall Freeze and Panic Surges",
       "subheading": "Physiological and Mental Techniques for Peak Test Performance",
       "paragraphs": [
-        "It is heartbreaking when a student who scores 620 in comfortable home mock tests freezes in the examination hall and scores only 510. The physiological response to high stress\u2014elevated pulse, shallow breathing, tunnel vision\u2014temporarily shuts down prefrontal cortex reasoning, making basic calculations feel impossible.",
+        "It is heartbreaking when a student who scores 620 in comfortable home mock tests freezes in the examination hall and scores only 510. The physiological response to high stress—elevated pulse, shallow breathing, tunnel vision—temporarily shuts down prefrontal cortex reasoning, making basic calculations feel impossible.",
         "Your AIIMS mentor teaches you clinical grounding techniques used by doctors in emergency wards. You will learn the '4-7-8 Breathing Technique', the 2-minute paper preview ritual, and the emergency reset protocol when encountering two consecutive questions you cannot solve."
       ],
       "keyTakeaways": [
@@ -296,6 +302,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Claim Free Strategy Call",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "All India Quota (15%), AIIMS, JIPMER, BHU, AMU, and Deemed University counseling notices."
     }
   ]
 };

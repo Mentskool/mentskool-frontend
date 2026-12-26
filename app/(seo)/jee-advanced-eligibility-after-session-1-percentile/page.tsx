@@ -6,281 +6,162 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Am I Eligible for JEE Advanced After Session 1? Safe Percentiles for Top 2,50,000 Qualifier List & Dual Preparation Plan | Mentskool",
-  description: "Did your January percentile cross the safety line for JEE Advanced? Understand category-wise qualifying projections and how to split study hours between Ad",
-  keywords: ["jee advanced eligibility after session 1 percentile", "jee advanced eligibility after session 1 percentile 2027", "jee advanced eligibility after session 1 percentile", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-advanced-eligibility-after-session-1-percentile",
+  "title": "JEE Advanced Eligibility After Session 1 Percentile",
+  "description": "Check JEE Advanced 2027 eligibility after Session 1, 2026 benchmark cutoffs out of 360, top 2.5 lakh selection rules, and dual prep planning.",
+  "keywords": [
+    "jee advanced eligibility after session 1 percentile",
+    "jee advanced eligibility after session 1 percentile 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-advanced-eligibility-after-session-1-percentile"
   },
-  openGraph: {
-    title: "Am I Eligible for JEE Advanced After Session 1? Safe Percentiles for Top 2,50,000 Qualifier List & Dual Preparation Plan | Mentskool",
-    description: "Did your January percentile cross the safety line for JEE Advanced? Understand category-wise qualifying projections and how to split study hours between Ad",
-    url: "https://mentskool.com/jee-advanced-eligibility-after-session-1-percentile",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Advanced Eligibility After Session 1 Percentile",
+    "description": "Check JEE Advanced 2027 eligibility after Session 1, 2026 benchmark cutoffs out of 360, top 2.5 lakh selection rules, and dual prep planning.",
+    "url": "https://mentskool.com/jee-advanced-eligibility-after-session-1-percentile",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "JEE Advanced Eligibility After Session 1",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Am I Eligible for JEE Advanced After Session 1? Safe Percentiles for Top 2,50,000 Qualifier List & Dual Preparation Plan"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-advanced-eligibility-after-session-1-percentile",
   "breadcrumbLabel": "JEE Advanced Eligibility After Session 1",
   "examFocus": "JEE",
-  "metaTitle": "Am I Eligible for JEE Advanced After Session 1? Safe Percentiles for Top 2,50,000 Qualifier List & Dual Preparation Plan | Mentskool",
-  "metaDescription": "Did your January percentile cross the safety line for JEE Advanced? Understand category-wise qualifying projections and how to split study hours between Ad",
+  "metaTitle": "JEE Advanced Eligibility After Session 1 Percentile",
+  "metaDescription": "Check JEE Advanced 2027 eligibility after Session 1, 2026 benchmark cutoffs out of 360, top 2.5 lakh selection rules, and dual prep planning.",
   "keywords": [
     "jee advanced eligibility after session 1 percentile",
     "jee advanced eligibility after session 1 percentile 2027",
-    "jee advanced eligibility after session 1 percentile",
     "1 on 1 jee mentorship call",
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Advanced Cutoff Safety \u2022 Target Percentile",
+  "badgeText": "Advanced Cutoff Safety • Target Percentile",
   "h1Prefix": "Am I Eligible for JEE Advanced After Session 1?",
   "h1Highlight": "Safe Percentiles for Top 2,50,000 Qualifier List & Dual Preparation Plan",
   "heroDescription": "Did your January percentile cross the safety line for JEE Advanced? Understand category-wise qualifying projections and how to split study hours between Advanced depth and April Mains.",
   "serviceTitle": "1:1 JEE Advanced Transition & Strategy Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Did your January percentile cross the safety line for JEE Advanced? Understand category-wise qualifying projections and how to split study hours between Advanced depth and April Mains.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "JEE Adv 2027 Date",
+      "value": "May 23",
+      "hint": "Sunday — organized by IIT Delhi"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Qualifier Pool",
+      "value": "Top 2.5L",
+      "hint": "Shortlisted from JEE Main B.E./B.Tech"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "2026 CRL Benchmark",
+      "value": "92 / 360",
+      "hint": "25.56% aggregate (7.30% per subject)"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Board Rule",
+      "value": "75% / T20",
+      "hint": "65% for SC/ST/PwD in Class 12"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Advanced Eligibility After Session 1",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting jee advanced eligibility after session 1 are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering jee advanced eligibility after session 1 requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Deciding Your Next Move Right After January Results",
+  "overviewIntro": "Shortlisting for JEE Advanced 2027—scheduled for Sunday, May 23, 2027 under IIT Delhi—depends on landing inside the top 2,50,000 eligible JEE Main candidates across categories. Your Session 1 score tells you immediately whether to pivot into deep Advanced training or reinforce Mains speed first.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in JEE Advanced Eligibility After Session 1."
+      "title": "Session 1 Is a Safety Net",
+      "detail": "Even if you aim higher in April, clearing the approximate qualifying percentile in January takes elimination pressure off your shoulders."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in JEE Advanced Eligibility After Session 1 is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Category Quotas Shape the Pool",
+      "detail": "Seats inside the 2.5 lakh shortlist follow reservation splits across Open, EWS, OBC-NCL, SC, ST, and horizontal PwD sub-pools."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Board Criteria Still Apply",
+      "detail": "IIT admission requires 75% Class 12 aggregate (65% for SC/ST/PwD) or ranking in your board's Top 20 percentile across 5 specified subjects."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "2026 Benchmarks Are Guides Only",
+      "detail": "Actual 2027 JEE Main and JEE Advanced cutoffs vary with candidate volume and paper difficulty; treat prior thresholds as directional targets."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in JEE Advanced Eligibility After Session 1.",
-      "deliverables": [
-        "Itemized diagnostic report for JEE Advanced Eligibility After Session 1",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in JEE Advanced Eligibility After Session 1 without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Cutoffs & Percentiles",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in JEE Advanced Eligibility After Session 1."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Advanced Eligibility After Session 1: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Understanding 2026 Qualifying Benchmarks & JEE Main Cutoffs",
+      "subheading": "What it historically takes to enter the exam—and clear it",
       "paragraphs": [
-        "When students and parents face challenges surrounding jee advanced eligibility after session 1, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Two distinct cutoffs matter here. First is the JEE Main percentile cutoff needed merely to register for JEE Advanced (top 2,50,000 B.E./B.Tech qualifiers after Session 2 concludes in April 2027). Historically, general-category aspirants hover well above the low-90s percentile depending on total unique applicants, while reserved categories qualify at substantially lower bands; always check the official cutoff table published by NTA alongside April results rather than relying on rumors.",
+        "Second is the qualifying cutoff inside JEE Advanced itself (measured out of 360 marks). Using the 2026 benchmark for calibration: CRL required 92/360 (25.56% aggregate, 7.30% per subject), OBC-NCL/EWS required 82/360 (22.78% aggregate, 6.51% per subject), and SC/ST/PwD required 46/360 (12.78% aggregate, 3.65% per subject). Notice the mandatory per-subject floor—scoring 140 overall still fails to earn a rank if one subject collapses below its minimum."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Never Ignore the Weakest Subject",
+          "detail": "Clearing 7.30% per subject (2026 CRL reference) is non-negotiable in Advanced; zero-score panic in Maths or Chemistry cancels high scores elsewhere."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix jee advanced eligibility after session 1 until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Unique Candidate Counts Move Cutoffs",
+          "detail": "Final qualifying percentiles are calculated only after Session 1 and Session 2 merge all unique test-takers in April 2027."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Dual-Prep Allocation Between February and April 7, 2027",
+      "subheading": "Splitting hours cleanly based on your January standing",
       "paragraphs": [
-        "Achieving a decisive breakthrough in jee advanced eligibility after session 1 requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "If your January percentile sits comfortably above the expected safety zone for your category (and near NIT-caliber territory, say 97–99+ for Open), allocate roughly 60% of prep to JEE Advanced multi-concept problems—integer types, matrix matches, and old subjective IIT questions—while preserving 40% for Class 12 board prep and weekly JEE Main timed mocks ahead of April 2–7.",
+        "If you landed near the borderline, flip that ratio. Dedicate 75–80% of energy to repairing Mains speed, accuracy across the 75 compulsory questions, and high-yield NCERT chapters so Session 2 locks both a solid NIT backup and comfortable Advanced eligibility, leaving April 8 to May 22 purely for IIT Delhi's exam style."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Board Exams Fit Inside February–March",
+          "detail": "Class 12 boards qualify your 75% (or Top 20 percentile) rule across Physics, Maths, Chem/Bio/Biotech/Tech Voc, one Language, and the 5th highest subject."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Use Past Papers Under 6-Hour Conditions",
+          "detail": "Once Session 2 ends, train stamina with combined Paper 1 + Paper 2 sittings so afternoon mental fatigue does not erode marks."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Check Attempt Caps and Document Readiness Before May",
+      "subheading": "Avoiding late technical disqualifications at registration",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to jee advanced eligibility after session 1, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "Beyond percentile rank, candidates must confirm JEE Advanced eligibility conditions on jeeadv.ac.in—specifically maximum attempt count, Class 12 passing year rules, and non-prior-IIT-admission clauses—before the registration window opens after JEE Main Session 2 results.",
+        "Keep valid central-format OBC-NCL or EWS certificates ready according to the cutoff dates stated in the upcoming IIT Delhi 2027 information brochure; outdated state-format documents remain a frequent avoidable hurdle during JoSAA verification."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in JEE Advanced Eligibility After Session 1."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with JEE Advanced Eligibility After Session 1?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in JEE Advanced Eligibility After Session 1, and builds a personalized daily timetable."
+      "question": "If I skip Session 2 after a high January percentile, am I still eligible for JEE Advanced 2027?",
+      "answer": "Yes. Your best overall NTA score counts, so clearing the April-announced category cutoff using January alone qualifies you—though writing Session 2 gives you a free backup chance if you want to improve your NIT rank."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Does the 2026 CRL benchmark of 92/360 guarantee an IIT seat in 2027?",
+      "answer": "No. Clearing the qualifying cutoff only places you on the rank list; actual seat allocation at IITs depends on your category rank, branch preference, gender-neutral or female-only pool, and 2027 paper difficulty."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Can I clear JEE Advanced eligibility via Top 20 percentile instead of 75% boards?",
+      "answer": "Yes. JoSAA accepts either 75% aggregate (65% for SC/ST/PwD) or being within your board's Top 20 percentile across Physics, Mathematics, one science/vocational subject, one Language, and a fifth highest-scoring subject."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Who is conducting JEE Advanced 2027 and when is it scheduled?",
+      "answer": "IIT Delhi is the organizing institute for JEE Advanced 2027, scheduled for Sunday, May 23, 2027. Always verify final registration dates and brochure clauses on jeeadv.ac.in."
     }
   ],
   "relatedLinks": [
@@ -301,8 +182,25 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JEE Advanced Official Website",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official JEE Advanced information brochure, past papers, and eligibility rules."
+    },
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
     }
   ]
 };

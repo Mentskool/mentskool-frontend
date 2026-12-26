@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Calculus Shortcut Methods for JEE Main: Solve in 45 Seconds | Mentskool",
-  description: "Master L'Hopital shortcuts, King's property definite integration hacks, graph sketching, and area under curve tricks to solve JEE Main Calculus questions in 45 seconds.",
-  keywords: ["calculus shortcut methods for jee main", "jee main maths calculus tricks", "kings property definite integration shortcuts", "limits shortcuts lhopital expansion jee", "how to score 80 plus in jee main maths", "differential equations speed methods jee"],
-  alternates: {
-    canonical: "https://mentskool.com/calculus-shortcut-methods-for-jee-main",
+  "title": "Calculus Shortcut Methods for JEE Main: Solve in 45 Seconds",
+  "description": "Master L'Hopital shortcuts, King's property definite integration hacks, graph sketching, and area under curve tricks to solve JEE Main Calculus questions in 45 seconds.",
+  "keywords": [
+    "calculus shortcut methods for jee main",
+    "jee main maths calculus tricks",
+    "kings property definite integration shortcuts",
+    "limits shortcuts lhopital expansion jee",
+    "how to score 80 plus in jee main maths",
+    "differential equations speed methods jee"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/calculus-shortcut-methods-for-jee-main"
   },
-  openGraph: {
-    title: "Calculus Shortcut Methods for JEE Main: Solve in 45 Seconds | Mentskool",
-    description: "Master L'Hopital shortcuts, King's property definite integration hacks, graph sketching, and area under curve tricks to solve JEE Main Calculus questions in 45 seconds.",
-    url: "https://mentskool.com/calculus-shortcut-methods-for-jee-main",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Calculus Shortcut Methods for JEE Main: Solve in 45 Seconds",
+    "description": "Master L'Hopital shortcuts, King's property definite integration hacks, graph sketching, and area under curve tricks to solve JEE Main Calculus questions in 45 seconds.",
+    "url": "https://mentskool.com/calculus-shortcut-methods-for-jee-main",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 45-Second Shortcut Guide",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main Calculus: The 45-Second Shortcut Guide"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "calculus-shortcut-methods-for-jee-main",
   "breadcrumbLabel": "Calculus Shortcuts for JEE Main",
   "examFocus": "JEE",
-  "metaTitle": "Calculus Shortcut Methods for JEE Main: Solve in 45 Seconds | Mentskool",
+  "metaTitle": "Calculus Shortcut Methods for JEE Main: Solve in 45 Seconds",
   "metaDescription": "Master L'Hopital shortcuts, King's property definite integration hacks, graph sketching, and area under curve tricks to solve JEE Main Calculus questions in 45 seconds.",
   "keywords": [
     "calculus shortcut methods for jee main",

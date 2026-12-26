@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Reduced Syllabus Confusion & Practical Skills Guide: Experimental Chemistry & Biology Questions Explained | Mentskool",
-  description: "NMC added experimental skills while removing theoretical chapters. Complete clarity on Salt Analysis, Titrations, Vernier Callipers, and Microscope Slide q",
-  keywords: ["neet reduced syllabus confusion practical chemistry biology", "neet reduced syllabus & practicals", "neet exam strategy guide", "neet 2027 preparation plan", "neet 1 on 1 mentor call", "neet topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-reduced-syllabus-confusion-practical-chemistry-biology",
+  "title": "NEET Reduced Syllabus Confusion & Practical Skills Guide",
+  "description": "Resolve NEET reduced syllabus confusion: salt analysis, titrations, Vernier callipers, microscope slides, and why all 180 MCQs are compulsory.",
+  "keywords": [
+    "neet reduced syllabus confusion practical chemistry biology",
+    "neet reduced syllabus & practicals",
+    "neet exam strategy guide",
+    "neet 2027 preparation plan",
+    "neet 1 on 1 mentor call",
+    "neet topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-reduced-syllabus-confusion-practical-chemistry-biology"
   },
-  openGraph: {
-    title: "NEET Reduced Syllabus Confusion & Practical Skills Guide: Experimental Chemistry & Biology Questions Explained | Mentskool",
-    description: "NMC added experimental skills while removing theoretical chapters. Complete clarity on Salt Analysis, Titrations, Vernier Callipers, and Microscope Slide q",
-    url: "https://mentskool.com/neet-reduced-syllabus-confusion-practical-chemistry-biology",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Reduced Syllabus Confusion & Practical Skills Guide",
+    "description": "Resolve NEET reduced syllabus confusion: salt analysis, titrations, Vernier callipers, microscope slides, and why all 180 MCQs are compulsory.",
+    "url": "https://mentskool.com/neet-reduced-syllabus-confusion-practical-chemistry-biology",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Experimental Chemistry & Biology Questions Explained",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Reduced Syllabus Confusion & Practical Skills Guide: Experimental Chemistry & Biology Questions Explained"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-reduced-syllabus-confusion-practical-chemistry-biology",
   "breadcrumbLabel": "NEET Reduced Syllabus & Practicals",
   "examFocus": "NEET",
-  "metaTitle": "NEET Reduced Syllabus Confusion & Practical Skills Guide: Experimental Chemistry & Biology Questions Explained | Mentskool",
-  "metaDescription": "NMC added experimental skills while removing theoretical chapters. Complete clarity on Salt Analysis, Titrations, Vernier Callipers, and Microscope Slide q",
+  "metaTitle": "NEET Reduced Syllabus Confusion & Practical Skills Guide",
+  "metaDescription": "Resolve NEET reduced syllabus confusion: salt analysis, titrations, Vernier callipers, microscope slides, and why all 180 MCQs are compulsory.",
   "keywords": [
     "neet reduced syllabus confusion practical chemistry biology",
     "neet reduced syllabus & practicals",
@@ -47,235 +54,116 @@ const config: BookCallPageConfig = {
   "h1Highlight": "Experimental Chemistry & Biology Questions Explained",
   "heroDescription": "NMC added experimental skills while removing theoretical chapters. Complete clarity on Salt Analysis, Titrations, Vernier Callipers, and Microscope Slide questions.",
   "serviceTitle": "1:1 NEET Reduced Syllabus & Practicals Strategy & Guidance Call",
-  "serviceDescription": "Review your preparation and build a personalized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "NMC added experimental skills while removing theoretical chapters. Complete clarity on Salt Analysis, Titrations, Vernier Callipers, and Microscope Slide questions.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college cutoff"
+      "label": "Exam Structure",
+      "value": "180 MCQs",
+      "hint": "NO optional Section B — all compulsory"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Practical Weight",
+      "value": "Recurring",
+      "hint": "Salt tests, callipers, titrations & slides"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Time Clock",
+      "value": "180 Min",
+      "hint": "3 hours flat, 720 marks (+4/-1)"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Official Refs",
+      "value": "NMC/NCERT",
+      "hint": "nmc.org.in & ncert.nic.in lab manuals"
     }
   ],
-  "overviewHeading": "Why Most Aspirants Struggle with NEET Reduced Syllabus & Practicals",
-  "overviewIntro": "In coaching institutes across India, students preparing for neet reduced syllabus & practicals often get overwhelmed by massive formula booklets, confusing advice, and high-pressure test series. Top rankers crack experimental skills weightage: flame tests, cation/anion detection, screw gauge, simple pendulum, and plant specimen identification not by solving 500 random problems, but by following a step-by-step method: identifying the exact question patterns NTA repeats, fixing silly calculation slips, and managing time efficiently. The comparison below shows how personal 1-on-1 mentorship gives you the exact blueprint you need.",
+  "overviewHeading": "Why Practical Questions Still Appear After Theory Cuts",
+  "overviewIntro": "One of the biggest misconceptions circling NEET prep groups is that deleting Metallurgy, Surface Chemistry, or older textbook boxes also wiped out lab-based questions. In fact, NMC explicitly highlights experimental skills—meaning students who skip lab manuals surrender easy +4 marks inside an exam where all 180 MCQs are now compulsory.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Random Lecture Watching",
-      "detail": "Watching more video lectures rarely fixes mistakes. An AIIMS Doctor Mentor reviews your rough work to pinpoint whether slips in CBSE Class 11 & 12 Laboratory Manuals come from formula confusion, calculation errors, or rushing."
+      "title": "Zero Section B Safety Escape",
+      "detail": "Remember: the old optional Section B and 200-minute format are gone. You cannot dodge unfamiliar practical MCQs by picking alternate items anymore."
     },
     {
-      "title": "Fixing the Real Obstacle",
-      "detail": "For most students, the hardest part is ignoring laboratory experimental questions and losing 16-24 easy marks in section b of the exam. Your mentor breaks this down into simple daily tasks so you know exactly what to study every morning."
+      "title": "Salt Analysis Survived Metallurgy's Cut",
+      "detail": "Qualitative identification of classic cations (Group I–VI reagents, precipitate colors) and anions (CO3²⁻, SO4²⁻, halides, NO3⁻) remains squarely testable."
     },
     {
-      "title": "Smart Problem Solving",
-      "detail": "Instead of passively copying teacher solutions, you practice solving problems out loud with your mentor, building real exam-hall speed and confidence."
+      "title": "Physics Measurement Units Pay Off Fast",
+      "detail": "Vernier callipers zero error, screw gauge pitch/least count, meter bridge balancing, and simple pendulum/focal length labs show up consistently."
     },
     {
-      "title": "Weekly Tracking & Accountability",
-      "detail": "Without regular check-ins, study schedules quickly fall apart. Your mentor tracks your daily study hours, mock scores, and question logs every week to ensure steady improvement."
+      "title": "Biology Lab Slides Reinforce NCERT",
+      "detail": "Mitosis stage identification, stomata/monocot-dicot TS cues, pollen germination, and standard biochemical reagents tie directly to theory."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor reviews your recent test papers, formula sheets, and study habits to find the exact gaps in CBSE Class 11 & 12 Laboratory Manuals and NMC NEET Information Bulletin.",
-      "deliverables": [
-        "Itemized diagnostic review of NEET Reduced Syllabus & Practicals",
-        "Identification of top 3 recurring error patterns",
-        "Custom daily timetable built around your most productive hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & PYQ Mastery",
-      "description": "Targeted practice of the most frequent question types in Experimental skills weightage using verified previous years' papers.",
-      "deliverables": [
-        "Mastery of high-frequency questions in CBSE Class 11 & 12 Laboratory Manuals and NMC NEET Information Bulletin",
-        "Setting up your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Full Exam Timing & Accuracy Surgery",
-      "description": "Practicing full-length exam papers under real NTA timing rules to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Cutting down silly calculation and reading mistakes",
-        "Hitting a smooth pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision & Exam-Day Strategy",
-      "description": "Locking down high-yield formulas, short notes, and calm exam-hall tactics to ensure you score at your maximum potential.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple calming techniques for handling tough question streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Shows only your total marks and rank without explaining why you lost marks.",
-      "mentskool1on1": "Reviews your rough paper line by line to identify why you slipped in CBSE Class 11 & 12 Laboratory Manuals."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "Rigid coaching batch schedule that leaves you behind if you get sick or have school exams.",
-      "mentskool1on1": "A completely flexible daily timetable built around your strengths and target score."
-    },
-    {
-      "aspect": "Doubt Solving",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute answer.",
-      "mentskool1on1": "Private 1-on-1 video call where your mentor walks you through the concept step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "No one checks whether you completed your daily homework or stayed on track.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Reality of NEET Reduced Syllabus & Practicals in Competitive Exams",
-      "subheading": "What Actually Works vs What Coaching Institutes Promise",
+      "heading": "Practical Chemistry: What Actually Gets Tested",
+      "subheading": "Focusing on NCERT Class 11 & 12 Lab Manual essentials",
       "paragraphs": [
-        "Preparing for NEET-UG is not about solving every complex reference book available in the market. In neet reduced syllabus & practicals, thousands of sincere students study 10 hours a day yet see their marks stagnate because they focus on the wrong things. They get bogged down in obscure formulas while NTA examiners repeatedly ask questions based on core concepts and standard PYQ patterns.",
-        "The main problem is that ignoring laboratory experimental questions and losing 16-24 easy marks in section b of the exam. When students get stuck on CBSE Class 11 & 12 Laboratory Manuals, they often panic and jump from one YouTube lecture to another without practicing questions on paper. In a timed examination where every single question counts toward your dream college, passive video watching will not build problem-solving speed. You need hands-on problem practice under real exam conditions.",
-        "This is where talking directly with an AIIMS Doctor Mentor makes an enormous difference. A mentor who recently cracked the exam with an AIR < 500 can look at your test paper, show you which questions you should have skipped, and help you lock in guaranteed marks with simple, repeatable rules."
+        "Separate dead industrial trivia from live bench chemistry. Even though Metallurgy, Surface Chemistry, Hydrogen, s-Block, Polymers, Everyday Life, Environmental Chemistry, and States of Matter were cut, examiners love practical reagent checks: distinguishing carbonyls (Tollens, Fehling's, iodoform), Lucas test turbidity rates for alcohols, ferric chloride phenol color, and Hinsberg test behavior for amines.",
+        "Add inorganic qualitative analysis and volumetric titrations right beside them: Group reagent table (dilute HCl, H2S acidic vs basic, NH4OH/NH4Cl, (NH4)2CO3), flame/borax-bead hint colors cited in lab manuals, Mohr's salt vs KMnO4 self-indicator stoichiometry, and enthalpy/lyophilic-sol/crystallization fundamentals strictly where listed inside the NMC PDF."
       ],
       "keyTakeaways": [
         {
-          "title": "Focus on High-Frequency Question Models",
-          "detail": "Over 70% of NTA questions follow predictable patterns from past 5 years' papers."
+          "title": "Build a One-Page Reagent Color Sheet",
+          "detail": "List precipitant, medium (acidic/basic), precipitate color, and solubility in excess reagent for every syllabus cation/anion—review weekly."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of video."
+          "title": "Practice Numerical Redox Titration Equivalence",
+          "detail": "Match n-factors cleanly (e.g., MnO4⁻ = 5 in acid vs Fe²⁺ = 1) so titration calculations take 35 seconds instead of guessing."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Scores",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Experimental Physics: Instruments That Print Straightforward Marks",
+      "subheading": "Zero-error signs and reading rules students mix up under stress",
       "paragraphs": [
-        "To master experimental skills weightage, you need a simple 3-part routine: Concept Check, Timed Sprints, and Mistake Logs. First, do a rapid concept check on CBSE Class 11 & 12 Laboratory Manuals. Write down the core formulas and boundary conditions on a single sheet without looking at your notes. If you can't write it from memory, you don't truly know it yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without looking at the answer key. If you cannot figure out the method within 60 seconds, circle the question, move on, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "While Communication Systems, transistor/amplifier circuits, and Davisson-Germer were dropped, Physics Unit 'Experimental Skills' remains packed with clean scoring opportunities. Drill least count formulas and positive/negative zero-error corrections on Vernier callipers and screw gauges until arithmetic becomes automatic—the most common exam mistake is adding instead of subtracting a positive zero error.",
+        "Also revise meter bridge resistance balancing (remembering end corrections), potentiometer vs voltmeter sensitivity basics where covered, finding focal lengths of convex mirrors/concave lenses via u–v plots, prism minimum deviation graphs, and p-n junction diode forward/reverse characteristics."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you don't know the setup within 60 seconds, skip immediately. Never let one tough question steal time from easy ones."
+          "title": "Check Main Scale + Coinciding Division",
+          "detail": "Read Vernier scale zero position first—never glance backwards at the mark immediately after zero."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Combine Significant Figures & Error Limits",
+          "detail": "Percentage error questions (ΔR/R = ΔV/V + ΔI/I) pair naturally with lab measurement MCQs."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Biology Lab Skills & Old Advice You Should Stop Following",
+      "subheading": "Replacing outdated Section B myths with full-paper readiness",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you don't have a clear strategy. When taking NEET-UG, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve the standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle the longer questions if time permits. This ensures you never miss out on easy marks.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
-        },
-        {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking NEET-UG is about daily consistency, not pulling all-nighters. To master neet reduced syllabus & practicals while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your AIIMS Doctor Mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
-        }
+        "In Biology, review standard school practical cues aligned with NCERT—onion root-tip mitosis diagrams, monocot vs dicot stem/root vascular bundles, Benedict's/Biuret/Iodine food tests, leaf epidermal stomata patterns, and basic enzyme-activity or potato osmoscope setups. These double as rapid revision hooks for Biomolecules, Anatomy, and Cell Division.",
+        "Most importantly, discard outdated strategy blogs advising you to 'leave 5 practical questions in Section B.' NEET UG operates strictly on 180 compulsory MCQs in 180 minutes (720 marks, +4/-1)—every unfamiliar practical question you master directly protects your rank."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with NEET Reduced Syllabus & Practicals?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in neet reduced syllabus & practicals, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "If a coaching book says 'skip Salt Analysis because Metallurgy is deleted,' is it right?",
+      "answer": "No. Metallurgy (industrial extraction processes) was removed, whereas practical qualitative analysis of cations and anions stays explicitly included inside NMC's Chemistry practical skills unit."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Do I need to memorize full procedures from lab journals word-for-word?",
+      "answer": "No. Focus on principle/formula, reagent names, diagnostic colors or gas smells, least count/zero-error arithmetic, and common sources of experimental error."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Where can I download authentic NCERT lab manuals without paying?",
+      "answer": "NCERT hosts free official Lab Manuals alongside textbooks on ncert.nic.in—cross-check included experiments against the latest syllabus PDF on www.nmc.org.in/."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Are optional questions coming back in NEET UG 2027?",
+      "answer": "Under the current uniform format, all 180 MCQs (90 Bio, 45 Chem, 45 Phys) are compulsory in 180 minutes with no optional Section B."
     }
   ],
   "relatedLinks": [
@@ -290,6 +178,23 @@ const config: BookCallPageConfig = {
     {
       "label": "Free 1:1 Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA NEET-UG Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://neet.nta.nic.in/",
+      "note": "Official NTA site for NEET-UG information bulletins, applications, and results."
+    },
+    {
+      "label": "National Medical Commission (NMC) Official Website",
+      "url": "https://www.nmc.org.in/",
+      "note": "Official NEET-UG syllabus notifications and medical education regulations."
+    },
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

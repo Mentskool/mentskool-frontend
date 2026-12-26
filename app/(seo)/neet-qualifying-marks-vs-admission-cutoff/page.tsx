@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC2Extensions } from "@/lib/seo/extensions/batchC2";
 
 export const metadata: Metadata = {
-  title: "NEET Qualifying Marks vs Government MBBS Cutoff: The 500-Mark Reality Check",
+  title: "NEET Qualifying Marks vs Government MBBS Cutoff",
   description:
     "Understand the critical difference between NEET qualifying percentile (140-164 marks) and actual Government Medical College (GMC) MBBS admission cutoffs (650+ marks). Explore state-wise cutoffs, private college fee realities, and score planning.",
-  keywords: [
-    "neet qualifying marks vs admission cutoff",
-    "minimum marks for gmc in neet",
-    "neet cutoff for government mbbs",
-    "can i get gmc with qualifying marks",
-    "difference between qualifying and admission neet",
-    "neet pass marks vs mbbs cutoff",
-    "neet state wise gmc cutoffs",
-  ],
+  keywords: ["neet qualifying marks vs admission cutoff", "minimum marks for gmc in neet", "neet cutoff for government mbbs", "can i get gmc with qualifying marks", "difference between qualifying and admission neet", "neet pass marks vs mbbs cutoff", "neet state wise gmc cutoffs"],
   alternates: {
     canonical: "https://mentskool.com/neet-qualifying-marks-vs-admission-cutoff",
   },

@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC2Extensions } from "@/lib/seo/extensions/batchC2";
 
 export const metadata: Metadata = {
-  title: "NEET Last 5 Years Marks vs Rank Trends: Rank Inflation & Safe GMC Cutoffs",
+  title: "NEET Last 5 Years Marks vs Rank Trends",
   description:
     "Comprehensive 5-year analysis of NEET marks vs rank trends (2021-2026). Decipher the rank inflation phenomena, the 2024 score explosion, stabilized 2025/2026 cutoffs, and safe GMC admission targets.",
-  keywords: [
-    "neet last 5 years marks vs rank",
-    "neet rank inflation analysis",
-    "neet marks vs rank trends",
-    "safe score for government mbbs neet",
-    "neet 650 marks rank in last 5 years",
-    "neet cut off trends 2021 to 2026",
-    "neet qualifying marks historical trends",
-  ],
+  keywords: ["neet last 5 years marks vs rank", "neet rank inflation analysis", "neet marks vs rank trends", "safe score for government mbbs neet", "neet 650 marks rank in last 5 years", "neet cut off trends 2021 to 2026", "neet qualifying marks historical trends"],
   alternates: {
     canonical: "https://mentskool.com/neet-last-5-years-marks-vs-rank-trends",
   },

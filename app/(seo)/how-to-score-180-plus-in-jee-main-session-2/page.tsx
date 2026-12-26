@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Score 180+ in JEE Main Session 2: The High-Probability Chapter Matrix for Physics, Chemistry & Maths | Mentskool",
-  description: "Crossing 180 marks unlocks Computer Science in top NITs. Discover the exact 45 chapters that deliver 85% of all test questions and how to practice 2024\u2013202",
-  keywords: ["how to score 180 plus in jee main session 2", "how to score 180 plus in jee main session 2 2027", "how to score 180 plus in jee main session 2", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-score-180-plus-in-jee-main-session-2",
+  "title": "How to Score 180+ in JEE Main Session 2",
+  "description": "Cross 180+/300 in JEE Main 2027 Session 2 (Apr 2–7) with a 45-chapter breadth matrix, 2024–2026 PYQ mastery, and clean 75-question CBT execution.",
+  "keywords": [
+    "how to score 180 plus in jee main session 2",
+    "how to score 180 plus in jee main session 2 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-score-180-plus-in-jee-main-session-2"
   },
-  openGraph: {
-    title: "How to Score 180+ in JEE Main Session 2: The High-Probability Chapter Matrix for Physics, Chemistry & Maths | Mentskool",
-    description: "Crossing 180 marks unlocks Computer Science in top NITs. Discover the exact 45 chapters that deliver 85% of all test questions and how to practice 2024\u2013202",
-    url: "https://mentskool.com/how-to-score-180-plus-in-jee-main-session-2",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Score 180+ in JEE Main Session 2",
+    "description": "Cross 180+/300 in JEE Main 2027 Session 2 (Apr 2–7) with a 45-chapter breadth matrix, 2024–2026 PYQ mastery, and clean 75-question CBT execution.",
+    "url": "https://mentskool.com/how-to-score-180-plus-in-jee-main-session-2",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Score 180+ in JEE Main Session 2",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Score 180+ in JEE Main Session 2: The High-Probability Chapter Matrix for Physics, Chemistry & Maths"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-score-180-plus-in-jee-main-session-2",
   "breadcrumbLabel": "How to Score 180+ in JEE Main April",
   "examFocus": "JEE",
-  "metaTitle": "How to Score 180+ in JEE Main Session 2: The High-Probability Chapter Matrix for Physics, Chemistry & Maths | Mentskool",
-  "metaDescription": "Crossing 180 marks unlocks Computer Science in top NITs. Discover the exact 45 chapters that deliver 85% of all test questions and how to practice 2024\u2013202",
+  "metaTitle": "How to Score 180+ in JEE Main Session 2",
+  "metaDescription": "Cross 180+/300 in JEE Main 2027 Session 2 (Apr 2–7) with a 45-chapter breadth matrix, 2024–2026 PYQ mastery, and clean 75-question CBT execution.",
   "keywords": [
     "how to score 180 plus in jee main session 2",
     "how to score 180 plus in jee main session 2 2027",
-    "how to score 180 plus in jee main session 2",
     "1 on 1 jee mentorship call",
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "NIT Top Branch Target \u2022 High-Scoring Core",
+  "badgeText": "NIT Top Branch Target • High-Scoring Core",
   "h1Prefix": "How to Score 180+ in JEE Main Session 2:",
   "h1Highlight": "The High-Probability Chapter Matrix for Physics, Chemistry & Maths",
-  "heroDescription": "Crossing 180 marks unlocks Computer Science in top NITs. Discover the exact 45 chapters that deliver 85% of all test questions and how to practice 2024\u20132026 PYQs with a timer.",
+  "heroDescription": "Crossing 180 marks unlocks Computer Science in top NITs. Discover the exact 45 chapters that deliver 85% of all test questions and how to practice 2024–2026 PYQs with a timer.",
   "serviceTitle": "1:1 180+ Score Roadmap & Mentorship Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Crossing 180 marks unlocks Computer Science in top NITs. Discover the exact 45 chapters that deliver 85% of all test questions and how to practice 2024–2026 PYQs with a timer.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Target Zone",
+      "value": "180–205+",
+      "hint": "~99%ile (~170–195+ mod. shift)"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Breadth Required",
+      "value": "~45 Chapters",
+      "hint": "Zero major syllabus blind spots"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Session 2 Window",
+      "value": "Apr 2–7, 2027",
+      "hint": "75 compulsory Qs, 180 min"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Accuracy Floor",
+      "value": "88%–92%",
+      "hint": "48 right, 6 wrong = 186 marks"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Score 180+ in JEE Main Session 2",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting score 180+ in jee main session 2 are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering score 180+ in jee main session 2 requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Crossing 180 Demands Breadth Plus Elite Execution",
+  "overviewIntro": "Reaching 150 relies on strong anchors; pushing past 180–195 in Session 2 (Apr 2–7, 2027) removes safe hideouts. Because April shifts bring sharper peer preparation and tighter cutoff curves, leaving entire units blank hands away easy +4 questions sitting on moderate papers. Combining roughly 45 dependable chapters with calm 52–56 question selection unlocks top NIT branches and strong JEE Advanced readiness.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Score 180+ in JEE Main Session 2."
+      "title": "Eliminate Zero-Knowledge Chapters",
+      "detail": "Convert skipped units into at least 'Formula + Basic PYQ' fluency so an easy Session 2 question never passes blank."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Score 180+ in JEE Main Session 2 is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Push Chemistry Toward 70–80",
+      "detail": "High-speed NCERT Inorganic + crisp Organic reactions create the time cushion needed to crack lengthy Maths calculations."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Elevate Maths From 30 → 48+",
+      "detail": "Moving from 7 to 12 clean Maths solves separates 160-mark aspirants cleanly from 185+ scorers."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Drill Time-Under-Fatigue",
+      "detail": "Practice full 180-minute CBT tests solving the exact 20 MCQ + 5 compulsory numerical mix without skipping mental checks."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Score 180+ in JEE Main Session 2.",
-      "deliverables": [
-        "Itemized diagnostic report for Score 180+ in JEE Main Session 2",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Score 180+ in JEE Main Session 2 without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Score Improvement",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Score 180+ in JEE Main Session 2."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Score 180+ in JEE Main Session 2: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "The 45-Chapter Coverage Matrix Across PCM",
+      "subheading": "Balance core depth with agile surface coverage on secondary units",
       "paragraphs": [
-        "When students and parents face challenges surrounding score 180+ in jee main session 2, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Physics (~16 high-priority units): Mechanics core (Kinematics, NLM, WEP, COM/Rotation basics, Gravitation), Thermal (KTG, Thermo), Oscillations/Waves, Electrostatics/Capacitors, Current, Magnetism, EMI/AC, Ray & Wave Optics, Modern Physics, Semiconductors/Logic Gates, plus Units/Errors. Note: skip deleted Communication Systems, Davisson-Germer, transistors, and potentiometer.",
+        "Chemistry (~16 units): Mole, Atomic, Bonding, Thermodynamics, Equilibrium, Kinetics, Electrochemistry, Solutions, Periodic/p-Block trends, d & f Block, Coordination, GOC/Isomerism, Hydrocarbons, Haloalkanes/Alcohols/Carbonyls, Amines, Biomolecules (no Polymers, Metallurgy, s-Block, Surface Chem, or Hydrogen). Maths (~13–14 units): Quadratics, Sequences, Binomial, P&C, Matrices/Determinants, Limits/Continuity/Diff, AOD, Indefinite/Definite Int., Area, Differential Eq., Straight Lines/Circles/Conics, Vectors/3D, Stats & Probability."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Zero Blind Spots in April",
+          "detail": "Even tough-sounding topics like Rotation or Conics often ask one single-step formula question in JEE Main."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix score 180+ in jee main session 2 until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "NCERT Anchors Chemistry",
+          "detail": "Every single Inorganic colour, oxidation state, and Biomolecule structure belongs verbatim in memory."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Scaling Your 2024–2026 PYQ Practice Intelligently",
+      "subheading": "Shift from solving chapters slowly to recognizing NTA patterns in seconds",
       "paragraphs": [
-        "Achieving a decisive breakthrough in score 180+ in jee main session 2 requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Pick twenty mixed previous-year questions per day (pulling heavily from 2024, 2025, 2026, and fresh Jan 2027 shifts) across random chapters under a 45-minute timer. Mixed practice forces constant mental gear-shifting—exactly what the real exam tests—unlike chapter-wise sheets that telegraph which formula to apply.",
+        "Maintain a one-page 'Speed Triggers' ledger solely for patterns that stall you past three minutes: standard integral symmetries, quick determinant row operations, tricky dipole/torque setups, and common Organic reagent traps."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Mixed Sets Beat Blocked Sets",
+          "detail": "Simulate real unpredictable topic jumps twice every week from February onward."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Solve Numericals First in Drills",
+          "detail": "Build sharp arithmetic composure without leaning on MCQ option back-substitution."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Two-Round CBT Blueprint for 185+ Net Score",
+      "subheading": "Harvest every easy +4 before entering deep combat questions",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to score 180+ in jee main session 2, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Round 1 (Minutes 0–115): sweep rapid-fire questions only—Chemistry in ~32 min, Physics direct/moderate in ~48 min, Maths fast wins in ~35 min—targeting ~40 banked high-confidence answers without wrestling any single monster past 150 seconds.",
+        "Round 2 (Minutes 115–165): return strategically to starred 3-minute calculations across Maths and Physics, pushing clean total attempts into 52–56 items. Final 15 minutes (165–180): audit flagged units, verify compulsory numerical signs/decimals, and resist desperate wild guesses. Crossing 180+ cleanly keeps top NIT CS/circuital doors wide open and sets strong momentum toward JEE Advanced (May 23, 2027, IIT Delhi)."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Target 48 Right, ≤6 Wrong",
+          "detail": "48 × 4 − 6 = 186 marks — clean 99th-percentile territory on most moderate shifts."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Leave Ego Out of Maths",
+          "detail": "Skipping two 7-minute calculus traps lets you bag four 2-minute Vectors/Matrices wins."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Score 180+ in JEE Main Session 2."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Score 180+ in JEE Main Session 2?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Score 180+ in JEE Main Session 2, and builds a personalized daily timetable."
+      "question": "Is 180+ always equal to 99 percentile in JEE Main Session 2?",
+      "answer": "It varies noticeably by shift difficulty. On moderate shifts ~170–195+ typically lands around 99 percentile, though unusually easy April papers can push 99%ile past 205–215. Aiming for 190–205 gives a safer cushion."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Which subject gives the biggest jump between 145 and 185?",
+      "answer": "Usually combining +15 in Maths (via Matrices, 3D/Vectors, Stats, Differential Equations, Binomial) with +15 across clean Chemistry recall and sharper Physics accuracy."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Should I begin JEE Advanced mock papers before Session 2?",
+      "answer": "If Session 1 already secured 98.5%+ percentile, dedicating 30% time to Advanced multi-concept problems works great. If still below 97%ile, keep 90% focus strictly on Session 2 speed and breadth until April 7."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "How many full mocks should I take in March?",
+      "answer": "Six to eight calibrated full-length 180-minute CBT mocks spaced 3–4 days apart give ideal pattern fluency while preserving full time for real error patching."
     }
   ],
   "relatedLinks": [
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

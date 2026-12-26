@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Safe Score for 99 Percentile in JEE Main: Marks Required in Easy, Moderate and Tough Examination Shifts | Mentskool",
-  description: "Detailed analysis of marks required for 99 percentile across 10 recent shifts. Learn why tough mathematics papers require only 165 marks while easy shifts ",
-  keywords: ["safe score for 99 percentile in jee main shift", "safe score for 99 percentile in jee main shift 2027", "safe score for 99 percentile in jee main by shift", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/safe-score-for-99-percentile-in-jee-main-by-shift",
-  },
-  openGraph: {
-    title: "Safe Score for 99 Percentile in JEE Main: Marks Required in Easy, Moderate and Tough Examination Shifts | Mentskool",
-    description: "Detailed analysis of marks required for 99 percentile across 10 recent shifts. Learn why tough mathematics papers require only 165 marks while easy shifts ",
-    url: "https://mentskool.com/safe-score-for-99-percentile-in-jee-main-by-shift",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Safe Score for 99 Percentile by Shift",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "safe-score-for-99-percentile-in-jee-main-by-shift",
-  "breadcrumbLabel": "Safe Score for 99 Percentile by Shift",
-  "examFocus": "JEE",
-  "metaTitle": "Safe Score for 99 Percentile in JEE Main: Marks Required in Easy, Moderate and Tough Examination Shifts | Mentskool",
-  "metaDescription": "Detailed analysis of marks required for 99 percentile across 10 recent shifts. Learn why tough mathematics papers require only 165 marks while easy shifts ",
+  "title": "Safe Score for 99 Percentile in JEE Main",
+  "description": "Detailed analysis of marks required for 99 percentile across 10 recent shifts. Learn why tough mathematics papers require only 165 marks while easy shifts.",
   "keywords": [
     "safe score for 99 percentile in jee main shift",
     "safe score for 99 percentile in jee main shift 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Shift Variations \u2022 Marks vs Percentile",
+  "alternates": {
+    "canonical": "https://mentskool.com/safe-score-for-99-percentile-in-jee-main-by-shift"
+  },
+  "openGraph": {
+    "title": "Safe Score for 99 Percentile in JEE Main",
+    "description": "Detailed analysis of marks required for 99 percentile across 10 recent shifts. Learn why tough mathematics papers require only 165 marks while easy shifts.",
+    "url": "https://mentskool.com/safe-score-for-99-percentile-in-jee-main-by-shift",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Safe Score for 99 Percentile in JEE Main: Marks Required in Easy, Moderate and Tough Examination Shifts"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "safe-score-for-99-percentile-in-jee-main-by-shift",
+  "breadcrumbLabel": "Safe Score for 99 Percentile by Shift",
+  "examFocus": "JEE",
+  "metaTitle": "Safe Score for 99 Percentile in JEE Main",
+  "metaDescription": "Detailed analysis of marks required for 99 percentile across 10 recent shifts. Learn why tough mathematics papers require only 165 marks while easy shifts.",
+  "keywords": [
+    "safe score for 99 percentile in jee main shift",
+    "safe score for 99 percentile in jee main shift 2027",
+    "safe score for 99 percentile in jee main by shift",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "Shift Variations • Marks vs Percentile",
   "h1Prefix": "Safe Score for 99 Percentile in JEE Main:",
   "h1Highlight": "Marks Required in Easy, Moderate and Tough Examination Shifts",
   "heroDescription": "Detailed analysis of marks required for 99 percentile across 10 recent shifts. Learn why tough mathematics papers require only 165 marks while easy shifts demand 215 marks.",
   "serviceTitle": "1:1 99 Percentile Score Calibration & Strategy Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Detailed analysis of marks required for 99 percentile across 10 recent shifts. Learn why tough mathematics papers require only 165 marks while easy shifts demand 215 marks.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Moderate Shift 99%ile",
+      "value": "170–195+ / 300",
+      "hint": "75 compulsory Qs, +4 / -1"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Tough Shift 99%ile",
+      "value": "155–170 / 300",
+      "hint": "Heavy Maths drives lower cutoff"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Easy Shift 99%ile",
+      "value": "200–218+ / 300",
+      "hint": "Higher accuracy ceiling needed"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "2027 Exam Windows",
+      "value": "Jan 20–28 / Apr 2–7",
+      "hint": "Session 1 & Session 2 slots"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Safe Score for 99 Percentile by Shift",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting safe score for 99 percentile by shift are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering safe score for 99 percentile by shift requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Chasing a Fixed Raw Score Breaks Under NTA Shift Normalisation",
+  "overviewIntro": "NTA normalises scores strictly within each shift session—your percentile depends on how many candidates in YOUR exact 3-hour slot scored below you, not on a universal raw cutoff. Under the 75-compulsory-question format (20 MCQs + 5 mandatory numericals per subject, 300 marks, zero optional choices), recent moderate shifts place 99 percentile around 170–195+ marks, 95 percentile around 115–135, and 90 percentile around 90–105. Treating a brutal shift like an easy shift triggers panic guessing that silently wipes 20 marks off your normalised rank.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Safe Score for 99 Percentile by Shift."
+      "title": "Mathematics Controls Shift Spread",
+      "detail": "When Maths turns lengthy (4–5 line algebra per item), 32–38/100 lands top 1% subject rank and pulls overall 99%ile down toward 160–170."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Safe Score for 99 Percentile by Shift is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Easy Shifts Punish Silly Errors",
+      "detail": "On formula-heavy easy papers, everyone banks 75+ in Physics & Chemistry—so 2 careless negatives can drop you from 99.1%ile to 98.2%ile."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Session 1 vs Session 2 Drift",
+      "detail": "April shifts often demand 8–15 extra raw marks for the same percentile because droppers and repeaters sharpen speed between January and April."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Accuracy Buffer Rule",
+      "detail": "Target 190–200 in moderate mocks so even a surprisingly easy exam shift keeps your rank safely above 99 percentile."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Safe Score for 99 Percentile by Shift.",
-      "deliverables": [
-        "Itemized diagnostic report for Safe Score for 99 Percentile by Shift",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Safe Score for 99 Percentile by Shift without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Cutoffs & Percentiles",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Safe Score for 99 Percentile by Shift."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Safe Score for 99 Percentile by Shift: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Reading Easy, Moderate & Tough Shifts in Real Time During the Exam",
+      "subheading": "Dynamic target calibration across the three hours without losing composure",
       "paragraphs": [
-        "When students and parents face challenges surrounding safe score for 99 percentile by shift, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "You will know your shift's difficulty band within the first 40 minutes—specifically during your opening Chemistry sweep. In an EASY shift, 18+ Chemistry items feel like direct NCERT one-liners and Physics formulas drop out in under 90 seconds. In that scenario, accuracy is king: shift into verification mode, avoid guessing entirely, double-check signs/units on all 5 compulsory numericals per subject, and expect 99 percentile to sit near 200–218 marks. Note that attempting 62+ questions blindly rarely wins on easy shifts; landing 54 right and 3 wrong beats 56 right and 12 wrong by 1 mark while feeling far calmer.",
+        "In a TOUGH shift—long assertion-reason Chemistry, multi-concept Electrostatics/Mechanics, and 7-line Maths expressions—half the room panics at minute 90 and starts gambling. Stay ice-cold! When a paper feels genuinely tougher than standard 2024–2026 PYQs, 99 percentile regularly drops to ~155–170 marks. That means 43 to 46 rock-solid solves with minimal negatives outperforms panicked 55-question guessing. Remember also that Session 1 runs Jan 20–28, 2027 (often offering cleaner scoring efficiency per mark before board-exam repeaters surge in Session 2, Apr 2–7, 2027)—treat January as your primary peaking target, not a casual trial run."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Moderate benchmark triad",
+          "detail": "Think 70–75 Chemistry + 72–78 Physics + 36–46 Maths = 178–199 raw total for a balanced 99 percentile run."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix safe score for 99 percentile by shift until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Compulsory numerical caution",
+          "detail": "Because all 5 numericals carry −1 on errors with zero optional buffer, enter only verified rounded/integer values—never wild estimates."
         },
         {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Zero comparison mid-exam",
+          "detail": "Your peers in that room face the exact same tough paper; protecting 90%+ accuracy beats forcing an artificial 200-mark goal."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "How to Stress-Test Your Mock Scores Against All Three Shift Types",
+      "subheading": "Building a percentile-resilient preparation band before January 2027",
       "paragraphs": [
-        "Achieving a decisive breakthrough in safe score for 99 percentile by shift requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Do NOT judge readiness off one single coaching mock series—some commercial test banks skew artificially hard while others recycle trivial textbook drills. Take alternating previous-year actual shift papers from 2024–2026 (strictly trimming questions from deleted chapters, and using the 20 MCQ + 5 compulsory numerical clock of 180 minutes!). Build a three-row personal tracker comparing one historically easy shift, one moderate shift, and one brutal shift.",
+        "If your scores jump wildly—say 195 on an easy shift down to 118 on a tough shift—you have a selection-and-temperament problem, NOT a syllabus gap. Tough papers expose students who insist on solving Questions 1–25 linearly instead of harvesting 10 quick winners first. Conversely, if you score 155 on both easy and tough papers, your ceiling is bottlenecked by speed and unattempted syllabus (usually skipped Calculus/Organic conversion chains). Use the final 45 days to raise your moderate-shift floor steadily toward 180+, locking consistent NIT/IIIT competitive-branch range."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Variance diagnostic rule",
+          "detail": "A gap >45 marks between easy and tough PYQ mocks signals over-reliance on easy direct formulas and mid-exam panic."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
+          "title": "April inflation buffer",
+          "detail": "Assume Session 2 requires +10 to +15 marks over a comparable Session 1 difficulty tier for the identical percentile."
         },
         {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
-        }
-      ]
-    },
-    {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
-      "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to safe score for 99 percentile by shift, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Official source tracking",
+          "detail": "Verify final normalisation formulas and candidate counts exclusively from bulletins published on jeemain.nta.nic.in."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Safe Score for 99 Percentile by Shift."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Safe Score for 99 Percentile by Shift?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Safe Score for 99 Percentile by Shift, and builds a personalized daily timetable."
+      "question": "Is 180 marks ALWAYS safe for 99 percentile in JEE Main 2027?",
+      "answer": "On a moderate shift, 170–195+ typically hovers around 99 percentile—so 180 is strong but NOT guaranteed on an unusually easy shift (where 99%ile can push past 200–215). Aiming mocks toward 195–205 gives genuine shift insurance."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Why does one shift end up 40 marks higher than another in the exact same session?",
+      "answer": "Small variations in NCERT-directness of Chemistry, length of Mathematics calculations, and the random academic strength distribution across shift slots shift the raw score needed to clear the 99th percentile mark."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Does a tougher shift automatically help lower-scoring students more?",
+      "answer": "It helps disciplined low-error students who stay calm and pick clean problems. Students who guess aggressively or freeze after hitting three tough opening questions lose just as heavily on tough shifts."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "What rough raw scores match 95 and 90 percentile on moderate shifts?",
+      "answer": "In moderate shifts under the current 300-mark compulsory format, 95 percentile generally sits near 115–135 marks and 90 percentile near 90–105 marks—shifting down 10–15 marks on tougher papers and up on easier ones."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Syllabus & Results)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Check official normalisation notices, Session 1 (Jan 20–28, 2027) and Session 2 (Apr 2–7, 2027) updates."
+    },
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Authentic Class 11 & 12 textbooks used as NTA baseline across Physics, Chemistry, and Mathematics."
     }
   ]
 };

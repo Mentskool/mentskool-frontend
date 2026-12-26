@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC2Extensions } from "@/lib/seo/extensions/batchC2";
 
 export const metadata: Metadata = {
-  title: "Partial Drop vs Full Drop for JEE & NEET: Risk vs Reward Decision Framework",
+  title: "Partial Drop vs Full Drop for JEE & NEET",
   description:
     "An objective, analytical comparison between a Partial Drop (college + exam prep) and a Full Drop (100% dedicated repeat year) for JEE & NEET. Explore college semester clashes, mental fatigue, time division, and score recovery strategies.",
-  keywords: [
-    "partial drop vs full drop jee",
-    "is partial drop good for neet",
-    "partial drop strategy for jee main",
-    "should i take a drop for jee",
-    "dropper fatigue prevention neet",
-    "can i crack jee with partial drop",
-    "managing college and jee preparation",
-  ],
+  keywords: ["partial drop vs full drop jee", "is partial drop good for neet", "partial drop strategy for jee main", "should i take a drop for jee", "dropper fatigue prevention neet", "can i crack jee with partial drop", "managing college and jee preparation"],
   alternates: {
     canonical: "https://mentskool.com/partial-drop-vs-full-drop-jee-neet",
   },

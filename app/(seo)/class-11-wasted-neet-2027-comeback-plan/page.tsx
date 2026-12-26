@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Class 11 Wasted for NEET 2027? 90-Day Medical Comeback Plan | Mentskool",
-  description: "Wasted Class 11 for NEET 2027? Stop panicking. Discover the 90-day recovery blueprint used by medical rankers to clear backlogs in Physics and master NCERT Biology.",
-  keywords: ["class 11 wasted neet 2027", "how to recover wasted 11th neet", "neet 2027 backlog clearance", "can i crack neet if class 11 is wasted", "neet 2027 comeback strategy", "class 11 to 12 transition neet"],
-  alternates: {
-    canonical: "https://mentskool.com/class-11-wasted-neet-2027-comeback-plan",
+  "title": "Class 11 Wasted for NEET 2027? 90-Day Medical Comeback Plan",
+  "description": "Wasted Class 11 before NEET 2027? Practical 90-day NCERT triage plan to fix Physics numericals, retain core Biology, and catch up without burnout.",
+  "keywords": [
+    "class 11 wasted neet 2027",
+    "how to recover wasted 11th neet",
+    "neet 2027 backlog clearance",
+    "can i crack neet if class 11 is wasted",
+    "neet 2027 comeback strategy",
+    "class 11 to 12 transition neet"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/class-11-wasted-neet-2027-comeback-plan"
   },
-  openGraph: {
-    title: "Class 11 Wasted for NEET 2027? 90-Day Medical Comeback Plan | Mentskool",
-    description: "Wasted Class 11 for NEET 2027? Stop panicking. Discover the 90-day recovery blueprint used by medical rankers to clear backlogs in Physics and master NCERT Biology.",
-    url: "https://mentskool.com/class-11-wasted-neet-2027-comeback-plan",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Class 11 Wasted for NEET 2027? 90-Day Medical Comeback Plan",
+    "description": "Wasted Class 11 before NEET 2027? Practical 90-day NCERT triage plan to fix Physics numericals, retain core Biology, and catch up without burnout.",
+    "url": "https://mentskool.com/class-11-wasted-neet-2027-comeback-plan",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 90-Day Medical Comeback Blueprint",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Class 11 Wasted for NEET 2027? The 90-Day Medical Comeback Blueprint"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "class-11-wasted-neet-2027-comeback-plan",
   "breadcrumbLabel": "Class 11 Wasted NEET 2027",
   "examFocus": "NEET",
-  "metaTitle": "Class 11 Wasted for NEET 2027? 90-Day Medical Comeback Plan | Mentskool",
-  "metaDescription": "Wasted Class 11 for NEET 2027? Stop panicking. Discover the 90-day recovery blueprint used by medical rankers to clear backlogs in Physics and master NCERT Biology.",
+  "metaTitle": "Class 11 Wasted for NEET 2027? 90-Day Medical Comeback Plan",
+  "metaDescription": "Wasted Class 11 before NEET 2027? Practical 90-day NCERT triage plan to fix Physics numericals, retain core Biology, and catch up without burnout.",
   "keywords": [
     "class 11 wasted neet 2027",
     "how to recover wasted 11th neet",
@@ -50,242 +57,123 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Connect with an MBBS mentor from AIIMS who recovered from a wasted Class 11 to audit your pending chapters, eliminate low-yield distractions, and draft an achievable daily recovery plan.",
   "quickStats": [
     {
-      "label": "Essential Units",
-      "value": "Human Physio + Mechanics",
-      "hint": "High-yield core foundation"
+      "label": "Comeback Cycle",
+      "value": "90 days",
+      "hint": "Focused high-yield repair across 12 weeks"
     },
     {
-      "label": "Daily Recovery Slot",
-      "value": "2.5 Hours",
-      "hint": "Dedicated backlog sprint"
+      "label": "Biology Share",
+      "value": "360 / 720",
+      "hint": "90 compulsory MCQs anchor your comeback"
     },
     {
-      "label": "NCERT Re-reads",
-      "value": "3 Full Cycles",
-      "hint": "Active recall with blinder"
+      "label": "NEET 2027 Date",
+      "value": "~May 2, 2027",
+      "hint": "Tentative first Sunday of May (180 min)"
     },
     {
-      "label": "Target Milestone",
-      "value": "600+ Marks",
-      "hint": "By start of Class 12"
+      "label": "Skipped Traps",
+      "value": "No Deletions",
+      "hint": "Skip Surface Chem, s-Block, Polymers, etc."
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Class 11 Wasted NEET 2027",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with class 11 wasted neet 2027 are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that rescuing neglected class 11 medical syllabus through high-yield unit prioritization and targeted question practice requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why a Wasted Class 11 Does Not End Your Government MBBS Dream",
+  "overviewIntro": "Discovering massive Class 11 holes in Biology recall and Physics calculations feels terrifying when you think about NEET UG 2027's tight 180-compulsory-MCQ clock. Yet medical entrance exams reward clean NCERT depth over obscure volume—so a ruthless 90-day comeback targeting foundational units recovers huge ground quickly.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Human Physiology units stem from concept failure or calculation slips."
+      "title": "Biology Rebounds Fastest With Active Recall",
+      "detail": "Human Physiology, Cell Cycle, and Biomolecules respond rapidly to closed-book diagram sketching and crisp MCQ drills."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is hopelessness from seeing 200+ pending lecture hours while ongoing coaching tests yield sub-400 scores. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Physics Needs Formula Stability, Not Brilliance",
+      "detail": "Simple kinematics, energy conservation, gravitation, and thermodynamics carry steady single-step marks without olympiad tricks."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Chemistry Bridges Both Years Directly",
+      "detail": "Bonding, Equilibrium basics, and General Organic Chemistry (GOC) unlock almost every Class 12 Chemistry question."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Trimming Obsolete Chapters Buys Weeks",
+      "detail": "Zero revision hours on Hydrogen, s-Block, States of Matter, Environmental Chem, or Communication Systems."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Human Physiology units and Basic kinematics formulas.",
-      "deliverables": [
-        "Itemized diagnostic audit of Class 11 Wasted NEET 2027",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Rescuing neglected Class 11 medical syllabus through high-yield unit prioritization and targeted question practice.",
-      "deliverables": [
-        "Mastery of core concepts in Human Physiology units and Basic kinematics formulas",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Class 11 Wasted NEET 2027",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Human Physiology units and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Class 11 Wasted NEET 2027: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Month 1: Stop Bleeding on Core Biology & Chemistry Links",
+      "subheading": "Build quick wins that immediately lift mock confidence",
       "paragraphs": [
-        "When students and parents confront challenges around class 11 wasted neet 2027, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by hopelessness from seeing 200+ pending lecture hours while ongoing coaching tests yield sub-400 scores.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Human Physiology units, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Start Days 1–30 by anchoring two high-return pillars: Class 11 Cell Unit (Cell, Biomolecules, Cell Cycle) plus Human Physiology (Breathing, Body Fluids, Excretion, Neural & Chemical Control) directly from rationalized NCERT—reading carefully, closing the page, and testing fifty chapter-wise MCQs immediately after each chapter instead of rereading passively.",
+        "In parallel during the morning freshness block, repair Mole Concept, Periodic Trends, Chemical Bonding, and GOC fundamentals (inductive, resonance, hyperconjugation, carbocation stability). Class 12 Organic Reactions and Coordination Compounds turn logical once those four pillars settle—preventing silent mark leaks across the entire Chemistry paper."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Kill Passive Highlighting",
+          "detail": "A rainbow-highlighted NCERT page still tricks memory; convert every paragraph into quick yes/no recall prompts."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve class 11 wasted neet 2027 until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Lock One-Minute Biology Speed",
+          "detail": "Remember 180 compulsory MCQs in 180 minutes leaves zero spare buffer—clear Biology briskly with high accuracy."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Month 2: Conquer Physics Fear Without Tough JEE Books",
+      "subheading": "Convert skipped numericals into calm +4 points",
       "paragraphs": [
-        "Achieving a decisive turnaround in class 11 wasted neet 2027 requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of rescuing neglected class 11 medical syllabus through high-yield unit prioritization and targeted question practice into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Basic kinematics formulas, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Most wasted-Class-11 medical students froze on Physics months ago because of Rotational Motion and tricky pulleys. Sidestep ego traps and tackle approachable Class 11 Physics strictly in ROI order: Units & Dimensions/Errors, Kinematics graphs, Laws of Motion basics, Work-Energy-Power, Gravitation, Properties of Matter, Thermodynamics & KTG, and simple SHM/Waves formulas.",
+        "Use concise formula sheets paired with 25–30 NEET PYQs per chapter (last 12 years only). Write given values in SI units first, check powers of ten on paper without a calculator, and flag repeating algebraic slips on one index card. Park ultra-tough rolling-collision archives until your full mock Physics score stabilizes above 120/180."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Start Every Physics Session Solved-Free",
+          "detail": "Solve three basic formula-plug numericals warm-up before attempting medium-level mixed problems."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Use Overlap Smartly",
+          "detail": "Studying Thermodynamics and Atomic Structure cleanly counts across both Physics and Chemistry scorecards."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Month 3: Integrate With Ongoing Class 12 & Mock Habits",
+      "subheading": "Keep competitive momentum realistic against 2026 benchmarks",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in class 11 wasted neet 2027, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Human Physiology units,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Days 61–90 weave Class 11 Botany (Plant Physiology, Morphology/Anatomy NCERT tables, Classification) alongside your ongoing Class 12 revisions through alternate-day mixed quizzes. Sit one timed 180-minute OMR mock every Sunday afternoon, checking strictly negative-marking discipline—remembering +4/-1 rewards restraint when unsure.",
+        "Stay grounded about the climb: India's NMC 2026 pool offers roughly 63,296 government MBBS seats across ~1,36,939 total seats, and UR AIQ seats at top colleges (like AIIMS Bhopal ~669 or KGMU ~650+) punish sloppy guesswork. Steady 90-day repair puts you genuinely back in the race for strong state and national government campuses."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Review Every Blank & Wrong OMR Circle",
+          "detail": "Two honest hours analyzing one mock beats rushing blindly through three unreviewed papers."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Keep 7 Hours Sleep Mandatory",
+          "detail": "Botany examples and hormone feedback loops drop rapidly under chronic sleep deprivation."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding class 11 wasted neet 2027 for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Class 11 Wasted NEET 2027?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "How can I clear Class 11 Botany examples without forgetting them next week?",
+      "answer": "Split Botany examples into small groups of 6–8 per morning using blank-sheet recall rather than cramming full chapters on Sunday. Repeat each mini-list on Day 1, Day 3, Day 7, and Day 21—short spaced quizzes beat hours of passive rereading."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "If I completely skip Rotational Motion for now, will my NEET score collapse?",
+      "answer": "Skipping extreme rolling problems temporarily is smart triage—typically only 1–2 questions appear from Rotation. Just learn core torque equilibrium, moment of inertia standard formulas, and angular momentum conservation so easy formula questions still convert."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Should I watch detailed year-long lectures for missed Class 11 chapters?",
+      "answer": "No—there simply aren't enough weeks. Rely on focused 90-to-120-minute concept recaps strictly followed by active NCERT reading and 40–60 NEET PYQs per chapter."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How do I juggle Class 12 board prep alongside this 90-day Class 11 comeback?",
+      "answer": "Anchor weekday evenings on current Class 12 NCERT (since boards and NEET share ~85–90% of Class 12 content), carve one crisp morning 90-minute slot for Class 11 repair, and run a 4-hour Class 11 drill every Sunday."
     }
   ],
   "relatedLinks": [

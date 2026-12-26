@@ -26,18 +26,10 @@ import { batchC1Extensions } from "@/lib/seo/extensions/batchC1";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "NEET Repeaters & Droppers Mentorship Program — 680+ Turnaround Guide",
+  title: "NEET Repeaters & Droppers Mentorship Program",
   description:
     "Taking a drop year for NEET? Don't repeat the same mistakes. Get 1-on-1 mentorship from verified AIIMS New Delhi and premier GMC rankers who conquered the medical drop year. 11.5-hour daily timetable, NCERT active recall, and mock test post-mortems.",
-  keywords: [
-    "NEET repeater mentorship",
-    "NEET dropper mentorship program",
-    "how to clear NEET in drop year",
-    "NEET repeater timetable",
-    "NEET dropper strategy 680 marks",
-    "AIIMS mentor for NEET repeaters",
-    "best mentorship for NEET droppers",
-  ],
+  keywords: ["NEET repeater mentorship", "NEET dropper mentorship program", "how to clear NEET in drop year", "NEET repeater timetable", "NEET dropper strategy 680 marks", "AIIMS mentor for NEET repeaters", "best mentorship for NEET droppers"],
   alternates: {
     canonical: "https://mentskool.com/neet-repeaters",
   },

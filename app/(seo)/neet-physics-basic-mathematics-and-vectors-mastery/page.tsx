@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Basic Mathematics & Vectors for NEET Physics: 7-Day Guide | Mentskool",
-  description: "Master basic math, differentiation, integration, and vectors for NEET Physics in 7 days. Designed specifically for Biology students with zero math background.",
-  keywords: ["basic math for neet physics", "vectors for neet physics class 11", "differentiation integration for neet", "maths tools for physics neet", "physics for bio students without maths", "slope and graphs in neet physics"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-physics-basic-mathematics-and-vectors-mastery",
+  "title": "Basic Mathematics & Vectors for NEET Physics: 7-Day Guide",
+  "description": "7-day Basic Math and Vectors foundation for NEET Physics. Built for zero-math PCB students covering trig, logs, slopes, calculus, and vector resolution.",
+  "keywords": [
+    "basic math for neet physics",
+    "vectors for neet physics class 11",
+    "differentiation integration for neet",
+    "maths tools for physics neet",
+    "physics for bio students without maths",
+    "slope and graphs in neet physics"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-physics-basic-mathematics-and-vectors-mastery"
   },
-  openGraph: {
-    title: "Basic Mathematics & Vectors for NEET Physics: 7-Day Guide | Mentskool",
-    description: "Master basic math, differentiation, integration, and vectors for NEET Physics in 7 days. Designed specifically for Biology students with zero math background.",
-    url: "https://mentskool.com/neet-physics-basic-mathematics-and-vectors-mastery",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Basic Mathematics & Vectors for NEET Physics: 7-Day Guide",
+    "description": "7-day Basic Math and Vectors foundation for NEET Physics. Built for zero-math PCB students covering trig, logs, slopes, calculus, and vector resolution.",
+    "url": "https://mentskool.com/neet-physics-basic-mathematics-and-vectors-mastery",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 7-Day Foundation for Zero-Math Students",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Basic Mathematics & Vectors for NEET Physics: The 7-Day Foundation for Zero-Math Students"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-physics-basic-mathematics-and-vectors-mastery",
   "breadcrumbLabel": "Basic Math & Vectors for NEET",
   "examFocus": "NEET",
-  "metaTitle": "Basic Mathematics & Vectors for NEET Physics: 7-Day Guide | Mentskool",
-  "metaDescription": "Master basic math, differentiation, integration, and vectors for NEET Physics in 7 days. Designed specifically for Biology students with zero math background.",
+  "metaTitle": "Basic Mathematics & Vectors for NEET Physics: 7-Day Guide",
+  "metaDescription": "7-day Basic Math and Vectors foundation for NEET Physics. Built for zero-math PCB students covering trig, logs, slopes, calculus, and vector resolution.",
   "keywords": [
     "basic math for neet physics",
     "vectors for neet physics class 11",
@@ -50,242 +57,123 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Spend 45 minutes with a medical mentor reviewing essential differentiation, integration, trigonometric identities, and vector resolution for NEET Physics.",
   "quickStats": [
     {
-      "label": "Math Toolset",
-      "value": "7 Core Rules",
-      "hint": "All that NEET physics requires"
+      "label": "Foundation Sprint",
+      "value": "7 Focused Days",
+      "hint": "2 hrs daily unlocks entire Physics"
     },
     {
-      "label": "Mastery Time",
-      "value": "7 Days",
-      "hint": "1 hour daily practice"
+      "label": "Math Scope",
+      "value": "8 Core Tools",
+      "hint": "Zero heavy board-exam proofs"
     },
     {
-      "label": "Confidence Surge",
-      "value": "Immediate",
-      "hint": "Mechanics becomes intuitive"
+      "label": "NEET Physics Pool",
+      "value": "45 Qs / 180",
+      "hint": "Compulsory, high-ROI booster"
     },
     {
-      "label": "Error Reduction",
-      "value": "80% Fewer Slips",
-      "hint": "In vector sign conventions"
+      "label": "Target Accuracy",
+      "value": "Instant Visual",
+      "hint": "Vectors, slopes & logs on sight"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Basic Math & Vectors for NEET",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with basic math & vectors for neet are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that distilling higher secondary mathematics into practical, bite-sized calculation tools directly applied to physics problems requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why PCB Students Freeze in Physics—and Why Seven Days Fix Most of It",
+  "overviewIntro": "Medical aspirants rarely lack Physics intuition; they get tripped up by missing math plumbing. When sin(37°), negative chain-rule derivatives, base-10 logs, or i-j-k vector components slow you down, every single chapter from Kinematics to EMI feels unnecessarily intimidating.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Basic 10th algebra stem from concept failure or calculation slips."
+      "title": "Learn Applied Tools Only",
+      "detail": "Skip matrices, conic sections, and heavy proofs—NEET Physics requires strictly eight lightweight algebraic and calculus shortcuts."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is assuming you need to study full class 11 mathematics when neet only requires 5% of the calculus syllabus. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Master the 3-4-5 Triangle",
+      "detail": "Memorizing 37° and 53° ratios instantly cracks roughly half of all projectile, incline, and force-equilibrium numericals."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Visualize Calculus Physically",
+      "detail": "Link derivatives to 'rate/slope' and definite integrals to 'area under curve' instead of memorizing dry abstract rules."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Verify Vector Signs First",
+      "detail": "Drawing clean XY axes with arrowheads before writing numbers prevents careless sign reversals across mechanics and electrostatics."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Basic 10th algebra and Trigonometric table (0-90 degrees).",
-      "deliverables": [
-        "Itemized diagnostic audit of Basic Math & Vectors for NEET",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Distilling higher secondary mathematics into practical, bite-sized calculation tools directly applied to physics problems.",
-      "deliverables": [
-        "Mastery of core concepts in Basic 10th algebra and Trigonometric table (0-90 degrees)",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Basic Math & Vectors for NEET",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Basic 10th algebra and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Basic Math & Vectors for NEET: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Days 1–3: Algebra, Logs, Trigonometry & Small-Angle Hacks",
+      "subheading": "Removing slow arithmetic barriers inside Physical Chemistry too",
       "paragraphs": [
-        "When students and parents confront challenges around basic math & vectors for neet, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by assuming you need to study full class 11 mathematics when neet only requires 5% of the calculus syllabus.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Basic 10th algebra, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Day 1 drills quadratic roots, ratios, binomial approximations ((1 + x)^n ≈ 1 + nx whenever |x| << 1—crucial in Gravitation, Error Analysis, and Optics), and AP/GP sums for infinite resistance or lens series. Day 2 handles base-10 and natural logarithms (log 2 ≈ 0.301, log 3 ≈ 0.477, log(a/b) = log a − log b, ln x ≈ 2.303 log10 x) plus exponential decay intuitions.",
+        "Day 3 anchors unit circles, ASTC quadrant signs, standard values (0°, 30°, 37°, 45°, 53°, 60°, 90°), double-angle basics (sin 2θ = 2 sin θ cos θ), and small-angle radian shifts (sin θ ≈ tan θ ≈ θ in radians for θ < 10°—vital in Pendulums, YDSE, and Ray Optics). Practice converting degrees to radians effortlessly."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Lock 37°/53° Pair Today",
+          "detail": "sin 37° = cos 53° = 3/5 (0.6); cos 37° = sin 53° = 4/5 (0.8); tan 37° = 3/4."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve basic math & vectors for neet until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Binomial Sanity Check",
+          "detail": "Only apply (1 + x)^n ≈ 1 + nx for tiny changes (typically under ~5–8%), such as altitude h << R above Earth."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Days 4–5: Practical Differentiation & Integration Without Fear",
+      "subheading": "Every calculus formula NEET Physics realistically uses",
       "paragraphs": [
-        "Achieving a decisive turnaround in basic math & vectors for neet requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of distilling higher secondary mathematics into practical, bite-sized calculation tools directly applied to physics problems into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Trigonometric table (0-90 degrees), you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "On Day 4, master just six differentiation rules: power rule d(x^n)/dx = n·x^(n−1), constants vanish, sin->cos, cos->−sin, e^x->e^x, ln x->1/x, plus simple product/chain rules. Immediately tie them to physics: finding maxima/minima by setting dy/dx = 0 (like maximum power transfer or optimal angle), velocity v = dx/dt, and acceleration a = dv/dt = v(dv/dx).",
+        "On Day 5, mirror those exact formulas backward into definite integration for work W = ∫F·dx, variable acceleration displacement, center-of-mass strips, and electric fields along thin rods. Always add a two-second sanity check comparing integral answers with triangle/rectangle area formulas under linear plots."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Chain Rule Habit",
+          "detail": "When differentiating sin(ωt), never forget to pull the inner coefficient ω outside: ω cos(ωt)."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Physical Meaning Beats Drill",
+          "detail": "Skip fifty-step textbook indefinite integrals—solve strictly fifteen motion, work, and SHM applications instead."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Days 6–7: Vector Resolution, Dot Products & Cross-Product Direction",
+      "subheading": "The backbone of Forces, Torque, Magnetism & Alternating Current",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in basic math & vectors for neet, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Basic 10th algebra,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Day 6 practices breaking any vector cleanly into perpendicular axes: side touching angle θ takes cos θ, opposite side takes sin θ—even on tilted 37° inclined planes! Drill vector resultant magnitude R = √(A² + B² + 2AB cos θ), checking special angles (0°, 60°, 90°, 120° equal vectors -> R = A, 180°) instantly without calculators.",
+        "Day 7 locks Dot Product (A·B = AB cos θ = AxBx + AyBy + AzBz, giving scalar outputs like Work F·s and Flux E·A) versus Cross Product (A×B = AB sin θ n̂, giving perpendicular vector outputs like Torque r×F, Lorentz force q(v×B), and Angular Momentum r×p). Rehearse your right-hand thumb curl cleanly on ten 3D i-j-k examples."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Orthogonality Zero Test",
+          "detail": "Anytime a question asks 'show two vectors are perpendicular,' test AxBx + AyBy + AzBz = 0 directly."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Keep One Folded Cheat Sheet",
+          "detail": "Pin all eight tool blocks beside your study table for thirty days until usage becomes automatic reflex."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding basic math & vectors for neet for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Basic Math & Vectors for NEET?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Do I need Class 11–12 Mathematics NCERT books to learn NEET basic math?",
+      "answer": "No. Standard physics-foundation notes and roughly 100 targeted applied practice problems cover all required calculus, logs, trigonometry, and vector operations cleanly inside one week."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Is 7 days enough if I genuinely hated Math in Class 10?",
+      "answer": "Seven days builds working comfort and stops classroom panic. Spend an extra ten minutes daily across the following three weeks practicing tiny drills (e.g., two derivatives, two vector splits) so fluency locks in permanently."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Which later Physics chapters punish weak vector foundations most harshly?",
+      "answer": "Laws of Motion, Work-Energy, Rotational Motion (torque/angular momentum), Electrostatics (field superposition), Moving Charges & Magnetism (v × B direction), and AC phasor diagrams rely heavily on vectors."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Does learning logarithms early help Chemistry as well?",
+      "answer": "Yes—pH calculations, Nernst equation potentials, Arrhenius rate constants, and first-order kinetics half-lives all depend on quick base-10 logarithm fluency."
     }
   ],
   "relatedLinks": [
@@ -304,6 +192,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

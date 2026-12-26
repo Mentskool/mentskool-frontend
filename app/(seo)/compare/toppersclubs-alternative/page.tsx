@@ -12,17 +12,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 
 export const metadata: Metadata = {
-  title: "ToppersClubs Alternative & Review (2027/2028) — Structured Tasks vs WhatsApp Calls",
+  title: "ToppersClubs Alternative & Review (2027/2028)",
   description:
     "Comparing ToppersClubs vs Mentskool? Discover why JEE & NEET students choose Mentskool for automated task tracking, verified 94% efficiency scores, and capped 30-seat cohorts.",
-  keywords: [
-    "ToppersClubs alternative",
-    "ToppersClubs review",
-    "ToppersClubs mentorship",
-    "ToppersClubs vs Mentskool",
-    "AIR 1-100 mentorship platform",
-    "best NEET mentorship",
-  ],
+  keywords: ["ToppersClubs alternative", "ToppersClubs review", "ToppersClubs mentorship", "ToppersClubs vs Mentskool", "AIR 1-100 mentorship platform", "best NEET mentorship"],
   alternates: {
     canonical: "https://mentskool.com/compare/toppersclubs-alternative",
   },

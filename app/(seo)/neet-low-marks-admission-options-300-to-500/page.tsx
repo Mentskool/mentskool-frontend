@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC3Extensions } from "@/lib/seo/extensions/batchC3";
 
 export const metadata: Metadata = {
-  title: "NEET 300 to 500 Marks: Government MBBS, Semi-Govt, BDS, BAMS & Private Admission Options",
+  title: "NEET 300 to 500 Marks: Government MBBS, Semi-Govt, BDS, BAMS",
   description:
     "Explore medical admission options for 300 to 500 marks in NEET. Cutoffs for State Semi-Govt MBBS, Government BDS, BAMS/BHMS, Deemed Medical Universities, and the drop-year score jump framework.",
-  keywords: [
-    "neet 300 to 500 marks admission options",
-    "can i get mbbs with 450 marks in neet",
-    "bds cutoff for 400 marks neet",
-    "bams government colleges cutoff 350 to 500 marks",
-    "private medical colleges under 500 marks",
-    "neet low marks career options",
-    "should i take drop after 400 marks neet",
-  ],
+  keywords: ["neet 300 to 500 marks admission options", "can i get mbbs with 450 marks in neet", "bds cutoff for 400 marks neet", "bams government colleges cutoff 350 to 500 marks", "private medical colleges under 500 marks", "neet low marks career options", "should i take drop after 400 marks neet"],
   alternates: {
     canonical: "https://mentskool.com/neet-low-marks-admission-options-300-to-500",
   },

@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NTA JEE Main 2027 Notification: Official Release Dates, Session Calendar & Registration Rules | Mentskool",
-  description: "Everything Class 11 and early starter aspirants need to know about the official NTA JEE Main 2027 notification, January and April examination schedules, an",
-  keywords: ["nta jee main 2027 notification", "nta jee main 2027 notification 2027", "nta jee main 2027 notification and exam dates", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/nta-jee-main-2027-notification-and-exam-dates",
-  },
-  openGraph: {
-    title: "NTA JEE Main 2027 Notification: Official Release Dates, Session Calendar & Registration Rules | Mentskool",
-    description: "Everything Class 11 and early starter aspirants need to know about the official NTA JEE Main 2027 notification, January and April examination schedules, an",
-    url: "https://mentskool.com/nta-jee-main-2027-notification-and-exam-dates",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NTA JEE Main 2027 Notification",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "nta-jee-main-2027-notification-and-exam-dates",
-  "breadcrumbLabel": "NTA JEE Main 2027 Notification & Dates",
-  "examFocus": "JEE",
-  "metaTitle": "NTA JEE Main 2027 Notification: Official Release Dates, Session Calendar & Registration Rules | Mentskool",
-  "metaDescription": "Everything Class 11 and early starter aspirants need to know about the official NTA JEE Main 2027 notification, January and April examination schedules, an",
+  "title": "NTA JEE Main 2027 Notification",
+  "description": "Everything Class 11 and early starter aspirants need to know about the official NTA JEE Main 2027 notification, January and April examination schedules.",
   "keywords": [
     "nta jee main 2027 notification",
     "nta jee main 2027 notification 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "NTA 2027 Official Calendar \u2022 Session 1 & 2",
+  "alternates": {
+    "canonical": "https://mentskool.com/nta-jee-main-2027-notification-and-exam-dates"
+  },
+  "openGraph": {
+    "title": "NTA JEE Main 2027 Notification",
+    "description": "Everything Class 11 and early starter aspirants need to know about the official NTA JEE Main 2027 notification, January and April examination schedules.",
+    "url": "https://mentskool.com/nta-jee-main-2027-notification-and-exam-dates",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NTA JEE Main 2027 Notification: Official Release Dates, Session Calendar & Registration Rules"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "nta-jee-main-2027-notification-and-exam-dates",
+  "breadcrumbLabel": "NTA JEE Main 2027 Notification & Dates",
+  "examFocus": "JEE",
+  "metaTitle": "NTA JEE Main 2027 Notification",
+  "metaDescription": "Everything Class 11 and early starter aspirants need to know about the official NTA JEE Main 2027 notification, January and April examination schedules.",
+  "keywords": [
+    "nta jee main 2027 notification",
+    "nta jee main 2027 notification 2027",
+    "nta jee main 2027 notification and exam dates",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "NTA 2027 Official Calendar • Session 1 & 2",
   "h1Prefix": "NTA JEE Main 2027 Notification:",
   "h1Highlight": "Official Release Dates, Session Calendar & Registration Rules",
   "heroDescription": "Everything Class 11 and early starter aspirants need to know about the official NTA JEE Main 2027 notification, January and April examination schedules, and critical eligibility updates.",
   "serviceTitle": "1:1 JEE 2027 Timeline & Roadmap Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Everything Class 11 and early starter aspirants need to know about the official NTA JEE Main 2027 notification, January and April examination schedules, and critical eligibility updates.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "S1 City / Admit",
+      "value": "Dec 30 / Jan 13",
+      "hint": "Upcoming immediate milestones"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Session 1 Exam",
+      "value": "Jan 20–28",
+      "hint": "20, 21, 22, 23, 24 & 28, 2027"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Session 2 Reg",
+      "value": "Jan 5–Feb 3",
+      "hint": "Late fee Feb 4–7 (+₹500 extra)"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Session 2 / Adv",
+      "value": "Apr 2–7 / May 23",
+      "hint": "IIT Delhi organizes JEE Adv 2027"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NTA JEE Main 2027 Notification",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting nta jee main 2027 notification are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering nta jee main 2027 notification requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Master Chronological Calendar for JEE 2027",
+  "overviewIntro": "As of December 26, 2026, JEE Main 2027 is already deep into live execution: Session 1 registration and corrections are complete, city intimation lands in four days (December 30), and the Session 2 portal opens in ten days (January 5). Pin this chronological tracker to stay ahead of every deadline.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NTA JEE Main 2027 Notification."
+      "title": "Session 1 Past Milestones (Closed)",
+      "detail": "Notification & regular registration ran Oct 24 – Nov 22, 2026 (late fee Nov 23–26); correction window closed Nov 27–29, 2026."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NTA JEE Main 2027 Notification is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Immediate December–January Checkpoints",
+      "detail": "City Intimation Slip arrives Dec 30, 2026; Admit Card releases Jan 13, 2027; exams happen Jan 20–24 & Jan 28, 2027."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Two Shift Bells Daily",
+      "detail": "Shift 1 runs 9:00 AM–12:00 PM IST and Shift 2 runs 3:00 PM–6:00 PM IST—note your exact allotted slot on Jan 13."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Spring Bridge to IIT Delhi",
+      "detail": "Session 2 registration spans Jan 5–Feb 3 (correction Feb 8–10) for Apr 2–7 exams, leading into JEE Advanced 2027 on Sunday, May 23."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NTA JEE Main 2027 Notification.",
-      "deliverables": [
-        "Itemized diagnostic report for NTA JEE Main 2027 Notification",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NTA JEE Main 2027 Notification without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to NTA Notification",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NTA JEE Main 2027 Notification."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NTA JEE Main 2027 Notification: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Session 1 Countdown: Dec 26, 2026 to Jan 28, 2027",
+      "subheading": "What active January candidates should execute right now",
       "paragraphs": [
-        "When students and parents face challenges surrounding nta jee main 2027 notification, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "With Session 1 registrations locked back in late November, focus entirely on operational readiness and calm mock execution. Watch jeemain.nta.nic.in on December 30, 2026 for your City Intimation Slip so outstation travel is locked swiftly without surge pricing. Two weeks later, January 13, 2027 brings your Admit Card containing the exact venue address, reporting time, and morning/afternoon slot.",
+        "Remember that Session 1 spans six non-contiguous exam days—January 20, 21, 22, 23, 24, and 28, 2027—leaving a brief pause before the final test day. Align your circadian rhythm directly to 9 AM–12 PM or 3 PM–6 PM mock sittings under the 75 compulsory-question format (+4/-1 across MCQs and numericals) immediately after receiving your slot."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "No New Edits Permitted for S1",
+          "detail": "Because Nov 27–29 corrections passed, handle only serious admit-card mismatches via NTA's official helpdesk once tickets download."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix nta jee main 2027 notification until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Confirm 2027 Portal Notices Directly",
+          "detail": "Verify any last-minute venue shifts or weather advisories straight on jeemain.nta.nic.in and nta.ac.in."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Session 2 Enrollment & Fee Timeline (Jan–Apr 2027)",
+      "subheading": "Second-chance deadlines plus Class 12 board balance",
       "paragraphs": [
-        "Achieving a decisive breakthrough in nta jee main 2027 notification requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Before January exams even begin, Session 2 registration opens on January 5 and stays live through February 3, 2027. Missing that cutoff triggers a short late-fee window from February 4 to February 7 carrying ₹500 extra above base category fees (India, 1 paper/session: Gen Male ₹1,000, Gen Female ₹800, OBC-NCL/EWS Male ₹900, OBC-NCL/EWS Female ₹800, SC/ST/PwD/Third Gender ₹500).",
+        "A single correction window runs February 8–10, 2027, followed by board exams across most of February–March and Session 2 papers from April 2 to April 7, 2027. If you already registered for Session 1, log into your existing dashboard to add Session 2 rather than spawning a duplicate profile."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Set a Jan 15 Reminder for S2 Sign-Up",
+          "detail": "Completing April registration right before/around mid-January avoids forgetting during post-Session-1 travel or board practicals."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Best Score Always Counts",
+          "detail": "NTA computes final merit using the higher overall percentile of your two 2027 sessions—never an average."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Beyond April: JEE Advanced & Board Readiness",
+      "subheading": "Early starters and droppers eyeing May 23, 2027",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to nta jee main 2027 notification, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "Once April 7 closes, top 2,50,000 eligible qualifiers transition toward JEE Advanced 2027 on Sunday, May 23, 2027, conducted by IIT Delhi (track jeeadv.ac.in for official registration openings). Keep Class 12 board criteria front and center too: 75% aggregate (65% SC/ST/PwD) or Top 20 percentile of your board across five specified subjects.",
+        "Early Class 11 starters reading this calendar can reverse-engineer next year's cycle cleanly—targeting syllabus completion by December–January so peak mock intensity hits comfortably in sync with official timelines."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NTA JEE Main 2027 Notification."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NTA JEE Main 2027 Notification?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NTA JEE Main 2027 Notification, and builds a personalized daily timetable."
+      "question": "Has JEE Main 2027 Session 1 registration reopened after November 26?",
+      "answer": "No. Regular registration ended Nov 22 and late-fee submission closed Nov 26, 2026. Candidates who missed Session 1 must register fresh during Session 2 (Jan 5–Feb 3, 2027)."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Can I attend Session 2 even if I did not register for Session 1?",
+      "answer": "Yes. Session 2 welcomes brand-new applicants from Jan 5 to Feb 3 (or Feb 4–7 with a ₹500 late fee) to appear in the April 2–7, 2027 exams."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Are shift timings identical in January and April?",
+      "answer": "Session 1 runs Shift 1 (9 AM–12 PM IST) and Shift 2 (3 PM–6 PM IST); verify exact allotted Session 2 shift timings once April admit cards publish on jeemain.nta.nic.in."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Where do official date changes or public notices appear first?",
+      "answer": "Always verify circulars directly on https://jeemain.nta.nic.in/ and https://nta.ac.in/—ignore viral social-media screenshots without official NTA notice numbers."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
     }
   ]
 };

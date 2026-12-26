@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "nmc-screening-test-fmge-pass-rate-by-country-2027",
   "breadcrumbLabel": "FMGE Pass Rate by Country 2027",
   "examFocus": "NEET",
-  "metaTitle": "NMC Screening Test (FMGE) Pass Rate by Country 2027: Russia, Philippines, Georgia & Bangladesh",
+  "metaTitle": "NMC Screening Test (FMGE) Pass Rate by Country 2027",
   "metaDescription": "Official NBE FMGE pass percentage comparison by country for 2027. Compare Bangladesh (38–45%), Philippines (35–45%), Georgia (26–36%), Russia (25–33%), China & Kyrgyzstan.",
   "keywords": [
     "FMGE pass rate by country 2027",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "FMGE vs NExT for foreign graduates"
   ],
   "h1": "NMC Screening Test (FMGE): Country-Wise Pass Rate Analysis (2027 Guide)",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "Before spending ₹20–45 Lakh on an MBBS degree abroad, examine the single metric overseas consultants try hardest to hide: the National Board of Examinations (NBE) Foreign Medical Graduate Examination (FMGE) pass percentage. Across recent cycles, overall FMGE pass rates hover around 18% to 28%—meaning over 70% of returning graduates fail initially unless they choose the right country and study system.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for FMGE Pass Rate by Country 2027",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Pre-Enrollment (Audit)",
-            "Verify University-Specific NBE Pass Track Record",
-            "Never look only at country averages; check the exact 3-year NBE pass rate of the specific university you are considering.",
-            "Inspect official NBE institution-wise PDF; Verify 54+12 month NMC FMGL compliance; Confirm 100% English instruction; Compare against 1-year NEET drop ROI"
-          ],
-          [
-            "Years 1 - 2 (Pre-Clinical)",
-            "Build Indian Textbook Foundations Early",
-            "Pair local university lectures with standard Indian MBBS texts (BD Chaurasia, Guyton, Vasudevan) so you never fall behind.",
-            "Complete Anatomy, Physio, Biochem cleanly; Avoid relying on brief local handouts; Maintain strong conceptual notes; Build daily 2-hour self-study discipline"
-          ],
-          [
-            "Years 3 - 5 (Clinical Core)",
-            "Indian MCQ Question Banks & Ward Notes",
-            "Subscribe to Indian NExT/FMGE platforms (Marrow/PrepLadder/DAMS) by Year 3 and practice clinical vignette MCQs daily.",
-            "Complete 19-subject MCQ first pass; Cover Indian PSM & Forensic Medicine; Attend summer observerships in India; Score 55%+ on timed mock tests"
-          ],
-          [
-            "Year 6 - 7 (Screening Exam)",
-            "First-Attempt 150/300 Clearance & CRMI",
-            "Focus exclusively on high-yield rapid revision and past 5-year FMGE/NEET PG recall questions to pass on Attempt 1.",
-            "Pass FMGE/NExT above 160/300 safely; Complete apostille & NMC verification; Enter 12-month Indian CRMI hospital; Unlock permanent medical registration"
-          ]
-        ]
       }
     },
     {

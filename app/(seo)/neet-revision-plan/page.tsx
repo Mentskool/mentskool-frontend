@@ -26,17 +26,10 @@ import { batchB1Extensions } from "@/lib/seo/extensions/batchB1";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "NEET Revision Plan with AIIMS Doctor Mentor — 60-Day 3-Tier Blueprint",
+  title: "NEET Revision Plan with AIIMS Doctor Mentor",
   description:
     "How to revise for NEET-UG without forgetting past chapters. Master the 60-Day 3-Tier Revision Protocol across NCERT Biology, Organic reaction maps, and Physics formula speed with verified AIIMS doctors.",
-  keywords: [
-    "NEET revision plan with mentor",
-    "how to revise for NEET UG",
-    "NEET revision timetable 60 days",
-    "spaced repetition for NEET",
-    "NCERT biology revision strategy",
-    "AIIMS doctor NEET revision",
-  ],
+  keywords: ["NEET revision plan with mentor", "how to revise for NEET UG", "NEET revision timetable 60 days", "spaced repetition for NEET", "NCERT biology revision strategy", "AIIMS doctor NEET revision"],
   alternates: {
     canonical: "https://mentskool.com/neet-revision-plan",
   },

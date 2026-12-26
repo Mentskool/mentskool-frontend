@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-marking-review-button-when-to-use-it",
   "breadcrumbLabel": "JEE Mark for Review Strategy",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main 'Mark for Review' Button: Exact Rules & When to Use It (vs Answered & Marked)",
+  "metaTitle": "JEE Main 'Mark for Review' Button",
   "metaDescription": "Does 'Marked for Review' count in JEE Main scoring? Learn the exact NTA color-palette rules and how to use Mark for Review to gain +15 marks.",
   "keywords": [
     "JEE Main mark for review",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "NTA CBT palette rules"
   ],
   "h1": "JEE Main 'Mark for Review' Button: Exact Rules & When to Use It (vs Answered & Marked)",
-  "readTime": "11 min read",
+  "readTime": "6 min read",
   "quickSummary": "Confusing 'Marked for Review' (purple) with 'Answered & Marked for Review' (purple with green dot) can cost you marks or waste precious review time. Master the exact NTA palette logic before your next mock.",
   "sections": [
     {

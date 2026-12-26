@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "travelling-to-jee-exam-center-in-different-city-tips",
   "breadcrumbLabel": "Outstation JEE Exam Center Travel",
   "examFocus": "JEE",
-  "metaTitle": "Travelling to a JEE Exam Center in Another City: Complete Logistics & Stress-Free Plan",
+  "metaTitle": "Travelling to a JEE Exam Center in Another City",
   "metaDescription": "Got allotted a JEE Main or Advanced center in another city? Follow this arrival, hotel, route-check, and exam-morning checklist to protect your score.",
   "keywords": [
     "JEE exam center different city",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "JEE exam center stay planning"
   ],
   "h1": "Travelling to a JEE Exam Center in Another City: Complete Logistics & Stress-Free Plan",
-  "readTime": "11 min read",
+  "readTime": "6 min read",
   "quickSummary": "Being allotted an outstation JEE center can rattle your nerves if you leave travel to the last minute. Arrive 24 hours early, verify the exact gate location the evening before, and keep your morning commute under 25 minutes.",
   "sections": [
     {

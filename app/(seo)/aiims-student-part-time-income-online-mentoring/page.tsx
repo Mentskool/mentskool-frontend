@@ -6,14 +6,14 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "AIIMS Medical Students: Earn ₹30,000–₹60,000/Month Mentoring Online | Mentskool",
+  title: "AIIMS Medical Students",
   description: "How MBBS students at AIIMS New Delhi, Bhopal, Jodhpur, and Rishikesh monetize their elite rank to earn ₹30k to ₹60k/month working 4-6 hours a week from campus.",
   keywords: ["aiims student part time income online mentoring", "online jobs for aiims delhi students", "how aiims mbbs students earn money", "paid neet mentorship for aiims doctors", "part time side gig aiims jodhpur bhopal", "mentskool aiims mentor program"],
   alternates: {
     canonical: "https://mentskool.com/aiims-student-part-time-income-online-mentoring",
   },
   openGraph: {
-    title: "AIIMS Medical Students: Earn ₹30,000–₹60,000/Month Mentoring Online | Mentskool",
+    title: "AIIMS Medical Students: Earn ₹30,000–₹60,000/Month Mentoring Online",
     description: "How MBBS students at AIIMS New Delhi, Bhopal, Jodhpur, and Rishikesh monetize their elite rank to earn ₹30k to ₹60k/month working 4-6 hours a week from campus.",
     url: "https://mentskool.com/aiims-student-part-time-income-online-mentoring",
     siteName: "Mentskool",
@@ -32,7 +32,7 @@ const config: MentorGuidePageConfig = {
   "slug": "aiims-student-part-time-income-online-mentoring",
   "breadcrumbLabel": "AIIMS Student Part-Time Income",
   "audience": "NEET",
-  "metaTitle": "AIIMS Medical Students: Earn ₹30,000–₹60,000/Month Mentoring Online | Mentskool",
+  "metaTitle": "AIIMS Medical Students: Earn ₹30,000–₹60,000/Month Mentoring Online",
   "metaDescription": "How MBBS students at AIIMS New Delhi, Bhopal, Jodhpur, and Rishikesh monetize their elite rank to earn ₹30k to ₹60k/month working 4-6 hours a week from campus.",
   "keywords": [
     "aiims student part time income online mentoring",

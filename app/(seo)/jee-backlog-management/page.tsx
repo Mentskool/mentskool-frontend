@@ -24,18 +24,10 @@ import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "JEE Backlog Management & Elimination Guide — The 3-Box Framework",
+  title: "JEE Backlog Management & Elimination Guide",
   description:
     "Struggling with huge backlogs in JEE Main & Advanced? Learn the proven 3-Box Backlog Framework used by IIT Bombay & Delhi rankers. Clear Class 11 and 12 backlogs without dropping ongoing coaching classes.",
-  keywords: [
-    "JEE backlog management",
-    "how to clear backlog in JEE",
-    "class 11 backlog in class 12 JEE",
-    "clear JEE backlogs with mentor",
-    "best way to cover backlog for JEE Mains",
-    "JEE dependency chapters",
-    "JEE backlog elimination strategy",
-  ],
+  keywords: ["JEE backlog management", "how to clear backlog in JEE", "class 11 backlog in class 12 JEE", "clear JEE backlogs with mentor", "best way to cover backlog for JEE Mains", "JEE dependency chapters", "JEE backlog elimination strategy"],
   alternates: {
     canonical: "https://mentskool.com/jee-backlog-management",
   },

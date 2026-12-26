@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE 2028 Summer Chemistry Starter Kit: Mole Concept & Atoms | Mentskool",
-  description: "Master Mole Concept, stoichiometry, and Atomic Structure before Class 11 starts. The essential summer chemistry starter guide for JEE 2028 aspirants.",
-  keywords: ["jee 2028 summer chemistry starter kit", "mole concept for class 11 jee", "atomic structure basics jee 2028", "stoichiometry practice problems jee", "class 10 to 11 chemistry bridge", "early chemistry preparation for iit"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2028-class-10-to-11-summer-chemistry-starter",
+  "title": "JEE 2028 Summer Chemistry Starter Kit: Mole Concept & Atoms",
+  "description": "Bridge Class 10 to Class 11 Chemistry smoothly for JEE 2028. Master mole concept, stoichiometry, limiting reagents, and quantum numbers calmly.",
+  "keywords": [
+    "jee 2028 summer chemistry starter kit",
+    "mole concept for class 11 jee",
+    "atomic structure basics jee 2028",
+    "stoichiometry practice problems jee",
+    "class 10 to 11 chemistry bridge",
+    "early chemistry preparation for iit"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2028-class-10-to-11-summer-chemistry-starter"
   },
-  openGraph: {
-    title: "JEE 2028 Summer Chemistry Starter Kit: Mole Concept & Atoms | Mentskool",
-    description: "Master Mole Concept, stoichiometry, and Atomic Structure before Class 11 starts. The essential summer chemistry starter guide for JEE 2028 aspirants.",
-    url: "https://mentskool.com/jee-2028-class-10-to-11-summer-chemistry-starter",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE 2028 Summer Chemistry Starter Kit: Mole Concept & Atoms",
+    "description": "Bridge Class 10 to Class 11 Chemistry smoothly for JEE 2028. Master mole concept, stoichiometry, limiting reagents, and quantum numbers calmly.",
+    "url": "https://mentskool.com/jee-2028-class-10-to-11-summer-chemistry-starter",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Mole Concept, Stoichiometry & Atomic Structure Bridge",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE 2028 Summer Chemistry Starter Kit: Mole Concept, Stoichiometry & Atomic Structure Bridge"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2028-class-10-to-11-summer-chemistry-starter",
   "breadcrumbLabel": "Summer Chemistry Starter JEE 2028",
   "examFocus": "JEE",
-  "metaTitle": "JEE 2028 Summer Chemistry Starter Kit: Mole Concept & Atoms | Mentskool",
-  "metaDescription": "Master Mole Concept, stoichiometry, and Atomic Structure before Class 11 starts. The essential summer chemistry starter guide for JEE 2028 aspirants.",
+  "metaTitle": "JEE 2028 Summer Chemistry Starter Kit: Mole Concept & Atoms",
+  "metaDescription": "Bridge Class 10 to Class 11 Chemistry smoothly for JEE 2028. Master mole concept, stoichiometry, limiting reagents, and quantum numbers calmly.",
   "keywords": [
     "jee 2028 summer chemistry starter kit",
     "mole concept for class 11 jee",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Work through limiting reagent problems, redox balancing, and quantum number configurations live with an IITian Chemistry mentor.",
   "quickStats": [
     {
-      "label": "Bridge Units",
-      "value": "2 Core Chapters",
-      "hint": "Mole Concept & Atomic Structure"
+      "label": "Bridge Duration",
+      "value": "3-4 Weeks",
+      "hint": "Post-10th calm summer pace"
     },
     {
-      "label": "Calculation Rigor",
-      "value": "Molarity, Molality, ppm",
-      "hint": "Concentration terms mastery"
+      "label": "Daily Focus Dose",
+      "value": "60-75 Min",
+      "hint": "Zero marathon cramming needed"
     },
     {
-      "label": "Quantum Model",
-      "value": "s, p, d, f Orbitals",
-      "hint": "Nodes, energy levels, Auf-bau"
+      "label": "Core Starter Chapters",
+      "value": "2 Units",
+      "hint": "NCERT Ch 1 & Ch 2 Foundations"
     },
     {
-      "label": "Time Requirement",
-      "value": "10 Days",
-      "hint": "1 hour daily practice"
+      "label": "Deleted Units Excluded",
+      "value": "6+ Chs",
+      "hint": "Skip s-Block, Hydrogen, States"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Summer Chemistry Starter JEE 2028",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with summer chemistry starter jee 2028 are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that stoichiometric equivalency, limiting reagent identification, and transitioning from bohr planetary orbits to quantum mechanical electron clouds requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Early Comfort With Moles and Quantum Numbers Unlocks All of Chemistry",
+  "overviewIntro": "Physical Chemistry turns quantitative overnight in Class 11—trading plain word equations for limiting-reagent math, molarity dilutions, redox equivalents, and quantum wave-number rules. Investing one relaxed hour daily during the post-Class 10 break removes the early arithmetic shock and makes May lectures feel remarkably approachable.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Class 10 chemical reactions balancing stem from concept failure or calculation slips."
+      "title": "Mole Is Just Counting",
+      "detail": "Treating 6.022 × 10²³ particles exactly like 'a dozen' makes mass-to-volume-to-particle conversions intuitive instead of mystical."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is struggling with concentration terms (molarity vs molality) and confusing atomic mass with molar mass. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Dimensional Ratios Save Errors",
+      "detail": "Tracking unit cancellations explicitly beats memorizing ten tangled formula triangles for molarity, molality, and mole fraction."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Atomic Model Progression",
+      "detail": "Link Bohr's crisp circular shortcuts cleanly to the four quantum numbers (n, l, m, s) so electronic configurations become logical."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Respect Rationalized NCERT",
+      "detail": "Ignore older deleted units like States of Matter, Hydrogen, s-Block, Surface Chemistry, and Environmental Chemistry during starter reading."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Class 10 chemical reactions balancing and Avogadro number definition.",
-      "deliverables": [
-        "Itemized diagnostic audit of Summer Chemistry Starter JEE 2028",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Stoichiometric equivalency, limiting reagent identification, and transitioning from Bohr planetary orbits to quantum mechanical electron clouds.",
-      "deliverables": [
-        "Mastery of core concepts in Class 10 chemical reactions balancing and Avogadro number definition",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to Summer Chemistry Starter JEE 2028",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Class 10 chemical reactions balancing and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Summer Chemistry Starter JEE 2028: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Week 1–2 Focus: Mole Concept, Stoichiometry, and Solution Terms",
+      "subheading": "Master quantitative chemical bookkeeping without calculator habits",
       "paragraphs": [
-        "When students and parents confront challenges around summer chemistry starter jee 2028, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by struggling with concentration terms (molarity vs molality) and confusing atomic mass with molar mass.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Class 10 chemical reactions balancing, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Start directly inside NCERT Class 11 Chemistry Part 1, Chapter 1. Drill three effortless interconversions until automatic: grams ÷ molar mass = moles, particles ÷ Avogadro's number = moles, and STP gas volume ÷ 22.4 L (or 22.7 L at modern 1 bar IUPAC STP—always notice which standard a problem specifies!) = moles. Pair that with empirical vs molecular formula percentages and clean equation balancing.",
+        "Next tackle limiting reagent logic using plain kitchen analogies before algebra: divide available moles by each reactant's stoichiometric coefficient—the smallest ratio runs dry first and dictates total product yield. Close Week 2 locking concentration terms clearly: temperature-dependent Molarity (M, uses solution volume L) vs temperature-independent Molality (m, uses solvent mass kg) and Mole Fraction (χ). Practice non-calculator scientific-notation arithmetic throughout."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Always Balance First",
+          "detail": "Never calculate moles of product before verifying coefficients obey conservation of atoms."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve summer chemistry starter jee 2028 until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "POAC Shortcut Seed",
+          "detail": "Principle of Atom Conservation tracks single elements directly across multi-step reactions effortlessly."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Check STP Convention",
+          "detail": "Notice whether a prompt expects 22.4 L (1 atm) or 22.7 L (1 bar) molar volume cleanly."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Week 3–4 Focus: Atomic Structure and Quantum Rules",
+      "subheading": "From Bohr's hydrogen spectra straight toward Periodic Table intuition",
       "paragraphs": [
-        "Achieving a decisive turnaround in summer chemistry starter jee 2028 requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of stoichiometric equivalency, limiting reagent identification, and transitioning from bohr planetary orbits to quantum mechanical electron clouds into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Avogadro number definition, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Open NCERT Chapter 2 and connect classical observations smoothly to modern wave mechanics: photoelectric effect (linking nicely with Class 12 Modern Physics later!), Bohr radius/energy scaling with n²/Z and Z²/n², and spectral series labels (Lyman UV, Balmer visible, Paschen IR). Verify proportional ratios rather than memorizing long decimal constants.",
+        "Shift next into the four quantum numbers as an electron's unique postal address: shell (n ≥ 1), subshell shape (l = 0 to n-1), orbital orientation (m = -l to +l), and spin (s = ±½). Pair Aufbau (n + l rule), Pauli exclusion, and Hund's maximum multiplicity with classic half-filled/full-filled exceptions—Chromium ([Ar] 3d⁵ 4s¹) and Copper ([Ar] 3d¹⁰ 4s¹)—setting up effortless Class 11 Periodic Trends and Chemical Bonding."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Allowed-Set Check",
+          "detail": "Practice rejecting illegal quantum sets immediately (e.g., l = n or |m| > l)—a perennial exam favorite."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Node Count Formula",
+          "detail": "Connect radial nodes (n - l - 1) and angular nodes (l) cleanly to total nodes (n - 1)."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Physics Overlap Bonus",
+          "detail": "Remember de Broglie wavelength and photoelectric energy math double-count directly inside JEE Physics."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Building Calm Summer Study Habits Without Exhausting Yourself",
+      "subheading": "Free NCERT resources and realistic starter pacing",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in summer chemistry starter jee 2028, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Class 10 chemical reactions balancing,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Keep summer prep intentionally breezy—roughly sixty to seventy-five minutes per weekday morning, leaving afternoons completely open for rest, reading, sports, and family. Download official Class 11 Part 1 PDFs straight from ncert.nic.in and solve every single in-text example plus back exercise before touching coaching booklets.",
+        "Create one tiny pocket reference card listing 1-to-30 atomic masses, common polyatomic ions with exact charges (sulfate, nitrate, carbonate, ammonium, phosphate), and basic log₁₀(2), log₁₀(3), log₁₀(5) values. Entering Class 11 already fluid on those micro-facts prevents ninety percent of first-month Physical Chemistry anxiety."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "1–30 Elements Ready",
+          "detail": "Knowing atomic numbers and key masses from Hydrogen through Zinc saves endless lookup pauses."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "No Normality Overload Yet",
+          "detail": "Let formal Class 11 lectures introduce complex redox normality and titrations once moles feel natural."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Enjoy Real Rest",
+          "detail": "Finish summer energized and curious—avoid turning vacation into a grim six-hour coaching preview."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding summer chemistry starter jee 2028 for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Summer Chemistry Starter JEE 2028?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Should I memorize all NCERT Chemistry exceptions during the summer before Class 11?",
+      "answer": "Definitely not. Only notice Copper and Chromium configurations once quantum filling makes sense; save broader Inorganic block trends until Periodic Properties and Chemical Bonding give logical context."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Why does everyone say strong calculation skills matter so much in Mole Concept?",
+      "answer": "Neither JEE Main nor JEE Advanced provides an electronic calculator. Practicing clean scientific-notation arithmetic (powers of ten, tidy approximations, fraction cancellations) early eliminates slow, error-prone desk work later."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Should I start studying States of Matter, Hydrogen, or s-Block this summer?",
+      "answer": "Skip them for JEE Main focus—States of Matter, Hydrogen, s-Block, Surface Chemistry, Metallurgy, Environmental Chemistry, Polymers, and Everyday Life sit outside the rationalized NTA JEE Main scope. Prioritize Ch 1, Ch 2, Periodic Properties, and Bonding instead."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Which single starter book works best alongside NCERT Chemistry?",
+      "answer": "Begin purely with NCERT textbooks and NCERT Exemplar problems across the summer break. Once regular Class 11 coaching starts, pair your institute's module or one clean quantitative workbook without stacking multiple authors."
     }
   ],
   "relatedLinks": [
@@ -304,6 +204,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

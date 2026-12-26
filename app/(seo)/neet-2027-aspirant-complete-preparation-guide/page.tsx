@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET 2027 Complete Preparation Guide: 2-Year Roadmap to 680+ | Mentskool",
-  description: "Comprehensive 2-year preparation guide for NEET 2027 aspirants. Learn how AIIMS rankers master NCERT Biology line-by-line and conquer Class 11 Physics numericals.",
-  keywords: ["neet 2027 preparation guide", "neet 2027 roadmap", "class 11 neet 2027 study plan", "how to prepare for neet 2027", "score 680 in neet 2027", "aiims ranker timetable neet"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-aspirant-complete-preparation-guide",
+  "title": "NEET 2027 Complete Preparation Guide: 2-Year Roadmap to 680+",
+  "description": "2-year preparation roadmap for NEET UG 2027. Balance line-by-line NCERT Biology recall, rationalized Chemistry, and calm Physics numerical practice.",
+  "keywords": [
+    "neet 2027 preparation guide",
+    "neet 2027 roadmap",
+    "class 11 neet 2027 study plan",
+    "how to prepare for neet 2027",
+    "score 680 in neet 2027",
+    "aiims ranker timetable neet"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-aspirant-complete-preparation-guide"
   },
-  openGraph: {
-    title: "NEET 2027 Complete Preparation Guide: 2-Year Roadmap to 680+ | Mentskool",
-    description: "Comprehensive 2-year preparation guide for NEET 2027 aspirants. Learn how AIIMS rankers master NCERT Biology line-by-line and conquer Class 11 Physics numericals.",
-    url: "https://mentskool.com/neet-2027-aspirant-complete-preparation-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET 2027 Complete Preparation Guide: 2-Year Roadmap to 680+",
+    "description": "2-year preparation roadmap for NEET UG 2027. Balance line-by-line NCERT Biology recall, rationalized Chemistry, and calm Physics numerical practice.",
+    "url": "https://mentskool.com/neet-2027-aspirant-complete-preparation-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 2-Year Blueprint to 680+ & AIIMS",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET 2027 Master Preparation Guide: The 2-Year Blueprint to 680+ & AIIMS"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-2027-aspirant-complete-preparation-guide",
   "breadcrumbLabel": "NEET 2027 Master Guide",
   "examFocus": "NEET",
-  "metaTitle": "NEET 2027 Complete Preparation Guide: 2-Year Roadmap to 680+ | Mentskool",
-  "metaDescription": "Comprehensive 2-year preparation guide for NEET 2027 aspirants. Learn how AIIMS rankers master NCERT Biology line-by-line and conquer Class 11 Physics numericals.",
+  "metaTitle": "NEET 2027 Complete Preparation Guide: 2-Year Roadmap to 680+",
+  "metaDescription": "2-year preparation roadmap for NEET UG 2027. Balance line-by-line NCERT Biology recall, rationalized Chemistry, and calm Physics numerical practice.",
   "keywords": [
     "neet 2027 preparation guide",
     "neet 2027 roadmap",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Book a 45-minute private strategy session with an AIIMS or top GMC MBBS doctor to calibrate your Class 11 progress, audit your Physics numerical fear, and build a personalized 2-year preparation blueprint.",
   "quickStats": [
     {
-      "label": "Target Score",
-      "value": "680+ Marks",
-      "hint": "Top Govt Medical Seat"
+      "label": "Exam Window",
+      "value": "~May 2, 2027",
+      "hint": "Tentative official calendar slot"
     },
     {
-      "label": "Biology Benchmark",
-      "value": "350 - 360",
-      "hint": "100% NCERT line-by-line"
+      "label": "Paper Pattern",
+      "value": "180 / 180 min",
+      "hint": "All compulsory MCQs, 720 marks"
     },
     {
-      "label": "Physics Threshold",
-      "value": "150+ Marks",
-      "hint": "Formula fluency + DPPs"
+      "label": "Seat Pool",
+      "value": "~1,36,939",
+      "hint": "Incl. ~63,296 Govt MBBS seats"
     },
     {
-      "label": "Mock Volume",
-      "value": "50+ Full Mocks",
-      "hint": "2 PM - 5:20 PM simulation"
+      "label": "Subject Split",
+      "value": "360 / 180 / 180",
+      "hint": "Bio 90 Qs, Chem 45, Phys 45"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET 2027 Master Guide",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with neet 2027 master guide are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that holistic 2-year medical preparation architecture covering active ncert memorization, physics mechanics survival, and test temperament requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "End-to-End NEET UG 2027 Blueprint",
+  "overviewIntro": "Because NEET UG 2027 carries 180 compulsory MCQs inside 180 minutes (no 200-minute clock and no Section B choice, 720 marks, +4/-1), every aspirant preparing across Class 11 and 12 must pair total NCERT precision in Biology (half the total score) with fast, accurate numerical execution in Chemistry and Physics—skipping deleted syllabus units so every hour compounds directly toward May.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Cell Biology & Biomolecules stem from concept failure or calculation slips."
+      "title": "Honor Rationalized Syllabus Strictly",
+      "detail": "Verify active topics at https://www.nmc.org.in/ and https://neet.nta.nic.in/; skip Polymers, Metallurgy, Everyday Life, Surface Chem, States of Matter, Hydrogen, s-Block, Environmental Chem, Communication Systems, transistors, potentiometer, and Davisson-Germer."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is falling in love with biology and completely neglecting physics numericals until mock test panic hits. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Prioritize Biology as Your Anchor",
+      "detail": "Securing 330–355 out of 360 across 90 compulsory Biology MCQs inside 45–50 minutes unlocks calm breathing room for Physics."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Build Concept + MCQ Speed Together",
+      "detail": "Never wait until December of Class 12 to start solving timed MCQs; pair every freshly completed chapter with 60–100 exam-level questions."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Protect Full-Syllabus Revision Margin",
+      "detail": "Target finishing fresh Class 12 syllabus cleanly by early December 2026–January 2027 so 14–16 weeks remain for OMR mocks and recall cycles."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Cell Biology & Biomolecules and Mole Concept & Stoichiometry.",
-      "deliverables": [
-        "Itemized diagnostic audit of NEET 2027 Master Guide",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Holistic 2-year medical preparation architecture covering active NCERT memorization, physics mechanics survival, and test temperament.",
-      "deliverables": [
-        "Mastery of core concepts in Cell Biology & Biomolecules and Mole Concept & Stoichiometry",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to NEET 2027 Master Guide",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Cell Biology & Biomolecules and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET 2027 Master Guide: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Phase-by-Phase Milestone Calendar From Foundation Through May 2027",
+      "subheading": "Distribute syllabus load cleanly so Class 11 backlogs never ambush Class 12.",
       "paragraphs": [
-        "When students and parents confront challenges around neet 2027 master guide, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by falling in love with biology and completely neglecting physics numericals until mock test panic hits.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Cell Biology & Biomolecules, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "During Class 11 (first 10 months), invest heaviest care in three gateway skills: basic Physics math (vectors, graphs, differentiation/integration for kinematics), Mole Concept + Chemical Bonding + General Organic Chemistry (GOC), and active NCERT Biology reading covering Cell Cycle, Biomolecules, and Human/Plant Physiology. Students who only memorize coaching slides in Class 11 spend all of Class 12 patching shaky basics.",
+        "Across Class 12 (April–November 2026), run new Class 12 topics (Genetics, Biotechnology, Electrostatics, Current, Modern Physics, Organic carbonyls/amines, Coordination) in parallel with one Sunday slot revising two Class 11 chapters at a time. Entering the final stretch from late December 2026 through April 2027, pivot squarely into 2:00–5:00 PM full-length pen-paper OMR mocks (starting weekly, shifting to twice weekly by March), error-log loops, and multi-pass NCERT line refreshes ahead of the tentative May 2, 2027 exam."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Never Drop Class 11 Warmth",
+          "detail": "One two-hour Sunday slot cycling Class 11 chapters prevents painful blank-outs when Class 12 ends."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve neet 2027 master guide until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Finish Fresh Early",
+          "detail": "Closing new syllabus roughly 100+ days pre-exam lets you run 3–4 full NCERT revision passes instead of frantic one-time skimming."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Exact 180-Min Rehearsal",
+          "detail": "Always train inside the real 180-minute, 180-compulsory-MCQ framework—ban extra 20-minute comfort buffers."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Subject-Specific Execution Playbook: Bio, Chem & Physics Balance",
+      "subheading": "Each subject rewards a distinct study tool—avoid using one habit for all three.",
       "paragraphs": [
-        "Achieving a decisive turnaround in neet 2027 master guide requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of holistic 2-year medical preparation architecture covering active ncert memorization, physics mechanics survival, and test temperament into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Mole Concept & Stoichiometry, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Biology (90 Qs / 360 marks): treat rationalized NCERT Class 11 and 12 textbooks (https://ncert.nic.in/textbook.php) as your primary constitution. Annotate margins with tricky statement flips, figure captions, data tables, and scientist names—skipping sprawling foreign encyclopedia notes that dilute recall. Test yourself via Assertion-Reason, Statement I/II, and Match-the-Following drills weekly.",
+        "Chemistry (45 Qs / 180 marks): split cleanly into NCERT-driven Inorganic (periodic trends, Chemical Bonding, Coordination, d- & f-block), mechanism-plus-reagent Organic anchored by GOC and named reactions, and formula-sheet Physical Chemistry focusing on mole ratios, kinetics, equilibrium, and electrochemistry. Physics (45 Qs / 180 marks): drop fear of multi-page calculus derivations; master crisp formula trees, dimensional checks, graph reading, and 15–20 years of NEET-tier numerical PYQs covering Mechanics, Electrodynamics, Optics, and Modern Physics (excluding deleted topics)."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "NCERT Figure Audit",
+          "detail": "Cover labels on every Biology diagram (heart valves, nephron, embryo sac, lac operon) and reproduce them cold monthly."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Physics Formula Deck",
+          "detail": "Maintain a thin A4 spiral solely for active Physics formulas, units, and common proportionality shortcuts."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Named Reagent Wall",
+          "detail": "Group Organic oxidizing, reducing, and coupling reagents side by side on two sheets for fast visual retrieval."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Building Real Exam Temperament: OMR Accuracy, Health & Realistic Cutoffs",
+      "subheading": "Aim high while building steady score buffers free of illusion.",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in neet 2027 master guide, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Cell Biology & Biomolecules,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Securing top national institutes like AIIMS or premier GMCs generally demands pushing comfortably into the upper 650–690+ territory depending on annual paper difficulty and category—while competitive state government seats across India's ~63,296 Govt MBBS quota vary widely by state domicile and shift toughness. Rather than obsessing over a single magic cutoff number, track measurable process ratios: Biology accuracy above 92%, Chemistry above 85%, Physics above 80%, and total negative marks kept under 10–12 across 180 compulsory MCQs.",
+        "Protect physical sustainability over two years: 7 hours of reliable sleep, basic hydration, modest outdoor exercise, and one honest half-day rest every fortnight prevent the late-March burnout cliff that claims huge numbers of talented early starters."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Subject-Wise Bubbling",
+          "detail": "Fill OMR circles immediately after finishing each subject block (or page) rather than leaving 180 bubbles for the final ten minutes."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Mistake Notebook Core",
+          "detail": "Review wrong MCQs every seventh day; fixing recurring errors compounds score far faster than chasing brand-new question banks."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Monitor Official Portals",
+          "detail": "Rely solely on https://neet.nta.nic.in/ and https://www.nmc.org.in/ for official syllabus, registration, and exam date confirmations."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding neet 2027 master guide for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in NEET 2027 Master Guide?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is NEET UG 2027 still 200 minutes long with optional Section B questions?",
+      "answer": "No. Prepare strictly for the compulsory 180-minute format: 180 mandatory MCQs (Biology 90, Chemistry 45, Physics 45), 720 total marks, +4/-1 marking, with zero Section B choice and no extra 20-minute buffer."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Are NCERT textbooks alone enough for 330+ in Biology?",
+      "answer": "For almost every recent NEET exam, yes—provided you read every line, table, diagram caption, summary box, and supplementary example actively, paired with high-quality Assertion-Reason and Statement-based MCQ practice."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Should a NEET 2027 student solve JEE Main PYQs for Physics?",
+      "answer": "Selectively, yes—easy-to-moderate JEE Main Physics PYQs from active syllabus chapters (skipping deleted units) build sharp calculation confidence and cushion you when NEET throws a tougher numerical set."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How many hours per day should a Class 11–12 NEET aspirant realistically study?",
+      "answer": "Outside coaching/school lectures, 4.5 to 6 focused self-study hours on weekdays and 8 to 9 hours on weekends—sustained calmly across two years with solid sleep—outperform erratic 14-hour burnout bursts."
     }
   ],
   "relatedLinks": [

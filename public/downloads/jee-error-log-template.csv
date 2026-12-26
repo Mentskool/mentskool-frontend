@@ -1,0 +1,21 @@
+Date,Test / Source,Subject,Chapter,Question No.,Your Answer,Correct Answer,Error Category (Concept/Formula/Calculation/Silly/Time-Pressure/Guess),Root Cause / Trap Note,Guardrail Rule,Re-Attempt Date (Day +7),Re-Attempt Status (Pending/Solved)
+2026-12-26,Sample - JEE Main Mock 01,Physics,Electrostatics,Q14,C,B,Silly,"Converted cm to m on radius but forgot to square factor 10^-2","Always underline units and write SI conversion before squaring",2027-01-02,Pending
+2026-12-26,Sample - JEE Main Mock 01,Chemistry,Electrochemistry,Q38,1.25,1.24,Calculation,"Rounded Nernst log factor early instead of using exact fraction","Keep 0.059/n exact until final step",2027-01-02,Pending
+2026-12-26,Sample - JEE Main Mock 01,Maths,Definite Integration,Q62,Skipped,A,Concept,"Did not spot King's property f(a+b-x) symmetry","Test a+b-x substitution in first 15 seconds on [a,b] integrals",2027-01-02,Pending
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,

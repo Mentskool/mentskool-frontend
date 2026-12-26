@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Organic Chemistry Reaction Mechanisms for JEE Advanced: Complete Attack Guide | Mentskool",
-  description: "Master electrophilic and nucleophilic attack pathways, rearrangement stability, stereochemistry, and multi-step synthesis for JEE Advanced Organic Chemistry.",
-  keywords: ["organic chemistry mechanisms for jee advanced", "how to master organic chemistry for iit jee", "carbocation rearrangements jee advanced", "stereochemistry in organic reactions jee", "named reactions organic chemistry notes jee", "sn1 sn2 e1 e2 mechanism comparison jee"],
-  alternates: {
-    canonical: "https://mentskool.com/organic-chemistry-mechanisms-for-jee-advanced",
+  "title": "Organic Chemistry Reaction Mechanisms for JEE Advanced",
+  "description": "Master electrophilic and nucleophilic attack pathways, rearrangement stability, stereochemistry, and multi-step synthesis for JEE Advanced Organic Chemistry.",
+  "keywords": [
+    "organic chemistry mechanisms for jee advanced",
+    "how to master organic chemistry for iit jee",
+    "carbocation rearrangements jee advanced",
+    "stereochemistry in organic reactions jee",
+    "named reactions organic chemistry notes jee",
+    "sn1 sn2 e1 e2 mechanism comparison jee"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/organic-chemistry-mechanisms-for-jee-advanced"
   },
-  openGraph: {
-    title: "Organic Chemistry Reaction Mechanisms for JEE Advanced: Complete Attack Guide | Mentskool",
-    description: "Master electrophilic and nucleophilic attack pathways, rearrangement stability, stereochemistry, and multi-step synthesis for JEE Advanced Organic Chemistry.",
-    url: "https://mentskool.com/organic-chemistry-mechanisms-for-jee-advanced",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Organic Chemistry Reaction Mechanisms for JEE Advanced",
+    "description": "Master electrophilic and nucleophilic attack pathways, rearrangement stability, stereochemistry, and multi-step synthesis for JEE Advanced Organic Chemistry.",
+    "url": "https://mentskool.com/organic-chemistry-mechanisms-for-jee-advanced",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Mechanistic Mastery Guide",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Advanced Organic Chemistry: The Mechanistic Mastery Guide"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "organic-chemistry-mechanisms-for-jee-advanced",
   "breadcrumbLabel": "Organic Reaction Mechanisms",
   "examFocus": "JEE",
-  "metaTitle": "Organic Chemistry Reaction Mechanisms for JEE Advanced: Complete Attack Guide | Mentskool",
+  "metaTitle": "Organic Chemistry Reaction Mechanisms for JEE Advanced",
   "metaDescription": "Master electrophilic and nucleophilic attack pathways, rearrangement stability, stereochemistry, and multi-step synthesis for JEE Advanced Organic Chemistry.",
   "keywords": [
     "organic chemistry mechanisms for jee advanced",
@@ -293,6 +300,18 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 JEE Mentorship Call",
       "href": "/book-1-on-1-jee-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JEE Advanced Official Website",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official JEE Advanced information brochure, past papers, and eligibility rules."
+    },
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

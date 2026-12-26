@@ -6,281 +6,184 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main January Attempt: The 30-Day High-Yield Revision Timetable & Daily Problem Quotas | Mentskool",
-  description: "How to structure your final 30 days before JEE Main Session 1. Focus on high-weightage chapters, memorize inorganic tables, and solve 2 full mocks weekly i",
-  keywords: ["jee main january attempt 30 day revision timetable", "jee main january attempt 30 day revision timetable 2027", "jee main january attempt 30 day revision timetable", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-january-attempt-30-day-revision-timetable",
+  "title": "JEE Main January Attempt: 30-Day Revision Timetable",
+  "description": "30-day timetable for JEE Main 2027 Session 1 (Jan 20-28). Weekly high-yield revision blocks, daily problem quotas, CBT mocks, and deleted-unit guards.",
+  "keywords": [
+    "jee main january attempt 30 day revision timetable",
+    "jee main january attempt 30 day revision timetable 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-january-attempt-30-day-revision-timetable"
   },
-  openGraph: {
-    title: "JEE Main January Attempt: The 30-Day High-Yield Revision Timetable & Daily Problem Quotas | Mentskool",
-    description: "How to structure your final 30 days before JEE Main Session 1. Focus on high-weightage chapters, memorize inorganic tables, and solve 2 full mocks weekly i",
-    url: "https://mentskool.com/jee-main-january-attempt-30-day-revision-timetable",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main January Attempt: 30-Day Revision Timetable",
+    "description": "30-day timetable for JEE Main 2027 Session 1 (Jan 20-28). Weekly high-yield revision blocks, daily problem quotas, CBT mocks, and deleted-unit guards.",
+    "url": "https://mentskool.com/jee-main-january-attempt-30-day-revision-timetable",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "January Attempt 30-Day Revision",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main January Attempt: The 30-Day High-Yield Revision Timetable & Daily Problem Quotas"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-january-attempt-30-day-revision-timetable",
   "breadcrumbLabel": "January Attempt 30-Day Revision",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main January Attempt: The 30-Day High-Yield Revision Timetable & Daily Problem Quotas | Mentskool",
-  "metaDescription": "How to structure your final 30 days before JEE Main Session 1. Focus on high-weightage chapters, memorize inorganic tables, and solve 2 full mocks weekly i",
+  "metaTitle": "JEE Main January Attempt: 30-Day Revision Timetable",
+  "metaDescription": "30-day timetable for JEE Main 2027 Session 1 (Jan 20-28). Weekly high-yield revision blocks, daily problem quotas, CBT mocks, and deleted-unit guards.",
   "keywords": [
     "jee main january attempt 30 day revision timetable",
     "jee main january attempt 30 day revision timetable 2027",
-    "jee main january attempt 30 day revision timetable",
     "1 on 1 jee mentorship call",
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Session 1 Countdown \u2022 High-Yield Revision",
+  "badgeText": "Session 1 Countdown • High-Yield Revision",
   "h1Prefix": "JEE Main January Attempt:",
   "h1Highlight": "The 30-Day High-Yield Revision Timetable & Daily Problem Quotas",
   "heroDescription": "How to structure your final 30 days before JEE Main Session 1. Focus on high-weightage chapters, memorize inorganic tables, and solve 2 full mocks weekly in official CBT slots.",
   "serviceTitle": "1:1 January Attempt 30-Day Revision Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "How to structure your final 30 days before JEE Main Session 1. Focus on high-weightage chapters, memorize inorganic tables, and solve 2 full mocks weekly in official CBT slots.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Session 1 Dates",
+      "value": "Jan 20-28",
+      "hint": "2027; city slip Dec 30, card Jan 13"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Weekly Mock Cadence",
+      "value": "2-3 Mocks",
+      "hint": "Alternate days in final stretch"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Daily Problem Quota",
+      "value": "55-70 Qs",
+      "hint": "Timed PYQs + error retests"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Exam Format Guard",
+      "value": "75 Comp.",
+      "hint": "20 MCQ + 5 num/subj, no choice"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in January Attempt 30-Day Revision",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting january attempt 30-day revision are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering january attempt 30-day revision requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Structuring Your Final Month Toward Session 1 Without Chasing Perfection",
+  "overviewIntro": "With JEE Main 2027 Session 1 arriving January 20–28, the final thirty days demand ruthless return-on-investment. Thick new textbooks belong firmly back on the shelf; every single day now balances crisp active recall across high-weightage chapters, steady PYQ quotas, and official-slot CBT mock calibration.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in January Attempt 30-Day Revision."
+      "title": "Focus on Active High-Yield",
+      "detail": "Prioritize Modern Physics, Electrostatics, Current, Optics, GOC, Coordination, Bonding, Vectors/3D, Matrices, and Sequences."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in January Attempt 30-Day Revision is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Drop Deleted Baggage",
+      "detail": "Zero hours on Communication Systems, transistors, potentiometer, Davisson-Germer, States of Matter, s-Block, Hydrogen, Surface Chem, Polymers, or Metallurgy."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Respect Compulsory Numericals",
+      "detail": "Include 10–15 non-calculator numericals daily so rounding and precision stay sharp with zero 5-of-10 choice buffer."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Keep Session 2 Perspective",
+      "detail": "Session 2 registration runs Jan 5–Feb 3 for Apr 2–7 exams—letting you execute Session 1 boldly instead of frozen by fear."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in January Attempt 30-Day Revision.",
-      "deliverables": [
-        "Itemized diagnostic report for January Attempt 30-Day Revision",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in January Attempt 30-Day Revision without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Revision Timetable",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in January Attempt 30-Day Revision."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing January Attempt 30-Day Revision: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Weeks 1 & 2: Consolidate High-Weightage Chapters and NCERT Core",
+      "subheading": "Converting shaky familiarity into reliable fast-harvest +4 marks",
       "paragraphs": [
-        "When students and parents face challenges surrounding january attempt 30-day revision, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Days 1–7 (Foundational Lock): Split mornings between active NCERT Chemistry sweeps (Periodic Trends, Bonding, d/f-Block, Biomolecules, Coordination) and short-note Physics recall (Kinematics, Thermo, Gravitation, SHM, Sound). Target 55–65 timed problems daily pulled from 2022–2026 JEE Main PYQs. Run two full-length CBT mocks across the week solely inside official 9–12 / 3–6 slots to diagnose top leaking chapters early.",
+        "Days 8–14 (Heavy Class 12 Push): Lock Modern Physics, Semiconductors (basic diodes/gates—skip transistors!), Ray/Wave Optics, Electrostatics, and Magnetism alongside Organic named reactions/distinguishing tests. Keep Maths realistic and high-accuracy: target daily twenty-item drills spanning Vectors & 3D, Matrices/Determinants, Sequences, Definite Integration, and Differential Equations. Add two more analyzed mocks and download your city slip on December 30."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Daily 3-Subject Balance",
+          "detail": "Touch Physics, Chemistry, and Maths every single day so no subject goes cold across a full week."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix january attempt 30-day revision until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "1-Line Error Harvest",
+          "detail": "Convert every missed PYQ into one terse rule inside your mistake notebook for fast final-week skimming."
         },
         {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Skip Brand-New Monsters",
+          "detail": "Never start giant untouched chapters like Rotational Mechanics from scratch inside Week 2."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Weeks 3 & 4: CBT Simulation, Error Surgery, and Smart Taper",
+      "subheading": "Peaking calmly around January 20 rather than arriving mentally drained",
       "paragraphs": [
-        "Achieving a decisive breakthrough in january attempt 30-day revision requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Days 15–22 (Peak Mock Simulation): Step up to alternate-day full 180-minute mocks (three to four papers across eight days) mirroring your exact admit-card shift once released around January 13. Spend afternoons exclusively dissecting lost marks, re-solving misses completely blind, and patching repeating arithmetic traps inside the 5 compulsory numericals per subject. Reserve short morning bursts for Inorganic color/exception tables.",
+        "Days 23–30 (Precision Taper & Sleep Lock): Stop heavy new mock exhaustion 48 hours prior to your allotted shift. Switch solely to skimming your handwritten short notes, NCERT highlighted lines, and Red-flagged error logs across quiet five-to-six-hour days. Safeguard 7.5–8 hours of deep sleep nightly, pack exam documents cleanly, and walk into your shift rested."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Mock + Rest Rhythm",
+          "detail": "Alternate testing and deep analysis days to prevent careless fatigue spirals right before exam week."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
+          "title": "Numerical Precision Check",
+          "detail": "Audit rounding rules, unit prefixes, and minus signs on every practice numerical explicitly."
         },
         {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Protect Final 48 Hours",
+          "detail": "Zero full-length timed mocks directly on the day before your exam—calm confidence beats exhausted cramming."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Realistic Daily Problem Quota Schedule (8.5–9 Hours Clean)",
+      "subheading": "Simple repeatable clock matching actual exam stamina",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to january attempt 30-day revision, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Morning Block (7:30–8:45 AM): Pure NCERT Chemistry active recall + fifteen quick Organic/Inorganic PYQs. Exam-Slot Block (9:00 AM–12:00 PM): Full CBT mock on alternate days, OR 35–40 timed mixed Physics/Maths PYQs with quadrant rough-sheet formatting on non-mock days. Midday pause: calm lunch, zero reels, brief rest.",
+        "Afternoon Block (2:30–5:30 PM): Full blind mock autopsy & spreadsheet logging on test days, OR revising two weak chapters plus fifteen numerical precision drills on non-mock days. Evening close (6:45–8:45 PM): Light Maths formula recall, revisiting seven-day-old error-log stars, and listing tomorrow's first two actions before winding down by 10:30 PM."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Quota Flexibility Rule",
+          "detail": "Quality beats hitting 70 rushed items—fifty carefully analyzed PYQs outscore eighty blindly checked keys."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
+          "title": "Track Rolling Accuracy",
+          "detail": "Celebrate pushing accuracy past 85 percent; it drives steady 95–99%ile scores faster than reckless attempt inflation."
         },
         {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Official Portal Checks",
+          "detail": "Download slips and advisories solely from jeemain.nta.nic.in and verify Session 2 window (Jan 5–Feb 3) once free."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in January Attempt 30-Day Revision."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with January Attempt 30-Day Revision?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in January Attempt 30-Day Revision, and builds a personalized daily timetable."
+      "question": "Can I finish every single chapter in the syllabus during a 30-day January revision sprint?",
+      "answer": "Only if most chapters were already completed once. If gaps remain, prioritize high-frequency active units (Modern Physics, Optics, Bonding, GOC, Coordination, Vectors/3D, Matrices) cleanly—mastering 75% solidly yields far higher marks than skimming 100% vaguely."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "How many full mocks should I take in the final 30 days before Session 1?",
+      "answer": "Around eight to ten well-analyzed full CBT mocks—roughly two per week early, shifting to alternate days mid-stretch, then stopping forty-eight hours before your real shift—hits the sweet spot without burning focus."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Should I spend time revising deleted syllabus chapters 'just in case'?",
+      "answer": "No. Rely directly on the official NTA JEE Main 2027 syllabus PDF at jeemain.nta.nic.in. Putting precious final-month hours into deleted units like Polymers, s-Block, Surface Chemistry, or Communication Systems wastes scarce revision capacity."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "When is the JEE Main 2027 Session 2 registration window?",
+      "answer": "Registration for Session 2 (exams April 2–7, 2027) is scheduled from January 5 to February 3, 2027. Complete the form calmly between revision blocks so you hold both attempts ready without deadline panic."
     }
   ],
   "relatedLinks": [
@@ -301,7 +204,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

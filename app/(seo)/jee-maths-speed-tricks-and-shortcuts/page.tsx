@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC3Extensions } from "@/lib/seo/extensions/batchC3";
 
 export const metadata: Metadata = {
-  title: "JEE Maths Speed Tricks & Shortcuts: Option Elimination, Graphing & Series Hacks",
+  title: "JEE Maths Speed Tricks & Shortcuts",
   description:
     "Master high-velocity JEE Maths speed tricks. Learn option elimination via value substitution, graphical intersection root finding, Taylor series limits, and coordinate geometry shortcuts used by 99-percentile scorers.",
-  keywords: [
-    "jee maths speed tricks",
-    "jee maths shortcuts",
-    "option elimination tricks jee",
-    "maths value substitution method",
-    "taylor series shortcuts limits jee",
-    "how to solve jee maths faster",
-    "jee advanced mathematics hacks",
-  ],
+  keywords: ["jee maths speed tricks", "jee maths shortcuts", "option elimination tricks jee", "maths value substitution method", "taylor series shortcuts limits jee", "how to solve jee maths faster", "jee advanced mathematics hacks"],
   alternates: {
     canonical: "https://mentskool.com/jee-maths-speed-tricks-and-shortcuts",
   },

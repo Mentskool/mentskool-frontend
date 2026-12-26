@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-rough-sheet-usage-strategy-during-exam",
   "breadcrumbLabel": "JEE Main Rough Sheet Strategy",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Rough Sheet Usage Strategy: Stop Silly Mistakes & Save 12 Minutes",
+  "metaTitle": "JEE Main Rough Sheet Usage Strategy",
   "metaDescription": "Messy rough work causes sign errors and lost steps in JEE Main. Learn the 4-quadrant rough sheet system toppers use to cut calculation errors.",
   "keywords": [
     "JEE Main rough sheet strategy",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "reduce calculation mistakes JEE"
   ],
   "h1": "JEE Main Rough Sheet Usage Strategy: Stop Silly Mistakes & Save 12 Minutes",
-  "readTime": "11 min read",
+  "readTime": "6 min read",
   "quickSummary": "Most 'silly mistakes' in JEE Main are not conceptual—they happen when you scribble diagonally across a crowded rough sheet and misread your own minus sign or exponent. A clean grid adds +12 to +20 marks effortlessly.",
   "sections": [
     {

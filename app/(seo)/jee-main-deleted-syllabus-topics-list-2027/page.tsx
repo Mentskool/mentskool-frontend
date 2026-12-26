@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main Deleted Syllabus Topics List 2027: What NOT to Study Across Physics, Chem & Maths | Mentskool",
-  description: "Save 100+ hours of wasted study time. Complete, verified breakdown of all chapters and sub-topics officially removed by NTA from the JEE Main examination s",
-  keywords: ["jee main deleted syllabus topics list 2027", "jee main deleted syllabus list", "jee exam strategy guide", "jee 2027 preparation plan", "jee 1 on 1 mentor call", "jee topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-deleted-syllabus-topics-list-2027",
+  "title": "JEE Main Deleted Syllabus Topics List 2027",
+  "description": "Exact JEE Main 2027 deleted syllabus topics list across Physics, Chemistry, and Maths so you stop wasting hours on removed subtopics.",
+  "keywords": [
+    "jee main deleted syllabus topics list 2027",
+    "jee main deleted syllabus list",
+    "jee exam strategy guide",
+    "jee 2027 preparation plan",
+    "jee 1 on 1 mentor call",
+    "jee topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-deleted-syllabus-topics-list-2027"
   },
-  openGraph: {
-    title: "JEE Main Deleted Syllabus Topics List 2027: What NOT to Study Across Physics, Chem & Maths | Mentskool",
-    description: "Save 100+ hours of wasted study time. Complete, verified breakdown of all chapters and sub-topics officially removed by NTA from the JEE Main examination s",
-    url: "https://mentskool.com/jee-main-deleted-syllabus-topics-list-2027",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main Deleted Syllabus Topics List 2027",
+    "description": "Exact JEE Main 2027 deleted syllabus topics list across Physics, Chemistry, and Maths so you stop wasting hours on removed subtopics.",
+    "url": "https://mentskool.com/jee-main-deleted-syllabus-topics-list-2027",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "What NOT to Study Across Physics, Chem & Maths",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main Deleted Syllabus Topics List 2027: What NOT to Study Across Physics, Chem & Maths"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-deleted-syllabus-topics-list-2027",
   "breadcrumbLabel": "JEE Main Deleted Syllabus List",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Deleted Syllabus Topics List 2027: What NOT to Study Across Physics, Chem & Maths | Mentskool",
-  "metaDescription": "Save 100+ hours of wasted study time. Complete, verified breakdown of all chapters and sub-topics officially removed by NTA from the JEE Main examination s",
+  "metaTitle": "JEE Main Deleted Syllabus Topics List 2027",
+  "metaDescription": "Exact JEE Main 2027 deleted syllabus topics list across Physics, Chemistry, and Maths so you stop wasting hours on removed subtopics.",
   "keywords": [
     "jee main deleted syllabus topics list 2027",
     "jee main deleted syllabus list",
@@ -47,235 +54,116 @@ const config: BookCallPageConfig = {
   "h1Highlight": "What NOT to Study Across Physics, Chem & Maths",
   "heroDescription": "Save 100+ hours of wasted study time. Complete, verified breakdown of all chapters and sub-topics officially removed by NTA from the JEE Main examination syllabus.",
   "serviceTitle": "1:1 JEE Main Deleted Syllabus List Strategy & Guidance Call",
-  "serviceDescription": "Review your preparation and build a personalized 30-day comeback plan with an IITian Senior Mentor.",
+  "serviceDescription": "Save 100+ hours of wasted study time. Complete, verified breakdown of all chapters and sub-topics officially removed by NTA from the JEE Main examination syllabus.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college cutoff"
+      "label": "Chem Chapters Cut",
+      "value": "8 Full",
+      "hint": "Plus heavily trimmed p-Block unit"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Physics Flagged",
+      "value": "3 Major",
+      "hint": "Comms, Davisson-Germer, transistors"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Maths Trims",
+      "value": "Subtopics",
+      "hint": "Core chapters mostly retained"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Verify Source",
+      "value": "NTA PDF",
+      "hint": "jeemain.nta.nic.in syllabus list"
     }
   ],
-  "overviewHeading": "Why Most Aspirants Struggle with JEE Main Deleted Syllabus List",
-  "overviewIntro": "In coaching institutes across India, students preparing for jee main deleted syllabus list often get overwhelmed by massive formula booklets, confusing advice, and high-pressure test series. Top rankers crack removed topics: communication systems, transistors, p-block preparation/properties, tangents in conics, and mathematical induction not by solving 500 random problems, but by following a step-by-step method: identifying the exact question patterns NTA repeats, fixing silly calculation slips, and managing time efficiently. The comparison below shows how personal 1-on-1 mentorship gives you the exact blueprint you need.",
+  "overviewHeading": "The 'Do NOT Study for JEE Main' Audit Sheet",
+  "overviewIntro": "With Session 1 kicking off January 20, 2027, every wasted evening on discarded theory directly robs practice time from compulsory 75-question scoring chapters. Use this concise subject-wise exclusion audit strictly for JEE Main—while remembering to double-check JEE Advanced separately if targeting IIT Delhi's May 23 exam.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Random Lecture Watching",
-      "detail": "Watching more video lectures rarely fixes mistakes. An IITian Senior Mentor reviews your rough work to pinpoint whether slips in Official NTA JEE Information Bulletin come from formula confusion, calculation errors, or rushing."
+      "title": "Physics Cut Specific Devices",
+      "detail": "Communication Systems, transistor/amplifier sections inside Electronic Devices, and the Davisson-Germer experiment are excluded from Mains."
     },
     {
-      "title": "Fixing the Real Obstacle",
-      "detail": "For most students, the hardest part is studying deleted chapters from old coaching modules and wasting precious revision days before exam season. Your mentor breaks this down into simple daily tasks so you know exactly what to study every morning."
+      "title": "Chemistry Dropped Pure Rote Chapters",
+      "detail": "States of Matter, Surface Chemistry, Hydrogen, s-Block, Metallurgy, Environmental Chemistry, Polymers, and Chemistry in Everyday Life are gone."
     },
     {
-      "title": "Smart Problem Solving",
-      "detail": "Instead of passively copying teacher solutions, you practice solving problems out loud with your mentor, building real exam-hall speed and confidence."
+      "title": "p-Block Was Narrowed—Not Erased",
+      "detail": "Skip tedious industrial manufacturing trivia, but retain periodic trends, electronic configurations, and core oxidation-state behaviors across Groups 13–18."
     },
     {
-      "title": "Weekly Tracking & Accountability",
-      "detail": "Without regular check-ins, study schedules quickly fall apart. Your mentor tracks your daily study hours, mock scores, and question logs every week to ensure steady improvement."
+      "title": "Maths Removed Select Proofs & Properties",
+      "detail": "Cross off mathematical induction, triangle inequality in complex numbers, and removed determinant properties while keeping calculus and algebra tight."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor reviews your recent test papers, formula sheets, and study habits to find the exact gaps in Official NTA JEE Information Bulletin and Updated NCERT Rationalized Textbooks.",
-      "deliverables": [
-        "Itemized diagnostic review of JEE Main Deleted Syllabus List",
-        "Identification of top 3 recurring error patterns",
-        "Custom daily timetable built around your most productive hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & PYQ Mastery",
-      "description": "Targeted practice of the most frequent question types in Removed topics using verified previous years' papers.",
-      "deliverables": [
-        "Mastery of high-frequency questions in Official NTA JEE Information Bulletin and Updated NCERT Rationalized Textbooks",
-        "Setting up your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Full Exam Timing & Accuracy Surgery",
-      "description": "Practicing full-length exam papers under real NTA timing rules to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Cutting down silly calculation and reading mistakes",
-        "Hitting a smooth pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision & Exam-Day Strategy",
-      "description": "Locking down high-yield formulas, short notes, and calm exam-hall tactics to ensure you score at your maximum potential.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple calming techniques for handling tough question streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Shows only your total marks and rank without explaining why you lost marks.",
-      "mentskool1on1": "Reviews your rough paper line by line to identify why you slipped in Official NTA JEE Information Bulletin."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "Rigid coaching batch schedule that leaves you behind if you get sick or have school exams.",
-      "mentskool1on1": "A completely flexible daily timetable built around your strengths and target score."
-    },
-    {
-      "aspect": "Doubt Solving",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute answer.",
-      "mentskool1on1": "Private 1-on-1 video call where your mentor walks you through the concept step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "No one checks whether you completed your daily homework or stayed on track.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Reality of JEE Main Deleted Syllabus List in Competitive Exams",
-      "subheading": "What Actually Works vs What Coaching Institutes Promise",
+      "heading": "Physics & Chemistry Exclusion Checklist",
+      "subheading": "What to pause before January 20–28 & April 2–7, 2027",
       "paragraphs": [
-        "Preparing for JEE Advanced & Main is not about solving every complex reference book available in the market. In jee main deleted syllabus list, thousands of sincere students study 10 hours a day yet see their marks stagnate because they focus on the wrong things. They get bogged down in obscure formulas while NTA examiners repeatedly ask questions based on core concepts and standard PYQ patterns.",
-        "The main problem is that studying deleted chapters from old coaching modules and wasting precious revision days before exam season. When students get stuck on Official NTA JEE Information Bulletin, they often panic and jump from one YouTube lecture to another without practicing questions on paper. In a timed examination where every single question counts toward your dream college, passive video watching will not build problem-solving speed. You need hands-on problem practice under real exam conditions.",
-        "This is where talking directly with an IITian Senior Mentor makes an enormous difference. A mentor who recently cracked the exam with an AIR < 500 can look at your test paper, show you which questions you should have skipped, and help you lock in guaranteed marks with simple, repeatable rules."
+        "In Physics, stop spending hours memorizing AM/FM modulation bandwidth formulas from Communication Systems, NPN/PNP common-emitter amplifier graphs from Electronic Devices, and diffraction angles in the Davisson-Germer experiment. Keep every retained semiconductor subtopic sharp—p-n junction behavior, forward/reverse biasing, half/full-wave rectifiers, LED, photodiode, solar cell, Zener voltage regulation, and logic gates still appear consistently.",
+        "Chemistry holds the biggest time savings. Skip full chapters on States of Matter (gaseous law derivations as a standalone unit—note ideal-gas basics still appear inside Physics KTG and Thermodynamics!), Surface Chemistry (adsorption isotherms, colloids), Hydrogen & its compounds, s-Block Elements (alkali/alkaline earth minutiae), General Principles of Isolation/Metallurgy, Environmental Chemistry, Polymers, and Chemistry in Everyday Life."
       ],
       "keyTakeaways": [
         {
-          "title": "Focus on High-Frequency Question Models",
-          "detail": "Over 70% of NTA questions follow predictable patterns from past 5 years' papers."
+          "title": "Gas Laws Overlap Caution",
+          "detail": "PV = nRT and RMS speed still show up via Physics Thermodynamics/KTG and Chemistry Equilibrium—skip only van der Waals liquefaction trivia."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of video."
+          "title": "Keep Salt Analysis Intact",
+          "detail": "Practical Chemistry identification tests (cations, anions, functional group checks, titrations) remain actively examinable despite Metallurgy's exit."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Scores",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Mathematics Subtopic Cuts (No Whole Chapters Blindly Dropped)",
+      "subheading": "Why checking individual bullet lines beats viral PDF screenshots",
       "paragraphs": [
-        "To master removed topics, you need a simple 3-part routine: Concept Check, Timed Sprints, and Mistake Logs. First, do a rapid concept check on Official NTA JEE Information Bulletin. Write down the core formulas and boundary conditions on a single sheet without looking at your notes. If you can't write it from memory, you don't truly know it yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without looking at the answer key. If you cannot figure out the method within 60 seconds, circle the question, move on, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Unlike Chemistry, Mathematics kept almost every familiar chapter name—dropping targeted subtopics inside them instead. Mathematical Induction is completely gone, and classic textbook properties of determinants (row-column manipulation identities meant for lengthy proofs) are trimmed alongside the complex-number triangle inequality.",
+        "What remains strictly non-negotiable? Matrices (adjoints, inverses, Cramer's rule/system consistency), quadratic & sequence fundamentals, binomial expansion basics, straight lines, circles, conic standard forms, full calculus, differential equations, vectors, 3D lines/planes checks per official PDF, statistics (mean/variance/standard deviation), and probability. Never skip a whole chapter just because one subtopic vanished."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you don't know the setup within 60 seconds, skip immediately. Never let one tough question steal time from easy ones."
+          "title": "Mark Pre-2024 PYQs Before Timing",
+          "detail": "Label obsolete questions in older 5-year chapterwise books with an 'X' so you never misjudge your real speed."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Download Live NCERTs for Clarity",
+          "detail": "Cross-check ambiguous paragraphs free on ncert.nic.in/textbook.php before ignoring borderline concepts."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Separate Warning for JEE Advanced & State Board Students",
+      "subheading": "Store deleted notes neatly instead of binning them",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you don't have a clear strategy. When taking JEE Advanced & Main, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve the standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle the longer questions if time permits. This ensures you never miss out on easy marks.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
-        },
-        {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking JEE Advanced & Main is about daily consistency, not pulling all-nighters. To master jee main deleted syllabus list while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your IITian Senior Mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
-        }
+        "Deleting chapters from JEE Main does not automatically erase them everywhere. IIT Delhi's JEE Advanced brochure (check jeeadv.ac.in for the official 2027 edition) historically keeps topics excluded by NTA—such as elements of Metallurgy, Surface Chemistry, and extra Physical/Inorganic details. Store those notebooks cleanly on a shelf until Session 2 wraps up.",
+        "Similarly, state-board exams may retain rationalized chapters for Class 12 finals; label board-only pages separately so you revise them strictly during February–March school prep."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with JEE Main Deleted Syllabus List?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in jee main deleted syllabus list, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "If I accidentally practiced States of Matter, was that effort completely wasted?",
+      "answer": "Not entirely—ideal gas equations, partial pressures, and kinetic energy formulas transfer directly into Physics KTG/Thermodynamics and Chemistry Chemical Equilibrium. Simply drop advanced real-gas critical constant derivations for Mains."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Do I still need to study logic gates and Zener diodes in Physics?",
+      "answer": "Yes. While transistor amplifiers exited, diodes, rectifiers, Zener characteristics, and logic gates remain active inside the retained Electronic Devices unit."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Is Mathematical Induction ever asked inside disguised MCQ options?",
+      "answer": "NTA removed Mathematical Induction from the core syllabus; direct induction proof questions do not appear, though elementary pattern intuition still helps in Sequences & Series."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "How should I handle p-Block revision in just two days?",
+      "answer": "Stick strictly to periodic trends across Groups 13–18 (atomic radius, ionization enthalpy, electronegativity, oxidation states, inert pair effect, and anomalous second-period behavior) straight from current NCERT pages."
     }
   ],
   "relatedLinks": [
@@ -290,6 +178,18 @@ const config: BookCallPageConfig = {
     {
       "label": "Free 1:1 Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
     }
   ]
 };

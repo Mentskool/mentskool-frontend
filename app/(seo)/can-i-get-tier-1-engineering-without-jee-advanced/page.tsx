@@ -6,35 +6,47 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Can I Get Tier-1 Engineering Without JEE Advanced? Top NITs, BITS & IIITs | Mentskool",
-  description: "Unpack how high JEE Main percentiles, BITSAT, and state entrance exams unlock CSE and core branches in elite institutes rivaling older IITs.",
-  keywords: ["tier 1 engineering without jee advanced", "best colleges through jee main", "bits pilani vs iit", "top nits vs lower iits", "engineering admissions without advanced"],
-  alternates: {
-    canonical: "https://mentskool.com/can-i-get-tier-1-engineering-without-jee-advanced",
+  "title": "Can I Get Tier-1 Engineering Without JEE Advanced? Top NITs",
+  "description": "Unpack how high JEE Main percentiles, BITSAT, and state entrance exams unlock CSE and core branches in elite institutes rivaling older IITs.",
+  "keywords": [
+    "tier 1 engineering without jee advanced",
+    "best colleges through jee main",
+    "bits pilani vs iit",
+    "top nits vs lower iits",
+    "engineering admissions without advanced"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/can-i-get-tier-1-engineering-without-jee-advanced"
   },
-  openGraph: {
-    title: "Can I Get Tier-1 Engineering Without JEE Advanced? Top NITs, BITS & IIITs | Mentskool",
-    description: "Unpack how high JEE Main percentiles, BITSAT, and state entrance exams unlock CSE and core branches in elite institutes rivaling older IITs.",
-    url: "https://mentskool.com/can-i-get-tier-1-engineering-without-jee-advanced",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Can I Get Tier-1 Engineering Without JEE Advanced? Top NITs",
+    "description": "Unpack how high JEE Main percentiles, BITSAT, and state entrance exams unlock CSE and core branches in elite institutes rivaling older IITs.",
+    "url": "https://mentskool.com/can-i-get-tier-1-engineering-without-jee-advanced",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Top NITs, IIITs, BITS & State Alternatives Explored",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Can I Get Tier-1 Engineering Without JEE Advanced? Top NITs, IIITs, BITS & State Alternatives Explored"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "can-i-get-tier-1-engineering-without-jee-advanced",
   "breadcrumbLabel": "Tier-1 Engineering Without JEE Advanced",
   "examFocus": "JEE",
-  "metaTitle": "Can I Get Tier-1 Engineering Without JEE Advanced? Top NITs, BITS & IIITs | Mentskool",
+  "metaTitle": "Can I Get Tier-1 Engineering Without JEE Advanced? Top NITs",
   "metaDescription": "Unpack how high JEE Main percentiles, BITSAT, and state entrance exams unlock CSE and core branches in elite institutes rivaling older IITs.",
-  "keywords": ["tier 1 engineering without jee advanced", "best colleges through jee main", "bits pilani vs iit", "top nits vs lower iits", "engineering admissions without advanced"],
+  "keywords": [
+    "tier 1 engineering without jee advanced",
+    "best colleges through jee main",
+    "bits pilani vs iit",
+    "top nits vs lower iits",
+    "engineering admissions without advanced"
+  ],
   "badgeText": "College Admissions • Elite Alternatives",
   "h1Prefix": "Can I Get Tier-1 Engineering Without JEE Advanced?",
   "h1Highlight": "Top NITs, IIITs, BITS & State Alternatives Explored",
@@ -43,248 +55,146 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Evaluate top NITs, IIIT Hyderabad, BITS Pilani, and state colleges with a senior engineering mentor.",
   "quickStats": [
     {
-      "label": "Target Score / Rank",
-      "value": "Top 1%ile / Top Med",
-      "hint": "Proven roadmap"
+      "label": "JEE Main 2027 Pattern",
+      "value": "75 Qs",
+      "hint": "20 MCQ + 5 compulsory numericals/subj"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "99%ile Score Band",
+      "value": "~170–195+",
+      "hint": "Indicative moderate shift (out of 300)"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "95%ile Score Band",
+      "value": "~115–135",
+      "hint": "Unlocks strong NIT/IIIT/GFTI branches"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Core Counseling",
+      "value": "JoSAA + CSAB",
+      "hint": "Plus BITSAT, IIITH & state portals"
     }
   ],
-  "overviewHeading": "Why Most Students Struggle with Tier-1 Engineering Without JEE Advanced",
-  "overviewIntro": "In coaching institutes across India, students dealing with tier-1 engineering college options available without clearing JEE Advanced frequently get lost in generalized advice, massive problem sheets, and confusing peer discussions. Top rankers approach tier-1 engineering college options available without clearing JEE Advanced not by brute-force memorization, but through a structured, repeatable methodology: recognizing recurring problem patterns, managing time with surgical precision, and eliminating silly mistakes. The comparison below illustrates why personal 1-on-1 mentorship with someone who has actually cracked the exam produces immediate, measurable score gains.",
+  "overviewHeading": "Elite Engineering Without Clearing JEE Advanced Is Very Real",
+  "overviewIntro": "Families sometimes treat missing IIT as the end of serious engineering ambitions. In reality, several top NITs, IIITs, BITS campuses, and state flagships deliver peer quality, research labs, alumni networks, and placement opportunities that directly compete with—and frequently surpass—newer IIT branches.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Passive Lecture Watching",
-      "detail": "Watching another 3-hour marathon lecture will not fix your test-hall slips. A senior mentor inspects your rough work sheets line-by-line to diagnose whether mistakes in NIRF Rankings, Placement Reports & JoSAA Cutoff Matrices stem from conceptual gaps, calculation errors, or time panic."
+      "title": "Top NITs & IIITs Rival Established IITs",
+      "detail": "NIT Trichy, Surathkal, Warangal, Allahabad, and IIIT Allahabad/Hyderabad attract top software, semiconductor, and core recruiters annually."
     },
     {
-      "title": "Overcoming the Primary Obstacle",
-      "detail": "The most common issue students face is believing that failing to qualify for IITs ends your career, while ignoring that NIT Trichy, IIIT Hyderabad, and BITS offer higher tech placements than lower IIT branches. Your mentor deconstructs this challenge into clear, actionable daily drills so you know exactly what to execute every morning."
+      "title": "BITSAT Rewards Speed & English/Logic",
+      "detail": "BITS Pilani, Goa, and Hyderabad run an independent merit admission with zero reservation quotas, flexible dual degrees, and zero-attendance culture."
     },
     {
-      "title": "Systematic Problem-Solving Speed",
-      "detail": "Rather than copying teacher solutions passively, you practice active problem deconstruction out loud with your mentor, mastering mapping your JEE Main percentile and BITSAT marks against proven placement, coding culture, and research opportunities under timed exam conditions."
+      "title": "State Flagships Offer High Return on Cost",
+      "detail": "DTU, NSUT, IIIT-Delhi, Jadavpur University, and COEP offer powerhouse placements at very modest public tuition fees."
     },
     {
-      "title": "Weekly Accountability & Score Tracking",
-      "detail": "Without weekly check-ins, study plans collapse into backlogs. Your mentor audits your daily question logs, mock percentiles, and revision notebooks every 7 days to keep you on track."
+      "title": "75% Rule Still Applies to NIT+ Seats",
+      "detail": "JoSAA enforces 75% board aggregate (65% SC/ST/PwD) or Top 20 percentile across 5 subjects—always safeguard boards alongside Main prep."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Diagnostic Paper Audit & Gap Identification",
-      "description": "Your mentor analyzes your recent mock papers, study routine, and rough notes to map out the exact deficiencies in NIRF Rankings, Placement Reports & JoSAA Cutoff Matrices.",
-      "deliverables": [
-        "Itemized diagnostic review of Tier-1 Engineering Without JEE Advanced",
-        "Pinpointing your top 3 recurring mistake patterns",
-        "Personalized daily timetable tailored to your peak focus hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & Pattern Mastery",
-      "description": "Focused problem-solving sprints targeting recurring questions using verified previous years' papers and exam frameworks.",
-      "deliverables": [
-        "Mastering high-yield concepts and recurring formats in NIRF Rankings, Placement Reports & JoSAA Cutoff Matrices",
-        "Setting up and organizing your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Speed Optimization & Negative Marking Control",
-      "description": "Simulating full-length test papers under strict exam conditions to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Eliminating silly calculation, reading, and unit conversion slips",
-        "Hitting a consistent solving pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision Vault & Exam-Day Strategy",
-      "description": "Consolidating core formulas, short revision notes, and exam-hall calming techniques to ensure peak performance on exam day.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple breathing and refocusing techniques for handling tough streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Gives you a total score and batch rank without diagnosing why you lost marks.",
-      "mentskool1on1": "Examines your rough sheets line by line to identify exactly why you slipped in NIRF Rankings, Placement Reports & JoSAA Cutoff Matrices."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "One rigid schedule for 150 students that leaves you behind if you miss a topic.",
-      "mentskool1on1": "A custom daily timetable built around your personal strengths, weaknesses, and target score."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video call where your mentor walks you through core concepts step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "Zero follow-up on whether you completed homework or retained previous chapters.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Practical Reality of Tier-1 Engineering Without JEE Advanced",
-      "subheading": "What Actually Drives High Ranks vs Common Coaching Myths",
+      "heading": "How Far JEE Main Alone Can Take You",
+      "subheading": "Target realistic score bands for Session 1 & Session 2",
       "paragraphs": [
-        "Preparing for national entrance exams like JEE and NEET is fundamentally an exercise in precision and consistency, not endless book collecting. When dealing with tier-1 engineering college options available without clearing JEE Advanced, thousands of sincere students study 10 to 12 hours every day yet see their test scores stagnate. They spend weeks reading heavy reference volumes while examiners repeatedly test core fundamentals, standard question templates, and clean conceptual execution.",
-        "The primary bottleneck that holds students back is believing that failing to qualify for IITs ends your career, while ignoring that NIT Trichy, IIIT Hyderabad, and BITS offer higher tech placements than lower IIT branches. When faced with difficult questions or complex mock scores, many students panic and cycle between random YouTube lectures, Telegram channels, and new books without solving problems on paper. In a timed competitive examination where every mark determines college allotment, passive video watching will never build exam-hall speed. You need active, timed problem practice under realistic exam conditions.",
-        "Connecting directly with an IITian Senior Mentor or AIIMS Doctor transforms your entire preparation trajectory. A verified mentor who recently scored in the top 1% can inspect your test papers, show you which questions to attempt first and which to skip, and help you lock in consistent marks through simple, proven protocols."
+        "JEE Main 2027 consists of 75 compulsory questions (20 MCQ + 5 compulsory numericals per subject, zero choice buffer) in 180 minutes for 300 marks. Pushing into the 99+ percentile zone—indicatively around 170–195+ on a moderate shift—opens competitive branches across premier NITs, IIITs, and top Delhi colleges (DTU/NSUT) via JoSAA and JAC Delhi.",
+        "Even in the 95–98.5 percentile bracket (roughly 115–165+ depending on shift difficulty), smart choice filling across home-state quotas, newer IIITs, core engineering branches, and CSAB Special Rounds unlocks strong public degrees without spending crores on private tuition."
       ],
       "keyTakeaways": [
         {
-          "title": "Master Predictable Question Formats",
-          "detail": "Over 70% of exam questions follow recognizable patterns from past 5 years' papers."
+          "title": "Keep Both Attempts Active",
+          "detail": "Session 1 runs Jan 20–28, 2027 and Session 2 Apr 2–7, 2027 (reg Jan 5–Feb 3); your higher NTA score counts."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of lectures."
+          "title": "Respect Home-State Quota Math",
+          "detail": "Home-state closing ranks inside your native NIT frequently relax meaningfully compared with Other-State cutoffs."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Performance",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Non-JoSAA Exams That Lead Straight to Tier-1 Campuses",
+      "subheading": "Diversify across three to four high-ROI backups",
       "paragraphs": [
-        "To truly conquer tier-1 engineering college options available without clearing JEE Advanced, you need a simple 3-part routine: Concept Verification, Timed Sprints, and Mistake Audits. First, verify your foundational concepts from NIRF Rankings, Placement Reports & JoSAA Cutoff Matrices. Write down key equations, boundary conditions, and definitions on a single blank sheet without consulting your books. If you cannot write them from memory, you do not truly own them yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without peeking at the solutions. If you cannot identify the solving pathway within 60 seconds, circle the question, move to the next one immediately, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time on exam day.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "BITS Pilani (Pilani, Goa, and Hyderabad campuses) conducts BITSAT—a faster computer-based paper adding English and Logical Reasoning. Its higher fee structure should be weighed against scholarships, practice-school industry internships, and strong startup/tech alumni networks. IIIT Hyderabad also runs UGEE (focused on research reasoning and interview) alongside a dedicated JEE Main mode.",
+        "Do not ignore premier state exams depending on eligibility: WBJEE for Jadavpur University (remarkably low tuition and strong ROI), MHT-CET for COEP Pune and VJTI, COMEDK for RVCE/BMS/MSRIT Bangalore, and JAC Delhi (using JEE Main ranks) for DTU, NSUT, and IIIT-Delhi."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you do not see the method within 60 seconds, skip immediately. Never let one difficult problem steal time from three easy ones."
+          "title": "Limit Form Overload",
+          "detail": "Pick JEE Main plus two or three focused backups rather than scattering energy across ten clashing test dates."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Train BITSAT Speed Separately",
+          "detail": "Spend two calm weeks post-boards drilling faster single-step speed and LR accuracy instead of tough Advanced proofs."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Branch vs College: Thinking Five Years Ahead",
+      "subheading": "Making mature choices beyond campus-name prestige",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you do not have a battle-tested strategy. When taking high-stakes papers, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle longer numericals or complex problems if time permits. This ensures you never leave easy marks unattempted.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Many students who barely miss JEE Advanced qualifying cutoffs (remember 2026 CRL cutoff was 92/360) agonize between a low-preference branch at a newer IIT versus Computer Science, Electronics, or Electrical at a top NIT, IIIT, or DTU. Check actual four-year coursework, active coding/robotics clubs, lab infrastructure, and median package stability before picking.",
+        "Ultimately, strong internships, open-source engineering, research publications, and interview fundamentals carry far more weight than the exam name on your entrance scorecard once your first year begins. A motivated student thriving in top NIT CSE/ECE frequently reaches the exact same engineering teams as IIT graduates."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Inspect Syllabus Before Locking",
+          "detail": "Make sure you are comfortable studying four years of your chosen branch rather than banking on uncertain branch-change rules."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking national competitive exams is about daily consistency, not pulling all-nighters. To master tier-1 engineering college options available without clearing JEE Advanced while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Use Official OR-CR Data",
+          "detail": "Verify closing ranks directly on josaa.nic.in and csab.nic.in—not anonymous coaching forum rumors."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian and AIIMS Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with Tier-1 Engineering Without JEE Advanced?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in tier-1 engineering college options available without clearing JEE Advanced, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Do software and core recruiters treat top NITs, IIITs, and BITS fairly compared with IITs?",
+      "answer": "Yes—major global tech, chip-design, fintech, and core engineering employers run campus hiring across NIT Trichy/Surathkal/Warangal, IIIT Hyderabad/Allahabad, DTU/NSUT, and all three BITS campuses on comparable roles and pay bands."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "What JEE Main percentile do I need for Computer Science in a top NIT?",
+      "answer": "For General (Other State) seats in the top five NITs, CSE usually requires roughly 99.6–99.9+ percentile; strong ECE/EE and top-10 NIT/IIIT options extend further down into the 98.5–99.5%ile zone depending on home-state and category quotas."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Does BITS Pilani require the same 75% board criteria as JoSAA?",
+      "answer": "BITS enforces its own strict PCM aggregate threshold (historically 75% aggregate in Physics, Chemistry, and Maths with at least 60% in each individual subject)—always confirm the current year's official BITSAT brochure before applying."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Should I still attempt JEE Advanced if I mostly want NIT/BITS?",
+      "answer": "If you clear the JEE Main qualifying cutoff, sitting JEE Advanced 2027 (May 23, 2027, IIT Delhi) gives valuable upside with zero downside—you can simply keep Main-based choices active concurrently during JoSAA counseling."
     }
   ],
   "relatedLinks": [
     {
-        "label": "Can I Get NIT with 80 to 85 Percentile?",
-        "href": "/can-i-get-nit-with-80-to-85-percentile"
+      "label": "Can I Get NIT with 80 to 85 Percentile?",
+      "href": "/can-i-get-nit-with-80-to-85-percentile"
     },
     {
-        "label": "CSAB Special Round Counseling Guide",
-        "href": "/csab-special-round-cutoff-and-counseling-guide"
+      "label": "CSAB Special Round Counseling Guide",
+      "href": "/csab-special-round-cutoff-and-counseling-guide"
     },
     {
-        "label": "Free 1:1 Strategy Session",
-        "href": "/free-mentorship-session"
+      "label": "Free 1:1 Strategy Session",
+      "href": "/free-mentorship-session"
     }
-]
+  ],
+  "officialResources": [
+    {
+      "label": "JEE Advanced Official Website",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official JEE Advanced information brochure, past papers, and eligibility rules."
+    }
+  ]
 };
 
 export default function Page() {

@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET 2027 Physical Chemistry Formula Vault (60/60 Marks) | Mentskool",
-  description: "The complete Physical Chemistry formula vault for NEET 2027. Master unit conversions, gas constants, equilibrium expressions, and electrochemistry equations.",
-  keywords: ["neet 2027 physical chemistry formula vault", "physical chemistry formula sheet for neet", "unit conversions in chemistry numericals", "electrochemistry formulas neet", "chemical equilibrium formula sheet neet", "score 60 in physical chemistry neet"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-chemistry-physical-chemistry-formula-vault",
+  "title": "NEET 2027 Physical Chemistry Formula Vault (60/60 Marks)",
+  "description": "The complete Physical Chemistry formula vault for NEET 2027. Master unit conversions, gas constants, equilibrium expressions, and electrochemistry equations.",
+  "keywords": [
+    "neet 2027 physical chemistry formula vault",
+    "physical chemistry formula sheet for neet",
+    "unit conversions in chemistry numericals",
+    "electrochemistry formulas neet",
+    "chemical equilibrium formula sheet neet",
+    "score 60 in physical chemistry neet"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-chemistry-physical-chemistry-formula-vault"
   },
-  openGraph: {
-    title: "NEET 2027 Physical Chemistry Formula Vault (60/60 Marks) | Mentskool",
-    description: "The complete Physical Chemistry formula vault for NEET 2027. Master unit conversions, gas constants, equilibrium expressions, and electrochemistry equations.",
-    url: "https://mentskool.com/neet-2027-chemistry-physical-chemistry-formula-vault",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET 2027 Physical Chemistry Formula Vault (60/60 Marks)",
+    "description": "The complete Physical Chemistry formula vault for NEET 2027. Master unit conversions, gas constants, equilibrium expressions, and electrochemistry equations.",
+    "url": "https://mentskool.com/neet-2027-chemistry-physical-chemistry-formula-vault",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Zero-Mistake Equation Sheet for 60/60 Marks",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET 2027 Physical Chemistry Formula Vault: The Zero-Mistake Equation Sheet for 60/60 Marks"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-2027-chemistry-physical-chemistry-formula-vault",
   "breadcrumbLabel": "Physical Chemistry Formula Vault",
   "examFocus": "NEET",
-  "metaTitle": "NEET 2027 Physical Chemistry Formula Vault (60/60 Marks) | Mentskool",
+  "metaTitle": "NEET 2027 Physical Chemistry Formula Vault (60/60 Marks)",
   "metaDescription": "The complete Physical Chemistry formula vault for NEET 2027. Master unit conversions, gas constants, equilibrium expressions, and electrochemistry equations.",
   "keywords": [
     "neet 2027 physical chemistry formula vault",
@@ -50,242 +57,113 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Master gas constant (R) values, Nernst equation calculations, and osmotic pressure formulas live with a top-scoring medical mentor.",
   "quickStats": [
     {
-      "label": "Total Equations",
-      "value": "65 Core Equations",
-      "hint": "Across 6 Physical Chem chapters"
+      "label": "Expected Weightage",
+      "value": "14–16 Qs",
+      "hint": "56–64 marks in Chemistry (180)"
     },
     {
-      "label": "Unit Conversion Rules",
-      "value": "10 Crucial Rules",
-      "hint": "atm to Pa, cal to J, L to m3"
+      "label": "NEET 2027 Format",
+      "value": "180 Compulsory",
+      "hint": "180 min, 45 Chem Qs, +4 / -1"
     },
     {
-      "label": "Solving Speed",
-      "value": "50s / Question",
-      "hint": "Fast formula execution"
+      "label": "Top Score Leak",
+      "value": "Unit Mismatch",
+      "hint": "J vs L·atm, °C vs K, g vs kg"
     },
     {
-      "label": "Accuracy Rate",
-      "value": "95%+",
-      "hint": "Eliminates calculation slips"
+      "label": "Deleted Chapters",
+      "value": "Excluded",
+      "hint": "No States of Matter or Surface Chem"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Physical Chemistry Formula Vault",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with physical chemistry formula vault are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that rigorous unit consistency, universal gas constant conversions, logarithmic acid-base calculations, and colligative property formulas requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Every Active Physical Chemistry Equation Paired With Its Exact SI Unit",
+  "overviewIntro": "NEET 2027 tests 45 compulsory Chemistry questions inside a 180-minute, 180-question paper (no optional Section B, no 200-minute buffer). Active Physical Chemistry contributes roughly 14 to 16 questions—nearly all single-formula plugs. Students rarely forget the formula; they lose +4 and take -1 by plugging R = 0.0821 into a ΔG equation needing Joules, or forgetting van 't Hoff factor i for CaCl₂. Remember States of Matter and Surface Chemistry are deleted from NTA's current syllabus, so build your vault strictly around the six active chapters below.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Equilibrium & Thermodynamics chapters stem from concept failure or calculation slips."
+      "title": "Gas Constant R Selection Matrix",
+      "detail": "8.314 J·mol⁻¹K⁻¹ (ΔG, Arrhenius, E_cell), 0.0821 L·atm·mol⁻¹K⁻¹ (π, Kp-Kc in atm), 0.0831 L·bar·mol⁻¹K⁻¹ (bar), 2 cal·mol⁻¹K⁻¹."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is plugging r = 8.314 j/k-mol into an equation that requires r = 0.0821 l-atm/k-mol, losing 5 marks on a simple problem. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Thermodynamics Sign Discipline",
+      "detail": "IUPAC convention uses ΔU = q + w; work done BY gas is negative (−P_ext ΔV). Check Δn_g = n_products(g) − n_reactants(g)."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Solutions & Electrochemistry Multipliers",
+      "detail": "Always multiply colligative formulas by van 't Hoff i; remember E_cell uses 0.0591/n at 298 K and ΔG° = −nFE°."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Kinetics Half-Life Invariance",
+      "detail": "Zero-order t₁/₂ = [A]₀/2k scales with initial amount; first-order t₁/₂ = 0.693/k is strictly concentration-independent."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Equilibrium & Thermodynamics chapters and Gas laws notes.",
-      "deliverables": [
-        "Itemized diagnostic audit of Physical Chemistry Formula Vault",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Rigorous unit consistency, universal gas constant conversions, logarithmic acid-base calculations, and colligative property formulas.",
-      "deliverables": [
-        "Mastery of core concepts in Equilibrium & Thermodynamics chapters and Gas laws notes",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Physical Chemistry Formula Vault",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Equilibrium & Thermodynamics chapters and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Physical Chemistry Formula Vault: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Stoichiometry, Thermodynamics & Equilibrium: Formula-Plus-Unit Sheet",
+      "subheading": "Lock down constants and sign rules before writing a single number",
       "paragraphs": [
-        "When students and parents confront challenges around physical chemistry formula vault, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by plugging r = 8.314 j/k-mol into an equation that requires r = 0.0821 l-atm/k-mol, losing 5 marks on a simple problem.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Equilibrium & Thermodynamics chapters, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "In Mole Concept & Redox, anchor everything on three ratios: n = w/M = N/N_A (6.022×10²³), Molarity M = n / V(L), and Molality m = n / W_solvent(kg). Keep the conversion M₁V₁ = M₂V₂ exclusively for dilutions, and switch to n₁M₁V₁ = n₂M₂V₂ when balancing acid-base neutralisations or KMnO₄ titrations (n-factor 5 in acidic, 3 in neutral, 1 in strongly basic medium). For percentage purity and limiting reagent prompts, divide given moles by stoichiometric coefficient—the smaller quotient governs product yield.",
+        "In Thermodynamics, anchor ΔU = q + w, ΔH = ΔU + Δn_g RT (with T in Kelvin and R in kJ/mol·K = 8.314×10⁻³ when ΔH is in kJ!), and ΔG = ΔH − TΔS (convert ΔS from J·mol⁻¹K⁻¹ to kJ·mol⁻¹K⁻¹ by ÷1000 before subtracting!). Spontaneity requires ΔG < 0; at equilibrium ΔG° = −2.303 RT log₁₀ K. In Equilibrium, use Kp = Kc(RT)^(Δn_g) with R = 0.0821 (atm) or 0.0831 (bar). For weak acids, [H⁺] ≈ √(K_a·C) when α < 0.05; for buffers, Henderson-Hasselbalch reads pH = pK_a + log([Salt]/[Acid]). For sparingly soluble salts of type A_x B_y, K_sp = x^x y^y s^(x+y)—remember AgCl gives s², PbCl₂ gives 4s³, and Ca₃(PO₄)₂ gives 108s⁵."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "1 L·atm = 101.3 J trap",
+          "detail": "When calculating w = −PΔV in litres and atmospheres, multiply by 101.3 to convert your answer into Joules."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve physical chemistry formula vault until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "kJ vs J mismatch",
+          "detail": "NCERT prints ΔH in kJ/mol and ΔS in J/mol·K on the exact same line—divide ΔS by 1000 every single time."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Solid exclusion rule",
+          "detail": "Pure solids and pure liquids take activity = 1 and never enter Δn_g, Q, Kp, or Kc."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Solutions, Electrochemistry & Kinetics: Zero-Slip Equation Checklists",
+      "subheading": "Class 12 physical chapters where every number converts straight to marks",
       "paragraphs": [
-        "Achieving a decisive turnaround in physical chemistry formula vault requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of rigorous unit consistency, universal gas constant conversions, logarithmic acid-base calculations, and colligative property formulas into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Gas laws notes, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "In Solutions, vapour pressure lowering obeys (P° − P_s)/P° = i·X_solute (exact) ≈ i·n_solute/n_solvent (dilute only). Elevation in boiling point is ΔT_b = i K_b m, depression in freezing point is ΔT_f = i K_f m, and osmotic pressure is π = iCRT (C in mol/L, T in K, R = 0.0821 L·atm·mol⁻¹K⁻¹). For association, i = 1 − α + α/n; for dissociation, i = 1 + (n − 1)α. Watch out for K₄[Fe(CN)₆], which dissociates into 5 ions (4 K⁺ + 1 complex anion), NOT 11.",
+        "In Electrochemistry, Nernst at 298 K writes E_cell = E°_cell − (0.0591/n) log₁₀ Q. Conductivity κ = (1/R)(l/A) in S·cm⁻¹, and molar conductivity Λ_m = (κ × 1000) / M in S·cm²·mol⁻¹ (use ×1000 ONLY when κ is in S·cm⁻¹ and M in mol/L; if κ is in S·m⁻¹, use κ/(1000M)). Faraday's first law gives w = (E_eq × I × t) / 96500 with time t strictly in seconds. In Chemical Kinetics, zero-order obeys [A] = [A]₀ − kt with unit mol·L⁻¹s⁻¹; first-order obeys k = (2.303/t) log₁₀([A]₀/[A]) with unit s⁻¹. Memorise 2.303 × log₁₀ 2 ≈ 0.693, 99% completion = 6.64 t₁/₂, and 99.9% completion = 10 t₁/₂. For Arrhenius, log₁₀(k₂/k₁) = (E_a / 2.303R)(1/T₁ − 1/T₂), keeping E_a in Joules if R = 8.314."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Λ_m unit toggle",
+          "detail": "κ in S·cm⁻¹ → (κ × 1000)/M gives S·cm²·mol⁻¹; κ in S·m⁻¹ → κ/(1000M) gives S·m²·mol⁻¹."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "First-order 99.9% shortcut",
+          "detail": "Time for 99.9% reaction is almost exactly 10 half-lives (2¹⁰ = 1024 ≈ 1000), saving full log division."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
-        }
-      ]
-    },
-    {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
-      "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in physical chemistry formula vault, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Equilibrium & Thermodynamics chapters,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
-        },
-        {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Ionic solid n-count",
+          "detail": "Check coordination brackets before splitting salts: [Co(NH₃)₅Cl]Cl₂ yields 3 ions, never 7."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding physical chemistry formula vault for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Physical Chemistry Formula Vault?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Should I still memorize Van der Waals constants and adsorption isotherms?",
+      "answer": "No. States of Matter (including real-gas compressibility) and Surface Chemistry (Freundlich/Langmuir isotherms, colloids) are deleted from the current NTA NEET syllabus. Focus that formula energy on Solutions, Electrochemistry, Kinetics, Thermodynamics, and Equilibrium."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "When should I use R = 0.0821 versus R = 0.0831?",
+      "answer": "Use 0.0821 L·atm·mol⁻¹K⁻¹ when pressure is given in atmospheres (atm) and 0.0831 L·bar·mol⁻¹K⁻¹ when pressure is given in bar. For energy equations (ΔG, Arrhenius, ΔH–ΔU), switch to 8.314 J·mol⁻¹K⁻¹ or 2 cal·mol⁻¹K⁻¹."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Why is the answer key sometimes slightly off when I use 0.06 instead of 0.0591 in Nernst?",
+      "answer": "Using 0.06 works cleanly for MCQs whose options are separated by ≥0.05 V. If two options sit within 0.01 V of each other—such as 1.04 V vs 1.05 V—switch to 0.059 for that final subtraction."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How do I revise this entire Physical Chemistry vault before NEET 2027?",
+      "answer": "Write every equation plus its SI unit column on two A4 sheets, cover the units column, and test yourself 15 minutes every Sunday before your full mock. Pairing each formula with a single standard NEET PYQ locks recall under timer pressure."
     }
   ],
   "relatedLinks": [
@@ -304,6 +182,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

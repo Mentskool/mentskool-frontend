@@ -6,35 +6,47 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Parents' Guide to NEET Scorecard & Seat Allotment | Mentskool",
-  description: "Step-by-step explanation for parents on reading NEET-UG scorecards, assessing realistic college prospects, avoiding private college counseling scams, and supporting their child.",
-  keywords: ["parents guide neet scorecard", "neet all india rank vs state rank", "realistic cutoff for government mbbs parents", "neet counseling fraud prevention", "supporting child with low neet score"],
-  alternates: {
-    canonical: "https://mentskool.com/parents-guide-to-neet-scorecard-and-seat-allotment",
+  "title": "Parents' Guide to NEET Scorecard & Seat Allotment",
+  "description": "Parents' guide to reading NEET-UG scorecards, AIQ vs 85% state quota allotment, MCC 2026 closing ranks, and avoiding private counseling scams.",
+  "keywords": [
+    "parents guide neet scorecard",
+    "neet all india rank vs state rank",
+    "realistic cutoff for government mbbs parents",
+    "neet counseling fraud prevention",
+    "supporting child with low neet score"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/parents-guide-to-neet-scorecard-and-seat-allotment"
   },
-  openGraph: {
-    title: "Parents' Guide to NEET Scorecard & Seat Allotment | Mentskool",
-    description: "Step-by-step explanation for parents on reading NEET-UG scorecards, assessing realistic college prospects, avoiding private college counseling scams, and supporting their child.",
-    url: "https://mentskool.com/parents-guide-to-neet-scorecard-and-seat-allotment",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Parents' Guide to NEET Scorecard & Seat Allotment",
+    "description": "Parents' guide to reading NEET-UG scorecards, AIQ vs 85% state quota allotment, MCC 2026 closing ranks, and avoiding private counseling scams.",
+    "url": "https://mentskool.com/parents-guide-to-neet-scorecard-and-seat-allotment",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "AIQ vs State Quota, Category Merit & Cutoff Realities",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Parents' Guide to NEET Scorecard & Allotment: AIQ vs State Quota, Category Merit & Cutoff Realities"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "parents-guide-to-neet-scorecard-and-seat-allotment",
   "breadcrumbLabel": "Parents' Guide to NEET Scorecard",
   "examFocus": "NEET",
-  "metaTitle": "Parents' Guide to NEET Scorecard & Seat Allotment | Mentskool",
-  "metaDescription": "Step-by-step explanation for parents on reading NEET-UG scorecards, assessing realistic college prospects, avoiding private college counseling scams, and supporting their child.",
-  "keywords": ["parents guide neet scorecard", "neet all india rank vs state rank", "realistic cutoff for government mbbs parents", "neet counseling fraud prevention", "supporting child with low neet score"],
+  "metaTitle": "Parents' Guide to NEET Scorecard & Seat Allotment",
+  "metaDescription": "Parents' guide to reading NEET-UG scorecards, AIQ vs 85% state quota allotment, MCC 2026 closing ranks, and avoiding private counseling scams.",
+  "keywords": [
+    "parents guide neet scorecard",
+    "neet all india rank vs state rank",
+    "realistic cutoff for government mbbs parents",
+    "neet counseling fraud prevention",
+    "supporting child with low neet score"
+  ],
   "badgeText": "Parents Guide • NEET Counseling Explained",
   "h1Prefix": "Parents' Guide to NEET Scorecard & Allotment:",
   "h1Highlight": "AIQ vs State Quota, Category Merit & Cutoff Realities",
@@ -43,248 +55,146 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Review your child's NEET score, state quota chances, and legitimate medical college pathways with a doctor.",
   "quickStats": [
     {
-      "label": "Target Score / Rank",
-      "value": "Top 1%ile / Top Med",
-      "hint": "Proven roadmap"
+      "label": "Total MBBS Seats",
+      "value": "~1,36,939",
+      "hint": "~63,296 Govt across India"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "NEET UG 2027 Format",
+      "value": "180 Qs / 720 Marks",
+      "hint": "180 min; all compulsory MCQs"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "AIQ vs State Split",
+      "value": "15% / 85%",
+      "hint": "For Govt medical colleges"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "MCC 2026 AIIMS Delhi",
+      "value": "AIR 52 (~695)",
+      "hint": "UR final AIQ closing rank"
     }
   ],
-  "overviewHeading": "Why Most Students Struggle with Parents' Guide to NEET Scorecard",
-  "overviewIntro": "In coaching institutes across India, students dealing with reading NEET scorecards, assessing admission chances, and counseling safety for parents frequently get lost in generalized advice, massive problem sheets, and confusing peer discussions. Top rankers approach reading NEET scorecards, assessing admission chances, and counseling safety for parents not by brute-force memorization, but through a structured, repeatable methodology: recognizing recurring problem patterns, managing time with surgical precision, and eliminating silly mistakes. The comparison below illustrates why personal 1-on-1 mentorship with someone who has actually cracked the exam produces immediate, measurable score gains.",
+  "overviewHeading": "How NEET Scorecards Actually Convert Into MBBS Seats",
+  "overviewIntro": "Between raw marks out of 720, percentile cutoff, All India Rank (AIR), category rank, and separate state merit lists, NEET counseling confuses thousands of families every summer. Understanding how MCC (mcc.nic.in) allocates the 15% All India Quota and deemed universities—separately from your home state's 85% counseling—keeps you grounded and safe from costly middlemen.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Passive Lecture Watching",
-      "detail": "Watching another 3-hour marathon lecture will not fix your test-hall slips. A senior mentor inspects your rough work sheets line-by-line to diagnose whether mistakes in NTA NEET-UG Result Gazette & State Merit Lists stem from conceptual gaps, calculation errors, or time panic."
+      "title": "AIR Decides Seats, Not Marks Alone",
+      "detail": "Paper toughness shifts marks-to-rank bands sharply each year; always evaluate previous years' closing ranks (not just raw marks) before locking choices."
     },
     {
-      "title": "Overcoming the Primary Obstacle",
-      "detail": "The most common issue students face is falling prey to fraudulent agents claiming 'direct government medical seats' or 'management seats at subsidized rates'. Your mentor deconstructs this challenge into clear, actionable daily drills so you know exactly what to execute every morning."
+      "title": "15% AIQ vs 85% State Quota",
+      "detail": "Every state sends 15% of its government MBBS seats to central MCC counseling plus 100% of AIIMS, JIPMER, BHU, AMU, and Deemed seats; the remaining 85% stay inside state domicile counseling."
     },
     {
-      "title": "Systematic Problem-Solving Speed",
-      "detail": "Rather than copying teacher solutions passively, you practice active problem deconstruction out loud with your mentor, mastering explaining the single-window MCC and State DME merit lists and establishing realistic cutoff benchmarks under timed exam conditions."
+      "title": "Qualifying Percentile != Govt Seat",
+      "detail": "Scoring the 50th percentile (General) or 40th percentile (reserved) makes a student eligible for counseling—often private/deemed/AYUSH—not a free government MBBS seat."
     },
     {
-      "title": "Weekly Accountability & Score Tracking",
-      "detail": "Without weekly check-ins, study plans collapse into backlogs. Your mentor audits your daily question logs, mock percentiles, and revision notebooks every 7 days to keep you on track."
+      "title": "Zero Backdoor 'Agent' Seats Exist",
+      "detail": "Every legitimate MBBS seat in India—including management and NRI seats—is allocated exclusively online through official MCC or state counseling authorities."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Diagnostic Paper Audit & Gap Identification",
-      "description": "Your mentor analyzes your recent mock papers, study routine, and rough notes to map out the exact deficiencies in NTA NEET-UG Result Gazette & State Merit Lists.",
-      "deliverables": [
-        "Itemized diagnostic review of Parents' Guide to NEET Scorecard",
-        "Pinpointing your top 3 recurring mistake patterns",
-        "Personalized daily timetable tailored to your peak focus hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & Pattern Mastery",
-      "description": "Focused problem-solving sprints targeting recurring questions using verified previous years' papers and exam frameworks.",
-      "deliverables": [
-        "Mastering high-yield concepts and recurring formats in NTA NEET-UG Result Gazette & State Merit Lists",
-        "Setting up and organizing your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Speed Optimization & Negative Marking Control",
-      "description": "Simulating full-length test papers under strict exam conditions to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Eliminating silly calculation, reading, and unit conversion slips",
-        "Hitting a consistent solving pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision Vault & Exam-Day Strategy",
-      "description": "Consolidating core formulas, short revision notes, and exam-hall calming techniques to ensure peak performance on exam day.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple breathing and refocusing techniques for handling tough streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Gives you a total score and batch rank without diagnosing why you lost marks.",
-      "mentskool1on1": "Examines your rough sheets line by line to identify exactly why you slipped in NTA NEET-UG Result Gazette & State Merit Lists."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "One rigid schedule for 150 students that leaves you behind if you miss a topic.",
-      "mentskool1on1": "A custom daily timetable built around your personal strengths, weaknesses, and target score."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video call where your mentor walks you through core concepts step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "Zero follow-up on whether you completed homework or retained previous chapters.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Practical Reality of Parents' Guide to NEET Scorecard",
-      "subheading": "What Actually Drives High Ranks vs Common Coaching Myths",
+      "heading": "Decoding Marks, Ranks, and MCC 2026 Reference Cutoffs",
+      "subheading": "Setting realistic expectations for top government colleges",
       "paragraphs": [
-        "Preparing for national entrance exams like JEE and NEET is fundamentally an exercise in precision and consistency, not endless book collecting. When dealing with reading NEET scorecards, assessing admission chances, and counseling safety for parents, thousands of sincere students study 10 to 12 hours every day yet see their test scores stagnate. They spend weeks reading heavy reference volumes while examiners repeatedly test core fundamentals, standard question templates, and clean conceptual execution.",
-        "The primary bottleneck that holds students back is falling prey to fraudulent agents claiming 'direct government medical seats' or 'management seats at subsidized rates'. When faced with difficult questions or complex mock scores, many students panic and cycle between random YouTube lectures, Telegram channels, and new books without solving problems on paper. In a timed competitive examination where every mark determines college allotment, passive video watching will never build exam-hall speed. You need active, timed problem practice under realistic exam conditions.",
-        "Connecting directly with an IITian Senior Mentor or AIIMS Doctor transforms your entire preparation trajectory. A verified mentor who recently scored in the top 1% can inspect your test papers, show you which questions to attempt first and which to skip, and help you lock in consistent marks through simple, proven protocols."
+        "With NEET UG 2027 tentatively scheduled around May 2, 2027 as 180 compulsory MCQs in 180 minutes (+4/-1, 720 total), marks compression around the top remains intense. For concrete context from MCC 2026 UR AIQ closing ranks: AIIMS Delhi closed at 52 (~695 marks), VMMC at 124 (~690), MAMC at 129 (~690), AIIMS Jodhpur at 344 (~676), JIPMER at 407 (~675), AIIMS Bhopal at 573 (~669), and KGMU roughly 1,349–1,600+ (~650+).",
+        "Remember that state-quota cutoffs diverge dramatically across India. High-seat states with lower applicant density (such as Karnataka, Telangana, or Assam) close noticeably lower than heavily competitive states (such as Delhi, Rajasthan, UP, Bihar, or Kerala). Download your own state authority's prior-year merit list PDF alongside MCC data rather than guessing off national headlines."
       ],
       "keyTakeaways": [
         {
-          "title": "Master Predictable Question Formats",
-          "detail": "Over 70% of exam questions follow recognizable patterns from past 5 years' papers."
+          "title": "Track Category + Domicile Separately",
+          "detail": "A student holding valid state domicile competes in a much wider 85% pool than open AIQ."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of lectures."
+          "title": "Inspect Bond & Fee PDFs Before Locking",
+          "detail": "Rural service bonds, hostel charges, and seat-leaving penalties vary sharply by state and institution."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Performance",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Spotting Private Counseling Scams and Illegal Seat Brokers",
+      "subheading": "Protecting family savings during July–September admission rush",
       "paragraphs": [
-        "To truly conquer reading NEET scorecards, assessing admission chances, and counseling safety for parents, you need a simple 3-part routine: Concept Verification, Timed Sprints, and Mistake Audits. First, verify your foundational concepts from NTA NEET-UG Result Gazette & State Merit Lists. Write down key equations, boundary conditions, and definitions on a single blank sheet without consulting your books. If you cannot write them from memory, you do not truly own them yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without peeking at the solutions. If you cannot identify the solving pathway within 60 seconds, circle the question, move to the next one immediately, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time on exam day.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Every counseling season, brokers call anxious parents claiming 'management quota seats blocked directly with the trustee' or asking for ₹5 to ₹15 lakh cash deposits to 'secure a lower-cutoff seat'. Under Supreme Court and NMC (nmc.org.in) regulations, NO college principal or agent can bypass official MCC or State Counseling online portals. Money wired to personal accounts or unverified consultants is routinely lost forever.",
+        "Legitimate paid counselors may advise you on choice-filling order using public cutoff data—that is purely guidance, never seat access. Keep your MCC password, mobile OTP, and registration email strictly inside your family; never hand login credentials to an agency claiming to fill preferences on your behalf."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you do not see the method within 60 seconds, skip immediately. Never let one difficult problem steal time from three easy ones."
+          "title": "Never Pay Cash or Personal UPI Deposits",
+          "detail": "All authentic tuition and refundable security deposits go strictly via official counseling portal gateways."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Guard OTPs & Choice-Locking Credentials",
+          "detail": "Third-party lockouts frequently trap students in high-fee deemed colleges they never intended to prioritize."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Supporting Your Child Emotionally After a Mixed Scorecard",
+      "subheading": "Broadening the conversation beyond MBBS alone",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you do not have a battle-tested strategy. When taking high-stakes papers, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle longer numericals or complex problems if time permits. This ensures you never leave easy marks unattempted.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "If the score lands short of a government MBBS seat, resist snap-decision pressure to pay ₹1 crore+ you cannot comfortably afford or to force an exhausted second drop the very same week. Calmly review every verified path together: semi-government state seats, BDS, BVSc & AH, BAMS/BHMS, B.Sc Nursing, Pharmacy, Biotechnology, or a thoughtfully assessed repeat year.",
+        "Reassure your child explicitly that family love and financial stability do not hinge on one May afternoon. Students who feel safe at home make wiser career choices—and perform noticeably stronger if they do choose a structured second attempt."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Audit Total 5.5-Year MBBS Finances",
+          "detail": "Include tuition escalation clauses, hostel/mess bills, and hidden exam charges before committing to private/deemed fees."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking national competitive exams is about daily consistency, not pulling all-nighters. To master reading NEET scorecards, assessing admission chances, and counseling safety for parents while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Give 72 Hours Before Big Decisions",
+          "detail": "Let initial shock subside before deciding between affordable alternatives, private seats, or a drop year."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian and AIIMS Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with Parents' Guide to NEET Scorecard?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in reading NEET scorecards, assessing admission chances, and counseling safety for parents, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Can we apply to both 15% AIQ (MCC) and our home state's 85% counseling simultaneously?",
+      "answer": "Yes. Both portals run independently on staggered round schedules, letting families evaluate allotted colleges before finalizing joining and document submission—just follow official resignation and forfeiture rules carefully."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "What does 'security deposit forfeiture' mean in MCC counseling?",
+      "answer": "Round 1 offers a free exit if you do not join. From Round 2 onward, if a seat is allotted and you decline to join, your refundable counseling security deposit is typically forfeited according to MCC rules."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Are Deemed University seats open to students from any state?",
+      "answer": "Yes. MCC conducts counseling for 100% of Deemed University MBBS seats without state domicile barriers, though annual tuition fees are substantially higher than government colleges."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Which official portals should parents bookmark exclusively?",
+      "answer": "Rely solely on neet.nta.nic.in for scorecards/notices, mcc.nic.in for AIQ/Deemed/Central universities, nmc.org.in for seat matrix verification, and your official state medical counseling directorate website."
     }
   ],
   "relatedLinks": [
     {
-        "label": "Can I Get Govt MBBS with 550 Marks?",
-        "href": "/can-i-get-government-mbbs-seat-with-550-marks"
+      "label": "Can I Get Govt MBBS with 550 Marks?",
+      "href": "/can-i-get-government-mbbs-seat-with-550-marks"
     },
     {
-        "label": "MCC NEET Counseling AIQ vs State",
-        "href": "/mcc-neet-ug-counseling-rounds-explained-aiq-vs-state"
+      "label": "MCC NEET Counseling AIQ vs State",
+      "href": "/mcc-neet-ug-counseling-rounds-explained-aiq-vs-state"
     },
     {
-        "label": "Free 1:1 Strategy Session",
-        "href": "/free-mentorship-session"
+      "label": "Free 1:1 Strategy Session",
+      "href": "/free-mentorship-session"
     }
-]
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "All India Quota (15%), AIIMS, JIPMER, BHU, AMU, and Deemed University counseling notices."
+    }
+  ]
 };
 
 export default function Page() {

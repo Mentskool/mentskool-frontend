@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Best Platforms for MBBS Students to Teach & Mentor NEET Aspirants Online | Mentskool",
+  title: "Best Platforms for MBBS Students to Teach & Mentor NEET",
   description:
     "Discover the best online platforms for AIIMS & MBBS students to mentor and guide NEET aspirants. Compare pay rates, scheduling freedom, and verified badges on Mentskool.",
-  keywords: [
-    "best platform for MBBS students to teach NEET",
-    "online NEET mentor jobs for medical students",
-    "where MBBS students can mentor NEET aspirants",
-    "paid NEET mentorship platform India",
-    "AIIMS student online teaching opportunity",
-  ],
+  keywords: ["best platform for MBBS students to teach NEET", "online NEET mentor jobs for medical students", "where MBBS students can mentor NEET aspirants", "paid NEET mentorship platform India", "AIIMS student online teaching opportunity"],
   alternates: {
     canonical: "https://mentskool.com/best-platform-for-mbbs-students-to-teach-neet",
   },

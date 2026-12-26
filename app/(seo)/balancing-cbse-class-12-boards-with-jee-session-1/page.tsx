@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Balancing CBSE Class 12 Boards with JEE Session 1: The 60-40 Study Hour Split Rule to Secure 75%+ and 99%ile | Mentskool",
-  description: "Don't let board exam subjective writing compromise your JEE speed. Follow a synchronized plan that uses NCERT derivations for boards while practicing MCQs ",
-  keywords: ["balancing cbse class 12 boards with jee session 1", "balancing cbse class 12 boards with jee session 1 2027", "balancing cbse class 12 boards with jee session 1", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/balancing-cbse-class-12-boards-with-jee-session-1",
+  "title": "Balancing CBSE Class 12 Boards with JEE Session 1",
+  "description": "Don't let board exam subjective writing compromise your JEE speed. Follow a synchronized plan that uses NCERT derivations for boards while practicing MCQs.",
+  "keywords": [
+    "balancing cbse class 12 boards with jee session 1",
+    "balancing cbse class 12 boards with jee session 1 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/balancing-cbse-class-12-boards-with-jee-session-1"
   },
-  openGraph: {
-    title: "Balancing CBSE Class 12 Boards with JEE Session 1: The 60-40 Study Hour Split Rule to Secure 75%+ and 99%ile | Mentskool",
-    description: "Don't let board exam subjective writing compromise your JEE speed. Follow a synchronized plan that uses NCERT derivations for boards while practicing MCQs ",
-    url: "https://mentskool.com/balancing-cbse-class-12-boards-with-jee-session-1",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Balancing CBSE Class 12 Boards with JEE Session 1",
+    "description": "Don't let board exam subjective writing compromise your JEE speed. Follow a synchronized plan that uses NCERT derivations for boards while practicing MCQs.",
+    "url": "https://mentskool.com/balancing-cbse-class-12-boards-with-jee-session-1",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Balancing Boards with JEE Session 1",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Balancing CBSE Class 12 Boards with JEE Session 1: The 60-40 Study Hour Split Rule to Secure 75%+ and 99%ile"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "balancing-cbse-class-12-boards-with-jee-session-1",
   "breadcrumbLabel": "Balancing Boards with JEE Session 1",
   "examFocus": "JEE",
-  "metaTitle": "Balancing CBSE Class 12 Boards with JEE Session 1: The 60-40 Study Hour Split Rule to Secure 75%+ and 99%ile | Mentskool",
-  "metaDescription": "Don't let board exam subjective writing compromise your JEE speed. Follow a synchronized plan that uses NCERT derivations for boards while practicing MCQs ",
+  "metaTitle": "Balancing CBSE Class 12 Boards with JEE Session 1",
+  "metaDescription": "Don't let board exam subjective writing compromise your JEE speed. Follow a synchronized plan that uses NCERT derivations for boards while practicing MCQs.",
   "keywords": [
     "balancing cbse class 12 boards with jee session 1",
     "balancing cbse class 12 boards with jee session 1 2027",
-    "balancing cbse class 12 boards with jee session 1",
     "1 on 1 jee mentorship call",
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "75% Criteria Safety \u2022 60-40 Split",
+  "badgeText": "75% Criteria Safety • 60-40 Split",
   "h1Prefix": "Balancing CBSE Class 12 Boards with JEE Session 1:",
   "h1Highlight": "The 60-40 Study Hour Split Rule to Secure 75%+ and 99%ile",
   "heroDescription": "Don't let board exam subjective writing compromise your JEE speed. Follow a synchronized plan that uses NCERT derivations for boards while practicing MCQs for Mains simultaneously.",
   "serviceTitle": "1:1 Board & JEE Main Dual Strategy Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Don't let board exam subjective writing compromise your JEE speed. Follow a synchronized plan that uses NCERT derivations for boards while practicing MCQs for Mains simultaneously.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Session 1 Window",
+      "value": "Jan 20–28",
+      "hint": "JEE Main 2027 (city slip Dec 30; admit Jan 13)"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Study Time Split",
+      "value": "60 : 40",
+      "hint": "60% JEE speed drills, 40% board-ready NCERT"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "75% Eligibility Rule",
+      "value": "5 Subjects",
+      "hint": "75% aggregate (65% SC/ST/PwD) or Top 20%ile"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Session 2 Window",
+      "value": "Apr 2–7",
+      "hint": "Reg opens Jan 5–Feb 3, 2027"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Balancing Boards with JEE Session 1",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting balancing boards with jee session 1 are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering balancing boards with jee session 1 requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why December–January Calls for Smart Integration, Not Panic",
+  "overviewIntro": "With JEE Main 2027 Session 1 arriving January 20–28, 2027—and school pre-boards, practical files, and CBSE theory exams lining up right behind—splitting your brain into two disconnected syllabi wastes precious weeks. Over 80% of Physics, Chemistry, and Mathematics concepts overlap directly.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Balancing Boards with JEE Session 1."
+      "title": "Pre-Boards Double as Active Revision",
+      "detail": "Writing crisp NCERT derivations for Electrostatics, Ray Optics, and Matrices forces weak memory links to surface immediately."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Balancing Boards with JEE Session 1 is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Session 1 Registration Is Closed",
+      "detail": "Since registration closed November 26, keep an eye on the December 30 city slip and January 13 admit card while locking daily mock slots."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "English & 5th Subject Protect Eligibility",
+      "detail": "Strong scores in Language and your highest elective cushion the 75% aggregate rule (65% SC/ST/PwD) effortlessly."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Compulsory Numericals Reward Clean Steps",
+      "detail": "Board-style stepwise algebra directly prevents sign errors in JEE Main's 5 compulsory numericals per subject."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Balancing Boards with JEE Session 1.",
-      "deliverables": [
-        "Itemized diagnostic report for Balancing Boards with JEE Session 1",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Balancing Boards with JEE Session 1 without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Foundation Mentorship",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Balancing Boards with JEE Session 1."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Balancing Boards with JEE Session 1: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Run the Practical 60-40 Split Until January 28",
+      "subheading": "Protect objective accuracy while keeping board writing warm",
       "paragraphs": [
-        "When students and parents face challenges surrounding balancing boards with jee session 1, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Allocate 60% of your daily study hours—roughly five to six focused hours—to JEE Main 2027 execution: timed 75-question mock tests, PYQ revision from 2021–2026, and error-log closure. Because there is no 5-of-10 choice in the numerical section, drill calculation stamina strictly without a calculator and watch every decimal rounding instruction.",
+        "Dedicate the remaining 40% to CBSE Class 12 alignment. Spend weekdays reading one NCERT Chemistry chapter word-for-word (highlighting named Organic reactions and d/f-block color trends), writing two standard Physics derivations cleanly on blank paper, and reserving 45 minutes on alternate evenings for English prose themes or Computer Science/PE notes."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Two Birds, One Derivation",
+          "detail": "Write the board derivation neatly once, then immediately solve five JEE Main MCQs built on that exact final formula."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix balancing boards with jee session 1 until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Respect Target Bands",
+          "detail": "On moderate shifts, ~170–195+ tracks around 99%ile and ~115–135 near 95%ile—choose accuracy over wild attempts."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Master High-Overlap Class 12 Chapters First",
+      "subheading": "Prioritize marks that pay out in both exams simultaneously",
       "paragraphs": [
-        "Achieving a decisive breakthrough in balancing boards with jee session 1 requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "In Physics, Modern Physics, Semiconductors (excluding removed transistors/amplifiers), Current Electricity (excluding removed potentiometer), Ray Optics, and Electrostatics yield dependable marks in both CBSE theory papers and January shifts. Pair formula cards with standard NCERT blue-box solved examples.",
+        "In Chemistry, Coordination Compounds, Electrochemistry, Chemical Kinetics, Solutions, Aldehydes-Ketones-Carboxylic Acids, and Biomolecules carry heavy board weightage and predictable JEE Main questions. In Mathematics, Matrices, Determinants, Vector 3D, Differential Equations, and Definite Integration convert cleanest across descriptive and objective formats."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Skip Deleted Topics Strictly",
+          "detail": "Zero hours on Communication Systems, transistors, Davisson-Germer, potentiometer, Polymers, or Metallurgy."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "NCERT Intext Exercises Matter",
+          "detail": "CBSE copies phrasing closely from intext questions, and NTA repeatedly draws Inorganic exceptions from the same lines."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Shift Cleanly Into February Boards & Session 2",
+      "subheading": "Smooth calendar handoff right after January ends",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to balancing boards with jee session 1, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "The moment your Session 1 shift finishes between January 20 and 28, also remember to verify Session 2 registration (open January 5–February 3, 2027, exam April 2–7, 2027) as backup insurance. Pause heavy full-length JEE mocks briefly once February begins and flip the ratio to 75% board sample papers and 25% light formula retention.",
+        "Keep a neat two-page formula booklet beside your bed during February and March boards. Spending just thirty minutes nightly scanning JEE Main mistakes prevents your objective speed from rusting—so you re-enter Session 2 prep in late March razor-sharp instead of starting cold."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Do Not Miss Feb 3 Deadline",
+          "detail": "Complete Session 2 registration in January even if Session 1 feels good, keeping optionality open."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Practical Viva Shortcut",
+          "detail": "Revise experiment aim, apparatus, and error sources 48 hours before external viva rather than wasting two weeks."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Balancing Boards with JEE Session 1."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Balancing Boards with JEE Session 1?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Balancing Boards with JEE Session 1, and builds a personalized daily timetable."
+      "question": "Will preparing for January JEE Main hurt my CBSE pre-board marks?",
+      "answer": "Not if you spend 40% of your hours on NCERT subjective framing, named reactions, and standard derivations. Pre-boards often grade strictly, so aim to clear core step-marking cleanly rather than panicking over every lost half-mark."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I skip English and my 5th elective until February?",
+      "answer": "Skipping them completely creates massive panic in February and puts the 75% aggregate criterion at risk. Giving just 30–45 minutes three evenings a week keeps formats, comprehension, and definitions effortless."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "How is the 75% aggregate rule calculated for IITs and NITs?",
+      "answer": "JoSAA checks 75% aggregate (65% for SC/ST/PwD) OR Top 20 percentile of your board across five subjects: Physics, Mathematics, one of Chemistry/Biology/Biotech/Tech Vocational, one Language, and your fifth highest-scoring subject."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Should I study Class 11 topics during December pre-board weeks?",
+      "answer": "Reserve weekends strictly for high-yield Class 11 JEE Main chapters like Kinematics, NLM, Thermodynamics, Equilibrium, and Quadratic/Sequence-Series while keeping weekday board blocks anchored on Class 12 NCERT."
     }
   ],
   "relatedLinks": [
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

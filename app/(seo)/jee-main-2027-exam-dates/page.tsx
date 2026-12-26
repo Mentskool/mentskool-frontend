@@ -21,18 +21,10 @@ import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "JEE Main 2027 Exam Dates: Session 1 & 2 Schedule, NTA Calendar & Registration",
+  title: "JEE Main 2027 Exam Dates",
   description:
     "Official tentative JEE Main 2027 exam dates, Session 1 (Jan 22–30) and Session 2 (April) schedule, registration deadlines, buffer days, shift timings, and 100-day ranker timetable.",
-  keywords: [
-    "jee main 2027 exam dates",
-    "jee 2027 session 1 dates",
-    "jee main 2027 registration date",
-    "nta jee main 2027 calendar",
-    "jee 2027 session 2 dates",
-    "jee main 2027 shift timings",
-    "jee main 2027 application form date",
-  ],
+  keywords: ["jee main 2027 exam dates", "jee 2027 session 1 dates", "jee main 2027 registration date", "nta jee main 2027 calendar", "jee 2027 session 2 dates", "jee main 2027 shift timings", "jee main 2027 application form date"],
   alternates: {
     canonical: "https://mentskool.com/jee-main-2027-exam-dates",
   },

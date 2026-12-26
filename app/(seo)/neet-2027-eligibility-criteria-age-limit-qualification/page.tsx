@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET UG 2027 Eligibility Criteria: Age Limit, Attempt Caps, Class 12 PCB Percentage & NIOS Validity | Mentskool",
-  description: "Are you eligible for NEET 2027? Review the updated National Medical Commission rules on minimum age, qualifying marks in Physics, Chemistry & Biology, and ",
-  keywords: ["neet 2027 eligibility criteria", "neet 2027 eligibility criteria 2027", "neet 2027 eligibility criteria age limit qualification", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-eligibility-criteria-age-limit-qualification",
-  },
-  openGraph: {
-    title: "NEET UG 2027 Eligibility Criteria: Age Limit, Attempt Caps, Class 12 PCB Percentage & NIOS Validity | Mentskool",
-    description: "Are you eligible for NEET 2027? Review the updated National Medical Commission rules on minimum age, qualifying marks in Physics, Chemistry & Biology, and ",
-    url: "https://mentskool.com/neet-2027-eligibility-criteria-age-limit-qualification",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET 2027 Eligibility Criteria",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-2027-eligibility-criteria-age-limit-qualification",
-  "breadcrumbLabel": "NEET 2027 Eligibility Criteria",
-  "examFocus": "NEET",
-  "metaTitle": "NEET UG 2027 Eligibility Criteria: Age Limit, Attempt Caps, Class 12 PCB Percentage & NIOS Validity | Mentskool",
-  "metaDescription": "Are you eligible for NEET 2027? Review the updated National Medical Commission rules on minimum age, qualifying marks in Physics, Chemistry & Biology, and ",
+  "title": "NEET UG 2027 Eligibility Criteria",
+  "description": "Verify NEET UG 2027 eligibility: 17-year minimum age, no upper age cap or attempt limit, PCB percentage rules (50/40/45%), and NIOS status.",
   "keywords": [
     "neet 2027 eligibility criteria",
     "neet 2027 eligibility criteria 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "NMC Guidelines \u2022 Age & Marks Rules",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-eligibility-criteria-age-limit-qualification"
+  },
+  "openGraph": {
+    "title": "NEET UG 2027 Eligibility Criteria",
+    "description": "Verify NEET UG 2027 eligibility: 17-year minimum age, no upper age cap or attempt limit, PCB percentage rules (50/40/45%), and NIOS status.",
+    "url": "https://mentskool.com/neet-2027-eligibility-criteria-age-limit-qualification",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET UG 2027 Eligibility Criteria: Age Limit, Attempt Caps, Class 12 PCB Percentage & NIOS Validity"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-2027-eligibility-criteria-age-limit-qualification",
+  "breadcrumbLabel": "NEET 2027 Eligibility Criteria",
+  "examFocus": "NEET",
+  "metaTitle": "NEET UG 2027 Eligibility Criteria",
+  "metaDescription": "Verify NEET UG 2027 eligibility: 17-year minimum age, no upper age cap or attempt limit, PCB percentage rules (50/40/45%), and NIOS status.",
+  "keywords": [
+    "neet 2027 eligibility criteria",
+    "neet 2027 eligibility criteria 2027",
+    "neet 2027 eligibility criteria age limit qualification",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "NMC Guidelines • Age & Marks Rules",
   "h1Prefix": "NEET UG 2027 Eligibility Criteria:",
   "h1Highlight": "Age Limit, Attempt Caps, Class 12 PCB Percentage & NIOS Validity",
   "heroDescription": "Are you eligible for NEET 2027? Review the updated National Medical Commission rules on minimum age, qualifying marks in Physics, Chemistry & Biology, and open school admissions.",
   "serviceTitle": "1:1 NEET 2027 Eligibility & Preparation Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Are you eligible for NEET 2027? Review the updated National Medical Commission rules on minimum age, qualifying marks in Physics, Chemistry & Biology, and open school admissions.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Minimum Age",
+      "value": "17 Years",
+      "hint": "Completed by Dec 31 of admission year"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Upper Age / Attempts",
+      "value": "No Limit",
+      "hint": "Zero cap on attempts or maximum age"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "PCB Cutoff (Gen)",
+      "value": "50%",
+      "hint": "Aggregate across Physics, Chem & Bio"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "OBC/SC/ST • PwD",
+      "value": "40% / 45%",
+      "hint": "PCB aggregate plus English pass"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET 2027 Eligibility Criteria",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet 2027 eligibility criteria are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet 2027 eligibility criteria requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Core Eligibility Checklist Under NMC & NTA Rules",
+  "overviewIntro": "Before investing a full year into NCERT preparation or registering for NEET UG 2027, verify three factual gates: age threshold, Class 12 subject combination with minimum PCB aggregate, and recognized board documentation. Confirm any updated 2027 clauses inside the official bulletin on neet.nta.nic.in once released.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET 2027 Eligibility Criteria."
+      "title": "17 Years Minimum, Zero Upper Cap",
+      "detail": "Candidates must turn 17 on or before December 31 of the admission year (2027); there is no maximum age limit and no cap on total attempts."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET 2027 Eligibility Criteria is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Mandatory Subject Quartet",
+      "detail": "Pass Class 12 (or equivalent) with Physics, Chemistry, Biology/Biotechnology, and English individually—missing any single pass cancels eligibility."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Category-Wise PCB Aggregate",
+      "detail": "Minimum aggregate across Physics, Chemistry, and Biology/Biotechnology stands at 50% (General), 40% (OBC-NCL/SC/ST), and 45% (General-PwD)."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Class 12 Appearing Students Eligible",
+      "detail": "Students taking board finals in spring 2027 can write NEET provisionally, provided they produce passing marksheets at counseling."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET 2027 Eligibility Criteria.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET 2027 Eligibility Criteria",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET 2027 Eligibility Criteria without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Eligibility & Rules",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET 2027 Eligibility Criteria."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET 2027 Eligibility Criteria: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Calculating Your PCB Aggregate Correctly",
+      "subheading": "Common misunderstandings about English and theory vs practicals",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet 2027 eligibility criteria, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "The percentage gate (50% General, 40% OBC/SC/ST, 45% PwD) applies specifically to your combined Physics, Chemistry, and Biology/Biotechnology marks (including practicals where board totals combine theory + practical). English MUST be passed as an individual subject, though English marks are NOT averaged into the PCB threshold.",
+        "Check edge cases with extreme care: scoring 90 in Biology, 48 in Chemistry, and 38 in Physics gives 176/300 = 58.7%, which clears the 50% General threshold—assuming you also passed both theory and practical components required by your board (CBSE/ISC/State). If you failed a single practical or theory exam and sit for a compartment, admission awaits final clear marksheets before counseling closure."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Aggregate Is PCB Only, Not Overall 5-Subject %",
+          "detail": "Low Maths or Computer Science grades will not pull down your PCB aggregate—you only need to pass Class 12 overall per board rules."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet 2027 eligibility criteria until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Category Benefit Follows Valid Certificates",
+          "detail": "Always hold valid central/state certificates matching MCC/state counseling rules before banking on the 40% or 45% threshold."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "NIOS, Open School, Private & Additional-Biology Candidates",
+      "subheading": "Understanding NMC flexibility alongside counseling verification",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet 2027 eligibility criteria requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Under revised National Medical Commission (NMC) graduate medical regulations, candidates who completed Class 12 through recognized open schools like NIOS, appeared as private candidates, or cleared Biology/Biotechnology as an additional subject after finishing Physics, Chemistry, and Maths have generally been allowed to appear—provided they meet recognized board equivalency and the PCB/English minimums.",
+        "Because eligibility nuances occasionally undergo legal or regulatory updates, always cross-check the exact wording in the official 2027 NEET UG Information Bulletin on neet.nta.nic.in and NMC circulars on www.nmc.org.in—especially if planning foreign MBBS seats or specific state quota seats."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Keep Board Recognition Certificates Ready",
+          "detail": "Open-school students should archive original passing certificates, migration sheets, and practical transcripts early for MCC scrutiny."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "AIIMS/JIPMER Seat Eligibility",
+          "detail": "All MBBS seats nationwide—including AIIMS and JIPMER—route through NEET UG under uniform NMC eligibility minimums (check MCC for any institute-specific rules)."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Nationality Rules & Planning Around the Tentative May 2027 Date",
+      "subheading": "Document checklist for Indian, NRI, OCI, and foreign nationals",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet 2027 eligibility criteria, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "Indian nationals, NRIs, OCIs, PIOs, and foreign nationals remain eligible to write NEET UG subject to respective quota/seat documentation listed in the official bulletin (remember OCI/PIO status rules for Indian domestic vs NRI/private quota allocations during counseling).",
+        "Use the window ahead of NEET UG 2027 (tentatively expected around May 2, 2027) to verify whether your Class 10 DOB matches Aadhaar, confirm category certificate validity windows, and ensure you will satisfy the December 31, 2027 age floor before investing in mock subscriptions."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET 2027 Eligibility Criteria."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET 2027 Eligibility Criteria?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET 2027 Eligibility Criteria, and builds a personalized daily timetable."
+      "question": "If I turn 17 in November 2027, am I eligible for NEET UG 2027?",
+      "answer": "Yes. You only need to complete 17 years of age on or before December 31 of the admission year (2027). Someone turning 17 in January 2028 would wait until the 2028 cycle."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Is there any limit on how many times a dropper can attempt NEET?",
+      "answer": "No. There is currently no upper age limit and no cap on the number of NEET UG attempts, provided you fulfill qualifying board and subject conditions."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "I took PCM in Class 12 and added Biology later as an additional subject. Can I apply?",
+      "answer": "NMC updated regulations to accommodate additional-subject Biology/Biotechnology from recognized boards—verify the exact accepted code inside the official 2027 NTA Information Bulletin on neet.nta.nic.in before paying."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Does a PwD candidate from OBC/SC/ST need 45% or 40% in PCB?",
+      "answer": "45% applies to General-PwD; reserved-category PwD candidates follow the 40% PCB aggregate floor specified in NMC guidelines (verify exact wording in the official 2027 bulletin)."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA NEET-UG Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://neet.nta.nic.in/",
+      "note": "Official NTA site for NEET-UG information bulletins, applications, and results."
+    },
+    {
+      "label": "National Medical Commission (NMC) Official Website",
+      "url": "https://www.nmc.org.in/",
+      "note": "Official NEET-UG syllabus notifications and medical education regulations."
     }
   ]
 };

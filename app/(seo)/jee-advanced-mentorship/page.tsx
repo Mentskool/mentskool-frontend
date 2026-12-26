@@ -26,18 +26,10 @@ import { batchB3Extensions } from "@/lib/seo/extensions/batchB3";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "JEE Advanced Mentorship Program — 1:1 Guidance from Top IIT Rankers",
+  title: "JEE Advanced Mentorship Program",
   description:
     "Preparing for JEE Advanced? Master multi-concept problems, partial marking strategy, and advanced problem-solving with verified IIT Bombay & Delhi top rankers. Weekly 1:1 strategy calls and rough-sheet audits.",
-  keywords: [
-    "JEE Advanced mentorship",
-    "IIT JEE Advanced 1 on 1 mentor",
-    "how to prepare for JEE Advanced",
-    "JEE Advanced multi concept questions",
-    "IIT Bombay ranker mentorship",
-    "best mentor for JEE Advanced",
-    "JEE Advanced partial marking strategy",
-  ],
+  keywords: ["JEE Advanced mentorship", "IIT JEE Advanced 1 on 1 mentor", "how to prepare for JEE Advanced", "JEE Advanced multi concept questions", "IIT Bombay ranker mentorship", "best mentor for JEE Advanced", "JEE Advanced partial marking strategy"],
   alternates: {
     canonical: "https://mentskool.com/jee-advanced-mentorship",
   },

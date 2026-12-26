@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "The Daily Problem Quota System for JEE Aspirants: How Solving 60 Quality Problems Daily Guarantees Top 5000 Rank | Mentskool",
-  description: "Watching lecture videos gives an illusion of competence. Only pen-on-paper problem solving cracks IIT. Follow our 20 Physics, 20 Chemistry, 20 Maths daily ",
-  keywords: ["daily problem quota system for jee aspirants", "daily problem quota system for jee aspirants 2027", "daily problem quota system for jee aspirants", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/daily-problem-quota-system-for-jee-aspirants",
+  "title": "The Daily Problem Quota System for JEE Aspirants",
+  "description": "Replace passive video bingeing with a realistic 20P/20C/20M daily JEE problem quota. Build speed, compulsory numerical accuracy, and honest review.",
+  "keywords": [
+    "daily problem quota system for jee aspirants",
+    "daily problem quota system for jee aspirants 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/daily-problem-quota-system-for-jee-aspirants"
   },
-  openGraph: {
-    title: "The Daily Problem Quota System for JEE Aspirants: How Solving 60 Quality Problems Daily Guarantees Top 5000 Rank | Mentskool",
-    description: "Watching lecture videos gives an illusion of competence. Only pen-on-paper problem solving cracks IIT. Follow our 20 Physics, 20 Chemistry, 20 Maths daily ",
-    url: "https://mentskool.com/daily-problem-quota-system-for-jee-aspirants",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "The Daily Problem Quota System for JEE Aspirants",
+    "description": "Replace passive video bingeing with a realistic 20P/20C/20M daily JEE problem quota. Build speed, compulsory numerical accuracy, and honest review.",
+    "url": "https://mentskool.com/daily-problem-quota-system-for-jee-aspirants",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Daily Problem Quota System for JEE",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "The Daily Problem Quota System for JEE Aspirants: How Solving 60 Quality Problems Daily Guarantees Top 5000 Rank"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "daily-problem-quota-system-for-jee-aspirants",
   "breadcrumbLabel": "Daily Problem Quota System JEE",
   "examFocus": "JEE",
-  "metaTitle": "The Daily Problem Quota System for JEE Aspirants: How Solving 60 Quality Problems Daily Guarantees Top 5000 Rank | Mentskool",
-  "metaDescription": "Watching lecture videos gives an illusion of competence. Only pen-on-paper problem solving cracks IIT. Follow our 20 Physics, 20 Chemistry, 20 Maths daily ",
+  "metaTitle": "The Daily Problem Quota System for JEE Aspirants",
+  "metaDescription": "Replace passive video bingeing with a realistic 20P/20C/20M daily JEE problem quota. Build speed, compulsory numerical accuracy, and honest review.",
   "keywords": [
     "daily problem quota system for jee aspirants",
     "daily problem quota system for jee aspirants 2027",
-    "daily problem quota system for jee aspirants",
     "1 on 1 jee mentorship call",
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Problem-Solving Discipline \u2022 60 Problems/Day",
+  "badgeText": "Problem-Solving Discipline • 60 Problems/Day",
   "h1Prefix": "The Daily Problem Quota System for JEE Aspirants:",
   "h1Highlight": "How Solving 60 Quality Problems Daily Guarantees Top 5000 Rank",
   "heroDescription": "Watching lecture videos gives an illusion of competence. Only pen-on-paper problem solving cracks IIT. Follow our 20 Physics, 20 Chemistry, 20 Maths daily quota blueprint.",
   "serviceTitle": "1:1 Daily Task Quota & Execution Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Watching lecture videos gives an illusion of competence. Only pen-on-paper problem solving cracks IIT. Follow our 20 Physics, 20 Chemistry, 20 Maths daily quota blueprint.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Core Daily Quota",
+      "value": "60 Qs",
+      "hint": "20 Physics + 20 Chemistry + 20 Maths target"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Scale on School Days",
+      "value": "30–40 Qs",
+      "hint": "Adjust cleanly around classes without quitting"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Time Rule / Set",
+      "value": "45–60 min",
+      "hint": "Timer on; simulate real exam urgency"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Review Allocation",
+      "value": "25% time",
+      "hint": "Analyze every stuck or wrong item properly"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Daily Problem Quota System for JEE",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting daily problem quota system for jee are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering daily problem quota system for jee requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Solving 60 Quality Problems Beats Watching 6 Hours of Lectures",
+  "overviewIntro": "No fixed question count can magically guarantee a specific AIR—ranks depend on conceptual depth, negative-marking restraint, and shift toughness. What a structured daily problem quota does guarantee is killing the illusion of competence caused by watching endless lectures while rarely touching blank rough sheets.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Daily Problem Quota System for JEE."
+      "title": "Passive Videos Hide Real Gaps",
+      "detail": "Nodding along to a teacher's clean derivation feels effortless until you face an empty screen with zero hints."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Daily Problem Quota System for JEE is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Daily Balance Prevents Subject Neglect",
+      "detail": "Locking 20-20-20 stops favorite subjects like Physics from starving harder areas such as Mathematics."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Strict Timers Mirror NTA Pressure",
+      "detail": "Solving JEE Main 2027's 75 compulsory questions in 180 minutes rewards trained decision speed—not leisurely weekend puzzles."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Right Difficulty Matters More Than Volume",
+      "detail": "Twenty thoughtful Main/Advanced-level problems crush sixty repetitive one-line plug-in drills every day."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Daily Problem Quota System for JEE.",
-      "deliverables": [
-        "Itemized diagnostic report for Daily Problem Quota System for JEE",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Daily Problem Quota System for JEE without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Subject Strategy",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Daily Problem Quota System for JEE."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Daily Problem Quota System for JEE: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "How to Split Your 60-Question Quota Across PCM",
+      "subheading": "Each subject requires a different pacing and check habit",
       "paragraphs": [
-        "When students and parents face challenges surrounding daily problem quota system for jee, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Physics (20 questions, ~50–60 minutes): mix 14 standard/JEE Main PYQs (including integer numericals) with 6 slightly stretching multi-concept problems. Sketch free-body or circuit diagrams neatly before computing. Chemistry (20 questions, ~30–35 minutes): split evenly across rapid Inorganic/Organic recall items and Physical stoichiometry/kinetics numericals so calculation speed stays crisp without losing NCERT edge.",
+        "Mathematics (20 questions, ~70–80 minutes): accept that Maths simply runs slower. Aim for 12–14 achievable Main-level questions building algebraic fluency plus 6–8 tougher problems requiring patience. Never swap Maths down to five questions casually—neglecting daily Maths is the single most common drag on overall JEE percentiles."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Keep 20% Compulsory Numericals",
+          "detail": "With zero 5-of-10 choice in JEE Main 2027, drill exact integer/decimal rounding without calculators every day."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix daily problem quota system for jee until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Filter Out Deleted Chapters",
+          "detail": "Draw quotas strictly from active syllabus—skip Communication Systems, Davisson-Germer, potentiometer, and removed Chemistry units."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Rules That Make the Quota Genuine (Not Fake Speed)",
+      "subheading": "Prevent gaming the counter with easy comfort questions",
       "paragraphs": [
-        "Achieving a decisive breakthrough in daily problem quota system for jee requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "First rule: no peeking at solutions until the timer stops or you have given a real 5-to-8-minute attempt writing at least one governing equation. Second rule: finish messy arithmetic all the way to the final option—stopping at 'okay I know the rest' hides the exact sign flips that lose five effective marks (+4 vs -1) on exam day.",
+        "Third rule: log failed questions cleanly, never just tick totals. A quota of 60 solved hastily with zero review teaches almost nothing, whereas 45 attempted honestly plus 15 thoroughly dissected errors compounds week after week. On heavy school or coaching mock days, scale flexibly to a 10-10-10 minimum floor so the streak never snaps."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Honest Floor on Busy Days",
+          "detail": "A 30-question floor on exhausting school days protects consistency far better than zero followed by guilt."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Star & Re-Solve After 72 Hours",
+          "detail": "Mark every question needing a hint; re-try starred items completely blank three days later."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Track Trends Over Weeks Rather Than Obsessing Daily",
+      "subheading": "Connect daily quotas straight to mock percentile growth",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to daily problem quota system for jee, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Keep a tiny two-column weekly log: total genuine questions attempted per subject and percentage answered correctly on the first solo try. Watching Physics first-try accuracy climb from 52% to 74% across two months tells you exactly when to elevate problem difficulty from Exercise 1 toward JEE Advanced archives.",
+        "Combine daily quotas with full-length CBT mocks weekly as Session 1 (Jan 20–28, 2027) or Session 2 (Apr 2–7, 2027) approaches—remembering indicative moderate-shift bands (~115–135 near 95%ile, ~170–195+ near 99%ile). Sustainable problem volume plus sharp post-mock triage beats heroic all-nighters every season."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Swap Quota for Full Mock Review",
+          "detail": "On full-mock Sundays, the 75-question exam plus its 2-hour error post-mortem fulfills your entire quota."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Avoid Quantity Comparison With Peers",
+          "detail": "A friend bragging about '150 MCQs daily' is often counting trivial flash drills—benchmark strictly by mock accuracy."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Daily Problem Quota System for JEE."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Daily Problem Quota System for JEE?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Daily Problem Quota System for JEE, and builds a personalized daily timetable."
+      "question": "Does hitting 60 problems every day truly guarantee a Top 5000 rank?",
+      "answer": "No routine can guarantee a fixed rank mathematically. However, consistent timed pen-on-paper solving—paired with thorough error dissection, concept clarity, and honest mock review—is the single strongest driver of score improvement across both JEE Main and Advanced."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "I spend two full hours just finishing 12 Maths questions. How can I hit 20?",
+      "answer": "That is completely normal early on! Start with 12 well-chosen Maths items capped at 75 minutes, build smooth algebraic reflexes via Class illustrations and Main PYQs, and expand gradually toward 16–20 as speed matures naturally."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Should my 60 problems come from one chapter or mixed topics?",
+      "answer": "During regular learning weeks, stay 70% on active chapter practice plus 30% mixed revision questions from past months. In the final 6–8 weeks before JEE Main, flip to 100% mixed timed sets matching real exam switching."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "What if I get stuck mentally and finish only 40% of the set correctly?",
+      "answer": "Drop down one difficulty tier temporarily (e.g., solved examples -> Level 1 -> Main PYQs) rather than forcing Advanced puzzles too soon. Rebuilding 70%+ accuracy cleanly restores both speed and confidence."
     }
   ],
   "relatedLinks": [
@@ -301,8 +192,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JoSAA Official Counseling & Cutoff Archive",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening & closing ranks (OR-CR) for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Official Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round vacancy matrices and counseling schedules for NIT+ system seats."
     }
   ]
 };

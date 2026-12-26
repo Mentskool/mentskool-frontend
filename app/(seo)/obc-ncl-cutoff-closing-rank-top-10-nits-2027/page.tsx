@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "obc-ncl-cutoff-closing-rank-top-10-nits-2027",
   "breadcrumbLabel": "OBC-NCL Cutoff Top 10 NITs",
   "examFocus": "JEE",
-  "metaTitle": "OBC-NCL Cutoff Closing Ranks for Top 10 NITs (2027): Home vs Other State Analysis",
+  "metaTitle": "OBC-NCL Cutoff Closing Ranks for Top 10 NITs (2027)",
   "metaDescription": "Comprehensive OBC-NCL cutoff analysis for top 10 NITs: Trichy, Surathkal, Warangal, Rourkela, Calicut. Category closing ranks, Central List rules, and certificate validity.",
   "keywords": [
     "OBC NCL cutoff top 10 NITs",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "central list OBC NCL criteria"
   ],
   "h1": "OBC-NCL Cutoffs Top 10 NITs: Category Closing Ranks & JoSAA Rules (2027)",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "The Other Backward Classes Non-Creamy Layer (OBC-NCL) reservation provides a 27% quota across all National Institutes of Technology. Discover branch-wise category closing ranks across India's top 10 NITs, Central List verification protocols, income thresholds, and JoSAA seat allocation mechanics.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for OBC-NCL Cutoff Top 10 NITs",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Stage 1 (April)",
-            "Central OBC-NCL Certificate Issuance",
-            "Obtain an updated non-creamy layer certificate issued by a competent revenue officer on or after April 1st.",
-            "Valid OBC-NCL certificate; Check caste against NCBC Central List; Verify income proof; Digital QR code validation"
-          ],
-          [
-            "Stage 2 (June)",
-            "Rank Analysis & Historical Cutoff Benchmarking",
-            "Analyze your OBC-NCL Category Rank against official JoSAA Round 1-6 closing matrices for top 10 NITs.",
-            "OBC rank verification; CRL correlation audit; Home State vs Other State mapping; JoSAA choice structure"
-          ],
-          [
-            "Stage 3 (July)",
-            "JoSAA Document Verification & Query Resolution",
-            "Upload original caste documents during online seat acceptance and respond to any verification queries within 24 hours.",
-            "Document upload receipt; Online reporting clearance; Seat acceptance confirmation; Float/Slide decision"
-          ],
-          [
-            "Stage 4 (August)",
-            "Physical Reporting & Central Scholarship Enrolment",
-            "Present original revenue credentials at the allotted NIT campus and apply for National Overseas or post-matric scholarships.",
-            "Physical certificate verification; Hostel room possession; National scholarship registration; Academic orientation"
-          ]
-        ]
       }
     },
     {
@@ -410,6 +368,18 @@ const config: EditorialGuideConfig = {
       "label": "IIT Branch Change Policy",
       "href": "/iit-branch-change-policy-cgpa-cutoff-all-iits-2027",
       "tag": "Rules Guide"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JoSAA Official Counseling & Cutoff Ranks",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening and closing ranks for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round schedules and seat vacancy data."
     }
   ]
 };

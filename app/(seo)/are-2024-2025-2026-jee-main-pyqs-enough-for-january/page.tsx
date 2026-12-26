@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Are 2024, 2025 & 2026 JEE Main PYQs Enough for January?: Why 2,500 Questions Cover 90% of All Question Types | Mentskool",
-  description: "You don't need 20 years of old questions. Discover why the 2,500 questions from the last 3 years reflect the exact modern NTA exam style, difficulty, and c",
-  keywords: ["are 2024 2025 2026 jee main pyqs enough for january", "are last 3 years pyqs enough?", "jee exam strategy guide", "jee 2027 preparation plan", "jee 1 on 1 mentor call", "jee topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/are-2024-2025-2026-jee-main-pyqs-enough-for-january",
+  "title": "Are 2024, 2025 & 2026 JEE Main PYQs Enough for January?",
+  "description": "Discover why syllabus-aligned JEE Main PYQs from 2024, 2025, and 2026 match modern NTA difficulty, compulsory Section B pacing, and recurring patterns.",
+  "keywords": [
+    "are 2024 2025 2026 jee main pyqs enough for january",
+    "are last 3 years pyqs enough?",
+    "jee exam strategy guide",
+    "jee 2027 preparation plan",
+    "jee 1 on 1 mentor call",
+    "jee topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/are-2024-2025-2026-jee-main-pyqs-enough-for-january"
   },
-  openGraph: {
-    title: "Are 2024, 2025 & 2026 JEE Main PYQs Enough for January?: Why 2,500 Questions Cover 90% of All Question Types | Mentskool",
-    description: "You don't need 20 years of old questions. Discover why the 2,500 questions from the last 3 years reflect the exact modern NTA exam style, difficulty, and c",
-    url: "https://mentskool.com/are-2024-2025-2026-jee-main-pyqs-enough-for-january",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Are 2024, 2025 & 2026 JEE Main PYQs Enough for January?",
+    "description": "Discover why syllabus-aligned JEE Main PYQs from 2024, 2025, and 2026 match modern NTA difficulty, compulsory Section B pacing, and recurring patterns.",
+    "url": "https://mentskool.com/are-2024-2025-2026-jee-main-pyqs-enough-for-january",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Why 2,500 Questions Cover 90% of All Question Types",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Are 2024, 2025 & 2026 JEE Main PYQs Enough for January?: Why 2,500 Questions Cover 90% of All Question Types"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "are-2024-2025-2026-jee-main-pyqs-enough-for-january",
   "breadcrumbLabel": "Are Last 3 Years PYQs Enough?",
   "examFocus": "JEE",
-  "metaTitle": "Are 2024, 2025 & 2026 JEE Main PYQs Enough for January?: Why 2,500 Questions Cover 90% of All Question Types | Mentskool",
-  "metaDescription": "You don't need 20 years of old questions. Discover why the 2,500 questions from the last 3 years reflect the exact modern NTA exam style, difficulty, and c",
+  "metaTitle": "Are 2024, 2025 & 2026 JEE Main PYQs Enough for January?",
+  "metaDescription": "Discover why syllabus-aligned JEE Main PYQs from 2024, 2025, and 2026 match modern NTA difficulty, compulsory Section B pacing, and recurring patterns.",
   "keywords": [
     "are 2024 2025 2026 jee main pyqs enough for january",
     "are last 3 years pyqs enough?",
@@ -47,235 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "Why 2,500 Questions Cover 90% of All Question Types",
   "heroDescription": "You don't need 20 years of old questions. Discover why the 2,500 questions from the last 3 years reflect the exact modern NTA exam style, difficulty, and chapter weightage.",
   "serviceTitle": "1:1 Are Last 3 Years PYQs Enough? Strategy & Guidance Call",
-  "serviceDescription": "Review your preparation and build a personalized 30-day comeback plan with an IITian Senior Mentor.",
+  "serviceDescription": "You don't need 20 years of old questions. Discover why the 2,500 questions from the last 3 years reflect the exact modern NTA exam style, difficulty, and chapter weightage.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college cutoff"
+      "label": "Core 3-Year Pool",
+      "value": "~2,500+",
+      "hint": "Deduplicated syllabus-aligned problems"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Exam Format",
+      "value": "75 Qs",
+      "hint": "20 MCQ + 5 numericals/subject"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Target Cycles",
+      "value": "2024–26",
+      "hint": "Post-rationalisation NTA papers"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Session 1",
+      "value": "Jan 20–28",
+      "hint": "JEE Main 2027 dates"
     }
   ],
-  "overviewHeading": "Why Most Aspirants Struggle with Are Last 3 Years PYQs Enough?",
-  "overviewIntro": "In coaching institutes across India, students preparing for are last 3 years pyqs enough? often get overwhelmed by massive formula booklets, confusing advice, and high-pressure test series. Top rankers crack analyzing shift question banks (24-30 shifts per year), identifying modern question templates, and when to solve older jee advanced questions not by solving 500 random problems, but by following a step-by-step method: identifying the exact question patterns NTA repeats, fixing silly calculation slips, and managing time efficiently. The comparison below shows how personal 1-on-1 mentorship gives you the exact blueprint you need.",
+  "overviewHeading": "Why Recent 3-Year Archives Beat Bloated 20-Year Books",
+  "overviewIntro": "Prepping for Session 1 (Jan 20–28, 2027) with 20-year compilations wastes hours on dropped chapters and dated phrasing. Mastering 2024–2026 PYQs trains your instincts on the current syllabus, compulsory Section B timing, and exact NTA wording.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Random Lecture Watching",
-      "detail": "Watching more video lectures rarely fixes mistakes. An IITian Senior Mentor reviews your rough work to pinpoint whether slips in NTA Shift Papers Archive (2024-2026) come from formula confusion, calculation errors, or rushing."
+      "title": "Post-Deletion Scope",
+      "detail": "Excludes Communication Systems, transistors, States of Matter, Hydrogen, s-Block, Metallurgy, and Polymers."
     },
     {
-      "title": "Fixing the Real Obstacle",
-      "detail": "For most students, the hardest part is wasting time on 2005-2010 archaic questions while leaving recent high-yield shift questions unsolved. Your mentor breaks this down into simple daily tasks so you know exactly what to study every morning."
+      "title": "Modern Structure",
+      "detail": "2025–2026 shifts mirror 75 compulsory questions, 180 minutes, 300 marks, and +4/-1 everywhere."
     },
     {
-      "title": "Smart Problem Solving",
-      "detail": "Instead of passively copying teacher solutions, you practice solving problems out loud with your mentor, building real exam-hall speed and confidence."
+      "title": "Template Reuse",
+      "detail": "Consecutive shifts recycle core setups while changing constants, reagents, or option signs."
     },
     {
-      "title": "Weekly Tracking & Accountability",
-      "detail": "Without regular check-ins, study schedules quickly fall apart. Your mentor tracks your daily study hours, mock scores, and question logs every week to ensure steady improvement."
+      "title": "Two-Pass Feasibility",
+      "detail": "Re-solving ~2,500 curated problems twice outperforms skimming 10,000 old ones once."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor reviews your recent test papers, formula sheets, and study habits to find the exact gaps in NTA Shift Papers Archive (2024-2026) and Chapter-wise PYQ Index.",
-      "deliverables": [
-        "Itemized diagnostic review of Are Last 3 Years PYQs Enough?",
-        "Identification of top 3 recurring error patterns",
-        "Custom daily timetable built around your most productive hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & PYQ Mastery",
-      "description": "Targeted practice of the most frequent question types in Analyzing shift question banks (24-30 shifts per year), identifying modern question templates, and when to solve older JEE Advanced questions using verified previous years' papers.",
-      "deliverables": [
-        "Mastery of high-frequency questions in NTA Shift Papers Archive (2024-2026) and Chapter-wise PYQ Index",
-        "Setting up your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Full Exam Timing & Accuracy Surgery",
-      "description": "Practicing full-length exam papers under real NTA timing rules to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Cutting down silly calculation and reading mistakes",
-        "Hitting a smooth pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision & Exam-Day Strategy",
-      "description": "Locking down high-yield formulas, short notes, and calm exam-hall tactics to ensure you score at your maximum potential.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple calming techniques for handling tough question streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Shows only your total marks and rank without explaining why you lost marks.",
-      "mentskool1on1": "Reviews your rough paper line by line to identify why you slipped in NTA Shift Papers Archive (2024-2026)."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "Rigid coaching batch schedule that leaves you behind if you get sick or have school exams.",
-      "mentskool1on1": "A completely flexible daily timetable built around your strengths and target score."
-    },
-    {
-      "aspect": "Doubt Solving",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute answer.",
-      "mentskool1on1": "Private 1-on-1 video call where your mentor walks you through the concept step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "No one checks whether you completed your daily homework or stayed on track.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Reality of Are Last 3 Years PYQs Enough? in Competitive Exams",
-      "subheading": "What Actually Works vs What Coaching Institutes Promise",
+      "heading": "What Shifted Between Pre-2024 and Modern NTA Papers",
+      "subheading": "Why treating 2019–2022 archives equally to 2024–2026 wastes momentum",
       "paragraphs": [
-        "Preparing for JEE Advanced & Main is not about solving every complex reference book available in the market. In are last 3 years pyqs enough?, thousands of sincere students study 10 hours a day yet see their marks stagnate because they focus on the wrong things. They get bogged down in obscure formulas while NTA examiners repeatedly ask questions based on core concepts and standard PYQ patterns.",
-        "The main problem is that wasting time on 2005-2010 archaic questions while leaving recent high-yield shift questions unsolved. When students get stuck on NTA Shift Papers Archive (2024-2026), they often panic and jump from one YouTube lecture to another without practicing questions on paper. In a timed examination where every single question counts toward your dream college, passive video watching will not build problem-solving speed. You need hands-on problem practice under real exam conditions.",
-        "This is where talking directly with an IITian Senior Mentor makes an enormous difference. A mentor who recently cracked the exam with an AIR < 500 can look at your test paper, show you which questions you should have skipped, and help you lock in guaranteed marks with simple, repeatable rules."
+        "Pre-2024 papers packed 6 to 10 items from units later cut—Environmental Chemistry, Surface Chemistry, Everyday Life, amplifiers, and Davisson-Germer diffraction. Grinding unedited legacy books diverts weeks into zero-mark topics during critical mock months.",
+        "Structure changed too: 2024 still carried optional Section B choices, whereas 2025 and 2026 switched permanently to 5 compulsory numericals per subject with -1 negative marking. Setters trimmed bloated algebra slightly while increasing NCERT statement checks, matching tables, and clean numerical precision."
       ],
       "keyTakeaways": [
         {
-          "title": "Focus on High-Frequency Question Models",
-          "detail": "Over 70% of NTA questions follow predictable patterns from past 5 years' papers."
+          "title": "2025–26 Mock Fidelity",
+          "detail": "Use newest shifts strictly as timed simulations replicating zero-choice stamina."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of video."
+          "title": "Trimmed p-Block Guard",
+          "detail": "Check every pre-2024 inorganic item against jeemain.nta.nic.in before adding it to flashcards."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Scores",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Where Selective 2019–2023 Drills Still Add Edge",
+      "subheading": "Targeted stretch sets without reintroducing deleted baggage",
       "paragraphs": [
-        "To master analyzing shift question banks (24-30 shifts per year), identifying modern question templates, and when to solve older jee advanced questions, you need a simple 3-part routine: Concept Check, Timed Sprints, and Mistake Logs. First, do a rapid concept check on NTA Shift Papers Archive (2024-2026). Write down the core formulas and boundary conditions on a single sheet without looking at your notes. If you can't write it from memory, you don't truly know it yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without looking at the answer key. If you cannot figure out the method within 60 seconds, circle the question, move on, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Roughly 90 percent of recurring patterns sit inside 2024–2026. Add 30 older problems strictly for high-variance units—Rotational rolling equilibrium, Ray Optics prism combos, Ionic buffer curves, and King-property definite integrals—once recent accuracy crosses 75 percent.",
+        "Skip pre-2013 AIEEE compilations unless a mentor isolates one concept. Those earlier papers favored generous single-formula pacing and miss modern assertion-reason phrasing and multi-statement traps."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you don't know the setup within 60 seconds, skip immediately. Never let one tough question steal time from easy ones."
+          "title": "Earned Bonus Sets",
+          "detail": "Unlock 2019–2023 only after completing 2024–2026 for that chapter."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Zero Obsolete Inorganic",
+          "detail": "Discard old ore metallurgy, soap, and borax industrial questions immediately."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Two-Pass Blueprint Across 2,500 Recent Questions",
+      "subheading": "Turning archive volume into 170–195+ moderate-shift readiness",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you don't have a clear strategy. When taking JEE Advanced & Main, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve the standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle the longer questions if time permits. This ensures you never miss out on easy marks.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Lock 6 newest shifts untouched for full 180-minute CBT dress rehearsals in December and January. Solve the rest chapter-wise in Pass 1: 25 Physics or Chemistry PYQs in 45 minutes, 15 Maths PYQs in 40 minutes.",
+        "Tag every miss as Concept Gap, Formula Slip, Reading Error, or Length Trap. Two weeks later, Pass 2 retries only tagged misses on blank paper—shrinking 2,500 items down to your personal 350 blind spots."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Protected Simulations",
+          "detail": "Keep six fresh 2025–2026 papers unseen for real-slot morning or afternoon mocks."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking JEE Advanced & Main is about daily consistency, not pulling all-nighters. To master are last 3 years pyqs enough? while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your IITian Senior Mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Margin Cross-Tags",
+          "detail": "Annotate every inorganic miss directly inside NCERT PDFs from ncert.nic.in/textbook.php."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with Are Last 3 Years PYQs Enough??",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in are last 3 years pyqs enough?, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Can mastering only 2024–2026 JEE Main PYQs unlock 99 percentile?",
+      "answer": "Yes—combined with core theory and timed mocks, double-solving recent PYQs aligns directly with the ~170–195+ moderate-shift 99 percentile target (tough ~160, easy ~210+)."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Why are 2025 and 2026 papers superior mocks to 2024?",
+      "answer": "2024 still allowed optional Section B picks. Starting in 2025, all 5 numericals per subject became compulsory with -1 penalties, making 2025–2026 pacing completely authentic."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Should I touch 2002–2018 AIEEE papers for extra Maths practice?",
+      "answer": "Only after finishing 2024–2026 twice. Modern Maths shifts blend lengthier algebra and 3D manipulation rarely mirrored in early AIEEE questions."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "How long does completing 2,500 PYQs take daily before January?",
+      "answer": "At 55 to 60 focused questions daily (20 Chem, 20 Physics, 15–20 Maths), you finish Pass 1 in roughly 42–45 days."
     }
   ],
   "relatedLinks": [
@@ -290,6 +188,23 @@ const config: BookCallPageConfig = {
     {
       "label": "Free 1:1 Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Information Bulletin & Syllabus)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Download the official JEE Main bulletin, syllabus PDF, city slip, and admit card directly from NTA."
+    },
+    {
+      "label": "NTA Official Public Notices & Calendars",
+      "url": "https://nta.ac.in/",
+      "note": "Official exam schedule circulars and updates."
+    },
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 textbooks free from NCERT."
     }
   ]
 };

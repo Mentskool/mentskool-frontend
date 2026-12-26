@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC1Extensions } from "@/lib/seo/extensions/batchC1";
 
 export const metadata: Metadata = {
-  title: "JEE Physics Fast Formula Revision & Dimensional Tricks: Save 20 Minutes",
+  title: "JEE Physics Fast Formula Revision & Dimensional Tricks",
   description:
     "Master fast JEE Physics formula revision, dimensional analysis option elimination, limiting-case testing, and Modern Physics ratio shortcuts used by top IIT rankers.",
-  keywords: [
-    "jee physics formula tricks",
-    "physics shortcuts for jee main",
-    "dimensional analysis speed tricks",
-    "limiting case analysis physics jee",
-    "modern physics ratio tricks",
-    "fast physics revision for jee",
-    "how to memorize physics formulas for jee",
-  ],
+  keywords: ["jee physics formula tricks", "physics shortcuts for jee main", "dimensional analysis speed tricks", "limiting case analysis physics jee", "modern physics ratio tricks", "fast physics revision for jee", "how to memorize physics formulas for jee"],
   alternates: {
     canonical: "https://mentskool.com/jee-physics-formula-revision-tricks",
   },

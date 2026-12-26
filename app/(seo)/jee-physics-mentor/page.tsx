@@ -25,17 +25,10 @@ import { subjectAndFreeExtensions } from "@/lib/seo/extensions/subjectsAndFree";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "JEE Physics Mentor — 1:1 Problem Solving Intuition with IITians",
+  title: "JEE Physics Mentor — 1:1 Problem Solving Intuition with",
   description:
     "Master JEE Main & Advanced Physics with personal 1-on-1 mentorship from top IIT Bombay & Delhi physics rankers. Mechanics intuition, electrodynamics speed, and modern physics scoring shortcuts.",
-  keywords: [
-    "JEE physics mentor",
-    "IIT JEE physics tutor 1 on 1",
-    "how to improve physics in JEE",
-    "mechanics intuition JEE Advanced",
-    "best physics mentor for JEE Mains",
-    "IIT Bombay physics mentor",
-  ],
+  keywords: ["JEE physics mentor", "IIT JEE physics tutor 1 on 1", "how to improve physics in JEE", "mechanics intuition JEE Advanced", "best physics mentor for JEE Mains", "IIT Bombay physics mentor"],
   alternates: {
     canonical: "https://mentskool.com/jee-physics-mentor",
   },

@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-maths-chapter-wise-weightage-2025-2026-2027",
   "breadcrumbLabel": "JEE Main Maths Chapter Weightage",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Maths Chapter-Wise Weightage (2025–2027): High-Yield Topics & Question Trends",
+  "metaTitle": "JEE Main Maths Chapter-Wise Weightage (2025–2027)",
   "metaDescription": "Exhaustive chapter-wise weightage for JEE Main Mathematics across 2025, 2026, and 2027 shifts: High-scoring chapters, question frequency tables, and 60+ marks roadmap.",
   "keywords": [
     "JEE Main maths chapter wise weightage",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "how to score 60 in JEE Main maths"
   ],
   "h1": "JEE Main Mathematics Weightage: Chapter-Wise Analysis & High-Yield Strategy (2025–2027)",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "Mathematics is widely acknowledged by JEE aspirants as the most time-consuming and rank-determining section in JEE Main. Based on rigorous analysis of 60+ NTA question papers across January and April shifts, discover the exact chapter-wise question frequencies, high-yield scoring priorities, and realistic 60+ marks blueprints.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for JEE Main Maths Chapter Weightage",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Phase 1 (Months 1-2)",
-            "Guaranteed Scoring Fundamentals",
-            "Master high-yield, low-ambiguity chapters: Matrices & Determinants, Vectors & 3D Geometry, and Sequence & Series to lock 30+ baseline marks.",
-            "Solve 200+ NTA pyqs on Vectors/3D; Master Cramer's rule & matrix properties; Complete AP/GP/AGP drills; Score 32+ on section mocks"
-          ],
-          [
-            "Phase 2 (Months 3-4)",
-            "Coordinate Geometry & Algebra Consolidation",
-            "Tackle Straight Lines, Circles, Conic Sections (Parabola, Ellipse, Hyperbola), Permutations & Combinations, and Binomial Theorem.",
-            "Master parametric coordinates; Standard tangent/normal formulas; Binomial coefficient identities; Score 48+ on section mocks"
-          ],
-          [
-            "Phase 3 (Months 5-6)",
-            "Calculus Command & Question Triage",
-            "Conquer Functions, Limits, Continuity, Differentiability, Application of Derivatives (AOD), Definite Integrals, and Differential Equations.",
-            "Master King's rule & Leibniz theorem; Monotonicity & maxima-minima drills; Order-degree & linear differential equations; Execute 75-minute speed pacing"
-          ],
-          [
-            "Phase 4 (Final 30 Days)",
-            "Full Shift Simulation & Error Minimization",
-            "Engage in timed 75-minute mathematical sprints using official recent papers, eliminating negative marks and refining question selection.",
-            "Complete 15 full math test sprints; Zero calculation errors in basic algebra; Select 14-16 high-confidence questions; Consistent 60+ mock score"
-          ]
-        ]
       }
     },
     {
@@ -272,7 +230,7 @@ const config: EditorialGuideConfig = {
     {
       "heading": "The 10-Numerical Selection Protocol: How to Pick the Best 5 Questions",
       "paragraphs": [
-        "Exploiting Section B optionality to maximize accuracy and minimize time loss.",
+        "Mastering all 5 compulsory Section B numerical questions per subject with zero time waste.",
         "Section B of the JEE Main Mathematics paper presents candidates with 10 numerical-value questions, out of which only 5 must be answered. This 50% optionality is the greatest tactical advantage available to an exam-taker.",
         "Never start solving the first numerical question you see. Spend a dedicated 90 seconds reading all 10 numerical questions, categorizing them into: (A) Direct formula/algebraic evaluation, (B) Moderate multi-step geometry, and (C) Lengthy calculus or coordinate proofs.",
         "Choose exclusively those 5 questions that involve direct single-variable equations or familiar pyq patterns (such as Cramer's rule determinants, variance of a data set, or linear differential equations).",

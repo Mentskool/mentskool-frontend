@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "The Daily NCERT Retention System for NEET Aspirants: Active Recall, Flashcards & 340+ Biology Score Consistency | Mentskool",
-  description: "Reading NCERT passively leads to forgetting 80% within 48 hours. Master the Spaced Repetition flashcard drill that makes botanical facts and human physiolo",
-  keywords: ["daily ncert retention system for neet aspirants", "daily ncert retention system for neet aspirants 2027", "daily ncert retention system for neet aspirants", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/daily-ncert-retention-system-for-neet-aspirants",
+  "title": "The Daily NCERT Retention System for NEET Aspirants",
+  "description": "Stop forgetting NCERT Biology after 48 hours. Build a daily active-recall and 1-3-7-21 spaced-repetition routine for steady 330–350+ Biology accuracy.",
+  "keywords": [
+    "daily ncert retention system for neet aspirants",
+    "daily ncert retention system for neet aspirants 2027",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/daily-ncert-retention-system-for-neet-aspirants"
   },
-  openGraph: {
-    title: "The Daily NCERT Retention System for NEET Aspirants: Active Recall, Flashcards & 340+ Biology Score Consistency | Mentskool",
-    description: "Reading NCERT passively leads to forgetting 80% within 48 hours. Master the Spaced Repetition flashcard drill that makes botanical facts and human physiolo",
-    url: "https://mentskool.com/daily-ncert-retention-system-for-neet-aspirants",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "The Daily NCERT Retention System for NEET Aspirants",
+    "description": "Stop forgetting NCERT Biology after 48 hours. Build a daily active-recall and 1-3-7-21 spaced-repetition routine for steady 330–350+ Biology accuracy.",
+    "url": "https://mentskool.com/daily-ncert-retention-system-for-neet-aspirants",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Daily NCERT Retention System for NEET",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "The Daily NCERT Retention System for NEET Aspirants: Active Recall, Flashcards & 340+ Biology Score Consistency"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "daily-ncert-retention-system-for-neet-aspirants",
   "breadcrumbLabel": "Daily NCERT Retention System NEET",
   "examFocus": "NEET",
-  "metaTitle": "The Daily NCERT Retention System for NEET Aspirants: Active Recall, Flashcards & 340+ Biology Score Consistency | Mentskool",
-  "metaDescription": "Reading NCERT passively leads to forgetting 80% within 48 hours. Master the Spaced Repetition flashcard drill that makes botanical facts and human physiolo",
+  "metaTitle": "The Daily NCERT Retention System for NEET Aspirants",
+  "metaDescription": "Stop forgetting NCERT Biology after 48 hours. Build a daily active-recall and 1-3-7-21 spaced-repetition routine for steady 330–350+ Biology accuracy.",
   "keywords": [
     "daily ncert retention system for neet aspirants",
     "daily ncert retention system for neet aspirants 2027",
-    "daily ncert retention system for neet aspirants",
     "1 on 1 neet mentorship call",
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "Spaced Repetition \u2022 Active Recall",
+  "badgeText": "Spaced Repetition • Active Recall",
   "h1Prefix": "The Daily NCERT Retention System for NEET Aspirants:",
   "h1Highlight": "Active Recall, Flashcards & 340+ Biology Score Consistency",
   "heroDescription": "Reading NCERT passively leads to forgetting 80% within 48 hours. Master the Spaced Repetition flashcard drill that makes botanical facts and human physiology second nature.",
   "serviceTitle": "1:1 NCERT Retention & Flashcard Strategy Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Reading NCERT passively leads to forgetting 80% within 48 hours. Master the Spaced Repetition flashcard drill that makes botanical facts and human physiology second nature.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Daily Recall Block",
+      "value": "50 min",
+      "hint": "25 min morning new + 25 min evening review"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Biology Target",
+      "value": "90 Qs / 360",
+      "hint": "Half of total NEET UG 2027 720-mark score"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Review Cadence",
+      "value": "1-3-7-21",
+      "hint": "Spaced days before memory curves drop"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Retention Rule",
+      "value": "Closed Book",
+      "hint": "Retrieval builds strength, rereading only fakes it"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Daily NCERT Retention System for NEET",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting daily ncert retention system for neet are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering daily ncert retention system for neet requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Rereading Highlighted NCERT Quietly Fails Under Exam Stress",
+  "overviewIntro": "Reading the same NCERT Biology chapter six times feels reassuring because every word looks familiar. Two days later inside a mock test, however, you confuse 'auxin vs gibberellin' or miss one tiny word inside a Statement-I/Statement-II pair. True exam-day speed requires pulling facts out of memory—never just letting your eyes slide across them.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Daily NCERT Retention System for NEET."
+      "title": "Recognition Is Not Exam Recall",
+      "detail": "Looking at underlined yellow ink tells your brain 'I recognize this', leaving you blank when distractors swap one prefix."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Daily NCERT Retention System for NEET is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Tiny Daily Cycles Beat Sunday Marathons",
+      "detail": "Touching weak lists across 1-3-7-21 day intervals cuts study hours dramatically while locking exact phrasing."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Error-Only Flashcards Keep Decks Lean",
+      "detail": "Never turn every easy definition into a card—track strictly exceptions, enzymes, dates, cycles, and diagram labels you miss."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Active Recall Speeds Up 180-MCQ Pacing",
+      "detail": "Instant Biology retrieval clears 90 compulsory questions smoothly, buying vital breathing room for Physics numericals."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Daily NCERT Retention System for NEET.",
-      "deliverables": [
-        "Itemized diagnostic report for Daily NCERT Retention System for NEET",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Daily NCERT Retention System for NEET without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Subject Strategy",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Daily NCERT Retention System for NEET."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Daily NCERT Retention System for NEET: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "The Two-Block 50-Minute Daily NCERT Loop",
+      "subheading": "Simple morning encoding plus evening blank-sheet retrieval",
       "paragraphs": [
-        "When students and parents face challenges surrounding daily ncert retention system for neet, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Block 1 (Morning, 25 minutes): Open one focused NCERT sub-section—roughly three to four pages maximum, never a whole bulky chapter. Read every line, table footnote, scientist credit, and diagram arrow carefully. Close the book physically, take a rough A4 sheet, and jot down every keyword, sequence step, and exception you remember. Open NCERT solely to fill missed terms in a contrasting red pen.",
+        "Block 2 (Evening, 25 minutes): Do zero fresh reading. Pull strictly your scheduled flashcards or red-pen miss list from previous days and quiz yourself aloud—forcing full exact phrasing before flipping answers over. Anything answered effortlessly moves to the next longer gap; anything hesitated resets immediately back to tomorrow's pile."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Red-Pen Gaps Become Cards",
+          "detail": "Everything you forgot during the blank-sheet test automatically identifies today's highest-ROI cue cards."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix daily ncert retention system for neet until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Respect 1-3-7-21 Spacing",
+          "detail": "Re-test fresh facts next day (1), three days later (3), a week later (7), and three weeks later (21)."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Turn Tricky Chapters Into Visual & Statement Drills",
+      "subheading": "Format cards the exact way NTA frames NEET UG 2027 distractors",
       "paragraphs": [
-        "Achieving a decisive breakthrough in daily ncert retention system for neet requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Stop making boring one-word flashcards like 'Powerhouse of cell?'. Write cards mirroring real assertion-reason and matching traps: contrast pairs (e.g., C3 vs C4 bundle-sheath features, bryophytes vs pteridophytes dominant phases, mitosis vs meiosis-I crossing over steps) and exact quantitative anchors (oxygen saturation percentages, blood counts, chromosome numbers, cardiac output math).",
+        "Keep a separate slim sheet strictly for blank diagrams: print or trace unlabelled diagrams of human nephron, ECG waves, dicot root/stem anatomy, and lac operon, labeling components quickly from memory once weekly. Remember to keep your stack aligned exclusively with rationalized NCERT—skip deleted chapters like States of Matter, Surface Chemistry, Polymers, Hydrogen, s-Block, and Everyday Life in Chemistry."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Test Opposite Pairs Side by Side",
+          "detail": "NTA exploits confusion between similar terms—drilling contrast tables stops swap errors immediately."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "No Phone Flashcard Over-Engineering",
+          "detail": "Anki works wonderfully if disciplined; plain paper index cards inside four labeled envelopes work identically without screen temptation."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Audit Retention Through Weekly Timed NCERT Quizzes",
+      "subheading": "Prove recall holds up under +4/-1 pressure",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to daily ncert retention system for neet, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Every Saturday or Sunday, replace passive revision of the week's chapters with 45 timed NCERT-line MCQs capped at 35 minutes—faster than one minute per item. Count two separate numbers afterward: recall blanks (facts truly forgotten) versus careless statement flips ('incorrect' misread as 'correct').",
+        "Because NEET UG 2027 uses 180 compulsory MCQs in 180 minutes with zero choice buffer, lifting Biology from ~280 to ~335–350+/360 reliably cushions tough Physics shifts and moves total scores sharply closer to government MBBS territory (recall NMC 2026 lists ~63,296 government MBBS seats nationwide)."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Mark 'NOT / INCORRECT' First",
+          "detail": "Circle negative prompt triggers physically with your pen every time to prevent reading autopilot errors."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Cap Decks Under 30 Minutes Daily",
+          "detail": "If reviews snowball above 60 cards daily, pause fresh additions for three days and retire mastered cards ruthlessly."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Daily NCERT Retention System for NEET."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Daily NCERT Retention System for NEET?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Daily NCERT Retention System for NEET, and builds a personalized daily timetable."
+      "question": "Paper index cards or Anki app—which works better for NEET NCERT retention?",
+      "answer": "Whichever you actually open daily without distraction! Anki automates 1-3-7-21 scheduling neatly if you can keep your phone offline in airplane mode; physical Leitner box envelopes eliminate notifications and help kinesthetic learners sketch tiny diagrams directly."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I make flashcards for Physics and Chemistry too?",
+      "answer": "Yes—keep compact formula/exception decks exclusively for Inorganic trends, Organic named-reaction reagents, and tricky Physics constants/sign conventions. Never make flashcards for problem-solving steps; Physics requires pen-on-paper numericals."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "I fall behind whenever I miss two days of spaced reviews. What should I do?",
+      "answer": "Never quit the system in guilt. Split the overdue deck in half across three calmer evenings, pause adding fresh cards temporarily, and skip overly obvious facts to shrink the pile swiftly."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "How many times should I read NCERT Biology completely before NEET 2027?",
+      "answer": "Quality beats tally counts—five active-recall passes paired with red-pen error sheets and statement MCQs retain vastly more precision than fifteen sleepy eye-scans."
     }
   ],
   "relatedLinks": [
@@ -301,8 +192,15 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

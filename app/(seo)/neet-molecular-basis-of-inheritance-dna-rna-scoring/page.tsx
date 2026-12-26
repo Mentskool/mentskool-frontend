@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "neet-molecular-basis-of-inheritance-dna-rna-scoring",
   "breadcrumbLabel": "Molecular Basis Scoring Guide",
   "examFocus": "NEET",
-  "metaTitle": "NEET Molecular Basis of Inheritance: DNA Replication, Lac Operon & HGP (32 Marks)",
+  "metaTitle": "NEET Molecular Basis of Inheritance",
   "metaDescription": "Master NEET Biology's single highest-scoring chapter: Molecular Basis of Inheritance (24–32 marks). Covers DNA packaging, Griffith/Hershey-Chase, Meselson-Stahl, Splicing & Lac Operon.",
   "keywords": [
     "NEET molecular basis of inheritance scoring",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "DNA fingerprinting VNTR NEET"
   ],
   "h1": "Molecular Basis of Inheritance: DNA, RNA, Operon & HGP 32-Mark Mastery",
-  "readTime": "12 min read",
+  "readTime": "8 min read",
   "quickSummary": "Molecular Basis of Inheritance is the single most important chapter in all of NEET Biology—routinely delivering 6 to 8 questions (24 to 32 marks) in a single exam! Every paragraph of this Class 12 NCERT chapter is packed with testable numbers (3.3 × 10⁹ bp, 200 bp nucleosome, 6.6 × 10⁹ bp diploid human DNA), enzyme polarities, and classic experiments.",
   "sections": [
     {
@@ -82,42 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Molecular Basis Scoring Guide",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Day 1 (Structure & Proofs)",
-            "DNA Helix, Nucleosomes & Transformation",
-            "Master Chargaff's rules (A=T, G=C), 2.2 m DNA calculation, Euchromatin (loosely packed, transcriptionally active) vs Heterochromatin, and Avery/Hershey-Chase.",
-            "Calculate DNA length = bp × 0.34 × 10⁻⁹ m; Remember Taylor's Vicia faba ³H-thymidine proof; Lock Meselson-Stahl CsCl density gradient ratios; Verify E. coli replication rate = 2000 bp/sec"
-          ],
-          [
-            "Day 2 (Dogma & Code)",
-            "Replication, Transcription, Splicing & Translation",
-            "Master DNA Pol III (5'→3'), Leading/Lagging strands, Promoter/Terminator positions, Pol I/II/III, Capping/Tailing, and Wobble/Charging of tRNA.",
-            "Remember Promoter sits at 5' end of Coding strand; Lock 61 sense codons + 3 stop (UAA, UAG, UGA); Remember 23S rRNA = Ribozyme catalyst in bacteria; Verify UTRs (untranslated regions at 5' & 3' ends)"
-          ],
-          [
-            "Day 3 (Operon, HGP & VNTR)",
-            "Lac Operon, Human Genome & Fingerprinting",
-            "Master z/y/a enzymes, HGP stats (3164.7M bp, 1.4M SNPs, Dystrophin = 2.4M bases largest gene), and DNA fingerprinting steps.",
-            "Lock Lac Operon z, y, a exact enzyme roles; Memorize HGP numbers (Chr 1 = 2968, Y = 231); Order 6 steps of DNA Fingerprinting (Alec Jeffreys); Solve 50 Molecular Basis PYQs (2016–2026)"
-          ]
-        ]
       }
     },
     {
@@ -217,125 +181,6 @@ const config: EditorialGuideConfig = {
         "label": "Best NEET Mentorship Program by AIIMS Rankers",
         "href": "/best-neet-mentorship"
       }
-    },
-    {
-      "heading": "NTA Question Pattern Evolution & Statement Traps in Molecular Basis Scoring Guide",
-      "paragraphs": [
-        "How to score 100% on Statement I/II, Assertion-Reason & Match-the-Following MCQs.",
-        "Across recent NEET UG cycles, NTA has transformed how Molecular Basis Scoring Guide is tested. Direct single-line recall questions now make up less than half of the paper; the majority of questions use multi-statement evaluations ('How many of the following statements are correct?'), Statement I / Statement II pairs, Assertion-Reason logic, and 4-row Match-the-Following grids.",
-        "In these multi-statement formats, a single overlooked qualifier word in NCERT—such as 'only', 'always', 'generally', 'exclusively', or 'except'—flips a +4 mark gain into a -1 negative penalty. Never skim paragraphs passively; read every NCERT sentence actively and question why each word was chosen.",
-        "When solving Match-the-Following questions on Molecular Basis Scoring Guide, lock the two matches you are 100% certain about first, then eliminate impossible option rows immediately. This cuts solve time to under 25 seconds and prevents silly row-misreading errors on the OMR sheet.",
-        "Always underline 'CORRECT' vs 'INCORRECT' / 'NOT TRUE' in the question stem before looking at Option A. Nearly 30% of preventable negative marks in NEET Biology and Chemistry occur simply because a stressed student answered what was true instead of what was incorrect."
-      ],
-      "bullets": [
-        {
-          "lead": "Underline Correct vs Incorrect",
-          "text": "Physically mark negative phrasing in the question stem before evaluating any option."
-        },
-        {
-          "lead": "2-Anchor Match Elimination",
-          "text": "Lock 2 certain pairs in Match-the-Following to eliminate wrong options in under 20 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Spaced-Repetition & Mock Test Error Audit Protocol for Molecular Basis Scoring Guide",
-      "paragraphs": [
-        "Turning passive reading into permanent exam-day recall.",
-        "Reading a chapter once and assuming it is 'done' is the biggest trap in NEET preparation. Memory decay follows a steep curve: without active testing, students forget up to 60% of specific NCERT examples, numerical constants, and reaction conditions within 14 days.",
-        "Follow a 1-3-7-21 active-recall rhythm for Molecular Basis Scoring Guide: test yourself using blank-page recall or 30 timed PYQs within 24 hours of first study, revisit weak tables on Day 3, solve a mixed-topic sprint on Day 7, and integrate into full-syllabus Sunday mocks by Day 21.",
-        "Maintain a dedicated 'Mistake Notebook' specifically for mock test errors. Whenever you lose marks on Molecular Basis Scoring Guide, record the exact root cause in one line: (a) Missed NCERT word/exception, (b) Formula or unit conversion slip, or (c) Misread prompt.",
-        "Reviewing this compact mistake log for 15 minutes every Saturday night prevents repeating the same -1 errors on exam day and steadily pushes your total NEET score toward 650+."
-      ],
-      "bullets": [
-        {
-          "lead": "1-3-7-21 Active Recall",
-          "text": "Space PYQ testing across Days 1, 3, 7, and 21 rather than re-reading passively."
-        },
-        {
-          "lead": "Categorize Every Error",
-          "text": "Separate NCERT memory gaps from misread prompts and arithmetic slips in your mistake notebook."
-        }
-      ]
-    },
-    {
-      "heading": "How 1:1 AIIMS/GMC Mentorship Accelerates Your Molecular Basis Scoring Guide Mastery",
-      "paragraphs": [
-        "Daily target accountability, weekly rough-sheet audits, and zero-stress revision.",
-        "Knowing what to study for Molecular Basis Scoring Guide is only half the battle; consistent daily execution across 180+ chapters of Physics, Chemistry, and Biology is where most aspirants fall behind or drown in backlogs.",
-        "On Mentskool, you are paired 1:1 with a verified top ranker from AIIMS or a premier Government Medical College who designs your customized weekly target sheet—balancing fresh chapters with spaced NCERT revision of older units.",
-        "During weekly 1:1 video calls, your mentor conducts a question-by-question audit of your Sunday mock test, pinpoints hidden Statement I/II blind spots, and calibrates your exact Biology-Chemistry-Physics time split so you finish calmly with zero panic.",
-        "Claim your Free 1:1 Strategy Session (₹0) on Mentskool today to get a personalized score-improvement plan built around your current mock performance."
-      ],
-      "bullets": [
-        {
-          "lead": "94% Daily Task Accountability",
-          "text": "Log daily solved NCERT & PYQ counts on your dashboard to eliminate procrastination."
-        },
-        {
-          "lead": "Strict 30-Student Mentor Cap",
-          "text": "Receive genuine personal attention from an AIIMS/GMC ranker who tracks your weekly progress."
-        }
-      ]
-    },
-    {
-      "heading": "NCERT Diagram, Summary Box & Numerical Data Audit for Molecular Basis Scoring Guide",
-      "paragraphs": [
-        "Capturing the hidden 8 to 12 marks lifted directly from NCERT margins and tables.",
-        "A recurring pattern across 2024, 2025, and 2026 NEET papers is NTA lifting exact questions from three overlooked places inside NCERT: (1) unlabeled or partially labeled textbook diagrams, (2) chapter-end 'Summary' paragraphs, and (3) introductory scientist biographies and units.",
-        "When revising Molecular Basis Scoring Guide, cover every diagram label with a strip of paper and practice recalling all arrows, concentrations, and structural boundaries from memory. Even a single swapped label is enough to build a full 4-mark MCQ.",
-        "Similarly, verify all numerical values, percentages, and historical years associated with Molecular Basis Scoring Guide—writing them onto a compact 1-page NCERT Numbers Sheet that you scan every Sunday morning before your full-length mock test.",
-        "Remember that NEET rewards 100% precision on standard NCERT lines far more than memorizing obscure coaching handouts from outside the syllabus."
-      ],
-      "bullets": [
-        {
-          "lead": "Cover-and-Recall Diagrams",
-          "text": "Test yourself on every NCERT figure label without looking until recall is automatic."
-        },
-        {
-          "lead": "Audit Summary Boxes",
-          "text": "Chapter-end NCERT summaries frequently contain condensed definitions used verbatim in Assertion-Reason Qs."
-        }
-      ]
-    },
-    {
-      "heading": "Final 30-Day Exam-Hall Time & OMR Strategy for Molecular Basis Scoring Guide",
-      "paragraphs": [
-        "Protecting accuracy, speed, and mental composure across 180 compulsory questions.",
-        "Under the current 180-minute, 180-question NEET pattern (with zero optional Section B buffer), time management is unforgiving. Spending 90 seconds staring at a tricky Statement MCQ in Molecular Basis Scoring Guide steals precious calculation time from Physics later in the test.",
-        "Adopt a strict Two-Pass OMR protocol: in Pass 1, answer every direct question in Molecular Basis Scoring Guide within 25–30 seconds and bubble your OMR sheet cleanly at the end of every 15-question block to prevent row-shifting disasters.",
-        "Circle any doubtful 50-50 question lightly on the test booklet for Pass 2, returning with fresh eyes only after securing all guaranteed marks across Biology and Chemistry.",
-        "During the final 30 days before NEET, prioritize high-accuracy revision of Molecular Basis Scoring Guide using official 2016–2026 PYQs rather than chasing unfamiliar coaching test-series extremes."
-      ],
-      "bullets": [
-        {
-          "lead": "Block-Wise OMR Bubbling",
-          "text": "Fill OMR bubbles every 15 questions to prevent end-of-exam rush and row-shift errors."
-        },
-        {
-          "lead": "Two-Pass Question Triage",
-          "text": "Lock guaranteed marks first; never stall on a single confusing statement."
-        }
-      ]
-    },
-    {
-      "heading": "Integrating Molecular Basis Scoring Guide Into Your Weekly Coaching & Self-Study Schedule",
-      "paragraphs": [
-        "Balancing Class 11 backlog clearance with Class 12 board and mock priorities.",
-        "Whether you attend a large offline coaching batch or study online, the toughest challenge around Molecular Basis Scoring Guide is finding uninterrupted time for pure self-revision and error analysis without falling behind fresh classroom lectures.",
-        "Allocate a fixed 45-minute daily 'NCERT Consolidation Window' purely for active recall of high-yield tables, diagrams, and past-year questions on Molecular Basis Scoring Guide. Never let daily homework push revision completely to the end of the month—consistent 45-minute blocks outperform 8-hour Sunday cramming marathons.",
-        "If you are a dropper, pair Molecular Basis Scoring Guide with an easier Physics or Chemistry revision unit on alternate days so your brain stays fresh and maintains high retention across all three NEET subjects simultaneously."
-      ],
-      "bullets": [
-        {
-          "lead": "45-Min Daily Consolidation",
-          "text": "Protect a fixed daily window for NCERT recall and PYQs regardless of coaching homework load."
-        },
-        {
-          "lead": "Alternate Subject Pairing",
-          "text": "Pair dense Biology recall with numerical Physics/Chemistry blocks to prevent mental fatigue."
-        }
-      ]
     }
   ],
   "faqs": [

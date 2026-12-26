@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC1Extensions } from "@/lib/seo/extensions/batchC1";
 
 export const metadata: Metadata = {
-  title: "Safe Score for AIIMS & Top Government Medical Colleges: Category-Wise Cutoffs",
+  title: "Safe Score for AIIMS & Top Government Medical Colleges",
   description:
     "Authoritative guide to safe marks and All India Ranks for AIIMS New Delhi, peripheral AIIMS (Bhopal, Jodhpur, Rishikesh), and top State Government Medical Colleges (MAMC, KGMU, Seth GS). Category-wise analysis for General, OBC, EWS, SC, and ST.",
-  keywords: [
-    "safe score for aiims delhi",
-    "marks needed for government medical college",
-    "neet safe score for mbbs",
-    "aiims bhopal neet cutoff",
-    "safe marks for mamc delhi",
-    "neet category wise safe score",
-    "minimum marks for aiims",
-  ],
+  keywords: ["safe score for aiims delhi", "marks needed for government medical college", "neet safe score for mbbs", "aiims bhopal neet cutoff", "safe marks for mamc delhi", "neet category wise safe score", "minimum marks for aiims"],
   alternates: {
     canonical: "https://mentskool.com/safe-score-for-aiims-government-mbbs",
   },

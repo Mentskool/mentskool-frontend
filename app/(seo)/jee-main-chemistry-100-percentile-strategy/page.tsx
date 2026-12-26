@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main Chemistry 100 Percentile Strategy: Organic Mechanisms, Inorganic Retention & Physical Calculation Speed | Mentskool",
-  description: "Chemistry is where top percentiles are won or lost in under 40 minutes. Learn how IIT Bombay rankers memorize NCERT tables and avoid silly numerical errors",
-  keywords: ["jee main chemistry 100 percentile strategy", "jee main chemistry 100 percentile strategy 2027", "jee main chemistry 100 percentile strategy", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-chemistry-100-percentile-strategy",
+  "title": "JEE Main Chemistry 100 Percentile Strategy",
+  "description": "Target 85–96/100 in JEE Main Chemistry inside 35–42 minutes with NCERT-exact Inorganic recall, Organic mechanism trees, and Physical Section B accuracy.",
+  "keywords": [
+    "jee main chemistry 100 percentile strategy",
+    "jee main chemistry 100 percentile strategy 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-chemistry-100-percentile-strategy"
   },
-  openGraph: {
-    title: "JEE Main Chemistry 100 Percentile Strategy: Organic Mechanisms, Inorganic Retention & Physical Calculation Speed | Mentskool",
-    description: "Chemistry is where top percentiles are won or lost in under 40 minutes. Learn how IIT Bombay rankers memorize NCERT tables and avoid silly numerical errors",
-    url: "https://mentskool.com/jee-main-chemistry-100-percentile-strategy",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main Chemistry 100 Percentile Strategy",
+    "description": "Target 85–96/100 in JEE Main Chemistry inside 35–42 minutes with NCERT-exact Inorganic recall, Organic mechanism trees, and Physical Section B accuracy.",
+    "url": "https://mentskool.com/jee-main-chemistry-100-percentile-strategy",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "JEE Chemistry 100 Percentile Strategy",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main Chemistry 100 Percentile Strategy: Organic Mechanisms, Inorganic Retention & Physical Calculation Speed"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-chemistry-100-percentile-strategy",
   "breadcrumbLabel": "JEE Chemistry 100 Percentile Strategy",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Chemistry 100 Percentile Strategy: Organic Mechanisms, Inorganic Retention & Physical Calculation Speed | Mentskool",
-  "metaDescription": "Chemistry is where top percentiles are won or lost in under 40 minutes. Learn how IIT Bombay rankers memorize NCERT tables and avoid silly numerical errors",
+  "metaTitle": "JEE Main Chemistry 100 Percentile Strategy",
+  "metaDescription": "Target 85–96/100 in JEE Main Chemistry inside 35–42 minutes with NCERT-exact Inorganic recall, Organic mechanism trees, and Physical Section B accuracy.",
   "keywords": [
     "jee main chemistry 100 percentile strategy",
     "jee main chemistry 100 percentile strategy 2027",
-    "jee main chemistry 100 percentile strategy",
     "1 on 1 jee mentorship call",
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "The Rank Decider \u2022 85+ Marks Core",
+  "badgeText": "The Rank Decider • 85+ Marks Core",
   "h1Prefix": "JEE Main Chemistry 100 Percentile Strategy:",
   "h1Highlight": "Organic Mechanisms, Inorganic Retention & Physical Calculation Speed",
   "heroDescription": "Chemistry is where top percentiles are won or lost in under 40 minutes. Learn how IIT Bombay rankers memorize NCERT tables and avoid silly numerical errors in physical chemistry.",
   "serviceTitle": "1:1 JEE Chemistry Mastery & Percentile Booster Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Chemistry is where top percentiles are won or lost in under 40 minutes. Learn how IIT Bombay rankers memorize NCERT tables and avoid silly numerical errors in physical chemistry.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Target Band",
+      "value": "85–96 /100",
+      "hint": "99.7–100%ile typical zone"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Clock Limit",
+      "value": "35–42 Min",
+      "hint": "Saves ~140 min for P + M"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Branch Split",
+      "value": "3 × ~33%",
+      "hint": "Even Physical/Organic/Inorganic"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Pruned Units",
+      "value": "8+ Dropped",
+      "hint": "Skip deleted NCERT chapters"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Chemistry 100 Percentile Strategy",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting jee chemistry 100 percentile strategy are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering jee chemistry 100 percentile strategy requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Chemistry Wins Both Total Marks and Your Maths Clock",
+  "overviewIntro": "No subject pays faster marks-per-minute than Chemistry. Posting 85–96/100 inside ~38 minutes locks nearly half a 99%ile total while handing 20+ extra calm minutes straight to Physics and Maths.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in JEE Chemistry 100 Percentile Strategy."
+      "title": "Inorganic Under 10 Min",
+      "detail": "Periodic, Bonding, d/f-Block, and Coordination require clean recall—zero scratchpad drag."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in JEE Chemistry 100 Percentile Strategy is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Organic Reagent Flow",
+      "detail": "Tie SN1/SN2/E1/E2, named reactions, Biomolecules, and lab tests to electron pushing."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Physical Numericals",
+      "detail": "Nernst, van 't Hoff, kinetics, and thermo yield crisp +4s once units and signs stay locked."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Deleted List Skipped",
+      "detail": "Zero time on Hydrogen, s-Block, States, Surface, Metallurgy, Environmental, Polymers, Everyday Life."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in JEE Chemistry 100 Percentile Strategy.",
-      "deliverables": [
-        "Itemized diagnostic report for JEE Chemistry 100 Percentile Strategy",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in JEE Chemistry 100 Percentile Strategy without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Subject Strategy",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in JEE Chemistry 100 Percentile Strategy."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Chemistry 100 Percentile Strategy: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Inorganic & Organic: Zero-Leak NCERT Execution",
+      "subheading": "Crushing swapped-adjective statements and reagent chains",
       "paragraphs": [
-        "When students and parents face challenges surrounding jee chemistry 100 percentile strategy, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Read active Inorganic NCERT chapters word for word (Periodicity, Bonding, d- and f-Block, Coordination, trimmed p-Block trends) from ncert.nic.in/textbook.php. NTA regularly flips one subtle qualifier—swapping Co³⁺ spin states, reversing Cl and F electron gain enthalpy, or switching chromate yellow and dichromate orange pH conditions. Annotate blue Intext remarks directly inside one margin revision sheet.",
+        "Map Organic around oxidizing and reducing selectivity (PCC stops at aldehydes while KMnO₄ pushes to acids; NaBH₄ spares esters while LiAlH₄ reduces them), qualitative lab tests (Tollens, Fehling, Iodoform, Lucas, Hinsberg, Carbylamine), and Biomolecules (non-reducing sucrose, α/β anomers, zwitterions, peptide bonds, DNA thymine vs RNA uracil). Worked example: benzaldehyde gives a positive Tollens silver mirror yet fails Fehling's blue test."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Aqueous Amine Order",
+          "detail": "Methylamines: 2°>1°>3°>NH₃; Ethylamines: 2°>3°>1°>NH₃ due to solvation competition."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix jee chemistry 100 percentile strategy until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Aromaticity First",
+          "detail": "Verify Hückel (4n+2)π stability before weighing minor inductive substituents."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Physical Chemistry: Beating Section B Sign & Unit Traps",
+      "subheading": "Locking 4–5 direct numericals cleanly every shift",
       "paragraphs": [
-        "Achieving a decisive breakthrough in jee chemistry 100 percentile strategy requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Guard three high-risk formulas on one sheet: Thermo ΔU=q+w (compression positive, opposite Physics!), Nernst E=E°−(0.0591/n)log₁₀Q (double-check electron count n), and van 't Hoff i = 1+α(n−1) dissociation vs association.",
+        "In Kinetics lock t₇₅%=2t₅₀%, t₉₉.₉%≈10t₅₀%, and Arrhenius log(k₂/k₁)=(Ea/2.303R)(1/T₁−1/T₂) converting kJ to J. Count strictly gases inside Kp=Kc(RT)^(Δn_g)."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Exact Constants",
+          "detail": "Retain R=8.314 and 2.303 to 4 digits unless instructed otherwise."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Dilute pH Sanity",
+          "detail": "10⁻⁸ M HCl stays just below pH 7 once water's 10⁻⁷ M H⁺ is added."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "The 38-Minute Exam-Day Sweep",
+      "subheading": "Why three careless errors separate 99.5 from 100 percentile",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to jee chemistry 100 percentile strategy, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Run two crisp passes: Pass 1 (22 min) clears direct Inorganic, Organic, and Biomolecule MCQs; Pass 2 (16 min) knocks out formula-plug Physical numericals with units boxed.",
+        "Stop at Minute 38–42 regardless—parking one brutal multi-log calculation protects Maths time and prevents late-exam fatigue errors."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Independent Statements",
+          "detail": "Judge Statement I and II separately before assessing causal linkage."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Nightly Micro-Sweep",
+          "detail": "Review one NCERT table plus 10 Physical PYQs nightly without calculators."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in JEE Chemistry 100 Percentile Strategy."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with JEE Chemistry 100 Percentile Strategy?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in JEE Chemistry 100 Percentile Strategy, and builds a personalized daily timetable."
+      "question": "Is NCERT enough for 99.5+ percentile in Chemistry?",
+      "answer": "Overwhelmingly yes for Inorganic, Biomolecules, and qualitative Organic; pair with 2024–2026 PYQs for Physical speed and multi-step Organic conversions."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "What raw score hits 99+ versus 100 percentile in Chemistry?",
+      "answer": "Moderate shifts typically put 99+ near 72–80/100 and 99.9–100 around 92–100/100 (easy slots compress 100%ile to 100)."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What Organic habit wastes the most hours?",
+      "answer": "Chasing obscure extra-NCERT named reactions while missing aldehydes, amines, Biomolecules, and lab tests."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "MCQ or Section B numericals first inside Chemistry?",
+      "answer": "Clear Section A MCQs first (~21 min) while reading sharpness peaks, then clean formula numericals—deferring ugly logs until Pass 2."
     }
   ],
   "relatedLinks": [
@@ -301,8 +192,15 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

@@ -6,21 +6,15 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Weekend-Only Online Jobs for IIT, NIT & MBBS Students | Mentskool",
+  title: "Weekend-Only Online Jobs for IIT, NIT & MBBS Students",
   description:
     "Keep Monday to Friday 100% free for college classes, labs, and placements. Run a paid JEE or NEET mentorship cohort strictly on weekends and earn ₹15,000–₹35,000/month.",
-  keywords: [
-    "weekend online jobs for IIT students",
-    "weekend jobs for college students India",
-    "Saturday Sunday earning opportunity for IITians",
-    "weekend JEE mentorship job",
-    "weekend NEET mentor work from hostel",
-  ],
+  keywords: ["weekend online jobs for IIT students", "weekend jobs for college students India", "Saturday Sunday earning opportunity for IITians", "weekend JEE mentorship job", "weekend NEET mentor work from hostel"],
   alternates: {
     canonical: "https://mentskool.com/weekend-online-jobs-for-iit-nit-students",
   },
   openGraph: {
-    title: "Weekend-Only High-Paying Online Mentorship for College Rankers | Mentskool",
+    title: "Weekend-Only High-Paying Online Mentorship for College Rankers",
     description:
       "Batch all 1:1 student strategy reviews on Saturday & Sunday while letting Mentskool's dashboard handle weekday compliance.",
     url: "https://mentskool.com/weekend-online-jobs-for-iit-nit-students",

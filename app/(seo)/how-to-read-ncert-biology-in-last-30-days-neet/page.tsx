@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Read NCERT Biology in the Last 30 Days of NEET: The 3-Pass Rapid Active Recall Method | Mentskool",
-  description: "Reading NCERT passively like a novel guarantees forgotten details on exam day. Learn the 3-pass active recall technique to master diagrams, tables, scienti",
-  keywords: ["how to read ncert biology in last 30 days neet", "ncert biology in last 30 days", "neet main exam strategy", "neet 2027 preparation guide", "neet 1 on 1 mentorship call", "neet topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-read-ncert-biology-in-last-30-days-neet",
+  "title": "How to Read NCERT Biology in the Last 30 Days of NEET",
+  "description": "Use a 3-pass active recall method to revise NCERT Class 11 & 12 Biology completely in the final 30 days before NEET 2027—covering diagrams, tables & traps.",
+  "keywords": [
+    "how to read ncert biology in last 30 days neet",
+    "ncert biology in last 30 days",
+    "neet main exam strategy",
+    "neet 2027 preparation guide",
+    "neet 1 on 1 mentorship call",
+    "neet topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-read-ncert-biology-in-last-30-days-neet"
   },
-  openGraph: {
-    title: "How to Read NCERT Biology in the Last 30 Days of NEET: The 3-Pass Rapid Active Recall Method | Mentskool",
-    description: "Reading NCERT passively like a novel guarantees forgotten details on exam day. Learn the 3-pass active recall technique to master diagrams, tables, scienti",
-    url: "https://mentskool.com/how-to-read-ncert-biology-in-last-30-days-neet",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Read NCERT Biology in the Last 30 Days of NEET",
+    "description": "Use a 3-pass active recall method to revise NCERT Class 11 & 12 Biology completely in the final 30 days before NEET 2027—covering diagrams, tables & traps.",
+    "url": "https://mentskool.com/how-to-read-ncert-biology-in-last-30-days-neet",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 3-Pass Rapid Active Recall Method",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Read NCERT Biology in the Last 30 Days of NEET: The 3-Pass Rapid Active Recall Method"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-read-ncert-biology-in-last-30-days-neet",
   "breadcrumbLabel": "NCERT Biology in Last 30 Days",
   "examFocus": "NEET",
-  "metaTitle": "How to Read NCERT Biology in the Last 30 Days of NEET: The 3-Pass Rapid Active Recall Method | Mentskool",
-  "metaDescription": "Reading NCERT passively like a novel guarantees forgotten details on exam day. Learn the 3-pass active recall technique to master diagrams, tables, scienti",
+  "metaTitle": "How to Read NCERT Biology in the Last 30 Days of NEET",
+  "metaDescription": "Use a 3-pass active recall method to revise NCERT Class 11 & 12 Biology completely in the final 30 days before NEET 2027—covering diagrams, tables & traps.",
   "keywords": [
     "how to read ncert biology in last 30 days neet",
     "ncert biology in last 30 days",
@@ -47,245 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The 3-Pass Rapid Active Recall Method",
   "heroDescription": "Reading NCERT passively like a novel guarantees forgotten details on exam day. Learn the 3-pass active recall technique to master diagrams, tables, scientist biographies, and summary lines.",
   "serviceTitle": "1:1 NCERT Biology in Last 30 Days Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Reading NCERT passively like a novel guarantees forgotten details on exam day. Learn the 3-pass active recall technique to master diagrams, tables, scientist biographies, and summary lines.",
   "quickStats": [
     {
-      "label": "Target Score Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college threshold"
+      "label": "Total Pages",
+      "value": "~550–600",
+      "hint": "Class 11 + 12 revised NCERT"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Pass Structure",
+      "value": "15 / 10 / 5",
+      "hint": "Days allocated across 3 passes"
     },
     {
-      "label": "Mentor Credential",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS"
+      "label": "Exam Weight",
+      "value": "360 / 720",
+      "hint": "Half of your entire NEET score"
     },
     {
-      "label": "First Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "Diagnostic audit"
+      "label": "Daily Target",
+      "value": "2.5–3 Hrs",
+      "hint": "Dedicated Biology recall block"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NCERT Biology in Last 30 Days",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with ncert biology in last 30 days are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that cover-to-cover 3-day sprint method, reading with a blank sheet to sketch flowcharts, memorizing chapter opening scientist profiles, and extracting hidden assertion-reasoning gems requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Passive Highlight-Reading Fails Inside the Final Month",
+  "overviewIntro": "Running a yellow highlighter across 600 pages of NCERT Biology in the last thirty days creates soothing familiarity while leaving tiny wording traps wide open—missing a single scientist year, floral symmetry icon, or 'except' clause turns +4 into -1 immediately. A disciplined 15-10-5 day three-pass sprint forces active retrieval so exact wording sticks under May afternoon fatigue.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Fresh or annotated NCERT Biology Class 11 & 12 stem from concept failure or calculation slips."
+      "title": "Pass 1 (Days 1–15): Full Diagnostic",
+      "detail": "Cover all 32 revised NCERT chapters (~2–3 chapters/day) marking fragile lines with crisp pencil stars—never yellow paint."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is passive reading without self-testing, falling for tricky wordings ('all', 'always', 'rarely', 'most') in nta statement questions. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Pass 2 (Days 16–25): Visual & Hidden Corners",
+      "detail": "Target exclusively diagrams, captions, summary boxes, bold terms, tables, and unit-opening scientist profiles."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Pass 3 (Days 26–30): Starred Traps Only",
+      "detail": "Skim solely your flagged exceptions, confusing numericals, and personal mock-missed lines at rapid pace."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Test Alongside Reading",
+      "detail": "Pair every revision pass with statement-based and match-the-column MCQs to confirm true recall."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Fresh or annotated NCERT Biology Class 11 & 12 and Highlighter with 3-color coding system.",
-      "deliverables": [
-        "Itemized diagnostic audit of NCERT Biology in Last 30 Days",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Cover-to-cover 3-day sprint method, reading with a blank sheet to sketch flowcharts, memorizing chapter opening scientist profiles, and extracting hidden assertion-reasoning gems.",
-      "deliverables": [
-        "Mastery of core concepts in Fresh or annotated NCERT Biology Class 11 & 12 and Highlighter with 3-color coding system",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to NCERT Biology in Last 30 Days",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Fresh or annotated NCERT Biology Class 11 & 12 and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NCERT Biology in Last 30 Days: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Pass 1 (Days 1–15): Active Recall Check Across Every Unit",
+      "subheading": "Separate solid knowledge from thin familiarity early",
       "paragraphs": [
-        "When students and parents confront challenges around ncert biology in last 30 days, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by passive reading without self-testing, falling for tricky wordings ('all', 'always', 'rarely', 'most') in nta statement questions.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Fresh or annotated NCERT Biology Class 11 & 12, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Read roughly two to three chapters per day—pairing one lighter Botany unit with one denser Genetics or Physiology chapter. Before turning each page, pause for five seconds and mentally list its three main takeaways or examples. Whenever you hesitate on a name, number, valve, hormone, or ratio, drop a neat pencil star in the margin.",
+        "Do not stop to make brand-new pretty summaries during Pass 1. Immediately run 30 fast NCERT-based MCQs right after finishing a pair of chapters so stubborn hidden clauses expose themselves while pages stay open."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Audit Marginalia Fast",
+          "detail": "Check every small grey caption beneath flowcharts; NEET examiners love pulling single options straight from captions."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve ncert biology in last 30 days until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Follow Rationalized NCERT",
+          "detail": "Confirm you are using current rationalized syllabus chapters so hours never leak into removed sections."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Pass 2 (Days 16–25): Diagrams, Tables, Summary Boxes & Scientist Notes",
+      "subheading": "Harvest the 30–40 high-precision marks most readers gloss over",
       "paragraphs": [
-        "Achieving a decisive turnaround in ncert biology in last 30 days requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of cover-to-cover 3-day sprint method, reading with a blank sheet to sketch flowcharts, memorizing chapter opening scientist profiles, and extracting hidden assertion-reasoning gems into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Highlighter with 3-color coding system, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Many students memorize body paragraphs fairly well yet miss tiny nuances inside end-of-chapter 'Summary' lines (which sometimes introduce phrasing slightly tighter than the body text!) or unit-opening biographies. Cover labels on every anatomy, embryology, floral, and physiological graph with a strip of paper and name every arrow aloud.",
+        "Group confusing numeric tables side by side on two loose sheets: geological epochs/evolution facts, chromosomal disorders, plant growth regulator antagonisms, biodiversity counts, and immune cell types. Reviewing those sheets three times beats rereading dull prose paragraphs."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Blank-Out Diagram Drills",
+          "detail": "Naming unlabeled structures cold catches left/right and proximal/distal swaps instantly."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Compare Summary vs Body",
+          "detail": "Spot exact numerical or keyword shifts inside NCERT Summary paragraphs."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Pass 3 (Days 26–30): Starred Lines & Rapid Calm Confidence",
+      "subheading": "Lighten the final five days so fresh recall hits peak sharpness",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in ncert biology in last 30 days, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Fresh or annotated NCERT Biology Class 11 & 12,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "In the final five days, ignore everything you already know cold. Flip strictly through your pencil-starred margins, the two compiled comparison sheets, and your NEET error notebook's Biology tab. Aim to touch every high-density unit—Molecular Basis of Inheritance, Biotechnology, Principles of Inheritance, Human Reproduction, Cell Cycle, Plant Growth, Ecology—one final time cleanly.",
+        "Pair each hour of crisp recall with good hydration and seven-hour sleep nights. On May 1 evening, shut the textbook after a gentle 60-minute flip through tricky examples; rested precision easily beats blurry midnight cramming."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Ignore Unflagged Paragraphs",
+          "detail": "Discipline in Pass 3 means trusting your months of prior reading."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Zero Panic Fact-Hunting",
+          "detail": "Skip brand-new obscure outside-NCERT trivia sheets circulating in the final week."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding ncert biology in last 30 days for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in NCERT Biology in Last 30 Days?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is 30 days really enough for three full passes of NCERT Biology?",
+      "answer": "Yes—provided you already completed the syllabus at least once beforehand. Pass 1 reads all pages quickly (skipping fluent basics), Pass 2 hits visuals/tables/stars, and Pass 3 reviews strictly flagged exceptions."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should I touch coaching Biology modules in the last 30 days?",
+      "answer": "Only for quick Physics-like Genetics pedigree practice or specific confusing diagrams. Over 90%+ of recent NEET Biology phrasing aligns tightly with NCERT core wording, so bulky modules mostly dilute recall."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How do I memorize confusing plant examples and enzyme names without mixing them?",
+      "answer": "Build tiny absurd mental hooks or group them by first letter on one sticky note beside your mirror—testing yourself aloud during morning walks locks examples rapidly."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How many Biology MCQs per day fit safely alongside a 3-pass sprint?",
+      "answer": "Keep 60–90 sharp statement-based, match-the-column, and Assertion-Reason questions daily (plus full 180-MCQ mocks), prioritizing accuracy under 30 seconds per line."
     }
   ],
   "relatedLinks": [
@@ -304,6 +192,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

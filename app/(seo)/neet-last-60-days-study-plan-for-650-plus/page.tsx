@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Last 60 Days Study Plan for 650+ Marks: The Daily Hour-by-Hour Government MBBS Blueprint | Mentskool",
-  description: "Crossing 650 marks in NEET requires 340+ in Biology, 160+ in Chemistry, and 150+ in Physics. Discover the exact 12-hour daily schedule, revision cycles, an",
-  keywords: ["neet last 60 days study plan for 650 plus", "neet last 60 days 650+ plan", "neet main exam strategy", "neet 2027 preparation guide", "neet 1 on 1 mentorship call", "neet topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-last-60-days-study-plan-for-650-plus",
+  "title": "NEET Last 60 Days Study Plan for 650+ Marks",
+  "description": "Realistic 60-day NEET 2027 study plan aimed at 650+ marks. Daily time blocks, 180-min mock cadence, high-yield syllabus triage, and honest recovery pacing.",
+  "keywords": [
+    "neet last 60 days study plan for 650 plus",
+    "neet last 60 days 650+ plan",
+    "neet main exam strategy",
+    "neet 2027 preparation guide",
+    "neet 1 on 1 mentorship call",
+    "neet topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-last-60-days-study-plan-for-650-plus"
   },
-  openGraph: {
-    title: "NEET Last 60 Days Study Plan for 650+ Marks: The Daily Hour-by-Hour Government MBBS Blueprint | Mentskool",
-    description: "Crossing 650 marks in NEET requires 340+ in Biology, 160+ in Chemistry, and 150+ in Physics. Discover the exact 12-hour daily schedule, revision cycles, an",
-    url: "https://mentskool.com/neet-last-60-days-study-plan-for-650-plus",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Last 60 Days Study Plan for 650+ Marks",
+    "description": "Realistic 60-day NEET 2027 study plan aimed at 650+ marks. Daily time blocks, 180-min mock cadence, high-yield syllabus triage, and honest recovery pacing.",
+    "url": "https://mentskool.com/neet-last-60-days-study-plan-for-650-plus",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Daily Hour-by-Hour Government MBBS Blueprint",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Last 60 Days Study Plan for 650+ Marks: The Daily Hour-by-Hour Government MBBS Blueprint"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-last-60-days-study-plan-for-650-plus",
   "breadcrumbLabel": "NEET Last 60 Days 650+ Plan",
   "examFocus": "NEET",
-  "metaTitle": "NEET Last 60 Days Study Plan for 650+ Marks: The Daily Hour-by-Hour Government MBBS Blueprint | Mentskool",
-  "metaDescription": "Crossing 650 marks in NEET requires 340+ in Biology, 160+ in Chemistry, and 150+ in Physics. Discover the exact 12-hour daily schedule, revision cycles, an",
+  "metaTitle": "NEET Last 60 Days Study Plan for 650+ Marks",
+  "metaDescription": "Realistic 60-day NEET 2027 study plan aimed at 650+ marks. Daily time blocks, 180-min mock cadence, high-yield syllabus triage, and honest recovery pacing.",
   "keywords": [
     "neet last 60 days study plan for 650 plus",
     "neet last 60 days 650+ plan",
@@ -47,245 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The Daily Hour-by-Hour Government MBBS Blueprint",
   "heroDescription": "Crossing 650 marks in NEET requires 340+ in Biology, 160+ in Chemistry, and 150+ in Physics. Discover the exact 12-hour daily schedule, revision cycles, and test cadence built by AIIMS rankers.",
   "serviceTitle": "1:1 NEET Last 60 Days 650+ Plan Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Crossing 650 marks in NEET requires 340+ in Biology, 160+ in Chemistry, and 150+ in Physics. Discover the exact 12-hour daily schedule, revision cycles, and test cadence built by AIIMS rankers.",
   "quickStats": [
     {
-      "label": "Target Score Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college threshold"
+      "label": "Target Split",
+      "value": "340+160+150",
+      "hint": "Bio + Chem + Phys = 650"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Daily Focus",
+      "value": "10–11 Hrs",
+      "hint": "Sustainable net productive hours"
     },
     {
-      "label": "Mentor Credential",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS"
+      "label": "Exam Structure",
+      "value": "180 Qs / 180m",
+      "hint": "Compulsory, no Section B choice"
     },
     {
-      "label": "First Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "Diagnostic audit"
+      "label": "Peak AIQ Context",
+      "value": "650–695+",
+      "hint": "MCC 2026 UR closing range"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET Last 60 Days 650+ Plan",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with neet last 60 days 650+ plan are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that tri-subject daily distribution: 4 hours biology active recall, 3.5 hours chemistry problem solving, 3.5 hours physics numerical practice, 1 hour error log review requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Structuring the Final Two Months Without Collapsing Into 16-Hour Panic",
+  "overviewIntro": "With sixty days left before NEET UG 2027 (tentatively around May 2, 2027), winning aspirants stop chasing untouched corner-case chapters and ruthlessly convert near-ready topics into rock-solid exam marks. Quality sleep, paced afternoon mocks, and clinical error fixes beat sleep-deprived brute force.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Complete NCERT Biology Textbooks (XI & XII) stem from concept failure or calculation slips."
+      "title": "Anchor Realistic Subject Targets",
+      "detail": "Reaching 650 typically requires near-spotless Biology (~335–350), steady Chemistry (~155–165), and calm Physics execution (~145–160)."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is over-studying favorite biology chapters while dreading and neglecting physics mechanics and physical chemistry calculations. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Respect Afternoon Bio-Rhythm",
+      "detail": "Train your sharpest alertness during the afternoon exam window so you stop yawning halfway through Physics numericals."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Lock Deleted Syllabus Boundaries",
+      "detail": "Zero hours on States of Matter, Polymers, Communication Systems, transistors, potentiometer, or Digestion & Absorption."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Protect Seven Hours of Sleep",
+      "detail": "Sleep consolidates formula recall and slashes dumb arithmetic slips far more reliably than a blurry 2 AM study sprint."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Complete NCERT Biology Textbooks (XI & XII) and MTG NCERT at Your Fingertips or equivalent.",
-      "deliverables": [
-        "Itemized diagnostic audit of NEET Last 60 Days 650+ Plan",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Tri-subject daily distribution.",
-      "deliverables": [
-        "Mastery of core concepts in Complete NCERT Biology Textbooks (XI & XII) and MTG NCERT at Your Fingertips or equivalent",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to NEET Last 60 Days 650+ Plan",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Complete NCERT Biology Textbooks (XI & XII) and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET Last 60 Days 650+ Plan: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Daily Hour-by-Hour Execution Block (10.5 Net Productive Hours)",
+      "subheading": "Matching cognitive load to natural human energy cycles",
       "paragraphs": [
-        "When students and parents confront challenges around neet last 60 days 650+ plan, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by over-studying favorite biology chapters while dreading and neglecting physics mechanics and physical chemistry calculations.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Complete NCERT Biology Textbooks (XI & XII), the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Begin calmly at 7:00 AM after water and light movement. Slot 7:30–10:00 AM (2.5 hrs) for Physics numerical practice and weak-chapter repair while reasoning energy peaks. After a short break, use 10:15 AM–12:45 PM (2.5 hrs) for Physical or Organic Chemistry reaction drills and timed problem sets. Take a proper lunch and twenty-minute screen-free rest before afternoon work.",
+        "On mock days (alternate days), lock 2:00–5:00 PM strictly for your full 180-question paper on physical OMR, followed by a relaxed walk and two hours of post-test error dissection from 6:00–8:00 PM. On non-mock days, use 2:00–4:30 PM for active NCERT Biology recall, 5:00–7:00 PM for weak-chapter patch drills exposed by yesterday's mock, and 8:30–10:00 PM for Inorganic cards, formula sheets, and mistake-book revision."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Fixed Lights-Out",
+          "detail": "Target 11:00 PM bedtime consistently so morning starts stay sharp without alarm wars or caffeine crashes."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve neet last 60 days 650+ plan until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "One Phone-Free Study Desk",
+          "detail": "Keep your phone charging in another room across active blocks; tiny five-minute checks shatter deep numerical flow."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Two-Phase Sixty-Day Progression (Days 1–30 vs Days 31–60)",
+      "subheading": "Moving smoothly from gap-repair to full-speed exam rehearsal",
       "paragraphs": [
-        "Achieving a decisive turnaround in neet last 60 days 650+ plan requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of tri-subject daily distribution: 4 hours biology active recall, 3.5 hours chemistry problem solving, 3.5 hours physics numerical practice, 1 hour error log review into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in MTG NCERT at Your Fingertips or equivalent, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Days 1–30 emphasize finishing your last stubborn medium-yield gaps alongside one full revision of all active Class 11–12 chapters. Take two to three full-syllabus mocks weekly (starting with past official NEET papers filtered for deleted chapters) and keep a running tally of every chapter bleeding more than two questions.",
+        "Days 31–60 shift decisively into simulation and precision mode: lock three alternate-day full 180-minute mocks per week, compress notes into thin formula and exception sheets, practice subject-wise block bubbling so zero OMR offsets sneak in, and drop brand-new unfamiliar textbooks completely. Your final week trims mock volume to just one calm confidence test plus light sheet reviews."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Check AIQ vs State Reality",
+          "detail": "MCC 2026 UR AIQ saw KGMU closing ~1,349–1,600+ (~650+) and AIIMS Bhopal 573 (~669); state quotas vary noticeably by domicile."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Stop Adding Unread PDFs",
+          "detail": "Telegram 'most predicted' leaks drain calm and scatter focus during April—trust NCERT, PYQs, and your error notebook."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "What to Do If Your Score Today Sits Well Below 600",
+      "subheading": "Honest triage that still captures massive sixty-day progress",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in neet last 60 days 650+ plan, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Complete NCERT Biology Textbooks (XI & XII),' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Not every student starting Day 1 of the final sixty days opens at 580. If you sit at 460–540 right now, stay honest: prioritize maximum-ROI chapters first—Biology complete NCERT, Inorganic + GOC/Biomolecules/named reactions, and Modern Physics, Semiconductors (excluding transistors), Optics, Electrostatics, and Current Electricity (excluding potentiometer).",
+        "Even jumping from 480 to 580–610 changes your career landscape dramatically across state government MBBS, semi-government seats, BDS, BVSc, and future preparation confidence. Focus relentlessly on cutting negative marks and locking clean known questions instead of panicking over unreachable perfection."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Track Net Negative Losses",
+          "detail": "Eliminating twelve bad guesses alone recovers twelve wrong (-12) plus prevents lost time, adding instant stability."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Use Official Calendars",
+          "detail": "Confirm exact exam date, shift timing, and syllabus updates solely on neet.nta.nic.in and nmc.org.in."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding neet last 60 days 650+ plan for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in NEET Last 60 Days 650+ Plan?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is jumping to 650+ in 60 days realistic for everyone?",
+      "answer": "It depends on your starting baseline. Students already averaging 560–600 with strong syllabus coverage can realistically bridge the gap through tighter accuracy and Physics/Chem cleanup. Students starting near 400 should prioritize massive steady progress without burning out chasing an arbitrary deadline."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should I take a full mock every single day during the last month?",
+      "answer": "No. Alternate-day testing (3 mocks/week) leaves vital hours to actually analyze errors and fix weak concepts—daily blind testing merely repeats the exact same mistakes at higher exhaustion."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How long should Physics take inside the 180-minute NEET 2027 paper?",
+      "answer": "Most calm high-scorers finish Biology in 40–45 minutes, Chemistry in 40–45 minutes, leave 70–75 minutes for Physics numericals, and reserve 15–20 minutes total for subject-wise OMR bubbling and final pass checks."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Can I keep one afternoon off per week during the last 60 days?",
+      "answer": "Yes—a deliberate half-day recharge on Sunday evening resets willpower, lowers irritability, and prevents mid-April crashes that ruin far more ranks than three missed study hours."
     }
   ],
   "relatedLinks": [

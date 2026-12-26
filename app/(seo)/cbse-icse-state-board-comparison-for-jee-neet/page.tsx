@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "CBSE vs ICSE vs State Board for JEE & NEET: Honest Comparison | Mentskool",
-  description: "Comparing CBSE, ICSE, and State Boards for JEE and NEET aspirants. Discover why CBSE aligns best with NCERT, and whether switching boards after Class 10 is necessary.",
-  keywords: ["cbse vs icse for jee neet", "is cbse better than icse for iit jee", "should i switch from icse to cbse for 11th", "state board vs cbse for neet", "which board is best for competitive exams", "ncert alignment across school boards"],
-  alternates: {
-    canonical: "https://mentskool.com/cbse-icse-state-board-comparison-for-jee-neet",
+  "title": "CBSE vs ICSE vs State Board for JEE & NEET: Honest Comparison",
+  "description": "Honest comparison of CBSE, ICSE/ISC, and State Boards for JEE and NEET prep: NCERT overlap, English rigor, Top 20 percentile, and switching tips.",
+  "keywords": [
+    "cbse vs icse for jee neet",
+    "is cbse better than icse for iit jee",
+    "should i switch from icse to cbse for 11th",
+    "state board vs cbse for neet",
+    "which board is best for competitive exams",
+    "ncert alignment across school boards"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/cbse-icse-state-board-comparison-for-jee-neet"
   },
-  openGraph: {
-    title: "CBSE vs ICSE vs State Board for JEE & NEET: Honest Comparison | Mentskool",
-    description: "Comparing CBSE, ICSE, and State Boards for JEE and NEET aspirants. Discover why CBSE aligns best with NCERT, and whether switching boards after Class 10 is necessary.",
-    url: "https://mentskool.com/cbse-icse-state-board-comparison-for-jee-neet",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "CBSE vs ICSE vs State Board for JEE & NEET: Honest Comparison",
+    "description": "Honest comparison of CBSE, ICSE/ISC, and State Boards for JEE and NEET prep: NCERT overlap, English rigor, Top 20 percentile, and switching tips.",
+    "url": "https://mentskool.com/cbse-icse-state-board-comparison-for-jee-neet",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Which Board Gives the Decisive Competitive Edge?",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "CBSE vs ICSE vs State Board for JEE & NEET: Which Board Gives the Decisive Competitive Edge?"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "cbse-icse-state-board-comparison-for-jee-neet",
   "breadcrumbLabel": "CBSE vs ICSE vs State Board",
   "examFocus": "BOTH",
-  "metaTitle": "CBSE vs ICSE vs State Board for JEE & NEET: Honest Comparison | Mentskool",
-  "metaDescription": "Comparing CBSE, ICSE, and State Boards for JEE and NEET aspirants. Discover why CBSE aligns best with NCERT, and whether switching boards after Class 10 is necessary.",
+  "metaTitle": "CBSE vs ICSE vs State Board for JEE & NEET: Honest Comparison",
+  "metaDescription": "Honest comparison of CBSE, ICSE/ISC, and State Boards for JEE and NEET prep: NCERT overlap, English rigor, Top 20 percentile, and switching tips.",
   "keywords": [
     "cbse vs icse for jee neet",
     "is cbse better than icse for iit jee",
@@ -50,242 +57,123 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Consult with an IITian/Doctor mentor to evaluate whether switching from ICSE or State Board to CBSE in Class 11 is advisable for your child's specific goals.",
   "quickStats": [
     {
-      "label": "NCERT Direct Alignment",
-      "value": "100% in CBSE",
-      "hint": "Identical textbook curriculum"
+      "label": "NCERT Alignment",
+      "value": "CBSE Highest",
+      "hint": "Direct textbook match for NTA entrance papers"
     },
     {
-      "label": "ICSE English Depth",
-      "value": "High Rigor",
-      "hint": "Excellent communication skills"
+      "label": "ISC / ICSE Strength",
+      "value": "Conceptual",
+      "hint": "Deep English & rigorous lab exposure"
     },
     {
-      "label": "Switching Pattern",
-      "value": "70% ICSE Switch to CBSE",
-      "hint": "For Class 11 to reduce workload"
+      "label": "State Board Edge",
+      "value": "Local Flexibility",
+      "hint": "Varies widely by state grading strictness"
     },
     {
-      "label": "State Board Factor",
-      "value": "Quota Variations",
-      "hint": "State domicile quota implications"
+      "label": "Migration Deadline",
+      "value": "May–June",
+      "hint": "Decide right after Class 10 results, not mid-year"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in CBSE vs ICSE vs State Board",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with cbse vs icse vs state board are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that comprehensive evaluation of school boards: curriculum synergy, practical exam weightage, subjective answer burden, and transition strategies requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Which School Board Actually Fits a JEE or NEET Aspirant?",
+  "overviewIntro": "Every spring after Class 10 exams, families debate whether switching from ICSE or a State Board to CBSE creates a decisive competitive advantage. The honest answer is nuanced: board affiliation never determines your rank on its own, though daily syllabus friction and workload differ noticeably.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian / AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Current school board status stem from concept failure or calculation slips."
+      "title": "CBSE Eliminates Dual-Textbook Friction",
+      "detail": "Since NTA frames JEE Main and NEET UG directly around rationalized NCERT chapters, CBSE students study one unified curriculum."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is icse students entering class 11 feeling overwhelmed by having to write heavy shakespeare english essays while managing mechanics. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "ISC Builds Strong Analytical & Writing Base",
+      "detail": "ICSE/ISC syllabi cultivate thorough English comprehension and careful derivation habits, though heavy extra literary load consumes evening time."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "State Boards Swing Wildly in Grading",
+      "detail": "Some state boards award generous practical/theory marks; others grade harshly, forcing reliance on the Top 20 percentile eligibility fallback."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Routine Matters More Than Logo",
+      "detail": "A disciplined ISC student with 4 quiet self-study hours daily easily outpaces an overwhelmed CBSE student juggling long commutes."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Current school board status and Target competitive exams (JEE/NEET).",
-      "deliverables": [
-        "Itemized diagnostic audit of CBSE vs ICSE vs State Board",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Comprehensive evaluation of school boards.",
-      "deliverables": [
-        "Mastery of core concepts in Current school board status and Target competitive exams (JEE/NEET)",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE & NEET.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian / AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to CBSE vs ICSE vs State Board",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Current school board status and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing CBSE vs ICSE vs State Board: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Side-by-Side Reality: CBSE vs ISC vs State Boards",
+      "subheading": "Look past myths and compare daily hours lost to mismatch",
       "paragraphs": [
-        "When students and parents confront challenges around cbse vs icse vs state board, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE & NEET, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by icse students entering class 11 feeling overwhelmed by having to write heavy shakespeare english essays while managing mechanics.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Current school board status, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "CBSE pairs directly with the NCERT sequence—especially vital in NEET Biology, where exact phrasing, tables, and diagrams carry 360 out of 720 marks, and in JEE Inorganic/Organic Chemistry. School exams, unit tests, and February–March boards reinforce the very chapters you must master for JEE Main 2027 and NEET UG 2027.",
+        "ISC (Class 11–12 after ICSE) covers slightly broader mathematical and physics nuance plus thicker English literature papers—great for communication skills and BITSAT/UGEE comfort, yet demanding extra evenings just to prep non-NCERT chapters. State Boards vary enormously: Maharashtra HSC or Karnataka PU closely track competitive exams with strong regional coaching integration, while other states diverge sharply in question style or regional-language mandates."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Biology Aspirants Lean CBSE",
+          "detail": "Direct NCERT alignment saves dozens of hours of double-memorizing conflicting terminology."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve cbse vs icse vs state board until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Check State Grading Trends",
+          "detail": "Verify recent Top 20 percentile cutoffs on josaa.nic.in before choosing a strict-marking state board for JEE."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Should You Switch Boards After Class 10?",
+      "subheading": "Evaluate three practical questions before transferring schools",
       "paragraphs": [
-        "Achieving a decisive turnaround in cbse vs icse vs state board requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of comprehensive evaluation of school boards: curriculum synergy, practical exam weightage, subjective answer burden, and transition strategies into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Target competitive exams (JEE/NEET), you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "First, inspect commute time and supportive faculty: switching from an awesome nearby ICSE school (10-minute walk, encouraging teachers) to a mediocre distant CBSE school requiring 2 hours daily in traffic is a net loss. Second, check your target exam specifically—NEET aspirants gain slightly more time-savings from CBSE than JEE students do, because Biology hinges tightly on exact NCERT prose.",
+        "Third, weigh English comfort and social adjustment. Toppers from ICSE/ISC adapt effortlessly to NCERT textbooks within three weeks because Class 10 ICSE Science already goes deep into equations and electricity. Leaving friends, losing familiar teachers, and shifting right before Class 11 only makes sense if the new school materially cuts academic friction AND commute hours."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Never Switch After July of Class 11",
+          "detail": "Mid-session board migration disrupts registration dossiers, practical logs, and unit-test continuity."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Confirm Practical Lab Genuine Access",
+          "detail": "Ensure whichever school you choose runs real Physics/Chemistry/Biology practicals cleanly to protect internal marks."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "How Non-CBSE Students Close Any Gap Effortlessly",
+      "subheading": "Simple tweaks if you stay in ISC or a State Board",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in cbse vs icse vs state board, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Current school board status,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "If staying in ISC or your State Board makes family and commute sense, add one lightweight habit from week one: keep rationalized Class 11 and 12 NCERT textbooks (free PDFs at ncert.nic.in) open alongside your board notes. Whenever a chapter completes at school, spend forty minutes scanning NCERT's bold terms, intext questions, and summary points—flagging any subtle phrasing or removed units.",
+        "Verify school-board exam calendar clashes ahead of January JEE Main Session 1 (Jan 20–28, 2027) and May NEET UG (~May 2, 2027). Many state practicals or pre-finals overlap January–February, so maintaining concise English and elective notes throughout autumn prevents frantic last-minute scrambling."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Cross-Reference NCERT Weekly",
+          "detail": "Forty minutes of weekly NCERT comparison captures 100% of CBSE's syllabus edge while staying at your current school."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Mind the 75% / 5-Subject Math",
+          "detail": "Regardless of board, verify your exact five-subject aggregate and Top 20 percentile thresholds early in Class 12."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian / AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding cbse vs icse vs state board for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in CBSE vs ICSE vs State Board?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Do IITs, NITs, or AIIMS prefer CBSE students over ICSE or State Board students?",
+      "answer": "Never. Admissions are strictly entrance-rank based once baseline eligibility (such as 75% or Top 20 percentile for JoSAA, or qualifying PCB aggregate for NEET) is cleared. Board branding receives zero bonus points."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Is ISC Math tougher than CBSE Math—does it help in JEE?",
+      "answer": "ISC Math often includes lengthier classical problem sets and extra optional sections, building strong algebraic endurance. However, JEE demands timed MCQs and non-routine problem switching, so ISC students still need dedicated PYQ practice."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Are dummy or non-attending schools worth switching boards for?",
+      "answer": "Be very cautious—regulatory scrutiny and attendance inspections have tightened significantly under CBSE, creating sudden practical-exam and disqualification anxiety. Weigh legal compliance, lab access, and peer health carefully before considering any non-attending setup."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Can a State Board student clear NEET using only state textbooks?",
+      "answer": "Even if a state textbook closely mirrors NCERT, always read official NCERT Biology and Chemistry directly—NTA bases answer keys strictly on NCERT wording, diagrams, and rationalized scope."
     }
   ],
   "relatedLinks": [

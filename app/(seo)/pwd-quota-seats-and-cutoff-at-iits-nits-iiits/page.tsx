@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "pwd-quota-seats-and-cutoff-at-iits-nits-iiits",
   "breadcrumbLabel": "PwD Quota in IITs, NITs & IIITs",
   "examFocus": "JEE",
-  "metaTitle": "PwD Quota Seats & Cutoffs in IITs, NITs & IIITs (2027): Verification & Allotment Rules",
+  "metaTitle": "PwD Quota Seats & Cutoffs in IITs, NITs & IIITs (2027)",
   "metaDescription": "Exhaustive guide to 5% PwD reservation in IITs, NITs, and IIITs: Medical board verification, compensatory time, closing ranks, and assistive campus infrastructure.",
   "keywords": [
     "PwD quota seats IIT NIT",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "PwD reservation rules JoSAA"
   ],
   "h1": "PwD Quota at IITs & NITs: Seats, Cutoffs & Medical Verification (2027)",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "The 5% horizontal reservation for Persons with Disabilities (PwD) across IITs, NITs, and IIITs provides an essential pathway to premier engineering education. Explore official disability benchmark criteria, special examination facilities (scribes, compensatory time), medical board verification protocols, and category closing ranks.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for PwD Quota in IITs, NITs & IIITs",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Stage 1 (January)",
-            "Medical Certificate Procurement & Scribe Declaration",
-            "Obtain UDID disability certificate (minimum 40%) from an authorized district medical authority and register for compensatory time on NTA portal.",
-            "Valid UDID smart card / certificate; Scribe undertaking form; NTA special accommodation approval; Exam center verification"
-          ],
-          [
-            "Stage 2 (June)",
-            "JEE Advanced Rank & PwD Category Audit",
-            "Review your PwD Category Rank on the JoSAA portal and analyze historical closing lines across target institutions.",
-            "PwD category rank card; Historical JoSAA cutoff mapping; Accessible campus audit; Choice sheet draft"
-          ],
-          [
-            "Stage 3 (July)",
-            "Special Medical Board Physical Verification",
-            "Report to the designated IIT/NIT medical board during Round 1 seat allocation for physical examination and document stamping.",
-            "Physical medical assessment; Board fitness certificate; Biometric verification; Provisional seat confirmation"
-          ],
-          [
-            "Stage 4 (August)",
-            "Campus Onboarding & Assistive Facility Allocation",
-            "Arrive at the allotted institute, claim ground-floor hostel accommodation, and register with the institute's Enabling Unit.",
-            "Ground-floor room possession; Tuition waiver activation; Assistive lab access key; Freshman orientation"
-          ]
-        ]
       }
     },
     {
@@ -411,6 +369,18 @@ const config: EditorialGuideConfig = {
       "label": "IIT Branch Change Policy",
       "href": "/iit-branch-change-policy-cgpa-cutoff-all-iits-2027",
       "tag": "Rules Guide"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JoSAA Official Counseling & Cutoff Ranks",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening and closing ranks for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round schedules and seat vacancy data."
     }
   ]
 };

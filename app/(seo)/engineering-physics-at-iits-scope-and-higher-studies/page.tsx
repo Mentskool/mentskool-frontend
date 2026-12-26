@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "engineering-physics-at-iits-scope-and-higher-studies",
   "breadcrumbLabel": "Engineering Physics at IITs",
   "examFocus": "JEE",
-  "metaTitle": "Engineering Physics at IITs (2027): Scope, Placements, Cutoffs & Research Careers",
+  "metaTitle": "Engineering Physics at IITs (2027)",
   "metaDescription": "Complete guide to Engineering Physics at IIT Bombay, Delhi, Madras, and Roorkee: Closing ranks, quantum computing, semiconductor physics, and MS/PhD abroad pathways.",
   "keywords": [
     "engineering physics IIT cutoff",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "EP vs electrical IIT"
   ],
   "h1": "Engineering Physics at IITs: Cutoffs, Placements & Research Scope (2027)",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "Engineering Physics (EP) at premier IITs is the ultimate bridge between fundamental theoretical physics and practical engineering applications. Empowering graduates to pioneer quantum computing, semiconductor fabrication, photonics, and advanced computational modeling, EP offers an intellectual rigor unmatched by standard engineering branches.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Engineering Physics at IITs",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Year 1 (Sem 1-2)",
-            "Foundations in Mechanics, Calculus & Computing",
-            "Master classical mechanics, multivariable calculus, electromagnetic theory, and fundamental C++ programming while maintaining an 8.5+ CPI baseline.",
-            "Establish 8.5+ first-year CPI; Complete classical mechanics problem sets; Learn algorithmic programming basics; Explore physics department research labs"
-          ],
-          [
-            "Year 2 (Sem 3-4)",
-            "Quantum Mechanics & Semiconductor Fundamentals",
-            "Dive into the Schrödinger equation, wave mechanics, thermodynamics, digital electronics, and statistical physics.",
-            "Master operator algebra & quantum states; Complete 250+ algorithm challenges; Fabricate basic solid-state devices; Apply for national/international summer research"
-          ],
-          [
-            "Year 3 (Sem 5-6)",
-            "Condensed Matter, Optics & Pre-Final Internships",
-            "Explore solid-state physics, lasers, photonics, and electrodynamics while competing in August-October campus internship drives for tech, quant, or hardware roles.",
-            "Secure corporate or research internship offer; Deploy computational physics simulations; Complete semiconductor fabrication practicals; Prepare technical interview frameworks"
-          ],
-          [
-            "Year 4 (Sem 7-8)",
-            "B.Tech Thesis & Dual Career Conversion",
-            "Execute experimental or theoretical capstone thesis while converting Day 1 corporate placement offers or submitting funded graduate school applications.",
-            "Day 1 placement offer or funded PhD admit; Publish or present undergraduate thesis; Alumni network onboarding; Post-graduation career roadmap"
-          ]
-        ]
       }
     },
     {

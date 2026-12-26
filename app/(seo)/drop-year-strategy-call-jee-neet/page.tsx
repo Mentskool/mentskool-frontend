@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 Drop-Year Planning & Comeback Strategy Call | Mentskool",
-  description: "Considering a drop for JEE or NEET? Book a private 1-on-1 strategy call with IITians and AIIMS doctors who took drops to evaluate feasibility and plan a winning comeback.",
-  keywords: ["drop year strategy call jee neet", "dropper comeback plan 1 on 1", "jee neet repeater counseling session", "should i take a drop for jee neet", "talk to topper who took drop"],
-  alternates: {
-    canonical: "https://mentskool.com/drop-year-strategy-call-jee-neet",
+  "title": "Book 1:1 Drop-Year Planning & Comeback Strategy Call",
+  "description": "Considering a drop for JEE or NEET? Book a private 1-on-1 strategy call with IITians and AIIMS doctors who took drops to evaluate feasibility and plan a winning comeback.",
+  "keywords": [
+    "drop year strategy call jee neet",
+    "dropper comeback plan 1 on 1",
+    "jee neet repeater counseling session",
+    "should i take a drop for jee neet",
+    "talk to topper who took drop"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/drop-year-strategy-call-jee-neet"
   },
-  openGraph: {
-    title: "Book 1:1 Drop-Year Planning & Comeback Strategy Call | Mentskool",
-    description: "Considering a drop for JEE or NEET? Book a private 1-on-1 strategy call with IITians and AIIMS doctors who took drops to evaluate feasibility and plan a winning comeback.",
-    url: "https://mentskool.com/drop-year-strategy-call-jee-neet",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 Drop-Year Planning & Comeback Strategy Call",
+    "description": "Considering a drop for JEE or NEET? Book a private 1-on-1 strategy call with IITians and AIIMS doctors who took drops to evaluate feasibility and plan a winning comeback.",
+    "url": "https://mentskool.com/drop-year-strategy-call-jee-neet",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 Drop-Year Feasibility & Comeback Planning Consultation",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 Drop-Year Planning & Comeback Call with IIT & AIIMS Rankers"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "drop-year-strategy-call-jee-neet",
   "breadcrumbLabel": "Drop-Year Strategy Call",
   "examFocus": "BOTH",
-  "metaTitle": "Book 1:1 Drop-Year Planning & Comeback Strategy Call | Mentskool",
+  "metaTitle": "Book 1:1 Drop-Year Planning & Comeback Strategy Call",
   "metaDescription": "Considering a drop for JEE or NEET? Book a private 1-on-1 strategy call with IITians and AIIMS doctors who took drops to evaluate feasibility and plan a winning comeback.",
   "keywords": [
     "drop year strategy call jee neet",
@@ -69,7 +75,7 @@ const config: BookCallPageConfig = {
       "hint": "Root Cause Diagnostic"
     }
   ],
-  "overviewHeading": "Why 70% of Droppers Fail to Improve Their Rank\u2014And How to Be in the 30%",
+  "overviewHeading": "Why 70% of Droppers Fail to Improve Their Rank—And How to Be in the 30%",
   "overviewIntro": "Taking a drop year is a massive emotional, financial, and academic gamble. The tragic reality is that nearly 70% of repeaters score the same or worse than their previous attempt because they repeat the exact same mistakes: joining the same coaching lectures, re-reading the same theory, and succumbing to mid-year burnout. An IIT or AIIMS mentor who successfully cracked the exam in a drop year shows you how to engineer a real rank surge.",
   "overviewPoints": [
     {
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Previous Attempt Autopsy",
       "description": "Review your previous scorecards, rank, preparation history, coaching attendance, and exam day performance.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Drop-Year Architecture",
       "description": "Evaluate coaching options (offline dropper batch vs online + self study) and textbook curation to avoid re-reading familiar theory.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "9-Month Pacing & Timetable",
       "description": "Construct an hour-by-hour daily timetable and 3-phase calendar: Phase 1 (Syllabus completion), Phase 2 (Mock drills), Phase 3 (Intensive revision).",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Comeback Blueprint & Parent Discussion",
       "description": "Finalize your written comeback plan and address parental questions regarding realistic targets and backup colleges.",
       "deliverables": [

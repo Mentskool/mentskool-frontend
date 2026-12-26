@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Score 99+ Percentile in JEE Main 2027 Session 1 | Mentskool",
-  description: "Why January Session 1 is the easiest path to 99+ percentile in JEE 2027. Discover the mark targets, syllabus completion timeline, and mock test strategy.",
-  keywords: ["score 99 percentile in jee main session 1", "jee 2027 january session strategy", "january vs april session marks vs percentile", "how to get 99 percentile in jee 2027", "secure iit seat in session 1", "jee main 2027 marks target"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2027-how-to-score-99-percentile-in-session-1",
+  "title": "How to Score 99+ Percentile in JEE Main 2027 Session 1",
+  "description": "Target 99+ percentile in JEE Main 2027 Session 1 (Jan 20–28): realistic PCM marks split, why January beats April, deleted-topic cuts, and CBT mock roadmap.",
+  "keywords": [
+    "score 99 percentile in jee main session 1",
+    "jee 2027 january session strategy",
+    "january vs april session marks vs percentile",
+    "how to get 99 percentile in jee 2027",
+    "secure iit seat in session 1",
+    "jee main 2027 marks target"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2027-how-to-score-99-percentile-in-session-1"
   },
-  openGraph: {
-    title: "How to Score 99+ Percentile in JEE Main 2027 Session 1 | Mentskool",
-    description: "Why January Session 1 is the easiest path to 99+ percentile in JEE 2027. Discover the mark targets, syllabus completion timeline, and mock test strategy.",
-    url: "https://mentskool.com/jee-2027-how-to-score-99-percentile-in-session-1",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Score 99+ Percentile in JEE Main 2027 Session 1",
+    "description": "Target 99+ percentile in JEE Main 2027 Session 1 (Jan 20–28): realistic PCM marks split, why January beats April, deleted-topic cuts, and CBT mock roadmap.",
+    "url": "https://mentskool.com/jee-2027-how-to-score-99-percentile-in-session-1",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The January Advantage for JEE 2027 Aspirants",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Scoring 99+ Percentile in JEE Main Session 1: The January Advantage for JEE 2027 Aspirants"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2027-how-to-score-99-percentile-in-session-1",
   "breadcrumbLabel": "99 Percentile in Session 1",
   "examFocus": "JEE",
-  "metaTitle": "How to Score 99+ Percentile in JEE Main 2027 Session 1 | Mentskool",
-  "metaDescription": "Why January Session 1 is the easiest path to 99+ percentile in JEE 2027. Discover the mark targets, syllabus completion timeline, and mock test strategy.",
+  "metaTitle": "How to Score 99+ Percentile in JEE Main 2027 Session 1",
+  "metaDescription": "Target 99+ percentile in JEE Main 2027 Session 1 (Jan 20–28): realistic PCM marks split, why January beats April, deleted-topic cuts, and CBT mock roadmap.",
   "keywords": [
     "score 99 percentile in jee main session 1",
     "jee 2027 january session strategy",
@@ -45,247 +52,128 @@ const config: BookCallPageConfig = {
   "badgeText": "Session 1 Masterplan • 99 Percentile",
   "h1Prefix": "Scoring 99+ Percentile in JEE Main Session 1:",
   "h1Highlight": "The January Advantage for JEE 2027 Aspirants",
-  "heroDescription": "Scoring 99+ percentile in January Session 1 requires roughly 185-200 marks, whereas the same percentile in April Session 2 often demands 220+ marks due to massive dropper score inflation. Securing 99%ile in January frees up 4 full months to focus 100% on JEE Advanced. Learn how to engineer this victory.",
+  "heroDescription": "Securing 99+ percentile in JEE Main 2027 Session 1 (Jan 20–28) typically takes ~170–195+ marks in moderate shifts (tough ~160, easy ~210+)—often softer than April peak competition. Locking 99%ile in January opens four focused months toward JEE Advanced 2027 (May 23, IIT Delhi).",
   "serviceTitle": "1:1 January Session 1 Target Architecture Call",
-  "serviceDescription": "Map out your marks-vs-percentile targets across Physics, Chemistry, and Maths with an IITian who scored 99.7+ percentile in their first attempt.",
+  "serviceDescription": "Securing 99+ percentile in JEE Main 2027 Session 1 (Jan 20–28) typically takes ~170–195+ marks in moderate shifts. Plan your PCM split, mock schedule, and error-proof execution for Session 1.",
   "quickStats": [
     {
-      "label": "Score Threshold",
-      "value": "185 - 200 Marks",
-      "hint": "Guarantees 99.0+ in Jan"
+      "label": "Session 1",
+      "value": "Jan 20–28",
+      "hint": "JEE Main 2027 primary slot"
     },
     {
-      "label": "April Inflation",
-      "value": "+20 to 30 Marks",
-      "hint": "Same percentile in April"
+      "label": "Moderate 99%ile",
+      "value": "170–195+",
+      "hint": "Tough ~160 | Easy ~210+ marks"
     },
     {
-      "label": "Advanced Buffer",
-      "value": "4 Full Months",
-      "hint": "Feb to May Advanced focus"
+      "label": "Format",
+      "value": "75 Qs",
+      "hint": "Compulsory, 300 marks (+4/-1)"
     },
     {
-      "label": "Chemistry Target",
-      "value": "80+ Marks",
-      "hint": "Fastest scoring section"
+      "label": "Adv Runway",
+      "value": "~4 Months",
+      "hint": "Before May 23 (IIT Delhi)"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in 99 Percentile in Session 1",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with 99 percentile in session 1 are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that leveraging lower competition in january to lock in top nit computer science seats and pivot completely to advanced problem solving requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why January Is Your Highest-ROI Shot at 99+ Percentile",
+  "overviewIntro": "Treating Session 1 (Jan 20–28, 2027) as your main exam—not a warm-up—captures slightly softer raw cutoffs than April (Apr 2–7, 2027) and unlocks four uninterrupted months for JEE Advanced 2027 (May 23, IIT Delhi; 2026 CRL cutoff 92/360 = 25.56%).",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Current mock test marks baseline stem from concept failure or calculation slips."
+      "title": "Asymmetric Recipe",
+      "detail": "~76 Chemistry + ~76 Physics + ~40 Maths = 192 marks without heroic Maths speed."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is treating january session 1 as a trial run and postponing serious preparation to april, when competition is 30% stiffer. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Clock Transfer",
+      "detail": "Closing Chem in ~38 min and Physics in ~57 min grants Maths ~85 calm minutes."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Compulsory Section B",
+      "detail": "All 15 numericals carry -1 penalties; prepare breadth rather than skipping weak chapters."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Rationalised Focus",
+      "detail": "Skip Communication Systems, transistors, s-Block, States, Hydrogen, Polymers, Metallurgy, and Surface Chem."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Current mock test marks baseline and Target percentile goal.",
-      "deliverables": [
-        "Itemized diagnostic audit of 99 Percentile in Session 1",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Leveraging lower competition in January to lock in top NIT Computer Science seats and pivot completely to Advanced problem solving.",
-      "deliverables": [
-        "Mastery of core concepts in Current mock test marks baseline and Target percentile goal",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to 99 Percentile in Session 1",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Current mock test marks baseline and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing 99 Percentile in Session 1: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Breaking 185–200 Marks Into Realistic PCM Question Targets",
+      "subheading": "48–51 clean solves instead of chasing abstract percentile numbers",
       "paragraphs": [
-        "When students and parents confront challenges around 99 percentile in session 1, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by treating january session 1 as a trial run and postponing serious preparation to april, when competition is 30% stiffer.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Current mock test marks baseline, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Target 19–20 net corrects in Chemistry (76–80 marks), 19–20 in Physics (76–80 marks), and 10–12 in Mathematics (40–48 marks). You can legitimately leave half of the hardest Maths items blank and still clear 99.2+ on moderate slots.",
+        "Marks-per-minute inside NCERT Chemistry and formula-direct Physics sit almost double lengthy Maths integrations—anchor high accuracy there before adding Vectors/3D, Matrices, Sequences, Statistics, and Binomial."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Buffer Easy Slots",
+          "detail": "Mocking near 195–205 cushions easy-shift inflation (~210+) and exam-hall nerves."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve 99 percentile in session 1 until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Penalty Math",
+          "detail": "52 right / 6 wrong scores 202; 52 right / 18 wrong drops to 190 and weakens tie-breaks."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "12-Week Execution Roadmap Into Late January",
+      "subheading": "Transitioning steadily from syllabus finish to real-slot CBT stamina",
       "paragraphs": [
-        "Achieving a decisive turnaround in 99 percentile in session 1 requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of leveraging lower competition in january to lock in top nit computer science seats and pivot completely to advanced problem solving into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Target percentile goal, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Weeks 1–5 wrap pending Class 12 units alongside 2024–2026 PYQs on Modern Physics, Optics, Electrostatics, Current Electricity, Thermo, Coordination, d/f-Block, GOC, Biomolecules, Vectors/3D, and Matrices.",
+        "Weeks 6–9 add two mixed part-tests weekly plus targeted mistake blocks; Weeks 10–12 run 10–12 full 75-Q CBT simulations at exact 9 AM or 3 PM slots. Spend final 5 days purely on NCERT exceptions, formula sheets, and sleep rhythm."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Board Synergy",
+          "detail": "Class 12 NCERT line prep serves CBSE/State Boards and JEE Chemistry simultaneously."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Post-Jan Freedom",
+          "detail": "Banking 99+ early lets Feb–May focus entirely on Advanced multi-concept depth."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Two-Round Hall Execution & Compulsory Numerical Guard",
+      "subheading": "Stopping final-30-minute panic crashes across 75 compulsory items",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in 99 percentile in session 1, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Current mock test marks baseline,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Round 1 (~115 min) sweeps sub-150-second solves: Chemistry 35 min → Physics 50 min → easy Maths 30 min, marking anything exceeding 4 lines for review. Round 2 (~65 min) finishes flagged medium Section A items and doable Section B numericals.",
+        "Keep 4 significant digits in calculations, verify printed units (kJ vs J, cm vs m), and never enter speculative integers—blank yields 0 while guesses cost -1."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Early Bailout",
+          "detail": "If Q1–Q3 stall immediately, jump subjects calmly instead of losing 15 ego minutes."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Official Notices",
+          "detail": "Download city slips and admit cards solely from jeemain.nta.nic.in."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding 99 percentile in session 1 for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in 99 Percentile in Session 1?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Why does January Session 1 typically demand fewer raw marks than April?",
+      "answer": "Incomplete board-student prep and unpeaked repeaters yield slightly softer Session 1 thresholds; April often climbs 10–20 marks for equivalent difficulty."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Can I skip Mathematics entirely and still reach 99 percentile?",
+      "answer": "Risky—you lose NTA's primary tie-breaker and leave zero margin on easy slots. Lock 36–48 marks via non-calculus pillars."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How many full mocks should precede Session 1?",
+      "answer": "15 to 20 deeply reviewed 180-minute CBT simulations over 8–10 weeks—quality analysis beats raw test count."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What JEE Advanced 2027 milestones follow January?",
+      "answer": "IIT Delhi conducts JEE Advanced on May 23, 2027. Reference 2026 cutoffs (/360): CRL 92 (25.56%), OBC-NCL/EWS 82 (22.78%), SC/ST/PwD 46 (12.78%)."
     }
   ],
   "relatedLinks": [

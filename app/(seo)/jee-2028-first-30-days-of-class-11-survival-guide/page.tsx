@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "First 30 Days of Class 11 JEE 2028: Survival & Momentum Guide | Mentskool",
-  description: "Survive and thrive in your first month of Class 11 JEE preparation. Avoid the 4 fatal beginner traps and build daily habits that guarantee a top rank.",
-  keywords: ["first 30 days of class 11 jee 2028", "class 11 jee starter mistakes to avoid", "surviving first month of iit coaching", "how to take notes in class 11 jee", "building study habits in 11th class", "jee 2028 orientation guide"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2028-first-30-days-of-class-11-survival-guide",
+  "title": "First 30 Days of Class 11 JEE 2028: Survival & Momentum Guide",
+  "description": "Navigate your first 30 days of Class 11 JEE 2028 without falling behind. Build note discipline, doubt habits, and realistic weekly rhythms early.",
+  "keywords": [
+    "first 30 days of class 11 jee 2028",
+    "class 11 jee starter mistakes to avoid",
+    "surviving first month of iit coaching",
+    "how to take notes in class 11 jee",
+    "building study habits in 11th class",
+    "jee 2028 orientation guide"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2028-first-30-days-of-class-11-survival-guide"
   },
-  openGraph: {
-    title: "First 30 Days of Class 11 JEE 2028: Survival & Momentum Guide | Mentskool",
-    description: "Survive and thrive in your first month of Class 11 JEE preparation. Avoid the 4 fatal beginner traps and build daily habits that guarantee a top rank.",
-    url: "https://mentskool.com/jee-2028-first-30-days-of-class-11-survival-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "First 30 Days of Class 11 JEE 2028: Survival & Momentum Guide",
+    "description": "Navigate your first 30 days of Class 11 JEE 2028 without falling behind. Build note discipline, doubt habits, and realistic weekly rhythms early.",
+    "url": "https://mentskool.com/jee-2028-first-30-days-of-class-11-survival-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Survival Guide to Avoid Falling Behind Early",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "First 30 Days of Class 11 JEE 2028: The Survival Guide to Avoid Falling Behind Early"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2028-first-30-days-of-class-11-survival-guide",
   "breadcrumbLabel": "First 30 Days of Class 11 Survival",
   "examFocus": "JEE",
-  "metaTitle": "First 30 Days of Class 11 JEE 2028: Survival & Momentum Guide | Mentskool",
-  "metaDescription": "Survive and thrive in your first month of Class 11 JEE preparation. Avoid the 4 fatal beginner traps and build daily habits that guarantee a top rank.",
+  "metaTitle": "First 30 Days of Class 11 JEE 2028: Survival & Momentum Guide",
+  "metaDescription": "Navigate your first 30 days of Class 11 JEE 2028 without falling behind. Build note discipline, doubt habits, and realistic weekly rhythms early.",
   "keywords": [
     "first 30 days of class 11 jee 2028",
     "class 11 jee starter mistakes to avoid",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Have an IITian audit your first 30 days of notes, homework completion, and doubt frequency to ensure you build unbreakable early momentum.",
   "quickStats": [
     {
-      "label": "Critical Window",
-      "value": "First 4 Weeks",
-      "hint": "Sets the tone for 2 years"
+      "label": "Onboarding Window",
+      "value": "30 Days",
+      "hint": "Sets full 2-year study habits"
     },
     {
-      "label": "Fatal Trap",
-      "value": "Silent in Classroom",
-      "hint": "Never leave a doubt unresolved"
+      "label": "Doubt Clearance SLA",
+      "value": "48 Hrs",
+      "hint": "Never let gaps harden past 2 days"
     },
     {
-      "label": "Daily Habit Goal",
-      "value": "Complete DPP Same Day",
-      "hint": "Zero homework rollover"
+      "label": "Resource Ceiling",
+      "value": "1 Set",
+      "hint": "Module + NCERT beats 5 books"
     },
     {
-      "label": "Book Limit",
-      "value": "Coaching Module Only",
-      "hint": "Do not touch advanced books yet"
+      "label": "Daily Self-Study",
+      "value": "3.5-4h",
+      "hint": "Phone-free active pen work"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in First 30 Days of Class 11 Survival",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with first 30 days of class 11 survival are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that preventing early failure patterns: establishing classroom questioning courage, same-day homework completion, and tidy lecture archiving requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Early Habits Quietly Predict Class 12 Ease",
+  "overviewIntro": "Hardly anyone loses momentum in Class 11 because of genius-level physics during Week 1. Students quietly drift behind through tiny repeated leaks: copying messy friend notes, nodding silently while confused, buying extra reference stacks, and postponing weekend reviews. Locking four grounded habits inside your first thirty days keeps the next twenty months remarkably smooth.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Fresh notebooks for Physics, Chem, Math stem from concept failure or calculation slips."
+      "title": "Own Mistakes Early",
+      "detail": "Attempting homework honestly and getting six problems wrong builds real insight; copying polished friend steps leaves an empty brain."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is feeling intimidated by students who attended class 9 foundation batches, staying quiet, and letting initial doubts snowball into backlogs. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Kill Shyness Fast",
+      "detail": "Asking one 'basic' doubt inside Week 2 stops ten embarrassing blank-outs during October term tests."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Same-Day Recap Magic",
+      "detail": "Spending twenty quiet minutes re-reading today's handwritten pages keeps retention high without exhausting cramming."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Zero Panic Over Dips",
+      "detail": "Your first Class 11 quiz feels unfamiliar to everyone—treat low marks as clear topic GPS rather than lost talent."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Fresh notebooks for Physics, Chem, Math and Coaching batch commencement schedule.",
-      "deliverables": [
-        "Itemized diagnostic audit of First 30 Days of Class 11 Survival",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Preventing early failure patterns.",
-      "deliverables": [
-        "Mastery of core concepts in Fresh notebooks for Physics, Chem, Math and Coaching batch commencement schedule",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to First 30 Days of Class 11 Survival",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Fresh notebooks for Physics, Chem, Math and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing First 30 Days of Class 11 Survival: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Week-by-Week Execution Map From Day 1 to Day 30",
+      "subheading": "Simple progressive goals that replace beginner overwhelm",
       "paragraphs": [
-        "When students and parents confront challenges around first 30 days of class 11 survival, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by feeling intimidated by students who attended class 9 foundation batches, staying quiet, and letting initial doubts snowball into backlogs.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Fresh notebooks for Physics, Chem, Math, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Days 1–7 (Setup & Calibration): Clear clutter off your desk, download official NCERT Class 11 PDFs from ncert.nic.in, pick one neat notebook per subject plus a slim 'Doubt & Error' pad, and verify basic tools (logs, intervals, unit conversions). Days 8–14 (Active Loop Lock): Start the golden classroom sequence—sit attentively without transcription overload, scan notes for twenty minutes post-dinner, solve assigned DPPs independently, and circle every unclear line in red.",
+        "Days 15–21 (Doubt & Speed Muscle): Force yourself to ask at least two genuine doubts directly to teachers or peers inside forty-eight hours of confusion. Resist Googling instant answer keys after sixty seconds of frustration—give each question an honest five-minute attempt first. Days 22–30 (First Monthly Audit): Complete your inaugural mock/unit test calmly, classify every miss (Concept, Calculation, Misread), tidy loose sheets, and verify sleep still clears 7.5 hours consistently."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "5-Minute Honest Try",
+          "detail": "Struggling briefly before opening a hint triggers far stronger neural encoding than instant solution peeking."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve first 30 days of class 11 survival until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Sunday Reset Ritual",
+          "detail": "Keep two uninterrupted Sunday hours strictly for finishing leftover red-circled problems before Monday arrives."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Color Code Gently",
+          "detail": "Use just two pen colors—black/blue core plus red for pitfalls—instead of wasting evenings drawing rainbow borders."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Four Classic First-Month Mistakes That Snowball Fast",
+      "subheading": "Spot these warning signs immediately before bad habits harden",
       "paragraphs": [
-        "Achieving a decisive turnaround in first 30 days of class 11 survival requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of preventing early failure patterns: establishing classroom questioning courage, same-day homework completion, and tidy lecture archiving into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Coaching batch commencement schedule, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Trap 1 is Reference-Book Envy: watching a senior mention three thick books and buying all three before finishing Chapter 1 module sheets. Trap 2 is Silent Pretending: nodding wisely in class to avoid sounding slow, creating invisible cracks inside Vectors, Mole Concept, or Basic Algebra. Trap 3 is Video Hopping: jumping across four YouTube teachers explaining the identical topic, losing practice hours while mixing notation styles.",
+        "Trap 4 is Phone Drift: keeping study groups unmuted during homework windows where one ping hijacks twenty minutes of deep calculation focus. Leaving phones physically outside your desk room during ninety-minute slots doubles genuine Day-1-to-30 output instantly without pushing bedtime past 11:00 PM."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "One Teacher Rule",
+          "detail": "Commit to one primary explanation source per chapter; check alternatives strictly for one stuck sub-concept."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Protect Zero-Ping Blocks",
+          "detail": "Put phones on silent in another room—willpower fails repeatedly against buzzing desk notifications."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Keep Homework Honest",
+          "detail": "Five self-attempted tough problems beat twenty copied answers submitted just to dodge scolding."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Adapting Smoothly to School Expectations and Emotional Swings",
+      "subheading": "Keeping confidence grounded when early tests hit unexpectedly hard",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in first 30 days of class 11 survival, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Fresh notebooks for Physics, Chem, Math,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Many Class 10 95-percent achievers freeze around Day 25 when their very first coaching quiz lands near 45–55 percent. Breathe and check perspective: early Class 11 papers deliberately widen reasoning jump size, and test scores fluctuate sharply while you adapt to negative marking (+4/-1). Compare Week 4 solely against Week 1 comfort rather than panicking over batch toppers.",
+        "Protect daily physical movement, honest laughter with friends, and balanced meals. Engineering prep is a patient two-year craft—consistent, rested students who establish quiet Month 1 discipline overtake frantic burned-out sprinters decisively by Class 12."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Celebrate Process Wins",
+          "detail": "Measure Month 1 victory by zero missed homework audits and doubts asked—never one single quiz score."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Check Syllabus Alignment",
+          "detail": "Double-check deleted NCERT/NTA units early so energy flows exclusively into high-return active chapters."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Stay Connected Home",
+          "detail": "Share small honest struggles early with parents or mentors so quiet stress never builds underground."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding first 30 days of class 11 survival for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in First 30 Days of Class 11 Survival?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "What should I do if I completely blank out during a Class 11 coaching lecture in Week 2?",
+      "answer": "Mark the exact minute or textbook page calmly, stay focused on copying key examples rather than spiraling into panic, then clarify that single missing link directly after class or inside a twenty-minute evening NCERT read before the next session builds on it."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should I make separate short notes right during my first 30 days?",
+      "answer": "Wait until a chapter actually finishes before distilling it onto one or two crisp A4 summary sheets. Making short notes mid-lecture wastes focus better spent listening carefully and testing ideas through problems."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Is dropping sports or hobbies in Month 1 necessary to stay ahead for JEE 2028?",
+      "answer": "No—cutting movement suddenly raises stress and worsens focus across evening study blocks. Thirty to forty-five daily minutes of brisk walking, cycling, or sport actually stabilizes energy and memory across two full years."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How many hours of homework should I realistically finish daily in Month 1?",
+      "answer": "Aim comfortably for three to four quality hours of self-study beyond school or coaching—prioritizing independent attempts over hitting arbitrary question quotas. Speed rises organically once core concepts click."
     }
   ],
   "relatedLinks": [

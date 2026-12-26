@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Should I Take a Drop for JEE? 5 Honest Questions to Evaluate Before Committing 1 Year of Your Career | Mentskool",
-  description: "A structured decision matrix evaluating your current syllabus gap, mental stamina, family support, and college backup options to make an objective, regret-",
-  keywords: ["should i take a drop for jee decision framework", "should i take a drop for jee decision framework 2027", "should i take a drop for jee complete decision framework", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/should-i-take-a-drop-for-jee-complete-decision-framework",
-  },
-  openGraph: {
-    title: "Should I Take a Drop for JEE? 5 Honest Questions to Evaluate Before Committing 1 Year of Your Career | Mentskool",
-    description: "A structured decision matrix evaluating your current syllabus gap, mental stamina, family support, and college backup options to make an objective, regret-",
-    url: "https://mentskool.com/should-i-take-a-drop-for-jee-complete-decision-framework",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Should I Take a Drop for JEE?",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "should-i-take-a-drop-for-jee-complete-decision-framework",
-  "breadcrumbLabel": "Should I Take a Drop for JEE?",
-  "examFocus": "JEE",
-  "metaTitle": "Should I Take a Drop for JEE? 5 Honest Questions to Evaluate Before Committing 1 Year of Your Career | Mentskool",
-  "metaDescription": "A structured decision matrix evaluating your current syllabus gap, mental stamina, family support, and college backup options to make an objective, regret-",
+  "title": "Should I Take a Drop for JEE? 5 Honest Questions to Evaluate",
+  "description": "Should you take a drop year for JEE? Evaluate your syllabus gap, attempt rules, backup seats, stamina, and JoSAA benchmarks before deciding.",
   "keywords": [
     "should i take a drop for jee decision framework",
     "should i take a drop for jee decision framework 2027",
@@ -42,245 +16,159 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Drop Year Evaluation \u2022 Honest Reality",
+  "alternates": {
+    "canonical": "https://mentskool.com/should-i-take-a-drop-for-jee-complete-decision-framework"
+  },
+  "openGraph": {
+    "title": "Should I Take a Drop for JEE? 5 Honest Questions to Evaluate",
+    "description": "Should you take a drop year for JEE? Evaluate your syllabus gap, attempt rules, backup seats, stamina, and JoSAA benchmarks before deciding.",
+    "url": "https://mentskool.com/should-i-take-a-drop-for-jee-complete-decision-framework",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Should I Take a Drop for JEE? 5 Honest Questions to Evaluate Before Committing 1 Year of Your Career"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "should-i-take-a-drop-for-jee-complete-decision-framework",
+  "breadcrumbLabel": "Should I Take a Drop for JEE?",
+  "examFocus": "JEE",
+  "metaTitle": "Should I Take a Drop for JEE? 5 Honest Questions to Evaluate",
+  "metaDescription": "Should you take a drop year for JEE? Evaluate your syllabus gap, attempt rules, backup seats, stamina, and JoSAA benchmarks before deciding.",
+  "keywords": [
+    "should i take a drop for jee decision framework",
+    "should i take a drop for jee decision framework 2027",
+    "should i take a drop for jee complete decision framework",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "Drop Year Evaluation • Honest Reality",
   "h1Prefix": "Should I Take a Drop for JEE?",
   "h1Highlight": "5 Honest Questions to Evaluate Before Committing 1 Year of Your Career",
   "heroDescription": "A structured decision matrix evaluating your current syllabus gap, mental stamina, family support, and college backup options to make an objective, regret-free drop-year choice.",
   "serviceTitle": "1:1 Drop Year Candid Decision & Roadmap Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "A structured decision matrix evaluating your current syllabus gap, mental stamina, family support, and college backup options to make an objective, regret-free drop-year choice.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "JEE Adv Eligibility",
+      "value": "2 Consecutive Yrs",
+      "hint": "Class 12 + immediate next yr"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Main Attempt Window",
+      "value": "3 Consecutive Yrs",
+      "hint": "Two sessions per year"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "99%ile Target Zone",
+      "value": "170–195+ / 300",
+      "hint": "Moderate shift benchmark"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Realistic Timeline",
+      "value": "8–9 Full Months",
+      "hint": "To Jan 20–28, 2027 shift"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Should I Take a Drop for JEE?",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting should i take a drop for jee? are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering should i take a drop for jee? requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Five Honest Tests Before Committing a Full Year to JEE",
+  "overviewIntro": "Deciding to skip a decent engineering seat for one year of drop preparation should rest on cold evidence, never wounded pride or friend-group pressure. Because JEE Main offers two windows annually and JEE Advanced allows only two consecutive years (your Class 12 passing year and the next), run every single one of these five diagnostic questions before declining JoSAA or CSAB offers.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Should I Take a Drop for JEE?."
+      "title": "1. Genuine Syllabus Gap vs Exam-Day Underperformance",
+      "detail": "Scoring 88–94 percentile due to missed boards balance or weak Maths speed jumps far more reliably than starting from 40 percentile with zero Class 11 base."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Should I Take a Drop for JEE? is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "2. Willingness to Fix Daily Habits Permanently",
+      "detail": "Dropping only works if procrastination, poor note revision, and phone scrolling actually change on Day 1—extra calendar months alone never produce higher ranks."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "3. Concrete Backup Seat Value",
+      "detail": "Compare your drop ROI against the exact seat on the table now (for example, CS at a solid state college vs Core at a mid NIT)."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "4. Solitude & Emotional Stamina",
+      "detail": "Watching school friends post hostel photos in September tests mental grit severely; choose a drop only if you feel excited, not coerced."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Should I Take a Drop for JEE?.",
-      "deliverables": [
-        "Itemized diagnostic report for Should I Take a Drop for JEE?",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Should I Take a Drop for JEE? without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Droppers Mentorship",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Should I Take a Drop for JEE?."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Should I Take a Drop for JEE?: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Reading the Upgrade Math Using JoSAA 2026 Benchmarks",
+      "subheading": "What a realistic one-year jump actually unlocks",
       "paragraphs": [
-        "When students and parents face challenges surrounding should i take a drop for jee?, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Measure your gap honestly against official JoSAA 2026 General Other-State closing ranks: IIT Bombay CSE closed at 67, IIT Delhi EE at 612, NIT Trichy CSE at 1,373, NIT Surathkal CSE near 1,954, NIT Warangal CSE near 2,581, and IIIT Allahabad IT near 4,969–5,029. On JEE Advanced (/360), 2026 qualifying marks stood at CRL 92, OBC-NCL/EWS 82, and SC/ST/PwD 46.",
+        "A student currently at 91 percentile (~90–105 marks) can realistically build toward 98.5–99.3 percentile (~170–195+ marks in moderate shifts) across eight focused months without school exams. By contrast, expecting an overnight jump from 55 percentile straight into Top-500 IIT requires extraordinary discipline, honest diagnostics, and zero wasted weeks."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Check Class 12 75% Board Criteria First",
+          "detail": "If your aggregate sits below 75% (65% SC/ST) and outside top-20 board percentile, plan NIOS/improvement registration alongside your drop."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix should i take a drop for jee? until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Lock Two-Session Timing Early",
+          "detail": "Treat JEE Main Session 1 (Jan 20–28, 2027) as your peak target—not April—leaving room to pivot straight to Advanced (May 23, 2027)."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Question 5: Choosing Offline Coaching, Online, or Self-Study",
+      "subheading": "Matching drop structure to how you actually stalled",
       "paragraphs": [
-        "Achieving a decisive breakthrough in should i take a drop for jee? requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "If Class 12 ended with unfinished syllabus, pick a brisk dropper batch where Physics and Chemistry wrap by November. If your theory notes are already complete and you merely lacked PYQ speed, self-study in a quiet library paired with a rigorous test series and weekly mentor avoids re-sitting through slow beginner lectures.",
+        "Factor in campus placement realities too: strong coding skills, internships, and CGPA from a tier-2 engineering college often rival core-branch tags from higher-ranked institutes over four years. Never take a drop out of vague shame about college labels."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Eliminate Redundant Note Copying",
+          "detail": "Re-writing 12 notebooks kills three months; annotate existing sheets and drill 2019–2026 PYQs aggressively."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Protect One Weekly Offline Friend",
+          "detail": "Isolation drains winter focus; a Sunday badminton match or evening walk sustains momentum."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Signs You Should Accept Your Current Seat Instead",
+      "subheading": "Saying yes to college without regret",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to should i take a drop for jee?, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Accepting a solid seat makes stronger sense if you already feel burnt out opening NCERT Chemistry, if family finances are stretched tight, or if you love building software/hardware projects more than grinding exam MCQs. Four energetic years of hackathons, open-source contributions, and GATE/MS options beat a miserable, half-hearted drop year every time."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Audit Emotions 14 Days Post-Result",
+          "detail": "Wait two calm weeks before paying non-refundable repeater fees—clarity emerges once shock fades."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Should I Take a Drop for JEE?."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Should I Take a Drop for JEE??",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Should I Take a Drop for JEE?, and builds a personalized daily timetable."
+      "question": "Do software or core tech recruiters penalize a 1-year JEE drop during placements?",
+      "answer": "Rarely. Most top tech and engineering employers care about problem-solving skills, projects, internships, and degree CGPA rather than a single gap year between Class 12 and B.Tech."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Can I take a drop exclusively for JEE Advanced if I only joined NIT?",
+      "answer": "Yes—if within your two consecutive Advanced years—whereas students who accepted and joined an IIT seat cannot re-appear for JEE Advanced later. Check jeeadv.ac.in rules carefully."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "How many hours daily must a full JEE dropper study cleanly?",
+      "answer": "Aim for 8 to 9 distraction-free net hours (including class/test review), paired with 7 hours of sleep. Pushing past 12 hours routinely collapses accuracy by October."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Is Session 1 or Session 2 easier for droppers to score high percentile?",
+      "answer": "Session 1 (January) rewards prepared droppers strongly because many Class 12 board students remain unrevised—making early syllabus completion your single sharpest advantage."
     }
   ],
   "relatedLinks": [
@@ -301,7 +189,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

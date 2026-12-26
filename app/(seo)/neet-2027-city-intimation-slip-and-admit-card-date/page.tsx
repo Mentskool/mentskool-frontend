@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET UG 2027 City Intimation Slip: Release Dates, Exam City Allotment & Admit Card Download Steps | Mentskool",
-  description: "Track the official release of the NEET 2027 city intimation slip and admit card. Avoid travel panics by verifying your exam centre early and understanding ",
-  keywords: ["neet 2027 city intimation slip admit card", "neet 2027 city intimation slip admit card 2027", "neet 2027 city intimation slip and admit card date", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-city-intimation-slip-and-admit-card-date",
-  },
-  openGraph: {
-    title: "NEET UG 2027 City Intimation Slip: Release Dates, Exam City Allotment & Admit Card Download Steps | Mentskool",
-    description: "Track the official release of the NEET 2027 city intimation slip and admit card. Avoid travel panics by verifying your exam centre early and understanding ",
-    url: "https://mentskool.com/neet-2027-city-intimation-slip-and-admit-card-date",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET 2027 City Slip & Admit Card",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-2027-city-intimation-slip-and-admit-card-date",
-  "breadcrumbLabel": "NEET 2027 City Slip & Admit Card",
-  "examFocus": "NEET",
-  "metaTitle": "NEET UG 2027 City Intimation Slip: Release Dates, Exam City Allotment & Admit Card Download Steps | Mentskool",
-  "metaDescription": "Track the official release of the NEET 2027 city intimation slip and admit card. Avoid travel panics by verifying your exam centre early and understanding ",
+  "title": "NEET UG 2027 City Intimation Slip",
+  "description": "Track tentative NEET UG 2027 city intimation slip and admit card timelines, exam-city travel tips, and offline OMR center download steps.",
   "keywords": [
     "neet 2027 city intimation slip admit card",
     "neet 2027 city intimation slip admit card 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "City Slip Release \u2022 Hall Ticket Checklist",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-city-intimation-slip-and-admit-card-date"
+  },
+  "openGraph": {
+    "title": "NEET UG 2027 City Intimation Slip",
+    "description": "Track tentative NEET UG 2027 city intimation slip and admit card timelines, exam-city travel tips, and offline OMR center download steps.",
+    "url": "https://mentskool.com/neet-2027-city-intimation-slip-and-admit-card-date",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET UG 2027 City Intimation Slip: Release Dates, Exam City Allotment & Admit Card Download Steps"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-2027-city-intimation-slip-and-admit-card-date",
+  "breadcrumbLabel": "NEET 2027 City Slip & Admit Card",
+  "examFocus": "NEET",
+  "metaTitle": "NEET UG 2027 City Intimation Slip",
+  "metaDescription": "Track tentative NEET UG 2027 city intimation slip and admit card timelines, exam-city travel tips, and offline OMR center download steps.",
+  "keywords": [
+    "neet 2027 city intimation slip admit card",
+    "neet 2027 city intimation slip admit card 2027",
+    "neet 2027 city intimation slip and admit card date",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "City Slip Release • Hall Ticket Checklist",
   "h1Prefix": "NEET UG 2027 City Intimation Slip:",
   "h1Highlight": "Release Dates, Exam City Allotment & Admit Card Download Steps",
   "heroDescription": "Track the official release of the NEET 2027 city intimation slip and admit card. Avoid travel panics by verifying your exam centre early and understanding mandatory postcard photograph specifications.",
   "serviceTitle": "1:1 NEET 2027 Hall Ticket & Strategy Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Track the official release of the NEET 2027 city intimation slip and admit card. Avoid travel panics by verifying your exam centre early and understanding mandatory postcard photograph specifications.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Expected Exam",
+      "value": "~May 2",
+      "hint": "2027 tentative (1st Sunday of May)"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "City Slip Lead",
+      "value": "~10–14 Days",
+      "hint": "Usually arrives late April (tentative)"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Admit Card Lead",
+      "value": "~3–5 Days",
+      "hint": "Exact dates pending official bulletin"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Exam Format",
+      "value": "180 Min",
+      "hint": "180 compulsory MCQs, pen-paper OMR"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET 2027 City Slip & Admit Card",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet 2027 city slip & admit card are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet 2027 city slip & admit card requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Planning Outstation Travel Before the Official Bulletin Drops",
+  "overviewIntro": "For NEET UG 2027—tentatively expected around the first Sunday of May (~May 2, 2027 pending NTA's official calendar)—the Advance City Intimation Slip and final Admit Card arrive on separate dates shortly before exam weekend. Separating travel planning from venue verification prevents panic bookings.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET 2027 City Slip & Admit Card."
+      "title": "Exact 2027 Release Dates Are Tentative",
+      "detail": "Wait for official confirmation notices on neet.nta.nic.in before relying on coaching-blog countdown dates for slips or hall tickets."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET 2027 City Slip & Admit Card is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "City Slip Reveals Town Only",
+      "detail": "It notifies your allotted examination city so families can reserve refundable trains or lodging without showing the specific school/college address."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Admit Card Unlocks Venue & Gate Time",
+      "detail": "Issued closer to exam day, the multi-page hall ticket supplies roll number, center address, reporting slot, postcard photo proforma, and rules."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Single Afternoon Offline Sitting",
+      "detail": "Unlike multi-shift computer-based JEE Main, NEET runs in one uniform 3-hour pen-and-paper OMR session (180 compulsory MCQs, 720 marks)."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET 2027 City Slip & Admit Card.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET 2027 City Slip & Admit Card",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET 2027 City Slip & Admit Card without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Exam Day Protocol",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET 2027 City Slip & Admit Card."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET 2027 City Slip & Admit Card: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "How to Download Both Documents Smoothly Once Live",
+      "subheading": "Avoiding portal crashes and misread notices",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet 2027 city slip & admit card, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "When NTA activates links on neet.nta.nic.in, use a desktop browser with pop-ups allowed and avoid unverified third-party mirrors. Sign in with your Application Number, Date of Birth (or password), and the on-screen security captcha. Save every page—not merely Page 1—as a local PDF immediately.",
+        "Inspect key entries carefully once downloaded: candidate name, parents' names, photograph and signature clarity, allotted question-paper medium (English vs bilingual booklet), PwBD/scribe note if applicable, and reporting window. If anything looks wrong, contact the official helpdesk listed on neet.nta.nic.in straight away."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Print 2 Full Color Packets",
+          "detail": "Carry one clean set to the center (including the 4×6 postcard photo sheet) and leave a backup copy inside your travel folder."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet 2027 city slip & admit card until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Never Mistake City Slip for Hall Ticket",
+          "detail": "Security personnel strictly refuse entry to candidates carrying only the city allotment PDF."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Smart Outstation Logistics Around Early May Heat",
+      "subheading": "Buffer strategies for families traveling across districts",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet 2027 city slip & admit card requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Early May brings peak summer temperatures across much of India and heavy train demand on exam weekend. As soon as your city slip posts, reserve refundable rail or bus tickets arriving by Saturday afternoon—never risk same-morning interstate connections where a 90-minute train delay misses hard gate closure.",
+        "Choose lodging within a 20–30 minute cab/auto radius of central transit hubs, then verify exact venue distance immediately after the final admit card reveals the school address. Visit the gate physically on Saturday evening if unfamiliar with city outskirts to spot traffic bottlenecks and parking rules."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Plan Parent Waiting Shelter",
+          "detail": "Centers rarely provide shaded seating outside gates during the afternoon paper—pack water, umbrellas, and backup battery packs for accompanying guardians."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Respect Hard Reporting Times",
+          "detail": "NEET afternoon frisking moves carefully due to strict dress-code screening; aim to reach the queue roughly 90 minutes before the final gate cutoff."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "What Belongs Inside Your Pre-Exam Folder",
+      "subheading": "Readying documents before boarding the train",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet 2027 city slip & admit card, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "Pack every page of your printed NEET Admit Card (with the 4×6 inch postcard-size photograph pasted neatly on the proforma page), spare matching passport-size photos for the center attendance sheet, your valid original government photo ID (Aadhaar, PAN, Voter ID, Passport, or Driving License), and any applicable PwBD certificate.",
+        "Remember: centers provide the black/blue ballpoint pen needed for OMR bubbling directly inside the hall—check your 2027 admit card margin instructions carefully before tucking stationery into pockets."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET 2027 City Slip & Admit Card."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET 2027 City Slip & Admit Card?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET 2027 City Slip & Admit Card, and builds a personalized daily timetable."
+      "question": "Is May 2, 2027 confirmed as the official NEET UG 2027 exam date?",
+      "answer": "No—it is tentative based on NTA's long-standing convention of holding NEET UG on the first Sunday of May. Confirm the final date exclusively through official bulletins on neet.nta.nic.in."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Can I request a change of exam city after seeing my City Intimation Slip?",
+      "answer": "No. City allocations issued on the slip are final; NTA assigns cities based on choices submitted in your form and center capacity."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Why does NTA release the exact center name only days before the exam?",
+      "answer": "Staggering center venue disclosure helps strengthen exam security and logistical verification ahead of nationwide offline OMR distribution."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Does the NEET 2027 exam run for 200 minutes like earlier years?",
+      "answer": "No. The exam duration is 180 minutes (3 hours) for 180 compulsory MCQs totaling 720 marks—there is no optional Section B or extra 20-minute buffer."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA NEET-UG Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://neet.nta.nic.in/",
+      "note": "Official NTA site for NEET-UG information bulletins, applications, and results."
+    },
+    {
+      "label": "National Medical Commission (NMC) Official Website",
+      "url": "https://www.nmc.org.in/",
+      "note": "Official NEET-UG syllabus notifications and medical education regulations."
     }
   ]
 };

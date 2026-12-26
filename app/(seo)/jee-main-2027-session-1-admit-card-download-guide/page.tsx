@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main 2027 Session 1 Admit Card: City Intimation Slip, Hall Ticket Download & Exam Day Rules | Mentskool",
-  description: "How and when to download your JEE Main 2027 Session 1 admit card and advance city allotment slip. Learn what self-declaration undertaking and identity proo",
-  keywords: ["jee main 2027 admit card download", "jee main 2027 admit card download 2027", "jee main 2027 session 1 admit card download guide", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-2027-session-1-admit-card-download-guide",
-  },
-  openGraph: {
-    title: "JEE Main 2027 Session 1 Admit Card: City Intimation Slip, Hall Ticket Download & Exam Day Rules | Mentskool",
-    description: "How and when to download your JEE Main 2027 Session 1 admit card and advance city allotment slip. Learn what self-declaration undertaking and identity proo",
-    url: "https://mentskool.com/jee-main-2027-session-1-admit-card-download-guide",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "JEE Main 2027 Admit Card Guide",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "jee-main-2027-session-1-admit-card-download-guide",
-  "breadcrumbLabel": "JEE Main 2027 Admit Card Guide",
-  "examFocus": "JEE",
-  "metaTitle": "JEE Main 2027 Session 1 Admit Card: City Intimation Slip, Hall Ticket Download & Exam Day Rules | Mentskool",
-  "metaDescription": "How and when to download your JEE Main 2027 Session 1 admit card and advance city allotment slip. Learn what self-declaration undertaking and identity proo",
+  "title": "JEE Main 2027 Session 1 Admit Card",
+  "description": "How and when to download your JEE Main 2027 Session 1 admit card and advance city allotment slip.",
   "keywords": [
     "jee main 2027 admit card download",
     "jee main 2027 admit card download 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Exam Hall Pass \u2022 Identity Verification",
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-2027-session-1-admit-card-download-guide"
+  },
+  "openGraph": {
+    "title": "JEE Main 2027 Session 1 Admit Card",
+    "description": "How and when to download your JEE Main 2027 Session 1 admit card and advance city allotment slip.",
+    "url": "https://mentskool.com/jee-main-2027-session-1-admit-card-download-guide",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main 2027 Session 1 Admit Card: City Intimation Slip, Hall Ticket Download & Exam Day Rules"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "jee-main-2027-session-1-admit-card-download-guide",
+  "breadcrumbLabel": "JEE Main 2027 Admit Card Guide",
+  "examFocus": "JEE",
+  "metaTitle": "JEE Main 2027 Session 1 Admit Card",
+  "metaDescription": "How and when to download your JEE Main 2027 Session 1 admit card and advance city allotment slip.",
+  "keywords": [
+    "jee main 2027 admit card download",
+    "jee main 2027 admit card download 2027",
+    "jee main 2027 session 1 admit card download guide",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "Exam Hall Pass • Identity Verification",
   "h1Prefix": "JEE Main 2027 Session 1 Admit Card:",
   "h1Highlight": "City Intimation Slip, Hall Ticket Download & Exam Day Rules",
   "heroDescription": "How and when to download your JEE Main 2027 Session 1 admit card and advance city allotment slip. Learn what self-declaration undertaking and identity proofs are mandatory at the exam centre.",
   "serviceTitle": "1:1 JEE 2027 Exam-Week Readiness & Mentorship Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "How and when to download your JEE Main 2027 Session 1 admit card and advance city allotment slip. Learn what self-declaration undertaking and identity proofs are mandatory at the exam centre.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "City Slip Release",
+      "value": "Dec 30",
+      "hint": "2026 — reveals allotted exam city & date"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Admit Card Release",
+      "value": "Jan 13",
+      "hint": "2027 — reveals venue address & shift"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Exam Dates",
+      "value": "Jan 20–28",
+      "hint": "Jan 20, 21, 22, 23, 24 & 28, 2027"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Shift Timings",
+      "value": "9–12 / 3–6",
+      "hint": "Morning & afternoon IST slots"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Main 2027 Admit Card Guide",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting jee main 2027 admit card guide are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering jee main 2027 admit card guide requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Two Downloads You Need Before January 20, 2027",
+  "overviewIntro": "With Session 1 just weeks away, NTA releases travel and venue information in two separate stages: the Advance City Intimation Slip arrives on December 30, 2026, followed by the actual downloadable Admit Card on January 13, 2027. Never confuse the first document for exam-hall entry permission.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in JEE Main 2027 Admit Card Guide."
+      "title": "City Slip Is Strictly for Travel",
+      "detail": "Released December 30, 2026, it names only your assigned city and exam date so outstation families can lock train or hotel bookings early."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in JEE Main 2027 Admit Card Guide is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Admit Card Carries Venue & Shift",
+      "detail": "Live on January 13, 2027, your hall ticket lists the exact testing center address, reporting time, gate closing minute, and morning/afternoon slot."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Six Exam Days in Session 1",
+      "detail": "Tests run January 20, 21, 22, 23, 24, and 28, 2027 across Shift 1 (9:00 AM–12:00 PM IST) and Shift 2 (3:00 PM–6:00 PM IST)."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Print Color Copies on Clean A4",
+      "detail": "Keep at least two crisp single-sided A4 prints (avoid cropped borders or faded toner) so barcodes scan smoothly at entry."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in JEE Main 2027 Admit Card Guide.",
-      "deliverables": [
-        "Itemized diagnostic report for JEE Main 2027 Admit Card Guide",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in JEE Main 2027 Admit Card Guide without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Exam Day Protocol",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in JEE Main 2027 Admit Card Guide."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Main 2027 Admit Card Guide: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Step-by-Step Download Routine on jeemain.nta.nic.in",
+      "subheading": "What to do when portal traffic peaks on release day",
       "paragraphs": [
-        "When students and parents face challenges surrounding jee main 2027 admit card guide, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Open jeemain.nta.nic.in in an updated desktop browser—avoid relying solely on cramped phone pop-up blockers that sometimes clip PDF downloads. Click the active Session 1 City Intimation Slip or Admit Card link, enter your Application Number, Date of Birth (or password), and the case-sensitive security PIN displayed on screen.",
+        "Once the PDF renders, inspect every line right away: candidate name, father's name, roll number, allotted shift (9 AM–12 PM or 3 PM–6 PM IST), question paper medium, gender/category, and photograph clarity. Save the PDF locally and email a copy to a parent so you can reprint rapidly even if your home printer jams the morning of the test."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Clear Cache If Captcha Loops",
+          "detail": "If login throws repeated 'Invalid Security Pin' errors during peak hours, switch to an incognito window or try late evening traffic troughs."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix jee main 2027 admit card guide until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Never Click Third-Party Download Mirrors",
+          "detail": "Download strictly through jeemain.nta.nic.in and verify updates on nta.ac.in—never hand credentials to unofficial apps."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Planning Venue Reconnaissance and Reporting Windows",
+      "subheading": "Eliminating traffic surprises on January 20–28, 2027",
       "paragraphs": [
-        "Achieving a decisive breakthrough in jee main 2027 admit card guide requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Check your exact testing venue on Google Maps the evening you download the January 13 hall ticket. Many TCS iON or private-college digital centers sit on industrial outskirts with identical names (e.g., Block A vs Block C or Sector 1 vs Sector 2)—traveling to the wrong campus costs 35 critical minutes.",
+        "Respect gate closing strictly rather than the 9:00 AM / 3:00 PM start bell. NTA typically shuts entry gates 30 minutes prior to test commencement to finish biometric scans and seating verification; latecomers are turned away even by two minutes. Aim to stand outside the center perimeter 75–90 minutes before the paper starts."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Shift 1 Sleep Reset",
+          "detail": "If assigned 9:00 AM–12:00 PM IST, start waking at 6:30 AM and solving mocks at 9:00 AM for the final seven days."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Shift 2 Lunch Discipline",
+          "detail": "Eat a light, familiar meal around 12:15 PM so post-lunch drowsiness never hits during hour two of Maths."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Mandatory Entry Packet Alongside the Hall Ticket",
+      "subheading": "Simple folder check the night before your slot",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to jee main 2027 admit card guide, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "Slip all printed pages of your Admit Card (including the Self-Declaration/Undertaking page), your original government photo ID (Aadhaar, PAN, Passport, Driving License, or Voter ID—photocopies and phone PDFs are rejected at entry), one extra identical passport-size photograph for the attendance sheet, and a transparent ballpoint pen inside a clear plastic pouch.",
+        "If you claim PwD concessions or carry medically necessary items such as diabetic snacks/tablets, tuck your official supporting certificate and note any special instructions printed directly on your hall ticket margin."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in JEE Main 2027 Admit Card Guide."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with JEE Main 2027 Admit Card Guide?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in JEE Main 2027 Admit Card Guide, and builds a personalized daily timetable."
+      "question": "Can I enter the exam hall with only my December 30 City Intimation Slip?",
+      "answer": "No. The city slip carries no roll number, center address, or barcode and is issued strictly for travel preparation. Only the January 13 Admit Card grants entry."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "What if my Session 1 Admit Card does not appear on January 13 right away?",
+      "answer": "NTA sometimes staggers downloads by exam date—candidates slotted for January 28 may see their hall ticket shortly after January 20–24 candidates. Check official notices on jeemain.nta.nic.in."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Is a black-and-white laser printout acceptable or must it be color?",
+      "answer": "A sharp color printout on A4 paper is strongly recommended so your photograph and barcode reproduce cleanly, reducing verification friction at the gate."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Can I show my Aadhaar card inside DigiLocker instead of carrying the physical card?",
+      "answer": "Always carry the physical original photo ID card alongside any digital backup, because centers disallow phones inside queues and physical originals ensure instant clearance."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
     }
   ]
 };

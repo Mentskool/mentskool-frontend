@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Night Owl vs Early Bird for JEE 2027: Circadian Science | Mentskool",
-  description: "Is studying late at night ruining your JEE test performance? Understand the circadian science of exam day and transition smoothly to peak morning focus.",
-  keywords: ["night owl vs early bird jee 2027", "late night study vs early morning for iit", "how to fix sleep schedule for jee", "peak mental alertness during jee exam hours", "sleep deprivation in jee aspirants", "circadian rhythm for competitive exams"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2027-night-owl-vs-early-bird-study-timetable",
+  "title": "Night Owl vs Early Bird for JEE 2027: Circadian Science",
+  "description": "Does late-night studying sabotage your morning JEE exam shift? Align your sleep cycle cleanly with 9 AM-12 PM and afternoon exam slots without deprivation.",
+  "keywords": [
+    "night owl vs early bird jee 2027",
+    "late night study vs early morning for iit",
+    "how to fix sleep schedule for jee",
+    "peak mental alertness during jee exam hours",
+    "sleep deprivation in jee aspirants",
+    "circadian rhythm for competitive exams"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2027-night-owl-vs-early-bird-study-timetable"
   },
-  openGraph: {
-    title: "Night Owl vs Early Bird for JEE 2027: Circadian Science | Mentskool",
-    description: "Is studying late at night ruining your JEE test performance? Understand the circadian science of exam day and transition smoothly to peak morning focus.",
-    url: "https://mentskool.com/jee-2027-night-owl-vs-early-bird-study-timetable",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Night Owl vs Early Bird for JEE 2027: Circadian Science",
+    "description": "Does late-night studying sabotage your morning JEE exam shift? Align your sleep cycle cleanly with 9 AM-12 PM and afternoon exam slots without deprivation.",
+    "url": "https://mentskool.com/jee-2027-night-owl-vs-early-bird-study-timetable",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Circadian Science of Exam-Day Performance",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Night Owl vs Early Bird for JEE 2027: The Circadian Science of Exam-Day Performance"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2027-night-owl-vs-early-bird-study-timetable",
   "breadcrumbLabel": "Night Owl vs Early Bird Timetable",
   "examFocus": "JEE",
-  "metaTitle": "Night Owl vs Early Bird for JEE 2027: Circadian Science | Mentskool",
-  "metaDescription": "Is studying late at night ruining your JEE test performance? Understand the circadian science of exam day and transition smoothly to peak morning focus.",
+  "metaTitle": "Night Owl vs Early Bird for JEE 2027: Circadian Science",
+  "metaDescription": "Does late-night studying sabotage your morning JEE exam shift? Align your sleep cycle cleanly with 9 AM-12 PM and afternoon exam slots without deprivation.",
   "keywords": [
     "night owl vs early bird jee 2027",
     "late night study vs early morning for iit",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Work with an IIT mentor to smoothly transition your sleep cycle to peak alertness during official NTA exam testing slots without sleep deprivation.",
   "quickStats": [
     {
-      "label": "Exam Testing Slots",
-      "value": "9 AM - 12 PM / 2:30 - 5:30 PM",
-      "hint": "Official NTA slots"
+      "label": "Morning CBT Slot",
+      "value": "9 AM-12",
+      "hint": "Shift 1 Main & Adv Paper 1"
     },
     {
-      "label": "Morning Fog Risk",
-      "value": "15% - 25% IQ Drop",
-      "hint": "If circadian rhythm misaligned"
+      "label": "Afternoon CBT Slot",
+      "value": "3-6 PM",
+      "hint": "Adv Paper 2 runs 2:30-5:30 PM"
     },
     {
-      "label": "Transition Window",
-      "value": "10 Days",
-      "hint": "Shift bedtime 30 mins earlier/day"
+      "label": "Safe Sleep Duration",
+      "value": "7.5-8h",
+      "hint": "Non-negotiable memory locking"
     },
     {
-      "label": "Mandatory Sleep",
-      "value": "7.5 Continuous Hours",
-      "hint": "Non-negotiable memory consolidation"
+      "label": "Transition Pace",
+      "value": "20 Min",
+      "hint": "Shift earlier every 2 days"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Night Owl vs Early Bird Timetable",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with night owl vs early bird timetable are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that aligning chronotypes with competitive examination timing: blue-light management, circadian shifting, and morning cognitive priming requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Peak Alertness at 2 AM Hurts Performance at 9 AM",
+  "overviewIntro": "Studying deep into the night feels serene—no doorbells, no relatives, crisp silence. Yet JEE Main Shift 1 and JEE Advanced Paper 1 demand razor-sharp quantitative speed starting exactly at 9:00 AM. You do not need to force a 4:30 AM guru lifestyle; you simply need consistent daytime cognitive readiness across official exam hours.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Current sleep and wake time log stem from concept failure or calculation slips."
+      "title": "Chronotype Is Shiftable",
+      "detail": "Morning daylight exposure, steady meal timing, and dimmed late screens gradually reset body clocks within roughly two to three weeks."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is drinking 4 cups of coffee to study until 3:30 am, then falling half-asleep during the 9:00 am coaching mock test. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Morning Fog Costs Real Marks",
+      "detail": "Testing tired brains during morning mocks inflates misread prompts and sign errors far more than people realize."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Avoid Sleep Deprivation",
+      "detail": "Cutting sleep to five hours to wake earlier worsens recall drastically; pull bedtime earlier first before dragging alarms back."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Simulate Exact Exam Hours",
+      "detail": "Schedule your toughest mocks strictly inside 9:00 AM–12:00 PM or 3:00–6:00 PM so your prefrontal cortex expects high load then."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Current sleep and wake time log and Light exposure habits.",
-      "deliverables": [
-        "Itemized diagnostic audit of Night Owl vs Early Bird Timetable",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Aligning chronotypes with competitive examination timing.",
-      "deliverables": [
-        "Mastery of core concepts in Current sleep and wake time log and Light exposure habits",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to Night Owl vs Early Bird Timetable",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Current sleep and wake time log and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Night Owl vs Early Bird Timetable: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "How Sleep Architecture Actually Locks Physics and Maths Retention",
+      "subheading": "What happens mentally during deep sleep and early-morning REM cycles",
       "paragraphs": [
-        "When students and parents confront challenges around night owl vs early bird timetable, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by drinking 4 cups of coffee to study until 3:30 am, then falling half-asleep during the 9:00 am coaching mock test.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Current sleep and wake time log, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Solving thirty hard Organic conversions means little until sleep reorganizes fragile short-term traces into accessible exam pathways. Deep slow-wave sleep stabilizes factual sequences, while late-cycle REM sleep strengthens creative multi-concept linking—the exact faculty required when a JEE Advanced or tricky Main numerical merges two familiar chapters.",
+        "Students chronically sleeping at 3:30 AM and rising at 8:00 AM slice off their richest REM window directly. Beyond drowsiness, partial sleep debt silently lowers impulse control inside the exam hall: you get irritated by a stubborn Calculus step, refuse to skip it, and blow nine minutes chasing pride."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "7.5 Hours Minimum",
+          "detail": "Protecting full sleep cycles consistently outperforms squeezing one extra half-awake midnight chapter."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve night owl vs early bird timetable until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Afternoon Dip Awareness",
+          "detail": "If assigned Shift 2 or practicing for Advanced Paper 2 (2:30–5:30 PM), replace heavy midday rice meals with lighter balanced plates."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Fixed Weekend Wakeup",
+          "detail": "Sleeping four hours late on Sunday induces mini jet lag every Monday morning."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "The Two-Week Smooth Reset From 3 AM Owl to Exam-Ready Rhythm",
+      "subheading": "Step-by-step clock transition without agonizing sleepless nights",
       "paragraphs": [
-        "Achieving a decisive turnaround in night owl vs early bird timetable requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of aligning chronotypes with competitive examination timing: blue-light management, circadian shifting, and morning cognitive priming into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Light exposure habits, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Abruptly jumping from a 3:00 AM bedtime to 10:30 PM brings two miserable hours staring at the ceiling. Shift gently by pulling BOTH lights-out and wake-up alarms earlier by twenty minutes every second day. Step outdoors into natural sunlight within twenty minutes of waking—retinal daylight is the strongest biological cue anchoring cortisol morning alertness.",
+        "Cut caffeinated tea and coffee completely after 2:30 PM, dim laptop brightness aggressively past 9:30 PM, and move stimulating full-length tests strictly to daytime slots. If lying awake beyond twenty minutes at bedtime, keep lights dim and read calm non-exam pages rather than scrolling glowing vertical videos."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Morning Sunlight Anchor",
+          "detail": "Ten outdoor minutes right after waking speeds circadian realignment faster than melatonin shortcuts."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Caffeine Curfew",
+          "detail": "Late-afternoon coffee lingers for hours and fragments deep recovery sleep even when you fall asleep fast."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Desk Dimming Rule",
+          "detail": "Switch from harsh overhead white LEDs to softer warm light one hour before sleep."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Managing Shift 1 vs Shift 2 Once Your Admit Card Drops",
+      "subheading": "Late-December 2026 calibration ahead of Jan 20–28 Session 1",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in night owl vs early bird timetable, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Current sleep and wake time log,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "With JEE Main 2027 Session 1 city slips scheduled around December 30 and admit cards around January 13, candidates discover their exact Shift 1 (morning) or Shift 2 (afternoon) assignment roughly a week ahead of exam day. Keep a calm 6:45 AM to 11:00 PM baseline schedule regardless—it keeps both 9 AM and 3 PM performance high simultaneously.",
+        "Once your exact slot prints on the admit card, run your final two or three mock tests strictly inside that identical three-hour window, wearing similar comfortable clothing, eating your planned exam-day breakfast at the exact planned minute, and avoiding heavy naps inside your future test slot. Familiar physiological rhythms dissolve needless pre-exam jitters."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "No Pre-Slot Napping",
+          "detail": "Stop daytime naps between 2:00 and 5:30 PM in the final fortnight if allotted an afternoon shift."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Breakfast Dry Run",
+          "detail": "Test your exact exam-morning meal before mocks so blood sugar stays steady through hour three."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Pre-Exam Night Grace",
+          "detail": "Even if nerves steal an hour of sleep on January 19, banked sleep debt clearance from the prior two weeks keeps thinking sharp."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding night owl vs early bird timetable for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Night Owl vs Early Bird Timetable?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "If I genuinely feel more productive at 1 AM, can I keep my night-owl schedule until May?",
+      "answer": "You can study peacefully until midnight if morning wake-up stays calm around 7:30 AM, giving 7.5 hours of sleep. Pushing sleep past 2:00 AM routinely collides directly with 9:00 AM exam windows, morning school timings, and admit-card reporting around 7:30 AM."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Is a short afternoon power nap harmful for JEE preparation?",
+      "answer": "A crisp twenty-to-thirty minute nap right after lunch (around 1:30–2:00 PM) refreshes attention cleanly—as long as it never drifts into a ninety-minute slump overlapping the 3:00 PM afternoon exam shift window."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How early should I finish resetting my sleep before JEE Main Session 1?",
+      "answer": "Begin shifting gradually at least two to three weeks before January 20 so your body reaches effortless alertness during morning reporting hours well ahead of admit-card week—never attempt a frantic overnight flip on January 18."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What if exam nerves stop me from sleeping the night before the real paper?",
+      "answer": "That happens to thousands of high-scoring rankers. Resting calmly with eyes closed while breathing slowly still preserves substantial daytime sharpness—as long as you slept reliably across the preceding ten nights."
     }
   ],
   "relatedLinks": [

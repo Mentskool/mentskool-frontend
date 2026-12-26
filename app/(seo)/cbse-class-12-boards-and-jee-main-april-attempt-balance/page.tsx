@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "CBSE Class 12 Boards and JEE Main April Attempt Balance: The Balanced 75% & 99%ile Schedule | Mentskool",
-  description: "February and March board exams can either derail your JEE Main preparation or become your greatest asset. Master the unified study model that secures 90%+ ",
-  keywords: ["cbse class 12 boards and jee main april attempt balance", "boards & jee april balance", "jee main exam strategy", "jee 2027 preparation guide", "jee 1 on 1 mentorship call", "jee topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/cbse-class-12-boards-and-jee-main-april-attempt-balance",
+  "title": "CBSE Class 12 Boards and JEE Main April Attempt Balance",
+  "description": "Turn February–March CBSE Class 12 boards into a launchpad for JEE Main April (Apr 2–7, 2027). Unified schedule for 90%+ boards and sharp 99%ile readiness.",
+  "keywords": [
+    "cbse class 12 boards and jee main april attempt balance",
+    "boards & jee april balance",
+    "jee main exam strategy",
+    "jee 2027 preparation guide",
+    "jee 1 on 1 mentorship call",
+    "jee topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/cbse-class-12-boards-and-jee-main-april-attempt-balance"
   },
-  openGraph: {
-    title: "CBSE Class 12 Boards and JEE Main April Attempt Balance: The Balanced 75% & 99%ile Schedule | Mentskool",
-    description: "February and March board exams can either derail your JEE Main preparation or become your greatest asset. Master the unified study model that secures 90%+ ",
-    url: "https://mentskool.com/cbse-class-12-boards-and-jee-main-april-attempt-balance",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "CBSE Class 12 Boards and JEE Main April Attempt Balance",
+    "description": "Turn February–March CBSE Class 12 boards into a launchpad for JEE Main April (Apr 2–7, 2027). Unified schedule for 90%+ boards and sharp 99%ile readiness.",
+    "url": "https://mentskool.com/cbse-class-12-boards-and-jee-main-april-attempt-balance",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Balanced 75% & 99%ile Schedule",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "CBSE Class 12 Boards and JEE Main April Attempt Balance: The Balanced 75% & 99%ile Schedule"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "cbse-class-12-boards-and-jee-main-april-attempt-balance",
   "breadcrumbLabel": "Boards & JEE April Balance",
   "examFocus": "JEE",
-  "metaTitle": "CBSE Class 12 Boards and JEE Main April Attempt Balance: The Balanced 75% & 99%ile Schedule | Mentskool",
-  "metaDescription": "February and March board exams can either derail your JEE Main preparation or become your greatest asset. Master the unified study model that secures 90%+ ",
+  "metaTitle": "CBSE Class 12 Boards and JEE Main April Attempt Balance",
+  "metaDescription": "Turn February–March CBSE Class 12 boards into a launchpad for JEE Main April (Apr 2–7, 2027). Unified schedule for 90%+ boards and sharp 99%ile readiness.",
   "keywords": [
     "cbse class 12 boards and jee main april attempt balance",
     "boards & jee april balance",
@@ -47,245 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The Balanced 75% & 99%ile Schedule",
   "heroDescription": "February and March board exams can either derail your JEE Main preparation or become your greatest asset. Master the unified study model that secures 90%+ in CBSE while sharpening your JEE April accuracy.",
   "serviceTitle": "1:1 Boards & JEE April Balance Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an IITian Senior Mentor.",
+  "serviceDescription": "February and March board exams can either derail your JEE Main preparation or become your greatest asset. Master the unified study model that secures 90%+ in CBSE while sharpening your JEE April accuracy.",
   "quickStats": [
     {
-      "label": "Target Score Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college threshold"
+      "label": "Session 2 Dates",
+      "value": "Apr 2–7, 2027",
+      "hint": "Registration window: Jan 5–Feb 3, 2027"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Post-Board Sprint",
+      "value": "~10–14 days",
+      "hint": "Sharpen CBT pacing right after last board exam"
     },
     {
-      "label": "Mentor Credential",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS"
+      "label": "JEE Main Format",
+      "value": "75 Qs / 300",
+      "hint": "20 MCQ + 5 compulsory numericals/subj"
     },
     {
-      "label": "First Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "Diagnostic audit"
+      "label": "Indicative 99%ile",
+      "value": "~170–195+",
+      "hint": "Moderate shift benchmark for Session 2"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Boards & JEE April Balance",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with boards & jee april balance are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that using board derivation practice to master physics concepts, leveraging ncert line-by-line reading for jee chemistry, and allocating 2 hours daily to jee numerical practice during board exam gaps requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Boards Between Jan and April Can Boost Your April Percentile",
+  "overviewIntro": "Most students dread February and March as a dead zone that kills JEE momentum. Treated strategically, those board weeks actually patch every sloppy Class 12 NCERT line, Organic reagent, and Electrostatics concept you glossed over before Session 1—making April a genuine score jump window.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in CBSE Class 12 Date Sheet stem from concept failure or calculation slips."
+      "title": "Session 2 Reg Closes Mid-Prep",
+      "detail": "Remember to lock JEE Main Session 2 registration between Jan 5 and Feb 3, 2027—never let pre-board clutter trigger a missed deadline."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is completely abandoning objective problem solving for 6 weeks, causing severe speed and calculation rust before the april session. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Competition Shifts Slightly in April",
+      "detail": "Many peers hit fatigue after boards while top Session 1 scorers pivot toward JEE Advanced; consistent accuracy climbs fast."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Gap Days Become Mini Revision Loops",
+      "detail": "The 3–6 day gaps before Physics, Chemistry, and Maths boards cleanly absorb targeted Class 12 NCERT PYQs."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Only 10–14 Days Separate Maths & April",
+      "detail": "Entering late March with Class 11 formulas pre-reviewed lets you dedicate the final stretch purely to CBT mocks."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in CBSE Class 12 Date Sheet and NCERT Chemistry Textbooks (Part 1 & 2).",
-      "deliverables": [
-        "Itemized diagnostic audit of Boards & JEE April Balance",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Using Board derivation practice to master Physics concepts, leveraging NCERT line-by-line reading for JEE Chemistry, and allocating 2 hours daily to JEE numerical practice during Board exam gaps.",
-      "deliverables": [
-        "Mastery of core concepts in CBSE Class 12 Date Sheet and NCERT Chemistry Textbooks (Part 1 & 2)",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to Boards & JEE April Balance",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in CBSE Class 12 Date Sheet and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Boards & JEE April Balance: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Phase 1 (February–Mid March): Dual-Purpose Board Days",
+      "subheading": "Zero wasted hours between CBSE papers and Session 2 recall",
       "paragraphs": [
-        "When students and parents confront challenges around boards & jee april balance, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by completely abandoning objective problem solving for 6 weeks, causing severe speed and calculation rust before the april session.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in CBSE Class 12 Date Sheet, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "During exam gaps for English or your 5th elective, give 80% of the day fully to scoring 90+ in that board paper, securing eligibility stress-free. Protect just 45 minutes late at night solely for rapid flashcard revision of Class 11 formulas—Rotational equations, Thermodynamics sign conventions, Equilibrium expressions, and Conic focal properties—so Class 11 never evaporates.",
+        "During gap days before Physics, Chemistry, and Mathematics boards, run a disciplined two-gear rhythm: morning and early afternoon dedicated to CBSE derivations, sample papers, and NCERT back exercises; one crisp 60-minute evening block solving 25 timed JEE Main 2023–2026 MCQs on those exact Class 12 chapters. That keeps MCQ reflexes electric alongside crisp board writing."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Nightly 45-Min Class 11 Anchor",
+          "detail": "Touch two pages of Class 11 short notes daily during board gaps to eliminate post-board shock."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve boards & jee april balance until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Guard Practical & Viva Windows",
+          "detail": "Keep project reports finished by January so February stays wholly reserved for theory and MCQs."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Phase 2 (Final 12 Days Before Apr 2–7): The CBT Pivot",
+      "subheading": "Switch cleanly from ruled paper to computer-based accuracy",
       "paragraphs": [
-        "Achieving a decisive turnaround in boards & jee april balance requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of using board derivation practice to master physics concepts, leveraging ncert line-by-line reading for jee chemistry, and allocating 2 hours daily to jee numerical practice during board exam gaps into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in NCERT Chemistry Textbooks (Part 1 & 2), you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "The afternoon your final board exam ends, take half a day off to sleep deeply and clear your desk of board guides. Starting the very next morning, switch 100% into CBT exam simulation: sit full 180-minute JEE Main mock papers on a laptop or desktop with zero calculator, practicing smooth virtual-palette navigation across 20 MCQs plus 5 compulsory numericals per subject.",
+        "Target the highest-ROI Class 11 revision chapters immediately: Modern Physics (already hot from boards), Unit-Dimensions & Kinematics, Electrostatics-to-Magnetism bridges, Mole/Chemical Bonding/GOC basics, Quadratic/Sequence-Series, and Vectors-3D. Remember there is no 5-of-10 optional choice buffer in numericals—train careful rounding and sign checks every single test."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Zero Random One-Shot Marathons",
+          "detail": "Spend 70% of the final 12 days solving timed papers and repairing wrong answers—not watching passive 10-hour streams."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Simulate Official Shift Windows",
+          "detail": "Alternate 9 AM–12 PM and 3 PM–6 PM mock slots until your city/admit slip confirms your exact Session 2 slot."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Realistic April Target Math Based on Session 1",
+      "subheading": "Calibrate ambition honestly from your February scorecard",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in boards & jee april balance, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in CBSE Class 12 Date Sheet,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "When Session 1 results land in February, inspect subject-wise percentiles rather than reacting emotionally to overall rank. A jump from 91%ile (~95–105 marks) to 96–97%ile (~130–150) is routinely achievable by cleaning Class 12 Chemistry NCERT plus removing silly Physics errors during board prep.",
+        "Aiming from 96%ile to 99%ile (~170–195+ moderate shift) demands tightening Mathematics question selection—skipping 6-minute algebra traps quickly so every high-certainty question gets attempted cleanly. Keep Session 2 free of new unproven chapters; lock the 65–70% of syllabus you actually command and convert it at 85%+ accuracy."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Chemistry Lifts Floor Fastest",
+          "detail": "Fresh board memory of d/f-block, Biomolecules, Kinetics, and Coordination yields speedy marks on April shifts."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Prepare Quietly for Adv May 23",
+          "detail": "Students comfortably above ~96%ile after Session 1 should fold 2–3 multi-concept problems daily back into their post-board week."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding boards & jee april balance for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Boards & JEE April Balance?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Should I still register for Session 2 if I feel confident about January Session 1?",
+      "answer": "Yes—registration runs Jan 5–Feb 3, 2027, often before final Session 1 percentiles publish. Paying for the backup attempt removes anxiety and lets you benefit if a tougher shift or exam-day nerves affected January."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Which exam takes priority if a JEE mock date clashes with a board pre-board?",
+      "answer": "Skip optional coaching mocks temporarily during mandatory school pre-boards or official CBSE exams. You can always sit the mock paper on Sunday evening; school attendance and internal assessment records cannot be redone."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How many full mocks should I take in the short gap between boards and April 2?",
+      "answer": "Four to five well-analyzed full CBT mocks spaced every other day work far better than burning out on ten rushed tests. Every paper deserves a full 2-hour error review closing forgotten formulas and careless signs."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Do board derivations actually help answer JEE Main April questions?",
+      "answer": "Surprisingly often—especially conceptual assertion statements in Ray Optics, Wave Optics, Electromagnetic Waves, Electrostatics boundary conditions, and Organic named-reaction reasoning lifted straight from NCERT."
     }
   ],
   "relatedLinks": [

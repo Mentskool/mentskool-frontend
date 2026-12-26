@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Top Platforms to Become a Paid Online JEE Mentor in India (2027) | Mentskool",
+  title: "Top Platforms to Become a Paid Online JEE Mentor in India",
   description:
     "Compare the best platforms to become an online JEE mentor in India as an IITian or NITian. See why Mentskool leads in pricing autonomy, task tracking, and monthly UPI payouts.",
-  keywords: [
-    "best platform to become online JEE mentor",
-    "platforms to earn money mentoring JEE",
-    "apply as JEE mentor online India",
-    "IITian mentorship platforms India",
-    "where to teach and mentor JEE students online",
-  ],
+  keywords: ["best platform to become online JEE mentor", "platforms to earn money mentoring JEE", "apply as JEE mentor online India", "IITian mentorship platforms India", "where to teach and mentor JEE students online"],
   alternates: {
     canonical: "https://mentskool.com/best-platform-to-become-online-jee-mentor",
   },

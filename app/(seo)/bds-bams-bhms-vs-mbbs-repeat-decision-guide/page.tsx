@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "BDS, BAMS, BHMS vs MBBS Drop Year: The Honest Career Decision Guide | Mentskool",
-  description: "Should you take a drop year for MBBS or join BDS, BAMS, or BHMS? Objective analysis of career trajectories, clinical practice reality, PG bottlenecks, and earning potential.",
-  keywords: ["bds bams bhms vs mbbs repeat decision guide", "should i take a drop for mbbs or take bams", "bds scope and salary in india vs mbbs", "bams scope and government job opportunities", "is it worth taking second drop for neet", "ayush vs allopathy career comparison india"],
-  alternates: {
-    canonical: "https://mentskool.com/bds-bams-bhms-vs-mbbs-repeat-decision-guide",
+  "title": "BDS, BAMS, BHMS vs MBBS Drop Year",
+  "description": "Should you take a drop year for MBBS or join BDS, BAMS, or BHMS? Objective analysis of career trajectories, clinical practice reality, PG bottlenecks, and earning potential.",
+  "keywords": [
+    "bds bams bhms vs mbbs repeat decision guide",
+    "should i take a drop for mbbs or take bams",
+    "bds scope and salary in india vs mbbs",
+    "bams scope and government job opportunities",
+    "is it worth taking second drop for neet",
+    "ayush vs allopathy career comparison india"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/bds-bams-bhms-vs-mbbs-repeat-decision-guide"
   },
-  openGraph: {
-    title: "BDS, BAMS, BHMS vs MBBS Drop Year: The Honest Career Decision Guide | Mentskool",
-    description: "Should you take a drop year for MBBS or join BDS, BAMS, or BHMS? Objective analysis of career trajectories, clinical practice reality, PG bottlenecks, and earning potential.",
-    url: "https://mentskool.com/bds-bams-bhms-vs-mbbs-repeat-decision-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "BDS, BAMS, BHMS vs MBBS Drop Year",
+    "description": "Should you take a drop year for MBBS or join BDS, BAMS, or BHMS? Objective analysis of career trajectories, clinical practice reality, PG bottlenecks, and earning potential.",
+    "url": "https://mentskool.com/bds-bams-bhms-vs-mbbs-repeat-decision-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Honest Medical Career Crossroads",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "BDS, BAMS, BHMS vs MBBS Repeat: The Honest Medical Career Crossroads"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "bds-bams-bhms-vs-mbbs-repeat-decision-guide",
   "breadcrumbLabel": "BDS/BAMS/BHMS vs MBBS Repeat Guide",
   "examFocus": "NEET",
-  "metaTitle": "BDS, BAMS, BHMS vs MBBS Drop Year: The Honest Career Decision Guide | Mentskool",
+  "metaTitle": "BDS, BAMS, BHMS vs MBBS Drop Year",
   "metaDescription": "Should you take a drop year for MBBS or join BDS, BAMS, or BHMS? Objective analysis of career trajectories, clinical practice reality, PG bottlenecks, and earning potential.",
   "keywords": [
     "bds bams bhms vs mbbs repeat decision guide",

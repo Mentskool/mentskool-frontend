@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Scored 70 to 80 Percentile in JEE January? What Next: The 60-Day Surge from 75 to 97+ Percentile | Mentskool",
-  description: "A 70-80 percentile score in January reflects conceptual familiarity undermined by lack of speed and problem-solving depth. Follow the exact 60-day roadmap ",
-  keywords: ["scored 70 to 80 percentile in jee january what next", "scored 70-80 percentile in jan", "jee main exam strategy", "jee 2027 preparation guide", "jee 1 on 1 mentorship call", "jee topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/scored-70-to-80-percentile-in-jee-january-what-next",
+  "title": "Scored 70 to 80 Percentile in JEE January? What Next",
+  "description": "A 70-80 percentile score in January reflects conceptual familiarity undermined by lack of speed and problem-solving depth.",
+  "keywords": [
+    "scored 70 to 80 percentile in jee january what next",
+    "scored 70-80 percentile in jan",
+    "jee main exam strategy",
+    "jee 2027 preparation guide",
+    "jee 1 on 1 mentorship call",
+    "jee topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/scored-70-to-80-percentile-in-jee-january-what-next"
   },
-  openGraph: {
-    title: "Scored 70 to 80 Percentile in JEE January? What Next: The 60-Day Surge from 75 to 97+ Percentile | Mentskool",
-    description: "A 70-80 percentile score in January reflects conceptual familiarity undermined by lack of speed and problem-solving depth. Follow the exact 60-day roadmap ",
-    url: "https://mentskool.com/scored-70-to-80-percentile-in-jee-january-what-next",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Scored 70 to 80 Percentile in JEE January? What Next",
+    "description": "A 70-80 percentile score in January reflects conceptual familiarity undermined by lack of speed and problem-solving depth.",
+    "url": "https://mentskool.com/scored-70-to-80-percentile-in-jee-january-what-next",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 60-Day Surge from 75 to 97+ Percentile",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Scored 70 to 80 Percentile in JEE January? What Next: The 60-Day Surge from 75 to 97+ Percentile"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "scored-70-to-80-percentile-in-jee-january-what-next",
   "breadcrumbLabel": "Scored 70-80 Percentile in Jan",
   "examFocus": "JEE",
-  "metaTitle": "Scored 70 to 80 Percentile in JEE January? What Next: The 60-Day Surge from 75 to 97+ Percentile | Mentskool",
-  "metaDescription": "A 70-80 percentile score in January reflects conceptual familiarity undermined by lack of speed and problem-solving depth. Follow the exact 60-day roadmap ",
+  "metaTitle": "Scored 70 to 80 Percentile in JEE January? What Next",
+  "metaDescription": "A 70-80 percentile score in January reflects conceptual familiarity undermined by lack of speed and problem-solving depth.",
   "keywords": [
     "scored 70 to 80 percentile in jee january what next",
     "scored 70-80 percentile in jan",
@@ -47,245 +54,116 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The 60-Day Surge from 75 to 97+ Percentile",
   "heroDescription": "A 70-80 percentile score in January reflects conceptual familiarity undermined by lack of speed and problem-solving depth. Follow the exact 60-day roadmap to add 60+ marks before the April session.",
   "serviceTitle": "1:1 Scored 70-80 Percentile in Jan Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an IITian Senior Mentor.",
+  "serviceDescription": "A 70-80 percentile score in January reflects conceptual familiarity undermined by lack of speed and problem-solving depth. Follow the exact 60-day roadmap to add 60+ marks before the April session.",
   "quickStats": [
     {
-      "label": "Target Score Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college threshold"
+      "label": "Current Raw Zone",
+      "value": "~60–75 / 300",
+      "hint": "Moderate shift equivalent for 70–80%ile"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "60-Day Surge Goal",
+      "value": "95–97%ile",
+      "hint": "~125–155 raw marks (+60–80 leap)"
     },
     {
-      "label": "Mentor Credential",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS"
+      "label": "Board Balance",
+      "value": "Dual-Synergy",
+      "hint": "Class 12 NCERT serves both exams"
     },
     {
-      "label": "First Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "Diagnostic audit"
+      "label": "Maths Anchor Target",
+      "value": "25–35 / 100",
+      "hint": "7–9 selective template solves"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Scored 70-80 Percentile in Jan",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with scored 70-80 percentile in jan are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that detailed question-by-question analysis of the january scorecard, identifying the 40 marks lost to calculation slips, transitioning to timed pyq practice, and balancing class 12 boards requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Turning Conceptual Familiarity Into Timed 60-Day Acceleration Toward 95–97%ile",
+  "overviewIntro": "Scoring 70 to 80 percentile in January (~60–75/300 on a moderate shift) means you know the vocabulary of Physics and Chemistry—you simply ran out of clock, stumbled when concepts mixed across chapters, or left 20 easy Class 12 marks on the table. Between January and April (Apr 2–7, 2027), balance Class 12 Boards cleanly with a 60-day surge routine that builds problem-solving depth, adds +60–75 marks, and moves you solidly into the 95–97 percentile bracket.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in January Shift Response Sheet & Scorecard stem from concept failure or calculation slips."
+      "title": "Depth Beats Broad Revision",
+      "detail": "At 75%ile, reading summary notes again yields zero new marks. Deepen 20 medium-strong chapters with 50 graded PYQs each."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is succumbing to hopelessness, abandoning jee to focus solely on board exams, or repeating the same passive lecture-watching habits. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Class 12 Board Overlap Advantage",
+      "detail": "Boards directly polish Electrostatics, Magnetism, Optics, Modern Physics, Solutions, Electrochemistry, Kinetics, and Organic—zero wasted hours!"
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Fix Multi-Concept Freezing",
+      "detail": "Practise mixed 25-question sets across 4 chapters at once so you recognise WHICH formula starts the problem under exam clock."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Subject Score Split for ~145 Marks",
+      "detail": "Target 62–68 Chemistry + 56–62 Physics + 26–34 Maths = 144–164 raw—squarely in the 95.5–97.5%ile moderate-shift window."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in January Shift Response Sheet & Scorecard and NCERT Line-by-Line Chem Revision.",
-      "deliverables": [
-        "Itemized diagnostic audit of Scored 70-80 Percentile in Jan",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Detailed analysis of the January scorecard, identifying the 40 marks lost to calculation slips, transitioning to timed PYQ practice, and balancing Class 12 Boards.",
-      "deliverables": [
-        "Mastery of core concepts in January Shift Response Sheet & Scorecard and NCERT Line-by-Line Chem Revision",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to Scored 70-80 Percentile in Jan",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in January Shift Response Sheet & Scorecard and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Scored 70-80 Percentile in Jan: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Navigating Board Exams + Session 2 Without Burning Out in March",
+      "subheading": "Aligning Class 12 subjective study directly with objective JEE speed",
       "paragraphs": [
-        "When students and parents confront challenges around scored 70-80 percentile in jan, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by succumbing to hopelessness, abandoning jee to focus solely on board exams, or repeating the same passive lecture-watching habits.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in January Shift Response Sheet & Scorecard, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "If you are a Class 12 student, February–March Board prep often scares JEE aspirants into halting MCQs entirely for five weeks—losing sharp calculation reflexes right before April. Flip the narrative! Treat every Class 12 Board chapter as a 'dual-credit' block: when you write Board derivations for Ray Optics, Current Electricity, or Chemical Kinetics in the morning, spend 45 evening minutes solving 20 recent JEE Main PYQs from that EXACT chapter without checking solutions. Your subjective theory deepens numerical clarity, while timed MCQs keep exam stamina alive!",
+        "If you are a dropper with zero Board exams in Feb–March, you hold a decisive 60-day runway: spend the morning 3-hour slot exclusively on mixed timed problem sets (never passive videos!), afternoons auditing wrong items and strengthening weak Class 11 pillars (Work-Energy, Thermo, Rotational basics, Chemical Equilibrium, GOC), and evenings revising flash sheets for Inorganic trends and Organic reagents."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "45-minute JEE anchor daily",
+          "detail": "Even on heavy Board-week days, solving 20 objective PYQs prevents numerical rust from creeping in."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve scored 70-80 percentile in jan until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "No brand-new bulky books",
+          "detail": "Use 2021–2026 JEE Main PYQ archives (excluding deleted chapters) as your primary depth builder—quality over random coaching sheets."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "75% Board safety rule",
+          "detail": "Protect your Class 12 Board percentage above 75% (or top 20 percentile) to stay eligible for JoSAA NIT/IIIT/IIT seats!"
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "The 60-Day Score-Multiplier Split: Adding +25 Chem, +25 Phys & +15 Maths",
+      "subheading": "Breaking the 60–75 mark plateau cleanly across three measurable milestones",
       "paragraphs": [
-        "Achieving a decisive turnaround in scored 70-80 percentile in jan requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of detailed question-by-question analysis of the january scorecard, identifying the 40 marks lost to calculation slips, transitioning to timed pyq practice, and balancing class 12 boards into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in NCERT Line-by-Line Chem Revision, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Chemistry (+25 marks): Shift from vague recognition to pinpoint execution—complete NCERT line-reading for Coordination Compounds, d- & f-Block, Biomolecules, and p-Block trends; drill 150 Organic conversion/reagent MCQs; and clear decimal hesitation across Thermodynamics, Equilibrium, Electrochemistry, and Kinetics. Chemistry should hit 60–68 marks in under 42 minutes!",
+        "Physics (+25 marks): Bridge the gap between 'formula recall' and 'two-step execution'—focus on mixed PYQs in Modern Physics, Semiconductors/Logic Gates, Current Electricity, Capacitors, Magnetism/EMI/AC, Optics, Thermal, and Gravitation (leaving deleted Communication Systems/transistors/Davisson-Germer out!). Maths (+15 marks): Stop attempting arbitrary integrals—become ruthlessly automatic on 7 predictable families: 3D/Vectors, Matrices/Determinants, Sequences, Statistics, Quadratic/Binomial, Linear DE, and Definite Integrals (King's property). Take 10 full 180-minute CBT mocks over the final 30 days, checking progress every 3 mocks strictly on accuracy % and minutes per subject."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Mixed-chapter drills",
+          "detail": "Chapter-wise tests flatter scores because you already know the formula; shuffle 4 chapters together twice a week to build real trigger speed."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Numerical precision drill",
+          "detail": "Practise 10 compulsory integer/decimal questions daily—no option guessing saves you when rounding traps appear."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
-        }
-      ]
-    },
-    {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
-      "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in scored 70-80 percentile in jan, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in January Shift Response Sheet & Scorecard,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
-        },
-        {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Checkpoint milestones",
+          "detail": "Aim for 95–105 by Day 20, 118–130 by Day 40, and 138–155+ in the final two weeks before April 2–7."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding scored 70-80 percentile in jan for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Scored 70-80 Percentile in Jan?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is jumping from 75 percentile in January to 96–97 percentile in April genuinely achievable?",
+      "answer": "Yes, for disciplined students—roughly 70 marks (~17–18 extra net solves) separates 75%ile (~65–70 marks) from 96–97%ile (~135–155 marks on moderate shifts). Because you already hold base familiarity, consistent PYQ depth delivers rapid ROI."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "What marks correspond to 95 and 97 percentile in a moderate JEE Main shift?",
+      "answer": "Under the 75-compulsory-question format, moderate shifts typically place 95 percentile around 115–135 marks and 97 percentile around 140–160 marks (shifting lower on tough papers and higher on easy ones)."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Should I neglect Board exams to push harder for JEE April?",
+      "answer": "Never—falling below 75% aggregate in Class 12 Boards (or your board's top 20 percentile, with relaxed criteria for SC/ST per JoSAA rules) can disqualify you from NIT/IIIT/IIT admissions even with a great percentile!"
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Which mistake holds 75%ile scorers back the most in Session 2?",
+      "answer": "Re-watching endless one-shot videos instead of grinding timed PYQs independently, and attempting too many half-sure Maths questions out of panic over leaving blanks."
     }
   ],
   "relatedLinks": [
@@ -304,6 +182,18 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Session 2 & Scorecard)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Track official Session 2 dates (Apr 2–7, 2027), syllabus updates, and city-intimation notices."
+    },
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Double-check Class 12 Chemistry statements and Physics definitions while preparing for Boards and April."
     }
   ]
 };

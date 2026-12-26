@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-integration-problems-shortcut-methods",
   "breadcrumbLabel": "JEE Main Integration Shortcuts",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Integration Problems Shortcut Methods (2027): King's Rule & Speed Tricks",
+  "metaTitle": "JEE Main Integration Problems Shortcut Methods (2027)",
   "metaDescription": "Master high-speed shortcut methods for JEE Main definite and indefinite integration: King's property, Leibniz rule, fractional part integrals, and reduction formulas.",
   "keywords": [
     "JEE Main integration shortcuts",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "how to solve integration fast JEE"
   ],
   "h1": "Integration Shortcut Methods: King's Rule, Leibniz & Rapid Solving Tricks (2027)",
-  "readTime": "12 min read",
+  "readTime": "16 min read",
   "quickSummary": "Integral Calculus represents one of the most algebraically exhausting sections of JEE Main Mathematics. However, over 70% of NTA integration questions can be dismantled in under 90 seconds using powerful mathematical shortcuts: King's Rule, symmetry properties, the Leibniz Differentiation Theorem, and fractional part periodic identities.",
   "sections": [
     {
@@ -83,48 +83,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for JEE Main Integration Shortcuts",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Week 1",
-            "King's Property & Symmetrical Cancellation",
-            "Master the transformation f(x) -> f(a+b-x) across trigonometric, logarithmic, and exponential integrands. Learn to spot complementary denominator cancellations.",
-            "Solve 50 King's property pyqs; Master standard (pi/4) log(1+tan x) patterns; Identify symmetrical cancellation pairs; Time limit: 90 seconds per problem"
-          ],
-          [
-            "Week 2",
-            "Odd-Even Parity & Periodic Function Identities",
-            "Conquer symmetrical limits from -a to +a and periodic transformations for trigonometric and fractional part functions {x}.",
-            "Master Queen's rule (0 to 2a); Solve 40 fractional part integrals; Memorize period reduction identities; Zero algebraic calculation errors"
-          ],
-          [
-            "Week 3",
-            "Leibniz Differentiation Theorem & Limits of Sums",
-            "Master differentiating variable-limit integrals and evaluating infinite series limits using Riemann integration (replacing r/n with x and 1/n with dx).",
-            "Master Leibniz formula derivation; Solve 30 limit-as-sum pyqs; Integrate into differential equations; Score 100% accuracy on calculus quizzes"
-          ],
-          [
-            "Week 4",
-            "Wallis Formula, Reduction & Full Shift Integration Sprints",
-            "Memorize Wallis's formula for sin^n(x)*cos^m(x) from 0 to pi/2 and execute timed 15-minute 6-question calculus sprints.",
-            "Wallis formula instant recall; Complete 10 timed integration sprints; Maintain 90%+ calculation accuracy; Final speed-solving roadmap"
-          ]
-        ]
       }
     },
     {

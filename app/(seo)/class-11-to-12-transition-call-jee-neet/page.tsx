@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 Class 11-to-12 Transition Strategy Call | Mentskool",
-  description: "Transitioning from Class 11 to 12 for JEE or NEET? Book a 1-on-1 video strategy call with an IITian or AIIMS doctor to cure 11th wasted syndrome and plan 12th.",
-  keywords: ["class 11 to 12 transition call jee neet", "moving to class 12 jee neet strategy", "11th wasted what to do 1 on 1 call", "class 11 backlogs class 12 plan", "jee neet transition counseling session"],
-  alternates: {
-    canonical: "https://mentskool.com/class-11-to-12-transition-call-jee-neet",
+  "title": "Book 1:1 Class 11-to-12 Transition Strategy Call",
+  "description": "Transitioning from Class 11 to 12 for JEE or NEET? Book a 1-on-1 video strategy call with an IITian or AIIMS doctor to cure 11th wasted syndrome and plan 12th.",
+  "keywords": [
+    "class 11 to 12 transition call jee neet",
+    "moving to class 12 jee neet strategy",
+    "11th wasted what to do 1 on 1 call",
+    "class 11 backlogs class 12 plan",
+    "jee neet transition counseling session"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/class-11-to-12-transition-call-jee-neet"
   },
-  openGraph: {
-    title: "Book 1:1 Class 11-to-12 Transition Strategy Call | Mentskool",
-    description: "Transitioning from Class 11 to 12 for JEE or NEET? Book a 1-on-1 video strategy call with an IITian or AIIMS doctor to cure 11th wasted syndrome and plan 12th.",
-    url: "https://mentskool.com/class-11-to-12-transition-call-jee-neet",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 Class 11-to-12 Transition Strategy Call",
+    "description": "Transitioning from Class 11 to 12 for JEE or NEET? Book a 1-on-1 video strategy call with an IITian or AIIMS doctor to cure 11th wasted syndrome and plan 12th.",
+    "url": "https://mentskool.com/class-11-to-12-transition-call-jee-neet",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 Class 11 to 12 Transition & Syllabus Realignment Session",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 Class 11-to-12 Transition Strategy Call with IIT & AIIMS Rankers"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "class-11-to-12-transition-call-jee-neet",
   "breadcrumbLabel": "Class 11 to 12 Transition Call",
   "examFocus": "BOTH",
-  "metaTitle": "Book 1:1 Class 11-to-12 Transition Strategy Call | Mentskool",
+  "metaTitle": "Book 1:1 Class 11-to-12 Transition Strategy Call",
   "metaDescription": "Transitioning from Class 11 to 12 for JEE or NEET? Book a 1-on-1 video strategy call with an IITian or AIIMS doctor to cure 11th wasted syndrome and plan 12th.",
   "keywords": [
     "class 11 to 12 transition call jee neet",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Class 11 Diagnostic & Health Check",
       "description": "Audit syllabus coverage and test scores across all subjects from Class 11 to separate mastered topics from true backlogs.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Gateway Chapter Identification",
       "description": "Isolate the essential Class 11 chapters (Vectors, Mechanics basics, Chemical Bonding, GOC, Cell Biology) needed for 12th topics.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Class 12 Weekly Timetable Engineering",
       "description": "Design an hour-by-hour daily timetable balancing Class 12 coaching, school attendance, and dedicated morning auxiliary slots.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Transition Blueprint & Parent Q&A",
       "description": "Synthesize a concrete 60-day bridge plan and answer student and parent questions regarding boards and competitive goals.",
       "deliverables": [
@@ -253,7 +259,7 @@ const config: BookCallPageConfig = {
   "faqs": [
     {
       "question": "When is the best time to book this transition call?",
-      "answer": "The ideal window is between January and April\u2014right when Class 11 school exams conclude and before Class 12 coaching officially kicks off."
+      "answer": "The ideal window is between January and April—right when Class 11 school exams conclude and before Class 12 coaching officially kicks off."
     },
     {
       "question": "Can this session help if I didn't study at all in Class 11?",

@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Dummy School Attendance & Practical Exam Panic: How to Complete Practical Files and Project Work Without Losing 2 Weeks | Mentskool",
-  description: "CBSE surprise inspections and practical file demands create sudden panic for dummy school students. Learn the efficient way to wrap up viva prep and projec",
-  keywords: ["dummy school attendance practical exam stress", "dummy school attendance practical exam stress 2027", "dummy school attendance and practical exam stress", "1 on 1 both mentorship call", "best both guidance platform", "both topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/dummy-school-attendance-and-practical-exam-stress",
-  },
-  openGraph: {
-    title: "Dummy School Attendance & Practical Exam Panic: How to Complete Practical Files and Project Work Without Losing 2 Weeks | Mentskool",
-    description: "CBSE surprise inspections and practical file demands create sudden panic for dummy school students. Learn the efficient way to wrap up viva prep and projec",
-    url: "https://mentskool.com/dummy-school-attendance-and-practical-exam-stress",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Dummy School Attendance & Practicals",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "dummy-school-attendance-and-practical-exam-stress",
-  "breadcrumbLabel": "Dummy School Attendance & Practicals",
-  "examFocus": "BOTH",
-  "metaTitle": "Dummy School Attendance & Practical Exam Panic: How to Complete Practical Files and Project Work Without Losing 2 Weeks | Mentskool",
-  "metaDescription": "CBSE surprise inspections and practical file demands create sudden panic for dummy school students. Learn the efficient way to wrap up viva prep and projec",
+  "title": "Dummy School Attendance & Practical Exam Panic",
+  "description": "Handle CBSE practical files, viva anxiety, and dummy-school attendance stress without losing two weeks of JEE or NEET prep. Smart 3-day execution plan.",
   "keywords": [
     "dummy school attendance practical exam stress",
     "dummy school attendance practical exam stress 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best both guidance platform",
     "both topper study strategy"
   ],
-  "badgeText": "CBSE Practical Safety \u2022 No Time Waste",
+  "alternates": {
+    "canonical": "https://mentskool.com/dummy-school-attendance-and-practical-exam-stress"
+  },
+  "openGraph": {
+    "title": "Dummy School Attendance & Practical Exam Panic",
+    "description": "Handle CBSE practical files, viva anxiety, and dummy-school attendance stress without losing two weeks of JEE or NEET prep. Smart 3-day execution plan.",
+    "url": "https://mentskool.com/dummy-school-attendance-and-practical-exam-stress",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Dummy School Attendance & Practical Exam Panic: How to Complete Practical Files and Project Work Without Losing 2 Weeks"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "dummy-school-attendance-and-practical-exam-stress",
+  "breadcrumbLabel": "Dummy School Attendance & Practicals",
+  "examFocus": "BOTH",
+  "metaTitle": "Dummy School Attendance & Practical Exam Panic",
+  "metaDescription": "Handle CBSE practical files, viva anxiety, and dummy-school attendance stress without losing two weeks of JEE or NEET prep. Smart 3-day execution plan.",
+  "keywords": [
+    "dummy school attendance practical exam stress",
+    "dummy school attendance practical exam stress 2027",
+    "dummy school attendance and practical exam stress",
+    "1 on 1 both mentorship call",
+    "best both guidance platform",
+    "both topper study strategy"
+  ],
+  "badgeText": "CBSE Practical Safety • No Time Waste",
   "h1Prefix": "Dummy School Attendance & Practical Exam Panic:",
   "h1Highlight": "How to Complete Practical Files and Project Work Without Losing 2 Weeks",
   "heroDescription": "CBSE surprise inspections and practical file demands create sudden panic for dummy school students. Learn the efficient way to wrap up viva prep and project files in under 3 days.",
   "serviceTitle": "1:1 Dummy School Practical & Routine Audit Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified Verified IIT & AIIMS Rankers mentor.",
+  "serviceDescription": "CBSE surprise inspections and practical file demands create sudden panic for dummy school students. Learn the efficient way to wrap up viva prep and project files in under 3 days.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "Top 1% Percentile / GMC Seat",
-      "hint": "Top college admission bar"
+      "label": "Practical Weight",
+      "value": "30 marks/subj",
+      "hint": "Easy high-scoring cushion for 75% board rule"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Targeted Prep Time",
+      "value": "3 days max",
+      "hint": "Batch lab files & viva efficiently once"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "Verified IIT & AIIMS Rankers",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Compliance Check",
+      "value": "Verify CBSE",
+      "hint": "Inspections & attendance rules have tightened"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Exam Overlap",
+      "value": "Direct",
+      "hint": "Experimental Physics & Salt Analysis help NTA"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Dummy School Attendance & Practicals",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting dummy school attendance & practicals are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering dummy school attendance & practicals requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Practical Panic Steals Two Weeks—And How to Shrink It to Three Days",
+  "overviewIntro": "Between tightened CBSE attendance inspections, surprise notices from partner schools, and sudden demands for five handwritten lab manuals plus investigatory projects, practical season triggers immense stress for non-attending students. Calm batching finishes every requirement cleanly in three organized days while protecting JEE/NEET momentum.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated Verified IIT & AIIMS Rankers mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Dummy School Attendance & Practicals."
+      "title": "Practicals Hand Out Free Eligibility Safety",
+      "detail": "Scoring 28–30/30 per subject reduces the theory pressure needed to clear the 75% JoSAA aggregate easily."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Dummy School Attendance & Practicals is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Compliance Risks Are Real Now",
+      "detail": "CBSE has cracked down heavily on unregistered dummy arrangements—always verify legitimate school enrollment and attendance notices early."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Lab Theory Actually Appears in NTA Papers",
+      "detail": "Vernier calipers, screw gauge, titration endpoints, and qualitative salt tests overlap straight with JEE Main & NEET experimental units."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Dragging Files Over Weeks Kills Focus",
+      "detail": "Chipping one stray page daily leaks guilt all month; one focused sprint finishes records permanently."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Dummy School Attendance & Practicals.",
-      "deliverables": [
-        "Itemized diagnostic report for Dummy School Attendance & Practicals",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Dummy School Attendance & Practicals without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE & NEET National Entrances.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified Verified IIT & AIIMS Rankers mentor."
-    },
-    {
-      "aspect": "Approach to Self Study Guide",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Dummy School Attendance & Practicals."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Dummy School Attendance & Practicals: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Batch Files & Investigatory Projects in 48 Focused Hours",
+      "subheading": "Finish neat submissions without burning prime morning prep",
       "paragraphs": [
-        "When students and parents face challenges surrounding dummy school attendance & practicals, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE & NEET National Entrances, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of time-management traps, syllabus backlogs, and mock score plateaus."
+        "First, gather exact official requirements from your school lab teacher in one single message or visit: list of mandatory experiments, formatting expectations, cover-page template, certificate/acknowledgement sheets, and hard deadline. Do not start writing blindly on loose paper until you confirm whether printed investigatory graphs or handwritten observations are expected.",
+        "Reserve low-alertness late-afternoon/evening blocks across two consecutive weekends—keeping morning PCM/PCB problem solving intact—to batch-write observations cleanly using verified readings and neat ruler-drawn circuit or ray diagrams. Complete Physics, Chemistry, and Maths/Biology records simultaneously rather than stretching them across December and January right beside JEE Main Session 1 (Jan 20–28, 2027)."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Keep Clean Original Readings",
+          "detail": "Double-check units, least counts, and graph axes—external examiners spot impossible copied values in seconds."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix dummy school attendance & practicals until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Finish Before December Pre-Boards",
+          "detail": "Clearing records by late November protects your full January sprint calmly."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE & NEET National Entrances",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "The One-Day Viva & Lab Rehearsal Protocol",
+      "subheading": "Walk into external examiner rooms calm and genuinely prepared",
       "paragraphs": [
-        "Achieving a decisive breakthrough in dummy school attendance & practicals requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in PCM & PCB Core Disciplines, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "External examiners rarely grill obscure trivia—they want to confirm you actually understand your own project and core Class 12 experiments. Spend Day 3 rehearsing strictly three lists: (1) Aim, apparatus, governing formula, and one real source of error for each listed experiment; (2) Core concepts behind your own investigatory project (expect 3–4 direct questions!); and (3) Instrument least counts plus Chemistry qualitative salt-analysis cation/anion confirmatory tests.",
+        "Physically practice reading a real Vernier caliper, screw gauge, meter bridge balance, or pipette/burette rinse once if your school opens the lab beforehand. Calm eye contact, polite honesty ('I am unsure of that constant, sir, though the governing relation is...'), and neat uniforms leave a remarkably strong impression."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Skip Deleted Instruments Only After Check",
+          "detail": "Confirm exact current CBSE practical manual list (e.g., potentiometer deletions vs meter bridge) with your school lab."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Double Bonus for NTA Papers",
+          "detail": "Titration indicators, salt colors, and caliper zero-error math directly score +4 marks in actual JEE/NEET tests."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Handling Dummy-School Attendance & Inspection Anxiety Wisely",
+      "subheading": "Stay proactive, legal, and stress-free before admit cards print",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to dummy school attendance & practicals, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Recent CBSE crackdowns and surprise verification visits mean families can no longer assume 'zero attendance, guaranteed admit card'. Stay in respectful, clear communication with school administration regarding official registration records, practical dates, internal assessment tests, and any mandatory attendance days. Never pay middlemen offering shady back-door promises.",
+        "If you are in Class 10 evaluating options for next year, weigh legitimate nearby regular schools with balanced timetables against dummy risks carefully. Remember that a calm, compliant school offering clean labs, supportive teachers, and manageable afternoons protects your mental peace far better than spending Class 12 terrified of sudden de-affiliation news."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Keep Written Record of Notices",
+          "detail": "Save official school circulars, exam schedules, and fee receipts cleanly so zero last-minute dates get missed."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Attend Mandatory Lab Sessions",
+          "detail": "Showing up cleanly on scheduled practical/pre-board days builds goodwill with faculty and protects internal marks."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered JEE & NEET National Entrances and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Dummy School Attendance & Practicals."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Dummy School Attendance & Practicals?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Dummy School Attendance & Practicals, and builds a personalized daily timetable."
+      "question": "Will an external examiner fail me if I forget one viva answer?",
+      "answer": "Almost never—practical scores combine your written experiment, clean file, project clarity, and overall viva response. Answering your own project basics and basic formulas calmly almost always earns high marks."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I hire someone else to write my practical file to save study time?",
+      "answer": "Avoid that—examiners immediately ask you to explain diagrams or readings from your own file, and handwriting mismatches raise uncomfortable red flags. Using two structured weekend evenings to write concise, tidy records yourself takes far less stress."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including Verified IIT & AIIMS Rankers. Every mentor's scorecard and college identity are verified by our team."
+      "question": "My practical exam landed two days before JEE Main Session 1. How do I cope?",
+      "answer": "Speak politely to your school coordinator immediately upon receiving your city/admit slip (city slip Dec 30, admit Jan 13 for JEE Main 2027); schools often shift your internal batch slot by 1–2 days when legitimate official hall tickets clash."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Do JEE Main or NEET actually ask questions from Class 12 lab practicals?",
+      "answer": "Yes—every cycle tests experimental Physics (Vernier calipers, screw gauge, focal length parallax, meter bridge) and practical Chemistry (salt analysis flame/group tests, titration indicators, Organic functional-group tests). Prepping your viva pays double."
     }
   ],
   "relatedLinks": [
@@ -289,7 +182,7 @@ const config: BookCallPageConfig = {
       "href": "/tools/jee-neet-backlog-clearance-calculator"
     },
     {
-      "label": "Free Strategy Call (\u20b90)",
+      "label": "Free Strategy Call (₹0)",
       "href": "/free-mentorship-session"
     },
     {
@@ -301,7 +194,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

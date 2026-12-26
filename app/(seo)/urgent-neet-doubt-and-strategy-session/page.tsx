@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Urgent 1:1 NEET Strategy Session | Fast 45-Min Triage | Mentskool",
-  description: "Mock score crashed or panic setting in before a major NEET test? Book an urgent 1-on-1 video session with an AIIMS doctor to triage errors and get back on track fast.",
-  keywords: ["urgent neet doubt session", "emergency neet prep call", "urgent neet mock score fix", "fast neet strategy consultation", "aiims doctor emergency call"],
-  alternates: {
-    canonical: "https://mentskool.com/urgent-neet-doubt-and-strategy-session",
+  "title": "Urgent 1:1 NEET Strategy Session | Fast 45-Min Triage",
+  "description": "Mock score crashed or panic setting in before a major NEET test? Book an urgent 1-on-1 video session with an AIIMS doctor to triage errors and get back on track fast.",
+  "keywords": [
+    "urgent neet doubt session",
+    "emergency neet prep call",
+    "urgent neet mock score fix",
+    "fast neet strategy consultation",
+    "aiims doctor emergency call"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/urgent-neet-doubt-and-strategy-session"
   },
-  openGraph: {
-    title: "Urgent 1:1 NEET Strategy Session | Fast 45-Min Triage | Mentskool",
-    description: "Mock score crashed or panic setting in before a major NEET test? Book an urgent 1-on-1 video session with an AIIMS doctor to triage errors and get back on track fast.",
-    url: "https://mentskool.com/urgent-neet-doubt-and-strategy-session",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Urgent 1:1 NEET Strategy Session | Fast 45-Min Triage",
+    "description": "Mock score crashed or panic setting in before a major NEET test? Book an urgent 1-on-1 video session with an AIIMS doctor to triage errors and get back on track fast.",
+    "url": "https://mentskool.com/urgent-neet-doubt-and-strategy-session",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Urgent 1:1 NEET Score Triage & Roadblock Consultation",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book an Urgent 1:1 Strategy Session for Critical NEET Score Crashes"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "urgent-neet-doubt-and-strategy-session",
   "breadcrumbLabel": "Urgent 1:1 NEET Strategy Session",
   "examFocus": "NEET",
-  "metaTitle": "Urgent 1:1 NEET Strategy Session | Fast 45-Min Triage | Mentskool",
+  "metaTitle": "Urgent 1:1 NEET Strategy Session | Fast 45-Min Triage",
   "metaDescription": "Mock score crashed or panic setting in before a major NEET test? Book an urgent 1-on-1 video session with an AIIMS doctor to triage errors and get back on track fast.",
   "keywords": [
     "urgent neet doubt session",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Rapid Trauma & Score Audit",
       "description": "Isolate the exact trigger: difficult test paper, negative marking disaster, or backlog panic.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Biology & Chemistry Firefighting",
       "description": "Re-anchor high-yield NCERT chapters and eliminate assertion-reasoning traps.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Physics Numerical De-escalation",
       "description": "Identify 25-30 direct formula questions you can secure in Physics without complex calculations.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "14-Day Comeback Protocol & Q&A",
       "description": "Deliver a written 14-day daily routine to rebuild mock performance and answer urgent questions.",
       "deliverables": [

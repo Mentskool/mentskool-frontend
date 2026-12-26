@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC3Extensions } from "@/lib/seo/extensions/batchC3";
 
 export const metadata: Metadata = {
-  title: "JEE Mock Test Analysis with Personal IITian Mentor — Stop Negative Marks",
+  title: "JEE Mock Test Analysis with Personal IITian Mentor",
   description:
     "Plateaued at 100-140 marks in JEE Main mocks? Learn the 3-Bucket Error Classification and the 3-Round Exam Strategy used by IIT Bombay & Delhi rankers to unlock 200+ marks and eliminate negative marking.",
-  keywords: [
-    "JEE mock test analysis",
-    "how to analyze JEE mock tests",
-    "stop negative marks in JEE",
-    "JEE score plateau 120 marks",
-    "JEE mistake book format",
-    "3 round strategy JEE Main",
-    "JEE mock test analysis with mentor",
-  ],
+  keywords: ["JEE mock test analysis", "how to analyze JEE mock tests", "stop negative marks in JEE", "JEE score plateau 120 marks", "JEE mistake book format", "3 round strategy JEE Main", "JEE mock test analysis with mentor"],
   alternates: {
     canonical: "https://mentskool.com/jee-mock-test-analysis",
   },

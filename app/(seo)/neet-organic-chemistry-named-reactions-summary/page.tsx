@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Organic Chemistry Named Reactions Summary: 100% NCERT Guide | Mentskool",
-  description: "All 45 NCERT named reactions for NEET Organic Chemistry in one place. Aldol, Cannizzaro, Reimer-Tiemann, Diazotization, and reagent identification cheat sheet.",
-  keywords: ["neet organic chemistry named reactions summary", "all named reactions in ncert organic chemistry for neet", "aldol condensation and cannizzaro reaction neet tricks", "reimer tiemann and kolbe reaction mechanism neet", "how to score 160 plus in neet chemistry", "reagents cheat sheet organic chemistry neet"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-organic-chemistry-named-reactions-summary",
+  "title": "NEET Organic Chemistry Named Reactions Summary",
+  "description": "All 45 NCERT named reactions for NEET Organic Chemistry in one place. Aldol, Cannizzaro, Reimer-Tiemann, Diazotization, and reagent identification cheat sheet.",
+  "keywords": [
+    "neet organic chemistry named reactions summary",
+    "all named reactions in ncert organic chemistry for neet",
+    "aldol condensation and cannizzaro reaction neet tricks",
+    "reimer tiemann and kolbe reaction mechanism neet",
+    "how to score 160 plus in neet chemistry",
+    "reagents cheat sheet organic chemistry neet"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-organic-chemistry-named-reactions-summary"
   },
-  openGraph: {
-    title: "NEET Organic Chemistry Named Reactions Summary: 100% NCERT Guide | Mentskool",
-    description: "All 45 NCERT named reactions for NEET Organic Chemistry in one place. Aldol, Cannizzaro, Reimer-Tiemann, Diazotization, and reagent identification cheat sheet.",
-    url: "https://mentskool.com/neet-organic-chemistry-named-reactions-summary",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Organic Chemistry Named Reactions Summary",
+    "description": "All 45 NCERT named reactions for NEET Organic Chemistry in one place. Aldol, Cannizzaro, Reimer-Tiemann, Diazotization, and reagent identification cheat sheet.",
+    "url": "https://mentskool.com/neet-organic-chemistry-named-reactions-summary",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 45 Named Reactions Summary",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Organic Chemistry: The 45 Named Reactions Summary"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-organic-chemistry-named-reactions-summary",
   "breadcrumbLabel": "NEET Organic Named Reactions",
   "examFocus": "NEET",
-  "metaTitle": "NEET Organic Chemistry Named Reactions Summary: 100% NCERT Guide | Mentskool",
+  "metaTitle": "NEET Organic Chemistry Named Reactions Summary",
   "metaDescription": "All 45 NCERT named reactions for NEET Organic Chemistry in one place. Aldol, Cannizzaro, Reimer-Tiemann, Diazotization, and reagent identification cheat sheet.",
   "keywords": [
     "neet organic chemistry named reactions summary",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 NEET Mentorship Call",
       "href": "/book-1-on-1-neet-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Semi-Government & Private Medical College Cutoff & Fee Reality | Mentskool",
-  description: "The complete guide to semi-government (GMERS, trust, state quota) and private medical college cutoffs, fee structures, bond conditions, and counseling reality in India.",
-  keywords: ["semi government and private medical college cutoff reality", "private medical college cutoff marks neet", "semi government medical college fees india", "gmers medical college cutoff gujarat", "management quota mbbs fees vs government", "neet score required for low budget private mbbs"],
-  alternates: {
-    canonical: "https://mentskool.com/semi-government-and-private-medical-college-cutoff-reality",
+  "title": "Semi-Government & Private Medical College Cutoff & Fee Reality",
+  "description": "The complete guide to semi-government (GMERS, trust, state quota) and private medical college cutoffs, fee structures, bond conditions, and counseling reality in India.",
+  "keywords": [
+    "semi government and private medical college cutoff reality",
+    "private medical college cutoff marks neet",
+    "semi government medical college fees india",
+    "gmers medical college cutoff gujarat",
+    "management quota mbbs fees vs government",
+    "neet score required for low budget private mbbs"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/semi-government-and-private-medical-college-cutoff-reality"
   },
-  openGraph: {
-    title: "Semi-Government & Private Medical College Cutoff & Fee Reality | Mentskool",
-    description: "The complete guide to semi-government (GMERS, trust, state quota) and private medical college cutoffs, fee structures, bond conditions, and counseling reality in India.",
-    url: "https://mentskool.com/semi-government-and-private-medical-college-cutoff-reality",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Semi-Government & Private Medical College Cutoff & Fee Reality",
+    "description": "The complete guide to semi-government (GMERS, trust, state quota) and private medical college cutoffs, fee structures, bond conditions, and counseling reality in India.",
+    "url": "https://mentskool.com/semi-government-and-private-medical-college-cutoff-reality",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Cutoff & Fee Reality Check",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Semi-Govt & Private Medical Colleges: The Cutoff & Fee Reality Check"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "semi-government-and-private-medical-college-cutoff-reality",
   "breadcrumbLabel": "Semi-Govt & Private MBBS Cutoff Reality",
   "examFocus": "NEET",
-  "metaTitle": "Semi-Government & Private Medical College Cutoff & Fee Reality | Mentskool",
+  "metaTitle": "Semi-Government & Private Medical College Cutoff & Fee Reality",
   "metaDescription": "The complete guide to semi-government (GMERS, trust, state quota) and private medical college cutoffs, fee structures, bond conditions, and counseling reality in India.",
   "keywords": [
     "semi government and private medical college cutoff reality",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 NEET Mentorship Call",
       "href": "/book-1-on-1-neet-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "All India Quota (15%), AIIMS, JIPMER, BHU, AMU, and Deemed University counseling notices."
     }
   ]
 };

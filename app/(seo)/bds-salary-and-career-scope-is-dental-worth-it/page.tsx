@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "bds-salary-and-career-scope-is-dental-worth-it",
   "breadcrumbLabel": "BDS Salary & Career Scope",
   "examFocus": "NEET",
-  "metaTitle": "BDS Salary & Career Scope in India (2027 Honest Review): Is Dental Worth It?",
+  "metaTitle": "BDS Salary & Career Scope in India (2027 Honest Review)",
   "metaDescription": "Unfiltered 2027 review of BDS (Bachelor of Dental Surgery) in India: real starting salaries, clinic setup costs, MDS scope, urban saturation, and when BDS beats a NEET drop.",
   "keywords": [
     "BDS salary in India 2027",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "BDS private clinic income"
   ],
   "h1": "BDS Career & Salary Review: Is Dental Worth It After NEET in 2027?",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "Every year, tens of thousands of NEET aspirants scoring 350 to 560 face a tough crossroads: accept a Bachelor of Dental Surgery (BDS) seat, take another NEET drop for MBBS, or look at BAMS/MBBS abroad. While glossy college brochures promise glamorous dental careers, the reality on the ground involves severe urban clinic saturation, low fresh-graduate salaries, and high clinic capital—yet strong upside for strategic MDS specialists and Tier-2 clinic owners.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for BDS Salary & Career Scope",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Years 1 - 4 (BDS Profs)",
-            "Dental Anatomy, Pre-Clinical & Ward Training",
-            "Master basic medical sciences alongside preclinical tooth carving, prosthodontics, and clinical patient procedures in Years 3–4.",
-            "Build exceptional manual hand skills; Keep private college debt minimal; Shadow senior clinicians early; Avoid neglecting systemic medicine basics"
-          ],
-          [
-            "Year 5 (Internship)",
-            "1-Year Clinical Internship & Career Fork",
-            "Rotate across all 9 dental departments while preparing aggressively for NEET MDS or Government Dental PSC exams.",
-            "Perform 100+ extractions & root canals; Attempt NEET MDS in Year 5/6; Evaluate clinical associateships; Obtain State Dental Council registration"
-          ],
-          [
-            "Years 6 - 8 (MDS / Clinic)",
-            "3-Year MDS Residency OR Tier-2 Clinic Launch",
-            "Either specialize via a Government MDS seat (earning ₹50k–₹85k/mo stipend) or launch a lean, high-trust clinic in a growing town.",
-            "Govt MDS: ₹50k–₹85k/mo stipend; Learn Implantology & Rotary Endodontics; Build ethical patient recall systems; Master digital marketing for clinic growth"
-          ],
-          [
-            "Years 9+ (Established Practice)",
-            "Multi-Chair Clinic, Consulting or Abroad",
-            "Scale into a multi-specialty dental center, work as a traveling consultant Endodontist/Orthodontist, or qualify abroad.",
-            "Consultant MDS: ₹1.5L–₹3L+/mo; Established clinic: ₹2L–₹5L+/mo; Zero night-shift hospital emergencies; Superior work-life balance vs MBBS"
-          ]
-        ]
       }
     },
     {

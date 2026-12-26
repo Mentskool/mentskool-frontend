@@ -6,35 +6,47 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Final 48 Hours Exam Readiness Checklist for JEE & NEET | Mentskool",
-  description: "The exact hour-by-hour protocol for the last two days before JEE or NEET—what to revise, when to stop studying, packing the exam pouch, and sleeping peacefully.",
-  keywords: ["final 48 hours exam checklist jee neet", "night before jee exam checklist", "what to do 2 days before neet", "exam day packing list jee neet", "calming anxiety before competitive exam"],
-  alternates: {
-    canonical: "https://mentskool.com/final-48-hours-exam-readiness-checklist-jee-neet",
+  "title": "Final 48 Hours Exam Readiness Checklist for JEE & NEET",
+  "description": "Calm hour-by-hour final 48-hour checklist before JEE or NEET: light formula triage, hard study cutoff, exam pouch kit, sleep timing, and nerves reset.",
+  "keywords": [
+    "final 48 hours exam checklist jee neet",
+    "night before jee exam checklist",
+    "what to do 2 days before neet",
+    "exam day packing list jee neet",
+    "calming anxiety before competitive exam"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/final-48-hours-exam-readiness-checklist-jee-neet"
   },
-  openGraph: {
-    title: "Final 48 Hours Exam Readiness Checklist for JEE & NEET | Mentskool",
-    description: "The exact hour-by-hour protocol for the last two days before JEE or NEET—what to revise, when to stop studying, packing the exam pouch, and sleeping peacefully.",
-    url: "https://mentskool.com/final-48-hours-exam-readiness-checklist-jee-neet",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Final 48 Hours Exam Readiness Checklist for JEE & NEET",
+    "description": "Calm hour-by-hour final 48-hour checklist before JEE or NEET: light formula triage, hard study cutoff, exam pouch kit, sleep timing, and nerves reset.",
+    "url": "https://mentskool.com/final-48-hours-exam-readiness-checklist-jee-neet",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Sleep Schedule, Admit Card Essentials & Mental Calming Hacks",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Final 48 Hours Exam Readiness Checklist: Sleep Schedule, Admit Card Essentials & Mental Calming Hacks"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "final-48-hours-exam-readiness-checklist-jee-neet",
   "breadcrumbLabel": "Final 48 Hours Exam Readiness Checklist",
   "examFocus": "JEE",
-  "metaTitle": "Final 48 Hours Exam Readiness Checklist for JEE & NEET | Mentskool",
-  "metaDescription": "The exact hour-by-hour protocol for the last two days before JEE or NEET—what to revise, when to stop studying, packing the exam pouch, and sleeping peacefully.",
-  "keywords": ["final 48 hours exam checklist jee neet", "night before jee exam checklist", "what to do 2 days before neet", "exam day packing list jee neet", "calming anxiety before competitive exam"],
+  "metaTitle": "Final 48 Hours Exam Readiness Checklist for JEE & NEET",
+  "metaDescription": "Calm hour-by-hour final 48-hour checklist before JEE or NEET: light formula triage, hard study cutoff, exam pouch kit, sleep timing, and nerves reset.",
+  "keywords": [
+    "final 48 hours exam checklist jee neet",
+    "night before jee exam checklist",
+    "what to do 2 days before neet",
+    "exam day packing list jee neet",
+    "calming anxiety before competitive exam"
+  ],
   "badgeText": "Exam Eve Strategy • Final 48 Hours",
   "h1Prefix": "Final 48 Hours Exam Readiness Checklist:",
   "h1Highlight": "Sleep Schedule, Admit Card Essentials & Mental Calming Hacks",
@@ -43,248 +55,139 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Walk through your exam day kit, center arrival time, and mental calming protocol with an IITian senior mentor.",
   "quickStats": [
     {
-      "label": "Target Score / Rank",
-      "value": "Top 1%ile / Top Med",
-      "hint": "Proven roadmap"
+      "label": "Hard Study Cutoff",
+      "value": "T−14 hrs",
+      "hint": "Shut heavy books evening prior; zero cramming"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Sleep Target",
+      "value": "7.5–8 hrs",
+      "hint": "Match official exam wake time 3 days prior"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Arrival Buffer",
+      "value": "60–90 min",
+      "hint": "Beats traffic shocks & biometric queue panic"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "JEE S1 Key Dates",
+      "value": "Dec 30 / Jan 13",
+      "hint": "City slip Dec 30; admit card Jan 13, 2027"
     }
   ],
-  "overviewHeading": "Why Most Students Struggle with Final 48 Hours Exam Readiness Checklist",
-  "overviewIntro": "In coaching institutes across India, students dealing with exact 48-hour pre-exam protocol and checklist before JEE Main or NEET frequently get lost in generalized advice, massive problem sheets, and confusing peer discussions. Top rankers approach exact 48-hour pre-exam protocol and checklist before JEE Main or NEET not by brute-force memorization, but through a structured, repeatable methodology: recognizing recurring problem patterns, managing time with surgical precision, and eliminating silly mistakes. The comparison below illustrates why personal 1-on-1 mentorship with someone who has actually cracked the exam produces immediate, measurable score gains.",
+  "overviewHeading": "Protect the Marks You Already Earned—Do Not Gamble Them Away",
+  "overviewIntro": "You cannot cram two years of Mechanics or Human Physiology inside the final 48 hours—yet reckless late-night revision, scrambled admit-card printing, and skipped sleep easily cost 25 to 45 marks on exam morning. This quiet two-day protocol preserves peak recall, steady hands, and clear judgment.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Passive Lecture Watching",
-      "detail": "Watching another 3-hour marathon lecture will not fix your test-hall slips. A senior mentor inspects your rough work sheets line-by-line to diagnose whether mistakes in NTA Exam Day Advisory & Centre Entry Guidelines stem from conceptual gaps, calculation errors, or time panic."
+      "title": "New Chapters at T−48h Breed Panic",
+      "detail": "Attempting an unfamiliar topic triggers self-doubt that floods working memory during easy questions."
     },
     {
-      "title": "Overcoming the Primary Obstacle",
-      "detail": "The most common issue students face is staying up until 2 AM revising on exam eve and entering the examination hall with brain fog and severe eye fatigue. Your mentor deconstructs this challenge into clear, actionable daily drills so you know exactly what to execute every morning."
+      "title": "Logistics Completed Early Kill Morning Cortisol",
+      "detail": "Verifying center address, commute buffer, transparent pouch, and photo ID a full day prior frees brain calm."
     },
     {
-      "title": "Systematic Problem-Solving Speed",
-      "detail": "Rather than copying teacher solutions passively, you practice active problem deconstruction out loud with your mentor, mastering closing all books by 7 PM on exam eve, packing admit card and valid photo ID, and sleeping 8 full hours under timed exam conditions."
+      "title": "Light Recall Refreshes, Heavy Mocks Exhaust",
+      "detail": "Never take a full-length scored mock on the final day—fatigue and a bad shift score destroy composure."
     },
     {
-      "title": "Weekly Accountability & Score Tracking",
-      "detail": "Without weekly check-ins, study plans collapse into backlogs. Your mentor audits your daily question logs, mock percentiles, and revision notebooks every 7 days to keep you on track."
+      "title": "Sleep Timing Matters More Than One Extra Page",
+      "detail": "Rested prefrontal focus cuts careless -1 sign flips and misread 'NOT/INCORRECT' traps sharply."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Diagnostic Paper Audit & Gap Identification",
-      "description": "Your mentor analyzes your recent mock papers, study routine, and rough notes to map out the exact deficiencies in NTA Exam Day Advisory & Centre Entry Guidelines.",
-      "deliverables": [
-        "Itemized diagnostic review of Final 48 Hours Exam Readiness Checklist",
-        "Pinpointing your top 3 recurring mistake patterns",
-        "Personalized daily timetable tailored to your peak focus hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & Pattern Mastery",
-      "description": "Focused problem-solving sprints targeting recurring questions using verified previous years' papers and exam frameworks.",
-      "deliverables": [
-        "Mastering high-yield concepts and recurring formats in NTA Exam Day Advisory & Centre Entry Guidelines",
-        "Setting up and organizing your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Speed Optimization & Negative Marking Control",
-      "description": "Simulating full-length test papers under strict exam conditions to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Eliminating silly calculation, reading, and unit conversion slips",
-        "Hitting a consistent solving pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision Vault & Exam-Day Strategy",
-      "description": "Consolidating core formulas, short revision notes, and exam-hall calming techniques to ensure peak performance on exam day.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple breathing and refocusing techniques for handling tough streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Gives you a total score and batch rank without diagnosing why you lost marks.",
-      "mentskool1on1": "Examines your rough sheets line by line to identify exactly why you slipped in NTA Exam Day Advisory & Centre Entry Guidelines."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "One rigid schedule for 150 students that leaves you behind if you miss a topic.",
-      "mentskool1on1": "A custom daily timetable built around your personal strengths, weaknesses, and target score."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video call where your mentor walks you through core concepts step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "Zero follow-up on whether you completed homework or retained previous chapters.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Practical Reality of Final 48 Hours Exam Readiness Checklist",
-      "subheading": "What Actually Drives High Ranks vs Common Coaching Myths",
+      "heading": "T−48 to T−24 Hours: Calm High-Yield Refresh & Center Recon",
+      "subheading": "Light scanning only—zero new theorems, zero mock exams",
       "paragraphs": [
-        "Preparing for national entrance exams like JEE and NEET is fundamentally an exercise in precision and consistency, not endless book collecting. When dealing with exact 48-hour pre-exam protocol and checklist before JEE Main or NEET, thousands of sincere students study 10 to 12 hours every day yet see their test scores stagnate. They spend weeks reading heavy reference volumes while examiners repeatedly test core fundamentals, standard question templates, and clean conceptual execution.",
-        "The primary bottleneck that holds students back is staying up until 2 AM revising on exam eve and entering the examination hall with brain fog and severe eye fatigue. When faced with difficult questions or complex mock scores, many students panic and cycle between random YouTube lectures, Telegram channels, and new books without solving problems on paper. In a timed competitive examination where every mark determines college allotment, passive video watching will never build exam-hall speed. You need active, timed problem practice under realistic exam conditions.",
-        "Connecting directly with an IITian Senior Mentor or AIIMS Doctor transforms your entire preparation trajectory. A verified mentor who recently scored in the top 1% can inspect your test papers, show you which questions to attempt first and which to skip, and help you lock in consistent marks through simple, proven protocols."
+        "Keep Day−2 gentle and structured: spend two crisp morning hours skimming strictly your self-made formula sheets, Physics sign conventions, Organic reagent tables, or NCERT Biology high-exception margins—plus your top twenty recurring mistake cards from prior mocks. Stop reading anything dense by late afternoon; zero marathon YouTube predictions or unverified 'leaked trend' streams.",
+        "Confirm every logistical piece from your official portal download (jeemain.nta.nic.in for JEE Main 2027—city slip Dec 30, admit card Jan 13, Session 1 Jan 20–28; or neet.nta.nic.in ahead of tentative May 2). Check exact gate-closing time, physically scout the travel route or traffic estimate for that day of the week, and print two fresh copies of your admit card plus passport photographs matching the application upload."
       ],
       "keyTakeaways": [
         {
-          "title": "Master Predictable Question Formats",
-          "detail": "Over 70% of exam questions follow recognizable patterns from past 5 years' papers."
+          "title": "Mute Peer Telegram & WhatsApp",
+          "detail": "Friends asking 'did you memorize this obscure reaction?' inside the final 48 hours are pure distraction."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of lectures."
+          "title": "Keep Clothes Simple & Rule-Compliant",
+          "detail": "Pre-lay light, metal-free, comfortable layers matching NTA frisking instructions (especially strict for NEET dress rules)."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Performance",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "T−24 to T−12 Hours: Pack the Kit & Execute the Hard Stop",
+      "subheading": "Every item zipped cleanly on the table by 6 PM",
       "paragraphs": [
-        "To truly conquer exact 48-hour pre-exam protocol and checklist before JEE Main or NEET, you need a simple 3-part routine: Concept Verification, Timed Sprints, and Mistake Audits. First, verify your foundational concepts from NTA Exam Day Advisory & Centre Entry Guidelines. Write down key equations, boundary conditions, and definitions on a single blank sheet without consulting your books. If you cannot write them from memory, you do not truly own them yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without peeking at the solutions. If you cannot identify the solving pathway within 60 seconds, circle the question, move to the next one immediately, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time on exam day.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Spend the final morning glancing lightly for just 90–120 minutes at volatile recall items (e.g., Inorganic colors, biomolecules, Physics constants, error-analysis formulas). Shut all textbooks cleanly by early evening—trust the months already banked. Pack a transparent file/folder holding: printed admit card, original valid photo ID (Aadhaar/Passport/School ID as required), extra matching passport photos, transparent water bottle, and transparent simple ballpoint pen (verify exact item rules printed on your admit card).",
+        "Eat a familiar, light home-cooked dinner—zero spicy street food, unfamiliar caffeine blasts, or heavy sugar spikes. Take a brisk 20-minute sunset walk, stretch your neck and shoulders, shower warm, and dim screens at least 45 minutes before your target bedtime. Even if nerves keep you lightly awake for an hour, lying eyes-closed calmly still restores energy vastly better than doom-scrolling."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you do not see the method within 60 seconds, skip immediately. Never let one difficult problem steal time from three easy ones."
+          "title": "Zero Experimentation With Pills or Coffee",
+          "detail": "Never test new energy drinks, extra espresso shots, or sleeping tablets for the very first time on exam eve."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Check Backup Transport",
+          "detail": "Arrange one alternate cab/car plan plus extra 30-minute weather/traffic margin before sleeping."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Exam Morning: Calm Entry, Two-Pass Focus & Clean Reset",
+      "subheading": "Steady nervous system physiology inside the first ten minutes",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you do not have a battle-tested strategy. When taking high-stakes papers, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle longer numericals or complex problems if time permits. This ensures you never leave easy marks unattempted.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Wake cleanly with ample buffer, eat a light balanced breakfast (banana, oats, poha, or toast—never starving, never stuffed), and reach the gate 60–90 minutes early so biometric queues never raise your pulse. Avoid standing beside anxious crowds debating tough formulas near the gate; find a quiet patch, sip water, and stare at the horizon.",
+        "During the pre-start waiting window at your desk, run six slow box breaths (4 sec inhale, 4 hold, 4 exhale, 4 hold) to switch off adrenaline rush. Open the paper calmly trusting your two-pass execution: harvest direct 45-second certainties across subjects first, watch +4/-1 carefully (zero wild guessing on JEE Main's 75 compulsory Qs or NEET's 180 compulsory MCQs), and leave the hall smiling—skipping instant street-corner answer-key panic."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "First 5 Minutes Decide Momentum",
+          "detail": "If the very first question looks terrifying, skip gracefully within 20 seconds—hunt two clean anchors to settle rhythm."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking national competitive exams is about daily consistency, not pulling all-nighters. To master exact 48-hour pre-exam protocol and checklist before JEE Main or NEET while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Protect Next Shift/Exam Morale",
+          "detail": "Save full paper reviews for quiet official key release rather than arguing memory-based questions outside the gate."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian and AIIMS Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with Final 48 Hours Exam Readiness Checklist?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in exact 48-hour pre-exam protocol and checklist before JEE Main or NEET, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "What if I literally cannot fall asleep the night before my exam?",
+      "answer": "Do not panic—one lighter night rarely wrecks acute exam performance thanks to natural morning alertness, provided the prior 5–6 nights were well rested. Keep lights off, avoid checking the clock every ten minutes, breathe slowly, and rest physically."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Should I drink coffee right before the exam even if I don't normally drink it?",
+      "answer": "Definitely not—unfamiliar caffeine spikes heart rate, hand tremors, and bathroom urgency inside a 3-hour locked hall. Stick strictly to your ordinary morning hydration and breakfast."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Which ID documents are safest to carry alongside the printed admit card?",
+      "answer": "Carry the exact original government photo ID referenced in your application (such as Aadhaar Card, Passport, PAN, or Voter ID—no photocopies or phone PDFs accepted inside security), plus two extra matching passport photos. Always verify the exact list printed on your admit card."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "I got an afternoon shift (3–6 PM or 2–5 PM). How should I spend exam morning?",
+      "answer": "Sleep slightly later cleanly, eat normal breakfast plus an early light lunch around 11:30 AM, avoid heavy studying (maybe 20 minutes gentle formula glance), and depart calm and hydrated so peak alertness aligns directly with exam opening."
     }
   ],
   "relatedLinks": [
     {
-        "label": "Last Night Before NEET Routine",
-        "href": "/last-night-before-neet-exam-routine"
+      "label": "Last Night Before NEET Routine",
+      "href": "/last-night-before-neet-exam-routine"
     },
     {
-        "label": "NEET Dress Code & Exam Items List",
-        "href": "/neet-dress-code-and-exam-day-items-list"
+      "label": "NEET Dress Code & Exam Items List",
+      "href": "/neet-dress-code-and-exam-day-items-list"
     },
     {
-        "label": "Free 1:1 Strategy Session",
-        "href": "/free-mentorship-session"
+      "label": "Free 1:1 Strategy Session",
+      "href": "/free-mentorship-session"
     }
-]
+  ]
 };
 
 export default function Page() {

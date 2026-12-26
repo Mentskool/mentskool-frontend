@@ -26,18 +26,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC1Extensions } from "@/lib/seo/extensions/batchC1";
 
 export const metadata: Metadata = {
-  title: "NEET Study Plan with AIIMS Doctor Mentor (2027/2028) — Living Medical Schedule",
+  title: "NEET Study Plan with AIIMS Doctor Mentor (2027/2028)",
   description:
     "Don't rely on generic downloadable timetables. Build an adaptive, living NEET 2027 & 2028 study plan with an AIIMS doctor that synchronizes NCERT Biology, Organic Chemistry, and Physics numericals with your coaching classes.",
-  keywords: [
-    "NEET study plan with mentor",
-    "personalized NEET timetable 2027",
-    "NEET 2028 daily schedule",
-    "living study plan for NEET UG",
-    "NEET daily schedule with doctor",
-    "NEET repeater study plan 2027",
-    "AIIMS ranker daily schedule",
-  ],
+  keywords: ["NEET study plan with mentor", "personalized NEET timetable 2027", "NEET 2028 daily schedule", "living study plan for NEET UG", "NEET daily schedule with doctor", "NEET repeater study plan 2027", "AIIMS ranker daily schedule"],
   alternates: {
     canonical: "https://mentskool.com/neet-study-plan-with-mentor",
   },

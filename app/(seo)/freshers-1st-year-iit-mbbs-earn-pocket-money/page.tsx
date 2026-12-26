@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "1st Year IIT, NIT & MBBS Freshers: Earn Pocket Money Mentoring | Mentskool",
+  title: "1st Year IIT, NIT & MBBS Freshers: Earn Pocket Money Mentoring",
   description:
     "Just joined IIT, NIT, IIIT, AIIMS or a Govt Medical College in 1st year? Turn your fresh JEE or NEET rank into ₹12,000–₹30,000/month pocket money on Mentskool.",
-  keywords: [
-    "1st year IIT student earn money",
-    "1st year MBBS student pocket money",
-    "freshers earn money in college India",
-    "how 1st year NIT students earn online",
-    "turn fresh JEE NEET rank into money",
-  ],
+  keywords: ["1st year IIT student earn money", "1st year MBBS student pocket money", "freshers earn money in college India", "how 1st year NIT students earn online", "turn fresh JEE NEET rank into money"],
   alternates: {
     canonical: "https://mentskool.com/freshers-1st-year-iit-mbbs-earn-pocket-money",
   },

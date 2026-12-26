@@ -22,18 +22,10 @@ import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "NEET 2027 Application Form Guide: Eligibility Codes (01-07), Documents & Registration",
+  title: "NEET 2027 Application Form Guide",
   description:
     "Complete step-by-step NEET UG 2027 application form guide. Decipher qualifying examination codes 01 to 07, document specifications, thumb impression rules, category validity, and avoidance of form rejection.",
-  keywords: [
-    "neet 2027 application form",
-    "neet eligibility codes 01 to 07",
-    "documents required for neet 2027 registration",
-    "neet ug 2027 photo specifications",
-    "neet 2027 qualification code explained",
-    "nta neet form filling step by step",
-    "neet 2027 correction window",
-  ],
+  keywords: ["neet 2027 application form", "neet eligibility codes 01 to 07", "documents required for neet 2027 registration", "neet ug 2027 photo specifications", "neet 2027 qualification code explained", "nta neet form filling step by step", "neet 2027 correction window"],
   alternates: {
     canonical: "https://mentskool.com/neet-2027-application-form-guide",
   },
@@ -176,7 +168,7 @@ export default function Neet2027ApplicationFormGuidePage() {
                   Executive Summary: Critical NEET 2027 Form Rules at a Glance
                 </h2>
                 <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                  The National Testing Agency (NTA) will host registration on <strong className="text-white">exams.nta.ac.in/NEET</strong> between <strong className="text-emerald-300">early February and mid-March 2027</strong>. Class 12 appearing students must choose <strong className="text-white">Code 01</strong>; droppers from regular boards must choose <strong className="text-white">Code 02</strong>. Both passport and 4&quot;x6&quot; postcard photographs require a clean white background with printed name and date. Central OBC-NCL and Gen-EWS certificates must be issued on or after <strong className="text-emerald-300">April 1, 2026</strong> for counseling validity.
+                  The National Testing Agency (NTA) will host registration on <strong className="text-white">neet.nta.nic.in</strong> between <strong className="text-emerald-300">early February and mid-March 2027</strong>. Class 12 appearing students must choose <strong className="text-white">Code 01</strong>; droppers from regular boards must choose <strong className="text-white">Code 02</strong>. Both passport and 4&quot;x6&quot; postcard photographs require a clean white background with printed name and date. Central OBC-NCL and Gen-EWS certificates must be issued on or after <strong className="text-emerald-300">April 1, 2026</strong> for counseling validity.
                 </p>
               </div>
             </div>
@@ -316,7 +308,7 @@ export default function Neet2027ApplicationFormGuidePage() {
                 <div className="text-emerald-400 font-mono text-sm font-bold">Step 1: Identity Generation & DigiLocker Pairing</div>
                 <h3 className="text-lg font-bold text-white mt-1">Portal Account Creation</h3>
                 <p className="text-slate-300 text-sm mt-2 leading-relaxed">
-                  Navigate to <code>exams.nta.ac.in/NEET</code>. Choose your identity authentication medium (DigiLocker, ABC ID, Aadhaar OTP, or Passport). Enter your full name, father’s name, mother’s name, date of birth, gender, and nationality exactly matching your Class 10 Passing Certificate. Note down your generated 12-digit Application Number immediately.
+                  Navigate to <code>neet.nta.nic.in</code>. Choose your identity authentication medium (DigiLocker, ABC ID, Aadhaar OTP, or Passport). Enter your full name, father’s name, mother’s name, date of birth, gender, and nationality exactly matching your Class 10 Passing Certificate. Note down your generated 12-digit Application Number immediately.
                 </p>
               </div>
 

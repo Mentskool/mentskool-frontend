@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-coordination-compounds-scoring-guide",
   "breadcrumbLabel": "Coordination Compounds Guide",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Coordination Compounds Scoring Guide: CFT, Isomerism, VBT & Synergic Bonding",
+  "metaTitle": "JEE Main Coordination Compounds Scoring Guide",
   "metaDescription": "Score 100% in JEE Main Coordination Compounds (8–12 marks). Master Crystal Field Splitting (CFSE), strong/weak ligand exceptions, geometrical/optical isomerism counts, and metal carbonyls.",
   "keywords": [
     "JEE Main coordination compounds scoring guide",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "coordination chemistry shortcuts"
   ],
   "h1": "Coordination Compounds: CFSE, Isomerism & Synergic Bonding Scoring Guide",
-  "readTime": "12 min read",
+  "readTime": "16 min read",
   "quickSummary": "Coordination Compounds is the highest-ROI chapter in Inorganic Chemistry for JEE Main, contributing 2 to 3 questions (8–12 marks) in nearly every single shift. Unlike broad descriptive chapters, Coordination Compounds is completely logical and rule-based: once you master spectrochemical pairing thresholds, stereoisomer counting matrices, and CFSE calculations, you can lock 12/12 marks in under 2 minutes.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Coordination Compounds Guide",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Day 1 (Nomenclature & EAN)",
-            "IUPAC Naming, Werner's Theory & EAN",
-            "Master primary/secondary valency, AgNO₃ precipitation counts, IUPAC alphabetical naming rules, and Effective Atomic Number (EAN).",
-            "Solve 15 AgNO₃ ion-count PYQs; Master IUPAC '-ate' anionic complex suffixes; Compute EAN = Z - OS + 2(CN); Verify ambidentate linkage ligands (NO₂⁻, SCN⁻)"
-          ],
-          [
-            "Day 2 (VBT & CFT)",
-            "Hybridization, CFSE & Magnetic Moment",
-            "Master spectrochemical series, d-orbital splitting (t2g vs eg), pairing energy P, and Jahn-Teller distortion (d⁹, high-spin d⁴).",
-            "Memorize Co³⁺, Ni²⁺, Cu²⁺ pairing exceptions; Compute CFSE = (-0.4 n_t2g + 0.6 n_eg)Δ_o; Master μ = √(n(n+2)) BM spin-only values; Verify [NiCl₄]²⁻ tetrahedral vs [Ni(CN)₄]²⁻ square planar"
-          ],
-          [
-            "Day 3 (Isomerism Matrix)",
-            "Geometrical & Optical Isomerism Counts",
-            "Master 2-letter pairing notation for counting geometrical and optical isomers in CN=4 and CN=6 complexes.",
-            "Memorize Ma₄b₂ (2 GI), Ma₃b₃ (2 GI: fac/mer); Master M(AA)₂b₂ (2 GI, cis is optically active = 3 total); Verify square planar complexes have ZERO OI; Solve 25 isomerism counting PYQs"
-          ],
-          [
-            "Day 4 (Carbonyls & PYQs)",
-            "Metal Carbonyls, Organometallics & Drills",
-            "Master synergic bonding bond-length trends, bridged Fe₂(CO)₉ / Co₂(CO)₈ structures, and 2020–2026 JEE Main PYQs.",
-            "Rank C-O bond length across [V(CO)₆]⁻ to [Mn(CO)₆]⁺; Memorize Ziegler-Natta, Wilkinson & Cisplatin; Solve 30 recent Coordination PYQs; Review exception card with mentor"
-          ]
-        ]
       }
     },
     {

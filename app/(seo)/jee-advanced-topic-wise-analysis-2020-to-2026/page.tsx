@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-advanced-topic-wise-analysis-2020-to-2026",
   "breadcrumbLabel": "JEE Advanced Topic-Wise Analysis",
   "examFocus": "JEE",
-  "metaTitle": "JEE Advanced Topic-Wise Analysis (2020–2026): Multi-Concept Patterns & Cutoffs",
+  "metaTitle": "JEE Advanced Topic-Wise Analysis (2020–2026)",
   "metaDescription": "Exhaustive 7-year topic-wise analysis of JEE Advanced papers: Multi-concept questions, negative marking dynamics, subject-wise minimum cutoffs, and IIT rank blueprints.",
   "keywords": [
     "JEE Advanced topic wise analysis",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "how to crack JEE Advanced"
   ],
   "h1": "JEE Advanced Analysis 2020–2026: Multi-Concept Patterns & 7-Year Trends",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "JEE Advanced is fundamentally distinct from JEE Main. It does not reward rapid formula substitution; it rigorously evaluates conceptual depth, multi-chapter synthesis, and mental stamina across two grueling 3-hour papers. Based on exhaustive analysis of 14 official examination papers from 2020 to 2026, discover recurring multi-concept patterns, marking scheme traps, and IIT seat benchmarks.",
   "sections": [
     {
@@ -83,48 +83,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for JEE Advanced Topic-Wise Analysis",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Phase 1 (Foundations)",
-            "Single-Chapter First Principles Mastery",
-            "Master deep conceptual derivations across Mechanics, Electromagnetism, Calculus, and Organic Reaction Mechanisms using standard texts (Irodov, Pathfinder, Black Book).",
-            "Complete all standard textbook proofs; Solve 150+ multi-step problems per chapter; Eliminate all formula dependencies; Score 30%+ on advanced chapter mocks"
-          ],
-          [
-            "Phase 2 (Synthesis)",
-            "Cross-Topic Integration & Multi-Concept Drills",
-            "Deliberately solve problems combining 2 or more chapters: Thermodynamics with Fluid Dynamics, Calculus with Geometry, Electrostatics with SHM.",
-            "Complete 300+ multi-concept advanced problems; Master partial marking decision trees; Analyze 2020-2026 official papers; Score 40%+ on cumulative tests"
-          ],
-          [
-            "Phase 3 (Testing Stamina)",
-            "Full 6-Hour Dual Paper Simulations",
-            "Simulate exact exam day conditions every Sunday: Paper 1 (9 AM to 12 PM), strict 2.5-hour break, Paper 2 (2:30 PM to 5:30 PM) to build physical and mental endurance.",
-            "Complete 12 full dual-paper simulations; Audit afternoon fatigue drops in Paper 2; Zero negative marks in non-negative sections; Consistent 48%+ mock scores"
-          ],
-          [
-            "Phase 4 (Final 30 Days)",
-            "Error Auditing & Subject Cutoff Protection",
-            "Review your 'Mistake Archive', eliminate recurring algebraic calculation errors, and establish minimum safe marks in your weakest subject.",
-            "Master safe subject cutoff baselines; Refine question triage speed; Maintain calm mental composure; Final strategy lock with mentor"
-          ]
-        ]
       }
     },
     {
@@ -392,6 +350,13 @@ const config: EditorialGuideConfig = {
       "label": "IIT Branch Change Policy",
       "href": "/iit-branch-change-policy-cgpa-cutoff-all-iits-2027",
       "tag": "Rules Guide"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JEE Advanced Official Portal (Brochure & Past Papers)",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official information brochure, syllabus PDF, and archive papers."
     }
   ]
 };

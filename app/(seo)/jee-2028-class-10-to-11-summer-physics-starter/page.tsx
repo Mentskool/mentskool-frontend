@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE 2028 Summer Physics Starter Kit: Vectors & Kinematics | Mentskool",
-  description: "The definitive summer bridge guide for JEE 2028 aspirants. Master vectors, calculus, and kinematics during the post-Class 10 break to ace the start of Class 11.",
-  keywords: ["jee 2028 summer physics starter kit", "class 10 to 11 physics bridge course", "vectors for class 11 jee", "kinematics foundation for jee 2028", "pre class 11 physics self study", "how to start physics for jee early"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2028-class-10-to-11-summer-physics-starter",
+  "title": "JEE 2028 Summer Physics Starter Kit: Vectors & Kinematics",
+  "description": "Start JEE 2028 Physics right after Class 10. Master dimensional checks, vector algebra, basic calculus tools, and 1D/2D kinematics smoothly.",
+  "keywords": [
+    "jee 2028 summer physics starter kit",
+    "class 10 to 11 physics bridge course",
+    "vectors for class 11 jee",
+    "kinematics foundation for jee 2028",
+    "pre class 11 physics self study",
+    "how to start physics for jee early"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2028-class-10-to-11-summer-physics-starter"
   },
-  openGraph: {
-    title: "JEE 2028 Summer Physics Starter Kit: Vectors & Kinematics | Mentskool",
-    description: "The definitive summer bridge guide for JEE 2028 aspirants. Master vectors, calculus, and kinematics during the post-Class 10 break to ace the start of Class 11.",
-    url: "https://mentskool.com/jee-2028-class-10-to-11-summer-physics-starter",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE 2028 Summer Physics Starter Kit: Vectors & Kinematics",
+    "description": "Start JEE 2028 Physics right after Class 10. Master dimensional checks, vector algebra, basic calculus tools, and 1D/2D kinematics smoothly.",
+    "url": "https://mentskool.com/jee-2028-class-10-to-11-summer-physics-starter",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Vectors, Units & Kinematics Mastery Before Class 11",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE 2028 Summer Physics Starter Kit: Vectors, Units & Kinematics Mastery Before Class 11"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2028-class-10-to-11-summer-physics-starter",
   "breadcrumbLabel": "Summer Physics Starter JEE 2028",
   "examFocus": "JEE",
-  "metaTitle": "JEE 2028 Summer Physics Starter Kit: Vectors & Kinematics | Mentskool",
-  "metaDescription": "The definitive summer bridge guide for JEE 2028 aspirants. Master vectors, calculus, and kinematics during the post-Class 10 break to ace the start of Class 11.",
+  "metaTitle": "JEE 2028 Summer Physics Starter Kit: Vectors & Kinematics",
+  "metaDescription": "Start JEE 2028 Physics right after Class 10. Master dimensional checks, vector algebra, basic calculus tools, and 1D/2D kinematics smoothly.",
   "keywords": [
     "jee 2028 summer physics starter kit",
     "class 10 to 11 physics bridge course",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Master vector dot/cross products, relative motion frames, and calculus velocity-acceleration relations live in a 45-minute interactive tutorial.",
   "quickStats": [
     {
-      "label": "Bridge Duration",
-      "value": "15 Days",
-      "hint": "1 hour daily practice"
+      "label": "Bridge Pace",
+      "value": "4 Weeks",
+      "hint": "Calm post-10th morning dose"
     },
     {
-      "label": "Core Tool",
-      "value": "Vector Components",
-      "hint": "Resolving along axes"
+      "label": "Core Math Toolkit",
+      "value": "3 Skills",
+      "hint": "Vectors, slopes & simple areas"
     },
     {
-      "label": "Kinematics Models",
-      "value": "1D, 2D, Projectile",
-      "hint": "Derivations from scratch"
+      "label": "Daily Focus Window",
+      "value": "60-75 Min",
+      "hint": "Zero premature HC Verma rush"
     },
     {
-      "label": "Class 11 Edge",
-      "value": "Top 5% of Batch",
-      "hint": "Aces initial coaching tests"
+      "label": "High-Value Habit",
+      "value": "Diagrams",
+      "hint": "Axes & signs before equations"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Summer Physics Starter JEE 2028",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with summer physics starter jee 2028 are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that translating physical motion into mathematical vector equations, mastering relative velocity frames, and building early physical intuition requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Three Weeks of Vectors and Graphs Save All of Class 11 Physics",
+  "overviewIntro": "School teachers rarely linger long over mathematical preliminaries—within a fortnight, Class 11 dives straight into inclined planes, tension pulleys, and projectile trajectories. Investing a relaxed month mastering unit dimensions, vector geometry, elementary calculus, and motion graphs turns Newton's Laws from intimidating guesswork into crisp visual storytelling.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Class 10 equations of motion stem from concept failure or calculation slips."
+      "title": "Vectors Replace Guessing",
+      "detail": "Resolving any force cleanly along chosen x-y axes converts messy angled problems into elementary 1D balance."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is treating vectors as abstract arrows without knowing how to resolve forces along inclined planes and circular paths. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Calculus Is Visual Motion",
+      "detail": "Seeing derivatives simply as tangent slopes and integrals as area-under-curves demystifies instantaneous velocity immediately."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Dimensions Catch Blunders",
+      "detail": "Checking [MLT] powers verifies equations instantly—a lifelong exam-hall sanity filter inside MCQs."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Graphs Beat Blind Plugging",
+      "detail": "Translating v-t, x-t, and a-t curves smoothly unlocks tricky kinematics questions that break memorized kinematic formulas."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Class 10 equations of motion and Basic trigonometry (sin, cos, tan).",
-      "deliverables": [
-        "Itemized diagnostic audit of Summer Physics Starter JEE 2028",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Translating physical motion into mathematical vector equations, mastering relative velocity frames, and building early physical intuition.",
-      "deliverables": [
-        "Mastery of core concepts in Class 10 equations of motion and Basic trigonometry (sin, cos, tan)",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to Summer Physics Starter JEE 2028",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Class 10 equations of motion and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Summer Physics Starter JEE 2028: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Weeks 1–2: Units, Errors, Vector Geometry, and Basic Calculus",
+      "subheading": "Learning the language spoken across every chapter from Mechanics to Optics",
       "paragraphs": [
-        "When students and parents confront challenges around summer physics starter jee 2028, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by treating vectors as abstract arrows without knowing how to resolve forces along inclined planes and circular paths.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Class 10 equations of motion, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Begin inside NCERT Class 11 Physics Chapter 1: SI base dimensions, homogeneity principle (only identical physical quantities add or subtract), and simple percentage-error propagation rules (multiplying exponents by relative errors during worst-case sums). Then pivot immediately into Vectors: triangle/parallelogram addition, i-j-k unit resolution, dot product (scalar projection, work, angle between vectors), and cross product (right-hand thumb rule, area, torque direction).",
+        "Round out Week 2 with purely intuitive Physics Calculus—no scary formal proofs yet. Practice basic power-rule derivatives, simple sin/cos/e^x slopes, maxima/minima checks (dy/dx = 0 with second-derivative test), and definite integrals matching signed area under v-t or F-x graphs. Seeing why v = dx/dt and a = v dv/dx eliminates the common student trap of forcing u + at onto non-uniform acceleration."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Draw Axes Every Time",
+          "detail": "Explicitly sketch +x and +y arrows at line one so gravity (-g) and deceleration never flip mid-calculation."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve summer physics starter jee 2028 until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Dot vs Cross Clarity",
+          "detail": "Zero dot product flags perpendicular vectors; zero cross product flags parallel or anti-parallel alignment."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Non-Uniform Flag",
+          "detail": "Whenever acceleration depends on time or position, skip constant-a equations immediately and switch to calculus."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Weeks 3–4: Mastering 1D Motion, Graphs, and Relative Frames",
+      "subheading": "Building vivid physical intuition before adding forces and friction",
       "paragraphs": [
-        "Achieving a decisive turnaround in summer physics starter jee 2028 requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of translating physical motion into mathematical vector equations, mastering relative velocity frames, and building early physical intuition into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Basic trigonometry (sin, cos, tan), you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Transition smoothly into straight-line motion separating total distance traveled from net displacement (watching velocity sign-flips carefully!). Solve free-fall vertical throws using symmetric rise-and-fall timing, then translate every equation visually onto paired x-t, v-t, and a-t diagrams—reading slope of x-t as velocity, slope of v-t as acceleration, and signed area beneath v-t as displacement.",
+        "Conclude summer with 2D projectile motion (independent horizontal constant velocity paired with vertical gravitational pull—time links both axes!) plus intuitive relative motion: river-swimmer crossings (shortest time vs shortest drift!) and rain-umbrella angles. Working ten clean diagrams yourself delivers deeper instinct than copying twenty solved coaching examples."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Stop-Check Distance",
+          "detail": "Solve v(t) = 0 first whenever a prompt asks for distance rather than displacement—split the integral cleanly at turnaround."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Time Links Axes",
+          "detail": "Treat projectile x-motion and y-motion separately; time t is the sole bridge uniting both equations."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Relative Velocity Rule",
+          "detail": "Memorize v_AB = v_A - v_B cleanly using observer perspective ('stop B, give -v_B to A')."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Staying Refreshed While Building Genuine Physics Taste",
+      "subheading": "Choosing calm sources and guarding physical curiosity",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in summer physics starter jee 2028, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Class 10 equations of motion,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Keep summer work gently capped at roughly sixty to seventy-five minutes on weekday mornings alongside NCERT Class 11 Part 1 PDFs (ncert.nic.in). Read the descriptive explanations aloud—especially conceptual remarks on inertial reference frames and instantaneous rates—before attempting quantitative exercises.",
+        "Avoid opening advanced Olympiad banks or rushing Rotational Dynamics in May. Treat everyday observations—why a cricket ball curves, how elevators change apparent weight, why braking stops faster smoothly—as playground puzzles. Students arriving in Class 11 genuinely curious about how nature behaves grasp Laws of Motion effortlessly."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Limit Checks Early",
+          "detail": "Ask 'What if θ = 0° or 90°?' at the end of every projectile derivation to spot swapped sin/cos instantly."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "NCERT First Pass",
+          "detail": "Read solved NCERT illustrations carefully—their conceptual wording often inspires tricky JEE Main statement questions."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Keep Summer Restful",
+          "detail": "Balance gentle bridge mornings with sports, hobbies, and full eight-hour teenage sleep."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding summer physics starter jee 2028 for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Summer Physics Starter JEE 2028?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "How much calculus do I actually need before Class 11 Physics starts?",
+      "answer": "Just friendly introductory rules: derivatives of x^n, sin/cos, e^x, basic product/chain intuition, maxima-minima conditions, and simple definite integrals as signed areas. That covers virtually all of Class 11 Physics calculations cleanly."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Why should I learn Vectors before starting Kinematics or Force problems?",
+      "answer": "Because displacement, velocity, acceleration, force, momentum, and electric fields all act directionally in 2D and 3D space. Resolving vectors cleanly turns messy angled diagrams into straightforward algebra."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Can a Class 10 student start HC Verma Part 1 right away during summer break?",
+      "answer": "Only the early chapters—Units/Vectors and basic Kinematics—once simple calculus intuition clicks. Take it slowly and focus on the conceptual Objectives and early exercises rather than grinding every hard problem immediately."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What common mistake trips almost everyone in 1D Kinematics summer practice?",
+      "answer": "Applying v = u + at or s = ut + ½at² automatically even when acceleration varies with t or x, and confusing total distance traveled with net displacement when a body reverses direction midway."
     }
   ],
   "relatedLinks": [
@@ -304,6 +204,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

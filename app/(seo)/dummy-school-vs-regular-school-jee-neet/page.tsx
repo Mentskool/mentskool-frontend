@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC3Extensions } from "@/lib/seo/extensions/batchC3";
 
 export const metadata: Metadata = {
-  title: "Dummy School vs Regular School for JEE & NEET: CBSE 75% Attendance Rules & Strategy",
+  title: "Dummy School vs Regular School for JEE & NEET",
   description:
     "An objective, in-depth guide on Dummy (Non-Attending) vs Regular Schooling for JEE and NEET. Explore CBSE's strict 75% attendance audits, the 75% board eligibility criteria for IIT/NIT, daily schedules, and time management.",
-  keywords: [
-    "dummy school vs regular school",
-    "is dummy school good for jee",
-    "dummy school attendance rules cbse",
-    "cbse 75 percent attendance crackdown",
-    "can i crack jee with regular school",
-    "dummy school pros and cons neet",
-    "managing board exam with jee preparation",
-  ],
+  keywords: ["dummy school vs regular school", "is dummy school good for jee", "dummy school attendance rules cbse", "cbse 75 percent attendance crackdown", "can i crack jee with regular school", "dummy school pros and cons neet", "managing board exam with jee preparation"],
   alternates: {
     canonical: "https://mentskool.com/dummy-school-vs-regular-school-jee-neet",
   },

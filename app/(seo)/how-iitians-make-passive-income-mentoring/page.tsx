@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "How IITians & NITians Build Recurring Monthly Income Mentoring | Mentskool",
+  title: "How IITians & NITians Build Recurring Monthly Income Mentoring",
   description:
     "Learn how engineering rankers at IITs and NITs build predictable, recurring ₹20,000–₹45,000/month side income through lightweight 5-hour/week JEE cohorts on Mentskool.",
-  keywords: [
-    "passive income for IIT students",
-    "recurring monthly income college India",
-    "IITian mentorship income model",
-    "low effort side income for IITians",
-    "earn recurring money in BTech",
-  ],
+  keywords: ["passive income for IIT students", "recurring monthly income college India", "IITian mentorship income model", "low effort side income for IITians", "earn recurring money in BTech"],
   alternates: {
     canonical: "https://mentskool.com/how-iitians-make-passive-income-mentoring",
   },

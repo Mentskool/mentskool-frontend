@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Last 10 Years PYQs Biology Chapter-Wise Analysis: The Blueprint for 350+ Marks in Biology | Mentskool",
-  description: "Detailed chapter-wise frequency breakdown of 1,000+ NEET Biology questions from 2016 to 2026. Focus your revision on the units that deliver 80% of the exam",
-  keywords: ["neet last 10 years pyqs biology chapter wise", "neet biology 10-year pyq trends", "neet exam strategy guide", "neet 2027 preparation plan", "neet 1 on 1 mentor call", "neet topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-last-10-years-pyqs-biology-chapter-wise",
+  "title": "NEET Last 10 Years PYQs Biology Chapter-Wise Analysis",
+  "description": "Detailed chapter-wise frequency breakdown of 1,000+ NEET Biology questions from 2016 to 2026.",
+  "keywords": [
+    "neet last 10 years pyqs biology chapter wise",
+    "neet biology 10-year pyq trends",
+    "neet exam strategy guide",
+    "neet 2027 preparation plan",
+    "neet 1 on 1 mentor call",
+    "neet topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-last-10-years-pyqs-biology-chapter-wise"
   },
-  openGraph: {
-    title: "NEET Last 10 Years PYQs Biology Chapter-Wise Analysis: The Blueprint for 350+ Marks in Biology | Mentskool",
-    description: "Detailed chapter-wise frequency breakdown of 1,000+ NEET Biology questions from 2016 to 2026. Focus your revision on the units that deliver 80% of the exam",
-    url: "https://mentskool.com/neet-last-10-years-pyqs-biology-chapter-wise",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Last 10 Years PYQs Biology Chapter-Wise Analysis",
+    "description": "Detailed chapter-wise frequency breakdown of 1,000+ NEET Biology questions from 2016 to 2026.",
+    "url": "https://mentskool.com/neet-last-10-years-pyqs-biology-chapter-wise",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Blueprint for 350+ Marks in Biology",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Last 10 Years PYQs Biology Chapter-Wise Analysis: The Blueprint for 350+ Marks in Biology"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-last-10-years-pyqs-biology-chapter-wise",
   "breadcrumbLabel": "NEET Biology 10-Year PYQ Trends",
   "examFocus": "NEET",
-  "metaTitle": "NEET Last 10 Years PYQs Biology Chapter-Wise Analysis: The Blueprint for 350+ Marks in Biology | Mentskool",
-  "metaDescription": "Detailed chapter-wise frequency breakdown of 1,000+ NEET Biology questions from 2016 to 2026. Focus your revision on the units that deliver 80% of the exam",
+  "metaTitle": "NEET Last 10 Years PYQs Biology Chapter-Wise Analysis",
+  "metaDescription": "Detailed chapter-wise frequency breakdown of 1,000+ NEET Biology questions from 2016 to 2026.",
   "keywords": [
     "neet last 10 years pyqs biology chapter wise",
     "neet biology 10-year pyq trends",
@@ -47,235 +54,116 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The Blueprint for 350+ Marks in Biology",
   "heroDescription": "Detailed chapter-wise frequency breakdown of 1,000+ NEET Biology questions from 2016 to 2026. Focus your revision on the units that deliver 80% of the examination marks.",
   "serviceTitle": "1:1 NEET Biology 10-Year PYQ Trends Strategy & Guidance Call",
-  "serviceDescription": "Review your preparation and build a personalized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Detailed chapter-wise frequency breakdown of 1,000+ NEET Biology questions from 2016 to 2026. Focus your revision on the units that deliver 80% of the examination marks.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college cutoff"
+      "label": "NEET 2027 Biology",
+      "value": "90 Qs / 360",
+      "hint": "Compulsory, 180 min total exam"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "350+ Accuracy Bar",
+      "value": "88 / 90 Right",
+      "hint": "Max 2 wrong/blank across Bio"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Top 4 Units Share",
+      "value": "~62% Paper",
+      "hint": "Genetics, Biotech, Physio, Ecology"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Deleted Chapters",
+      "value": "6 Removed",
+      "hint": "Digestion, Transport, Mineral, etc."
     }
   ],
-  "overviewHeading": "Why Most Aspirants Struggle with NEET Biology 10-Year PYQ Trends",
-  "overviewIntro": "In coaching institutes across India, students preparing for neet biology 10-year pyq trends often get overwhelmed by massive formula booklets, confusing advice, and high-pressure test series. Top rankers crack genetics & evolution (18-20 qs), human physiology (12-14 qs), cell biology (8-10 qs), and ecology (10-12 qs) weightage tables not by solving 500 random problems, but by following a step-by-step method: identifying the exact question patterns NTA repeats, fixing silly calculation slips, and managing time efficiently. The comparison below shows how personal 1-on-1 mentorship gives you the exact blueprint you need.",
+  "overviewHeading": "Decoding a Decade of NEET Biology Weightage for the 350+/360 Target",
+  "overviewIntro": "Biology accounts for exactly half of NEET UG 2027 (90 compulsory questions, 360 marks, +4/-1, no optional Section B, 180 minutes total for PCB). Analysing 10 years of PYQs (2016–2026) proves something crucial: questions are NOT spread evenly across chapters. Genetics, Biotechnology, Human Physiology, and Ecology consistently pull around 55 to 60 questions between them. Equally vital, prune six chapters removed from current rationalised syllabi—Digestion & Absorption, Transport in Plants, Mineral Nutrition, Reproduction in Organisms, Food Production Enhancement, and Environmental Issues—after checking the latest PDF on neet.nta.nic.in.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Random Lecture Watching",
-      "detail": "Watching more video lectures rarely fixes mistakes. An AIIMS Doctor Mentor reviews your rough work to pinpoint whether slips in Class 11 & 12 NCERT Biology come from formula confusion, calculation errors, or rushing."
+      "title": "Genetics + Molecular Basis (~13–15 Qs)",
+      "detail": "DNA replication, lac operon, transcription, Mendelian ratios, linkage, and pedigree analysis dominate Zoology/Botany crossover."
     },
     {
-      "title": "Fixing the Real Obstacle",
-      "detail": "For most students, the hardest part is spending weeks reading heavy reference modules while skipping high-yield ncert chapters like ecology and biomolecules. Your mentor breaks this down into simple daily tasks so you know exactly what to study every morning."
+      "title": "Biotechnology Double Punch (~8–10 Qs)",
+      "detail": "Just two short chapters deliver 32–40 marks—pBR322 markers, PCR steps, gel electrophoresis, Bt cotton, and RNAi yield peak marks-per-page."
     },
     {
-      "title": "Smart Problem Solving",
-      "detail": "Instead of passively copying teacher solutions, you practice solving problems out loud with your mentor, building real exam-hall speed and confidence."
+      "title": "Cell & Biomolecules (~8–10 Qs)",
+      "detail": "Mitosis/meiosis chromosome-ploidy counts (2n vs 2C/4C), enzyme inhibition graphs, and organelle roles appear every single year."
     },
     {
-      "title": "Weekly Tracking & Accountability",
-      "detail": "Without regular check-ins, study schedules quickly fall apart. Your mentor tracks your daily study hours, mock scores, and question logs every week to ensure steady improvement."
+      "title": "Statement & Assertion-Reason Shift",
+      "detail": "Post-2022 papers lean heavily on exact NCERT wording, turning rushed 25-minute Bio attempts into careless -1 bleeds."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor reviews your recent test papers, formula sheets, and study habits to find the exact gaps in Class 11 & 12 NCERT Biology and Chapter-wise PYQ Solved Papers.",
-      "deliverables": [
-        "Itemized diagnostic review of NEET Biology 10-Year PYQ Trends",
-        "Identification of top 3 recurring error patterns",
-        "Custom daily timetable built around your most productive hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & PYQ Mastery",
-      "description": "Targeted practice of the most frequent question types in Genetics & Evolution (18-20 Qs), Human Physiology (12-14 Qs), Cell Biology (8-10 Qs), and Ecology (10-12 Qs) weightage tables using verified previous years' papers.",
-      "deliverables": [
-        "Mastery of high-frequency questions in Class 11 & 12 NCERT Biology and Chapter-wise PYQ Solved Papers",
-        "Setting up your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Full Exam Timing & Accuracy Surgery",
-      "description": "Practicing full-length exam papers under real NTA timing rules to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Cutting down silly calculation and reading mistakes",
-        "Hitting a smooth pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision & Exam-Day Strategy",
-      "description": "Locking down high-yield formulas, short notes, and calm exam-hall tactics to ensure you score at your maximum potential.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple calming techniques for handling tough question streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Shows only your total marks and rank without explaining why you lost marks.",
-      "mentskool1on1": "Reviews your rough paper line by line to identify why you slipped in Class 11 & 12 NCERT Biology."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "Rigid coaching batch schedule that leaves you behind if you get sick or have school exams.",
-      "mentskool1on1": "A completely flexible daily timetable built around your strengths and target score."
-    },
-    {
-      "aspect": "Doubt Solving",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute answer.",
-      "mentskool1on1": "Private 1-on-1 video call where your mentor walks you through the concept step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "No one checks whether you completed your daily homework or stayed on track.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Reality of NEET Biology 10-Year PYQ Trends in Competitive Exams",
-      "subheading": "What Actually Works vs What Coaching Institutes Promise",
+      "heading": "Tier-1 vs Tier-2 Chapter-Wise Frequency Map (2016–2026 Trends)",
+      "subheading": "Where the bulk of 1,000+ recent Biology questions actually originate",
       "paragraphs": [
-        "Preparing for NEET-UG is not about solving every complex reference book available in the market. In neet biology 10-year pyq trends, thousands of sincere students study 10 hours a day yet see their marks stagnate because they focus on the wrong things. They get bogged down in obscure formulas while NTA examiners repeatedly ask questions based on core concepts and standard PYQ patterns.",
-        "The main problem is that spending weeks reading heavy reference modules while skipping high-yield ncert chapters like ecology and biomolecules. When students get stuck on Class 11 & 12 NCERT Biology, they often panic and jump from one YouTube lecture to another without practicing questions on paper. In a timed examination where every single question counts toward your dream college, passive video watching will not build problem-solving speed. You need hands-on problem practice under real exam conditions.",
-        "This is where talking directly with an AIIMS Doctor Mentor makes an enormous difference. A mentor who recently cracked the exam with an AIR < 500 can look at your test paper, show you which questions you should have skipped, and help you lock in guaranteed marks with simple, repeatable rules."
+        "Tier 1 (aim for 100% line-by-line mastery, roughly 55–58 questions in a typical 90-Q paper): Molecular Basis of Inheritance (6–8 Qs — highest single chapter), Principles of Inheritance & Variation (5–7 Qs), Biotechnology Principles & Processes (5–6 Qs), Biotechnology Applications (3–4 Qs), Sexual Reproduction in Flowering Plants (4–5 Qs), Human Reproduction (4–5 Qs), Cell Cycle & Division (3–5 Qs), Biomolecules (3–4 Qs), Human Health & Disease (3–4 Qs), Biodiversity & Conservation + Ecosystem + Organisms & Populations (8–10 Qs combined), and Photosynthesis/Respiration/PGRs (7–9 Qs combined).",
+        "Tier 2 (20–24 questions, crisp high-accuracy tables): Breathing, Circulation, Excretion, Locomotion, Neural Control, Chemical Coordination (10–12 Qs across the six active Human Physiology chapters), Biological Classification + Plant/Animal Kingdom (8–10 Qs — focus on fungal classes, bryophyte/pteridophyte alternation, and phylum symmetry/coelom tables), Morphology + Anatomy of Flowering Plants (5–7 Qs), and Microbes in Human Welfare (2–3 Qs — easy match-the-column marks!). Keep Structural Organisation in Animals focused on Frog (plus cockroach/earthworm check against the current NTA syllabus PDF—do NOT ignore Frog!)."
       ],
       "keyTakeaways": [
         {
-          "title": "Focus on High-Frequency Question Models",
-          "detail": "Over 70% of NTA questions follow predictable patterns from past 5 years' papers."
+          "title": "Biotech ROI champion",
+          "detail": "Under 30 NCERT pages generate 8 to 10 questions every cycle—read both Biotech chapters five times before exams."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of video."
+          "title": "2n / 2C meiosis trap",
+          "detail": "In S-phase, DNA content doubles (2C → 4C) while chromosome number stays 2n—NTA tests this distinction relentlessly."
+        },
+        {
+          "title": "Deleted-chapter guard",
+          "detail": "Older 2016–2022 PYQ banks still print ~15–20% questions from deleted chapters; skip those IDs so mock scores reflect 2027 reality."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Scores",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "How to Convert 310/360 Into 350+/360 Inside 45 Minutes",
+      "subheading": "Eliminating the 'silly misread' leak that separates 610 from 660+",
       "paragraphs": [
-        "To master genetics & evolution (18-20 qs), human physiology (12-14 qs), cell biology (8-10 qs), and ecology (10-12 qs) weightage tables, you need a simple 3-part routine: Concept Check, Timed Sprints, and Mistake Logs. First, do a rapid concept check on Class 11 & 12 NCERT Biology. Write down the core formulas and boundary conditions on a single sheet without looking at your notes. If you can't write it from memory, you don't truly know it yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without looking at the answer key. If you cannot figure out the method within 60 seconds, circle the question, move on, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Moving from 310 to 350 in Biology rarely requires reading Trueman's or coaching extra modules; it requires fixing word-by-word misreads under clock pressure. Run the 'Underline Negations' habit on your question paper: circle words like NOT, INCORRECT, EXCEPT, ONLY, ALL, NEVER, and TRUE/FALSE with your pen BEFORE evaluating options A–D. On Assertion-Reason questions, read Statement A independently first (True/False?), cover A and read R independently (True/False?), and ONLY if both are True connect them mentally with the word 'BECAUSE' to verify causality.",
+        "Track your 10-year PYQ practice by building a 'Wrong-Line Ledger' keyed directly to NCERT page numbers: whenever you miss a PYQ, do NOT merely tick the right option—open that exact NCERT page, mark the missed word in red pencil, and write why the distractor fooled you. Finish all 90 Biology questions in 40 to 48 minutes (including bubbling OMR in blocks of 15–20, never saving all 90 bubbles for the final 10 minutes!) so Chemistry and Physics keep a full 130+ minutes."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you don't know the setup within 60 seconds, skip immediately. Never let one tough question steal time from easy ones."
+          "title": "OMR batch bubbling rule",
+          "detail": "Bubble every 20 Biology questions immediately—eliminates catastrophic row-shift mistakes and final-bell panic."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
-        }
-      ]
-    },
-    {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
-      "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you don't have a clear strategy. When taking NEET-UG, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve the standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle the longer questions if time permits. This ensures you never miss out on easy marks.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "NCERT figure captions",
+          "detail": "Read every italicised diagram caption, summary box, and scientist intro block; post-2022 NTA pulls multi-statement lines straight from margins."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking NEET-UG is about daily consistency, not pulling all-nighters. To master neet biology 10-year pyq trends while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your AIIMS Doctor Mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Mock error split",
+          "detail": "Classify every lost Bio mark as 'Memory Gap', 'Misread NOT/Incorrect', or 'Overthinking Outside NCERT'—fixing the last two adds 20–28 marks fast."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with NEET Biology 10-Year PYQ Trends?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in neet biology 10-year pyq trends, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "If I solve ONLY 2016–2026 NEET Biology PYQs plus NCERT, can I hit 350/360?",
+      "answer": "Yes—over 95% of recent Biology questions trace verbatim to NCERT Class 11 and 12 concepts, tables, and diagrams. Pair filtered active-syllabus PYQs (skipping removed chapters) with 6–8 active-recall reads of NCERT."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Should I still solve 2016–2022 questions from Digestion, Transport, and Environmental Issues?",
+      "answer": "No. Those chapters were dropped from rationalised NCERT and the current NTA syllabus. Filter them out of PYQ practice unless a future official notice on neet.nta.nic.in restores any topic."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Why did older guides talk about 100 Biology questions when NEET 2027 has 90?",
+      "answer": "From 2021–2024 NTA temporarily included an optional Section B (giving 100 Bio questions to attempt 90 in 200 minutes). Under the current pattern, NEET has 180 compulsory questions total (90 Bio, 45 Chem, 45 Phys) in 180 minutes with no optional Section B."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Which Biology chapter takes the longest to master relative to its marks?",
+      "answer": "Animal Kingdom and Plant Kingdom hold dense example lists, yet still contribute 5–7 Qs reliably. Study them via comparative feature tables (coelom, symmetry, segmentation, life-cycle dominance) rather than reading long paragraphs linearly."
     }
   ],
   "relatedLinks": [
@@ -290,6 +178,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Free 1:1 Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

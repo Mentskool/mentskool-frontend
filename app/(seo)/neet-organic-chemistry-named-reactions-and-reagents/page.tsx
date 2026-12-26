@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Organic Chemistry Named Reactions & Reagents: Complete Reaction Conversion Roadmaps from Aldehydes to Amines | Mentskool",
-  description: "Stop memorizing random reactions from bulky guides. Master the exact 45 NCERT named reactions and oxidizing/reducing reagents tested in NEET-UG with 1-page",
-  keywords: ["neet organic chemistry named reactions reagents", "neet organic chemistry named reactions reagents 2027", "neet organic chemistry named reactions and reagents", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-organic-chemistry-named-reactions-and-reagents",
-  },
-  openGraph: {
-    title: "NEET Organic Chemistry Named Reactions & Reagents: Complete Reaction Conversion Roadmaps from Aldehydes to Amines | Mentskool",
-    description: "Stop memorizing random reactions from bulky guides. Master the exact 45 NCERT named reactions and oxidizing/reducing reagents tested in NEET-UG with 1-page",
-    url: "https://mentskool.com/neet-organic-chemistry-named-reactions-and-reagents",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET Organic Named Reactions & Reagents",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-organic-chemistry-named-reactions-and-reagents",
-  "breadcrumbLabel": "NEET Organic Reactions & Reagents",
-  "examFocus": "NEET",
-  "metaTitle": "NEET Organic Chemistry Named Reactions & Reagents: Complete Reaction Conversion Roadmaps from Aldehydes to Amines | Mentskool",
-  "metaDescription": "Stop memorizing random reactions from bulky guides. Master the exact 45 NCERT named reactions and oxidizing/reducing reagents tested in NEET-UG with 1-page",
+  "title": "NEET Organic Chemistry Named Reactions & Reagents",
+  "description": "Master all NCERT Class 12 named reactions and reagent selectivity for NEET—Aldol, Cannizzaro, Reimer-Tiemann, Sandmeyer, Hoffmann, and key lab tests.",
   "keywords": [
     "neet organic chemistry named reactions reagents",
     "neet organic chemistry named reactions reagents 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "All 45 NCERT Reactions \u2022 Flowcharts",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-organic-chemistry-named-reactions-and-reagents"
+  },
+  "openGraph": {
+    "title": "NEET Organic Chemistry Named Reactions & Reagents",
+    "description": "Master all NCERT Class 12 named reactions and reagent selectivity for NEET—Aldol, Cannizzaro, Reimer-Tiemann, Sandmeyer, Hoffmann, and key lab tests.",
+    "url": "https://mentskool.com/neet-organic-chemistry-named-reactions-and-reagents",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Organic Chemistry Named Reactions & Reagents: Complete Reaction Conversion Roadmaps from Aldehydes to Amines"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-organic-chemistry-named-reactions-and-reagents",
+  "breadcrumbLabel": "NEET Organic Reactions & Reagents",
+  "examFocus": "NEET",
+  "metaTitle": "NEET Organic Chemistry Named Reactions & Reagents",
+  "metaDescription": "Master all NCERT Class 12 named reactions and reagent selectivity for NEET—Aldol, Cannizzaro, Reimer-Tiemann, Sandmeyer, Hoffmann, and key lab tests.",
+  "keywords": [
+    "neet organic chemistry named reactions reagents",
+    "neet organic chemistry named reactions reagents 2027",
+    "neet organic chemistry named reactions and reagents",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "All 45 NCERT Reactions • Flowcharts",
   "h1Prefix": "NEET Organic Chemistry Named Reactions & Reagents:",
   "h1Highlight": "Complete Reaction Conversion Roadmaps from Aldehydes to Amines",
   "heroDescription": "Stop memorizing random reactions from bulky guides. Master the exact 45 NCERT named reactions and oxidizing/reducing reagents tested in NEET-UG with 1-page visual flowcharts.",
   "serviceTitle": "1:1 Organic Chemistry Reaction Flowchart Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Stop memorizing random reactions from bulky guides. Master the exact 45 NCERT named reactions and oxidizing/reducing reagents tested in NEET-UG with 1-page visual flowcharts.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Core Reactions",
+      "value": "~35–45 NCERT",
+      "hint": "Class 12 Ch. 6–9 reaction backbone"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Exam Speed Target",
+      "value": "30–40 sec / Q",
+      "hint": "Recognise reagent + test colour"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Top Distinguishing Lab",
+      "value": "5 Classic Tests",
+      "hint": "Tollens, Fehling, Iodoform, Hinsberg, Lucas"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Direct Weightage",
+      "value": "9–11 Qs",
+      "hint": "36–44 marks in NEET Chemistry"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET Organic Named Reactions & Reagents",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet organic named reactions & reagents are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet organic named reactions & reagents requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Class 12 Named Reactions From Haloalkanes to Amines Without Textbook Clutter",
+  "overviewIntro": "While Class 11 sets the electronic rules, Class 12 Organic supplies the lion's share of NEET's named reactions, functional-group conversions, and lab distinguishing tests. Trying to cram 150 coaching reactions backfires inside a 180-minute exam where every answer must surface strictly from NCERT. Group the core Class 12 named reactions by what they do to the carbon skeleton—carbon-chain builders, carbon-chain shortenings, carbonyl reductions, and aromatic nitrogen swaps.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET Organic Named Reactions & Reagents."
+      "title": "Reimer-Tiemann vs Kolbe's Schmitt",
+      "detail": "Phenol + CHCl₃/NaOH → salicylaldehyde (via :CCl₂ carbene); Phenol + NaOH/CO₂ (high P) → salicylic acid (aspirin precursor)."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET Organic Named Reactions & Reagents is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Aldol vs Cannizzaro Gatekeeper",
+      "detail": "Check α-hydrogen immediately: α-H present + dil. NaOH → Aldol (β-hydroxy carbonyl); NO α-H + conc. NaOH → Cannizzaro disproportionation."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Amine Chain-Drop Trio",
+      "detail": "Hoffmann Bromamide (Br₂/NaOH) chops 1 carbon from amide to 1° amine; Gabriel Phthalimide makes pure aliphatic 1° amines ONLY (no aniline!)."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Reduction Pair Selectivity",
+      "detail": "Clemmensen (Zn-Hg/HCl) suits base-sensitive molecules; Wolff-Kishner (NH₂NH₂/KOH, glycol) suits acid-sensitive molecules—both turn C=O to CH₂."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET Organic Named Reactions & Reagents.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET Organic Named Reactions & Reagents",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET Organic Named Reactions & Reagents without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Subject Strategy",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET Organic Named Reactions & Reagents."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET Organic Named Reactions & Reagents: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Haloalkanes, Alcohols, Phenols & Carbonyl Named Reactions Grouped by Action",
+      "subheading": "Instant reagent-to-product triggers tested across NEET 2018–2026",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet organic named reactions & reagents, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Haloalkanes & Phenols: Finkelstein swaps Cl/Br for I using NaI in dry acetone (SN2); Swarts builds fluoroalkanes using AgF/Hg₂F₂/CoF₂/SbF₃. Williamson ether synthesis (R-O⁻Na⁺ + R'-X) works ONLY cleanly when the ALKYL HALIDE R'-X is 1°—never react 3° alkyl halide with alkoxide, or E2 elimination takes over and makes an alkene! (Remember to make tert-butyl methyl ether from sodium tert-butoxide + CH₃Br, NOT sodium methoxide + tert-butyl bromide.) On phenol, Reimer-Tiemann inserts −CHO ortho via dichlorocarbene (:CCl₂); Kolbe introduces −COOH ortho; Br₂/H₂O forms white 2,4,6-tribromophenol whereas Br₂/CS₂ (low polarity) isolates mono-bromophenol.",
+        "Aldehydes, Ketones & Acids: For partial reduction to aldehydes, link Rosenmund (R-COCl + H₂/Pd-BaSO₄), Stephen (R-CN + SnCl₂/HCl then H₃O⁺), Etard (toluene + CrO₂Cl₂/CS₂ → benzaldehyde), and Gattermann-Koch (benzene + CO/HCl + anhy. AlCl₃/CuCl → benzaldehyde). For carbonyl condensation, Aldol joins two α-H carbonyls (forming α,β-unsaturated carbonyl upon heating); Cannizzaro disproportionates HCHO, Ph-CHO, or (CH₃)₃C-CHO into one alcohol + one acid salt. For carboxylic acids, Hell-Volhard-Zelinsky (X₂/red P, then H₂O) halogenates strictly at the α-carbon."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Williamson 3° ether trap",
+          "detail": "Always place the bulky tertiary group on the alkoxide (O⁻Na⁺) and the methyl/1° group on the halide (R-X)."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet organic named reactions & reagents until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Iodoform positive checklist",
+          "detail": "Requires CH₃CO− group (methyl ketone, ethanal) OR CH₃CH(OH)− (ethanol, 2-propanol, 2-butanol); gives yellow CHI₃ precipitate with I₂/NaOH."
         },
         {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Fehling blind spot",
+          "detail": "Tollens oxidises BOTH aliphatic and aromatic aldehydes (Ag mirror); Fehling's reagent fails on benzaldehyde (no red Cu₂O)!"
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Amines, Diazonium & The Five Lab Distinguishing Tests NEET Loves",
+      "subheading": "Master every precipitation, solubility, and foul-smell test in one glance",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet organic named reactions & reagents requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Amines & Diazonium: Hoffmann Bromamide (R-CONH₂ + Br₂/4NaOH) drops one carbon cleanly (step-down tool!). Gabriel Phthalimide cannot synthesise aniline because aryl halides resist SN2 nucleophilic substitution. Carbylamine (isocyanide) test (CHCl₃ + alc. KOH, Δ) fires ONLY for primary (1°) amines—both aliphatic and aromatic—emitting a foul-smelling isocyanide (R-NC), separating 1° from 2° and 3°. Hinsberg's reagent (benzenesulphonyl chloride, C₆H₅SO₂Cl) distinguishes all three: 1° gives a precipitate SOLUBLE in aqueous KOH; 2° gives a precipitate INSOLUBLE in KOH; 3° shows NO reaction.",
+        "Aromatic Diazonium Salts (Ar-N₂⁺Cl⁻, kept at 0–5°C): Remember Sandmeyer (Cu₂Cl₂/HCl → ArCl, Cu₂Br₂/HBr → ArBr, CuCN/KCN → ArCN), Gattermann (Cu powder/HCl or HBr), Balz-Schiemann (HBF₄, Δ → ArF), KI shake (→ ArI, no Cu needed!), warm H₂O (→ phenol), H₃PO₂/H₂O or CH₃CH₂OH (→ benzene, reductive deamination!), and coupling at pH 9–10 with phenol (orange dye) or pH 4–5 with aniline (yellow dye). Finish with Lucas test (anhy. ZnCl₂/conc. HCl) for alcohols: 3° turbidity immediately, 2° in ~5 minutes, 1° only on heating."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Nitrobenzene → Aniline reagent",
+          "detail": "Sn/HCl or Fe/HCl reduces −NO₂; Fe/HCl is preferred industrially because FeCl₂ hydrolyses to regenerate HCl."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
+          "title": "Diazonium temperature rule",
+          "detail": "Above 5°C (278 K), aliphatic and aromatic diazonium salts hydrolyse rapidly to alcohol/phenol + N₂ gas."
         },
         {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
-        }
-      ]
-    },
-    {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
-      "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet organic named reactions & reagents, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Step-up vs Step-down pair",
+          "detail": "KCN/H₂O adds +1 carbon; Hoffmann Bromamide and soda-lime decarboxylation subtract −1 carbon."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET Organic Named Reactions & Reagents."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET Organic Named Reactions & Reagents?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET Organic Named Reactions & Reagents, and builds a personalized daily timetable."
+      "question": "Does Fehling's test work on acetophenone or benzaldehyde?",
+      "answer": "No to both. Acetophenone is a ketone (fails both Tollens and Fehling, passes Iodoform), and benzaldehyde is an aromatic aldehyde (passes Tollens silver mirror, fails Fehling red Cu₂O precipitate)."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Why does direct nitration of aniline produce 47% meta-nitroaniline despite −NH₂ being ortho/para-directing?",
+      "answer": "In strong acidic nitration medium (HNO₃/H₂SO₄), aniline protonates into the anilinium ion (−NH₃⁺), which is strongly deactivating and meta-directing. To isolate clean p-nitroaniline, protect −NH₂ via acetylation (acetic anhydride/pyridine) first."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Can I skip the mechanisms of all 40 named reactions in NEET?",
+      "answer": "Skip obscure side-steps, NOT key intermediates! Know the exact intermediate species for Reimer-Tiemann (dichlorocarbene), Hoffmann Bromamide (isocyanate), Aldol (enolate), and Cannizzaro (hydride transfer) because NTA tests those in statement questions."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "How fast can I revise all Class 12 named reactions during the final month?",
+      "answer": "Split them into two A3 sheets—Sheet 1 for Haloalkanes/Phenols/Carbonyls, Sheet 2 for Acids/Amines/Diazonium/Lab Tests. Run a 20-minute blank-product sprint every weekend covering the right half of each arrow."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,15 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

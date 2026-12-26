@@ -26,18 +26,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC3Extensions } from "@/lib/seo/extensions/batchC3";
 
 export const metadata: Metadata = {
-  title: "NEET Mock Test Analysis with AIIMS Doctor Mentor — 500 to 650+ Score Guide",
+  title: "NEET Mock Test Analysis with AIIMS Doctor Mentor",
   description:
     "Stuck between 480 and 560 in NEET mock tests? Learn how AIIMS New Delhi toppers analyze test errors, prevent negative marks, avoid OMR bubble shifting, and engineer a 650+ score with 1-on-1 medical mentorship.",
-  keywords: [
-    "NEET mock test analysis",
-    "how to analyze NEET mock tests",
-    "stop negative marks in NEET",
-    "NEET score stuck at 500",
-    "NEET OMR bubble shifting errors",
-    "NEET time management strategy",
-    "AIIMS doctor mock test analysis",
-  ],
+  keywords: ["NEET mock test analysis", "how to analyze NEET mock tests", "stop negative marks in NEET", "NEET score stuck at 500", "NEET OMR bubble shifting errors", "NEET time management strategy", "AIIMS doctor mock test analysis"],
   alternates: {
     canonical: "https://mentskool.com/neet-mock-test-analysis",
   },
@@ -65,7 +57,7 @@ const neetMockFaqs: FaqItem[] = [
       "Because 520 marks means you know approximately 75% of the theory, but you are losing 40 to 60 marks due to careless execution: misreading 'NOT correct' in Biology, calculation slips in Physical Chemistry, and time panic in Physics. Moving from 520 to 650+ does not require reading 5 new books; it requires a disciplined mistake audit that stops negative marking leaks.",
   },
   {
-    question: "What is the optimal subject time budget during the 3-hour 20-minute NEET exam?",
+    question: "What is the optimal subject time budget during the 3-hour (180-minute) NEET exam?",
     answer:
       "Our AIIMS mentors enforce the Gold Standard Time Budget: 1) Biology (Botany + Zoology, 90 Qs): 40 to 45 minutes; 2) Chemistry (45 Qs): 45 to 50 minutes; 3) Physics (45 Qs): 60 to 70 minutes; 4) Buffer for OMR Bubbling & Re-checking: 25 to 30 minutes. Finishing Biology under 45 minutes creates the psychological calm necessary to solve Physics without rushing.",
   },
@@ -224,7 +216,7 @@ export default function NeetMockTestAnalysisPage() {
           <section className="my-16 bg-gradient-to-br from-slate-900/80 to-slate-900/40 border border-slate-800 rounded-3xl p-8 sm:p-12">
             <div className="max-w-3xl mb-8">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
-                The Gold Standard NEET Time Allocation (3 Hours 20 Mins)
+                The Gold Standard NEET Time Allocation (3 Hours / 180 Mins)
               </h2>
               <p className="text-slate-300 text-sm mt-2">
                 How AIIMS doctors allocate minutes inside the exam hall to score 680+ without panic.

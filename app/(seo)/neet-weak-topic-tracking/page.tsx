@@ -26,17 +26,10 @@ import { batchB1Extensions } from "@/lib/seo/extensions/batchB1";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "NEET Weak Topic Tracking & Improvement — Medical Remediation with Doctors",
+  title: "NEET Weak Topic Tracking & Improvement",
   description:
     "Struggling with Plant Morphology exceptions, Ionic Equilibrium calculations, or Rotational Physics? Discover how AIIMS doctors diagnose, isolate, and repair weak NEET topics using surgical active recall.",
-  keywords: [
-    "NEET weak topic tracking",
-    "how to improve weak chapters in NEET",
-    "NEET physics weak topic remedy",
-    "botany weak topics NEET",
-    "improve weak areas NEET UG with mentor",
-    "AIIMS mentor for weak students",
-  ],
+  keywords: ["NEET weak topic tracking", "how to improve weak chapters in NEET", "NEET physics weak topic remedy", "botany weak topics NEET", "improve weak areas NEET UG with mentor", "AIIMS mentor for weak students"],
   alternates: {
     canonical: "https://mentskool.com/neet-weak-topic-tracking",
   },
