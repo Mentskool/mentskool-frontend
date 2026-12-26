@@ -6,281 +6,162 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main Admit Card Errors & Mismatches: How to Fix Name, Date of Birth, Signature & Photo Errors with NTA | Mentskool",
-  description: "Found a spelling error or blur photo on your hall ticket? Learn the exact NTA helpline protocol, affidavit guidelines, and exam day verification proofs to ",
-  keywords: ["jee main admit card errors name dob photo fix", "jee main admit card errors name dob photo fix 2027", "jee main admit card errors name dob photo fix", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-admit-card-errors-name-dob-photo-fix",
+  "title": "JEE Main Admit Card Errors & Mismatches",
+  "description": "Fix JEE Main admit card errors fast: name typos, DOB mismatches, blurry photos, wrong shifts, NTA helpline escalation, and exam-day proof checklist.",
+  "keywords": [
+    "jee main admit card errors name dob photo fix",
+    "jee main admit card errors name dob photo fix 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-admit-card-errors-name-dob-photo-fix"
   },
-  openGraph: {
-    title: "JEE Main Admit Card Errors & Mismatches: How to Fix Name, Date of Birth, Signature & Photo Errors with NTA | Mentskool",
-    description: "Found a spelling error or blur photo on your hall ticket? Learn the exact NTA helpline protocol, affidavit guidelines, and exam day verification proofs to ",
-    url: "https://mentskool.com/jee-main-admit-card-errors-name-dob-photo-fix",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main Admit Card Errors & Mismatches",
+    "description": "Fix JEE Main admit card errors fast: name typos, DOB mismatches, blurry photos, wrong shifts, NTA helpline escalation, and exam-day proof checklist.",
+    "url": "https://mentskool.com/jee-main-admit-card-errors-name-dob-photo-fix",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Fix JEE Main Admit Card Errors",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main Admit Card Errors & Mismatches: How to Fix Name, Date of Birth, Signature & Photo Errors with NTA"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-admit-card-errors-name-dob-photo-fix",
   "breadcrumbLabel": "Fix JEE Admit Card Errors",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Admit Card Errors & Mismatches: How to Fix Name, Date of Birth, Signature & Photo Errors with NTA | Mentskool",
-  "metaDescription": "Found a spelling error or blur photo on your hall ticket? Learn the exact NTA helpline protocol, affidavit guidelines, and exam day verification proofs to ",
+  "metaTitle": "JEE Main Admit Card Errors & Mismatches",
+  "metaDescription": "Fix JEE Main admit card errors fast: name typos, DOB mismatches, blurry photos, wrong shifts, NTA helpline escalation, and exam-day proof checklist.",
   "keywords": [
     "jee main admit card errors name dob photo fix",
     "jee main admit card errors name dob photo fix 2027",
-    "jee main admit card errors name dob photo fix",
     "1 on 1 jee mentorship call",
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "NTA Helpline Protocol \u2022 Exam Day Clearance",
+  "badgeText": "NTA Helpline Protocol • Exam Day Clearance",
   "h1Prefix": "JEE Main Admit Card Errors & Mismatches:",
   "h1Highlight": "How to Fix Name, Date of Birth, Signature & Photo Errors with NTA",
   "heroDescription": "Found a spelling error or blur photo on your hall ticket? Learn the exact NTA helpline protocol, affidavit guidelines, and exam day verification proofs to avoid being turned away.",
   "serviceTitle": "1:1 Admit Card Discrepancy & Exam Protocol Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Found a spelling error or blur photo on your hall ticket? Learn the exact NTA helpline protocol, affidavit guidelines, and exam day verification proofs to avoid being turned away.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "S1 Hall Ticket",
+      "value": "Jan 13",
+      "hint": "2027 — inspect every line immediately"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "First Exam Slot",
+      "value": "Jan 20",
+      "hint": "7-day window to escalate issues"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Official Help",
+      "value": "NTA Portal",
+      "hint": "jeemain.nta.nic.in & nta.ac.in"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Safe Fallback",
+      "value": "Originals",
+      "hint": "Bring Class 10 cert + Govt Photo ID"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Fix JEE Main Admit Card Errors",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting fix jee main admit card errors are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering fix jee main admit card errors requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Triage Protocol When Your Hall Ticket Shows a Mismatch",
+  "overviewIntro": "Catching a typo on January 13, 2027 beats discovering it at the center gate at 8:05 AM on January 20. Because admit card text pulls automatically from your submitted form, triage distinguishes harmless clerical glitches from severe identity blockers that require immediate NTA escalation.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Fix JEE Main Admit Card Errors."
+      "title": "Inspect All Five Critical Blocks",
+      "detail": "Verify candidate name, parents' names, Date of Birth, photograph/signature legibility, and assigned paper medium/PwD flag the hour you download."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Fix JEE Main Admit Card Errors is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Blurry Photos Trigger Gate Holds",
+      "detail": "A distorted image, blank box, or swapped signature poses the highest risk of center rejection—escalate immediately via NTA helpline and email."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Still Sit for Your Exam If Unresolved",
+      "detail": "NTA rules generally instruct candidates whose tickets contain minor errors to appear in the allotted shift carrying original identity proof while escalation proceeds."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Never Forge or Photoshop the PDF",
+      "detail": "Altering any character on a downloaded hall ticket constitutes unfair means and leads to permanent debarment."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Fix JEE Main Admit Card Errors.",
-      "deliverables": [
-        "Itemized diagnostic report for Fix JEE Main Admit Card Errors",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Fix JEE Main Admit Card Errors without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Exam Day Protocol",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Fix JEE Main Admit Card Errors."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Fix JEE Main Admit Card Errors: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Severity Matrix: Minor Typos vs Center-Entry Blockers",
+      "subheading": "Knowing which glitches stay calm vs which demand urgent tickets",
       "paragraphs": [
-        "When students and parents face challenges surrounding fix jee main admit card errors, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Tier 1 (High Urgency) covers a blank or wrong candidate photograph, missing signature, completely swapped gender/category blocking fee/scribes, incorrect paper (B.Arch assigned instead of B.E./B.Tech), wrong question-paper medium, or absent PwD/extra-time annotation. These affect live test delivery and biometric check-in, so raise an official complaint the exact same day.",
+        "Tier 2 (Moderate / Fixable Later) includes minor single-letter name misspellings, dropped middle initials, transposed father's name spellings, or slightly shifted house numbers. Security desks normally clear Tier 2 cases after matching your physical Aadhaar/Passport and Class 10 marksheet, though you should still log an email trail with NTA so counseling paperwork aligns smoothly afterward."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Screenshot Your Confirmation Page Side-by-Side",
+          "detail": "Compare your admit card directly against the original submitted PDF to verify whether the error happened during your entry or NTA rendering."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix fix jee main admit card errors until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Separate Shift Change Requests",
+          "detail": "NTA does not grant voluntary center or shift swaps unless you hold an official clash such as verified board practicals or administrative fault."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "How to Escalate Properly to the NTA Helpdesk",
+      "subheading": "Documenting every step for fast verification",
       "paragraphs": [
-        "Achieving a decisive breakthrough in fix jee main admit card errors requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Check the live contact numbers and official helpdesk email listed strictly on jeemain.nta.nic.in and nta.ac.in—never trust random helpline numbers posted in YouTube comments or forwarded PDFs. Submit a crisp, factual message including your Application Number, Roll Number, allotted Exam Date/Shift, exact erroneous field, and requested correct value.",
+        "Attach clear scans of your Confirmation Page, the defective Admit Card PDF, Class 10 passing certificate, and government photo ID showing correct details. Call during standard weekday office hours (roughly 10:00 AM–5:00 PM IST) and record your complaint ticket number plus date/time of email dispatch."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Print the Email Trail for Exam Morning",
+          "detail": "Showing the center superintendent a dated escalation email proves good-faith disclosure before you arrived."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Avoid Spamming Multiple Threads",
+          "detail": "One well-documented email containing all attachments resolves faster than ten fragmented one-line messages."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Backup Verification Kit to Carry to the Gate",
+      "subheading": "Preventing last-minute delays at biometric clearance",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to fix jee main admit card errors, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "If your ticket still displays a mismatch 48 hours before January 20–28, arrive 15–20 minutes earlier than standard reporting time and carry an organized plastic sleeve containing: original Aadhaar/Passport/Driving License, original Class 10 certificate (for DOB/parent spelling cross-check), two fresh passport-size photos matching your confirmation upload, and your printed NTA complaint receipt.",
+        "In rare cases of serious name mismatch across records (such as Aadhaar vs board sheet), a notarized simple affidavit signed by a parent/candidate explaining that both spellings belong to the same individual can reassure skeptical invigilators—though official NTA resolution remains primary for final JoSAA counseling."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Fix JEE Main Admit Card Errors."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Fix JEE Main Admit Card Errors?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Fix JEE Main Admit Card Errors, and builds a personalized daily timetable."
+      "question": "If my admit card prints a blank or pixelated photo, should I skip the January exam?",
+      "answer": "Never skip your shift. Email NTA immediately, bring your physical Confirmation Page showing the original photo, two fresh identical passport prints, and original photo ID, and report early to the Center Superintendent."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Will NTA reissue a corrected admit card PDF before Session 1?",
+      "answer": "When a verified portal rendering error or approved identity fix is accepted, NTA updates the downloadable link—keep checking jeemain.nta.nic.in up to exam eve. Minor form typos often wait until post-exam records updates."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Does a typo in my address block me from entering the test center?",
+      "answer": "No. Invigilators check photo identity, name, Date of Birth, and roll number barcode rather than verifying street/PIN codes."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Can I fix a Date of Birth mismatch during JEE Main Session 2 instead?",
+      "answer": "Monitor the official Session 2 correction notice (Feb 8–10, 2027) and inform NTA's helpdesk right away—because DOB mismatches directly affect JoSAA document verification and admission eligibility."
     }
   ],
   "relatedLinks": [
@@ -301,8 +182,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
     }
   ]
 };

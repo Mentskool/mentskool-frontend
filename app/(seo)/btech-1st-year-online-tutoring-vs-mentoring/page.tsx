@@ -6,14 +6,14 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Online Tutoring vs Mentoring for 1st Year B.Tech Students: Which Pays More? | Mentskool",
+  title: "Online Tutoring vs Mentoring for 1st Year B.Tech Students",
   description: "Comparing online tuition with 1-on-1 strategic mentorship for engineering undergrads. Why mentorship offers 3x higher hourly earnings with zero lesson planning.",
   keywords: ["btech 1st year online tutoring vs mentoring", "online tutoring vs mentoring for college students", "how engineering students earn money online", "best side income for 1st year btech", "part time jobs for engineering college students", "high paying college side gigs india"],
   alternates: {
     canonical: "https://mentskool.com/btech-1st-year-online-tutoring-vs-mentoring",
   },
   openGraph: {
-    title: "Online Tutoring vs Mentoring for 1st Year B.Tech Students: Which Pays More? | Mentskool",
+    title: "Online Tutoring vs Mentoring for 1st Year B.Tech Students: Which Pays More?",
     description: "Comparing online tuition with 1-on-1 strategic mentorship for engineering undergrads. Why mentorship offers 3x higher hourly earnings with zero lesson planning.",
     url: "https://mentskool.com/btech-1st-year-online-tutoring-vs-mentoring",
     siteName: "Mentskool",
@@ -32,7 +32,7 @@ const config: MentorGuidePageConfig = {
   "slug": "btech-1st-year-online-tutoring-vs-mentoring",
   "breadcrumbLabel": "Tutoring vs Mentoring for B.Tech Students",
   "audience": "BOTH",
-  "metaTitle": "Online Tutoring vs Mentoring for 1st Year B.Tech Students: Which Pays More? | Mentskool",
+  "metaTitle": "Online Tutoring vs Mentoring for 1st Year B.Tech Students: Which Pays More?",
   "metaDescription": "Comparing online tuition with 1-on-1 strategic mentorship for engineering undergrads. Why mentorship offers 3x higher hourly earnings with zero lesson planning.",
   "keywords": [
     "btech 1st year online tutoring vs mentoring",

@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Overcoming JEE Mechanics Phobia: 5-Step Problem Solving Protocol | Mentskool",
-  description: "Cure your fear of Class 11 Physics mechanics for JEE 2027. Master Free Body Diagrams, rotational dynamics, and conservation laws with an IITian problem-solving method.",
-  keywords: ["jee mechanics phobia", "how to solve mechanics problems jee", "rotational motion fear jee", "free body diagram rules jee physics", "class 11 physics mechanics strategy", "best way to learn mechanics for jee"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-mechanics-phobia-and-problem-solving-blueprint",
+  "title": "Overcoming JEE Mechanics Phobia",
+  "description": "Beat fear of Class 11 JEE Mechanics with a 5-step visual method covering isolated Free Body Diagrams, constraints, conservation laws, and torque.",
+  "keywords": [
+    "jee mechanics phobia",
+    "how to solve mechanics problems jee",
+    "rotational motion fear jee",
+    "free body diagram rules jee physics",
+    "class 11 physics mechanics strategy",
+    "best way to learn mechanics for jee"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-mechanics-phobia-and-problem-solving-blueprint"
   },
-  openGraph: {
-    title: "Overcoming JEE Mechanics Phobia: 5-Step Problem Solving Protocol | Mentskool",
-    description: "Cure your fear of Class 11 Physics mechanics for JEE 2027. Master Free Body Diagrams, rotational dynamics, and conservation laws with an IITian problem-solving method.",
-    url: "https://mentskool.com/jee-mechanics-phobia-and-problem-solving-blueprint",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Overcoming JEE Mechanics Phobia",
+    "description": "Beat fear of Class 11 JEE Mechanics with a 5-step visual method covering isolated Free Body Diagrams, constraints, conservation laws, and torque.",
+    "url": "https://mentskool.com/jee-mechanics-phobia-and-problem-solving-blueprint",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 5-Step Problem Deconstruction Protocol",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Overcoming Mechanics Phobia in JEE: The 5-Step Problem Deconstruction Protocol"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-mechanics-phobia-and-problem-solving-blueprint",
   "breadcrumbLabel": "JEE Mechanics Phobia Cure",
   "examFocus": "JEE",
-  "metaTitle": "Overcoming JEE Mechanics Phobia: 5-Step Problem Solving Protocol | Mentskool",
-  "metaDescription": "Cure your fear of Class 11 Physics mechanics for JEE 2027. Master Free Body Diagrams, rotational dynamics, and conservation laws with an IITian problem-solving method.",
+  "metaTitle": "Overcoming JEE Mechanics Phobia",
+  "metaDescription": "Beat fear of Class 11 JEE Mechanics with a 5-step visual method covering isolated Free Body Diagrams, constraints, conservation laws, and torque.",
   "keywords": [
     "jee mechanics phobia",
     "how to solve mechanics problems jee",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Have an IIT ranker watch you solve 3 tough mechanics problems live, diagnose your visualization flaws, and teach you how to write zero-error constraint and torque equations.",
   "quickStats": [
     {
-      "label": "Syllabus Weightage",
-      "value": "25% - 30%",
-      "hint": "Direct & linked in Class 12"
+      "label": "Workflow",
+      "value": "5 Steps",
+      "hint": "Repeatable visual deconstruction"
     },
     {
-      "label": "FBD Accuracy Goal",
-      "value": "100%",
-      "hint": "Before writing any equation"
+      "label": "Core Pillars",
+      "value": "4 Laws",
+      "hint": "Newton, Energy, Momentum, Angular L"
     },
     {
-      "label": "Problem Volume",
-      "value": "200 Curated Qs",
-      "hint": "HCV + JEE Main/Adv PYQs"
+      "label": "Syllabus Yield",
+      "value": "25–30%",
+      "hint": "Foundation for electrostatics & SHM too"
     },
     {
-      "label": "Time per Question",
-      "value": "4.5 Mins",
-      "hint": "Down from 12 mins"
+      "label": "Daily Drill",
+      "value": "8 Probs",
+      "hint": "Deeply analyzed beats 40 rushed"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Mechanics Phobia Cure",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with jee mechanics phobia cure are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that systematic breakdown of physics problem-solving: from vector sketching and coordinate choice to conservation equations requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "First-Principles Mechanics Deconstruction",
+  "overviewIntro": "Mechanics scares thousands of bright JEE aspirants not because the math is hard, but because coaching solutions jump straight to compact shortcut equations without revealing how to pick a system boundary. Once you replace formula memorization with a disciplined five-step visual habit—system isolation, axes, clean Free Body Diagram, constraint check, and conservation filter—even multi-block rotational setups become orderly.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Vector cross and dot products stem from concept failure or calculation slips."
+      "title": "Isolate Before Writing Equations",
+      "detail": "Sketch each body separately in open white space; never cram tension arrows and friction forces directly onto the crowded exam figure."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is jumping straight to plugging numbers into formulas without drawing clear visual free body diagrams. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Choose Coordinate Axes Strategically",
+      "detail": "Align the x-axis strictly along the known direction of acceleration so you decompose forces into fewer trigonometric terms."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Check Conservation Before F = ma",
+      "detail": "Whenever a prompt compares initial and final states without asking for acceleration, test Work-Energy or Momentum first."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Link Mechanics to Later Units",
+      "detail": "Energy, torque, and constraint fluency directly powers Electrostatics, SHM, Magnetism, and Fluid Dynamics across JEE 2027."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Vector cross and dot products and Basic single-variable differentiation.",
-      "deliverables": [
-        "Itemized diagnostic audit of JEE Mechanics Phobia Cure",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Systematic breakdown of physics problem-solving.",
-      "deliverables": [
-        "Mastery of core concepts in Vector cross and dot products and Basic single-variable differentiation",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to JEE Mechanics Phobia Cure",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Vector cross and dot products and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Mechanics Phobia Cure: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "The 5-Step Blueprint That Breaks Any Mechanics Problem Open",
+      "subheading": "Force your pencil through the exact same sequence on every single numerical.",
       "paragraphs": [
-        "When students and parents confront challenges around jee mechanics phobia cure, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by jumping straight to plugging numbers into formulas without drawing clear visual free body diagrams.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Vector cross and dot products, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Step 1 (System & State): circle exactly which mass or combined rigid body you are analyzing and list its initial/final state. Step 2 (Isolated FBD): redraw the body as a clean dot or bar and draw only real physical contact forces plus gravity—normal, tension, spring force, friction—never writing 'ma' or 'mv^2/R' as a phantom force on the body. Step 3 (Reference Frame & Axes): stay in the ground frame whenever possible; if entering an accelerating wedge frame, add one explicit pseudo-force (-ma_frame) opposite the frame's acceleration and label it clearly.",
+        "Step 4 (Kinematic Constraints): count unknowns against equations; whenever blocks sit linked by pulleys or stay in contact with moving wedges, write string-length constancy (differentiated twice) or dot-product normal velocity equality immediately. Step 5 (Equation Choice & Sanity Check): solve cleanly in symbols before substituting numbers, then check limiting angles like theta = 0 or equal masses to catch missing signs before boxing the result."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Ban 'mv^2/R' Arrows",
+          "detail": "Centripetal acceleration belongs on the 'ma' side of Newton's law in an inertial frame, never disguised as a mystery force."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve jee mechanics phobia cure until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Symbolic Solving First",
+          "detail": "Keeping symbols until line five reveals cancellations (like mass m dropping out) and enables effortless dimensional checking."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Constraint Counting",
+          "detail": "Match count of unknowns to equations early; a missing equation almost always points to a geometric constraint or no-slip condition."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Choosing Fast Conservation Laws Over Grinding Newton Equations",
+      "subheading": "Stop differentiating springs and curved tracks when scalar energy handles them in two lines.",
       "paragraphs": [
-        "Achieving a decisive turnaround in jee mechanics phobia cure requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of systematic breakdown of physics problem-solving: from vector sketching and coordinate choice to conservation equations into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Basic single-variable differentiation, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Most Class 11 students default to F = ma even when a bead slides down a variable-curvature wire where normal force shifts continuously. Whenever a question skips time and acceleration, asking instead for speed, compression, or height, open straight with Work-Energy Theorem: sum of work by all forces (gravity, spring, normal, friction) equals change in kinetic energy. Remember that normal force from a stationary surface does zero work, though normal force from a moving wedge does non-zero work!",
+        "Whenever objects collide, explode, or jump onto carts over short intervals, ask whether net external impulse along a chosen axis vanishes. Use linear momentum conservation along horizontal axes with no external wall impulses, and angular momentum conservation about any point where net external torque cancels—especially critical when a bullet strikes a hinged rod, where the hinge provides linear impulse yet zero torque about itself."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Moving-Wedge Work Trap",
+          "detail": "Normal contact forces perform zero work only when displacement stays perpendicular; moving wedges transfer energy via N."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Pivot Torque Shortcut",
+          "detail": "Conserve angular momentum strictly about the hinge or pivot where unknown impulsive reaction forces apply zero lever arm."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Rolling Energy Split",
+          "detail": "Track translational (0.5 m v^2) plus rotational (0.5 I omega^2) separately unless applying pure-rolling IAOR cleanly."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "A 4-Week Rebuild Plan to Erase Mechanics Fear Permanently",
+      "subheading": "Rewire intuition with graded difficulty rather than jumping cold into multi-concept beasts.",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in jee mechanics phobia cure, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Vector cross and dot products,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Week 1 resets Free Body Diagrams and constraints using 40 straightforward NLM/friction questions (inclines, stacked two-block friction limits, basic pulley constraints)—do not peek at solutions until writing all 5 steps neatly. Week 2 layers Work-Power-Energy and circular motion dynamics, focusing on vertical circular minimum speeds and potential-energy equilibrium graphs (stable vs unstable from U''(x)).",
+        "Week 3 builds Center of Mass & Collisions (velocity of COM, coefficient of restitution along line of impact only). Week 4 opens Rotational Motion smoothly: start with parallel/perpendicular axis inertia calculations, fixed-axis torque, and energy conservation on rolling cylinders before touching combined instantaneous-axis puzzles. Eight deeply analyzed problems daily crush fear far faster than rushing forty copied answers."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Two-Block Friction Habit",
+          "detail": "Always assume blocks move together first, calculate required friction, and compare against mu_s * N before splitting equations."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Line-of-Impact Discipline",
+          "detail": "Apply restitution e strictly along the common normal of collision; tangential velocities remain untouched for smooth surfaces."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Skip Overkill Books Early",
+          "detail": "Master standard NCERT examples, H.C. Verma fundamentals, and JEE Main PYQs before touching Olympiad-tier mechanics sets."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding jee mechanics phobia cure for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in JEE Mechanics Phobia Cure?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Why do I understand Mechanics solutions when the teacher explains them, yet freeze alone?",
+      "answer": "Teachers already know which system boundary and conservation law skips ugly algebra, so watching passively hides decision-making. Cover the solution, force yourself to draw isolated FBDs and list unknowns first, and check the hint only after committing to a first equation."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should I abandon Rotational Motion if JEE Main 2027 Session 1 is close?",
+      "answer": "Never abandon the entire chapter. Keep high-return pockets—moment of inertia theorems, angular momentum conservation on point-mass/rod collisions, pure-rolling acceleration on inclines, and rolling kinetic energy ratios—which regularly supply direct 2-minute problems."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "When is it actually smarter to use the ground frame instead of a pseudo-force?",
+      "answer": "Use the ground frame for almost all pulley, banked-road, and energy-conservation setups so work-energy tracking stays clean. Non-inertial pseudo-forces shine mainly when finding equilibrium angles inside accelerating lifts, cars, or wedges."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Which topics in Mechanics appear most reliably in JEE Main?",
+      "answer": "Expect steady appearances from friction/two-block thresholds, spring-work-energy balances, elastic/inelastic collisions, moment of inertia combinations, angular momentum conservation, and pure-rolling energy/acceleration problems."
     }
   ],
   "relatedLinks": [

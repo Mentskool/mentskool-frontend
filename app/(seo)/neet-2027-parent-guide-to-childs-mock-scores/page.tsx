@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Parents' Guide to NEET Mock Scores: How to Support Your Child | Mentskool",
-  description: "A practical guide for parents on handling low NEET mock test scores. Learn how to support your child, reduce exam anxiety, and build a winning mindset.",
-  keywords: ["parents guide neet mock test scores", "child scoring low in neet coaching", "how to support child during neet prep", "neet score drops parent advice", "medical entrance exam stress parents", "parent consultation for neet aspirants"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-parent-guide-to-childs-mock-scores",
+  "title": "Parents' Guide to NEET Mock Scores: How to Support Your Child",
+  "description": "A practical guide for parents on handling low NEET mock test scores. Learn how to support your child, reduce exam anxiety, and build a winning mindset.",
+  "keywords": [
+    "parents guide neet mock test scores",
+    "child scoring low in neet coaching",
+    "how to support child during neet prep",
+    "neet score drops parent advice",
+    "medical entrance exam stress parents",
+    "parent consultation for neet aspirants"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-parent-guide-to-childs-mock-scores"
   },
-  openGraph: {
-    title: "Parents' Guide to NEET Mock Scores: How to Support Your Child | Mentskool",
-    description: "A practical guide for parents on handling low NEET mock test scores. Learn how to support your child, reduce exam anxiety, and build a winning mindset.",
-    url: "https://mentskool.com/neet-2027-parent-guide-to-childs-mock-scores",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Parents' Guide to NEET Mock Scores: How to Support Your Child",
+    "description": "A practical guide for parents on handling low NEET mock test scores. Learn how to support your child, reduce exam anxiety, and build a winning mindset.",
+    "url": "https://mentskool.com/neet-2027-parent-guide-to-childs-mock-scores",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "How to Support Your Child When Scores Drop to 400",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Parents' Guide to NEET Mock Scores: How to Support Your Child When Scores Drop to 400"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-2027-parent-guide-to-childs-mock-scores",
   "breadcrumbLabel": "Parent Guide to NEET Mock Scores",
   "examFocus": "NEET",
-  "metaTitle": "Parents' Guide to NEET Mock Scores: How to Support Your Child | Mentskool",
+  "metaTitle": "Parents' Guide to NEET Mock Scores: How to Support Your Child",
   "metaDescription": "A practical guide for parents on handling low NEET mock test scores. Learn how to support your child, reduce exam anxiety, and build a winning mindset.",
   "keywords": [
     "parents guide neet mock test scores",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Book a 45-minute private video call for parents with a practicing doctor and mentor to understand NEET cutoffs, reduce household stress, and create an encouraging study environment.",
   "quickStats": [
     {
-      "label": "Coaching Test Skew",
-      "value": "20% Harder",
-      "hint": "Than actual NTA exam"
+      "label": "Seat Landscape",
+      "value": "~63,296 Govt",
+      "hint": "Out of ~1,36,939 MBBS seats"
     },
     {
-      "label": "Stress Impact",
-      "value": "-50 Marks",
-      "hint": "Anxiety causes severe blankouts"
+      "label": "Exam Format",
+      "value": "720 Marks",
+      "hint": "180 compulsory MCQs, 180 min"
     },
     {
-      "label": "Home Environment",
-      "value": "Calm & Supportive",
-      "hint": "Crucial for high performance"
+      "label": "Healthy Dip",
+      "value": "40–60 pts",
+      "hint": "Normal variance across tough mocks"
     },
     {
-      "label": "Expert Guidance",
-      "value": "Doctor Mentorship",
-      "hint": "Third-party objective feedback"
+      "label": "Parent Cadence",
+      "value": "1 Chat / Wk",
+      "hint": "Calm trend talk, zero post-test grilling"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Parent Guide to NEET Mock Scores",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with parent guide to neet mock scores are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that educating parents on the nature of competitive mock exams, psychological safety, and realistic score trajectory expectations requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Supportive Home Playbook for NEET Parents",
+  "overviewIntro": "Watching your child return quietly from a Sunday coaching mock holding a 400 or 440 marksheet is deeply worrying—especially alongside rising fees, neighbor comparisons, and heavy family hopes. Yet reacting with anger, silent disappointment, or emergency lecture threats reliably triggers shame and exam freeze, lowering real NEET UG 2027 scores far more than tough coaching questions ever do.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Recent mock score reports stem from concept failure or calculation slips."
+      "title": "Separate Mock Marks From Final Ability",
+      "detail": "Institutes deliberately mix tougher Physics and non-NCERT Biology traps into mid-year mocks; one 420 test measures current gaps, not lifetime fate."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is parents reacting with anger or comparison to neighbors' children when mock scores temporarily dip. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Enforce a 24-Hour Emotional Buffer",
+      "detail": "On mock Sunday evening, offer warm food and silence—hold calm problem-solving reviews only the following afternoon once adrenaline cools."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Ban Relative & Cousin Comparisons",
+      "detail": "Comparing roll lists with a friend's child or topper billboards raises cortisol while teaching zero actionable study habits."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Watch Sleep, Appetite & Isolation Clues",
+      "detail": "Sudden 3 AM phone habits, skipped breakfasts, or irritability signal exhaustion needing rest and mentorship—not stricter shouting."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Recent mock score reports and Daily routine observation.",
-      "deliverables": [
-        "Itemized diagnostic audit of Parent Guide to NEET Mock Scores",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Educating parents on the nature of competitive mock exams, psychological safety, and realistic score trajectory expectations.",
-      "deliverables": [
-        "Mastery of core concepts in Recent mock score reports and Daily routine observation",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Parent Guide to NEET Mock Scores",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Recent mock score reports and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Parent Guide to NEET Mock Scores: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Why a 400-Level Mock Score Happens (and What Parents Often Misread)",
+      "subheading": "Decode the marksheet neutrally before deciding your child 'isn't trying.'",
       "paragraphs": [
-        "When students and parents confront challenges around parent guide to neet mock scores, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by parents reacting with anger or comparison to neighbors' children when mock scores temporarily dip.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Recent mock score reports, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "First, ask calmly to see the subject breakdown rather than staring at the single red total at the top. A 420 broken down as 260 Biology / 110 Chemistry / 50 Physics tells an utterly different story than 180 / 120 / 120—and negative marks alone frequently bury 60 to 80 extra points already known inside your child's head. Coaching tests also frequently run ahead of school pace, drag in controversial module footnotes outside rationalized NCERT, or expose temporary fatigue from board practicals.",
+        "Remember the genuine emotional reality of a teenager carrying lakhs of expectations: silence and hiding mock PDFs happen not because students stop caring, but because they fear hurting you. The moment your child believes telling you the truth triggers an interrogation, communication breaks completely—making real course correction impossible until May."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Ask One Gentle Question",
+          "detail": "Try: 'Which section felt hardest today—and how many marks slipped from rushing versus unfinished chapters?'"
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve parent guide to neet mock scores until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Look at 4-Test Averages",
+          "detail": "Judge progress across rolling 4-week trend lines rather than punishing one unusually brutal Sunday paper."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Celebrate Process Wins",
+          "detail": "Praise dropping wrong answers from 22 to 11 even if total score stayed flat—accuracy control pays huge later dividends."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "How to Build a Calm, High-Trust Home Environment Till May 2027",
+      "subheading": "Small household adjustments beat expensive motivational lectures.",
       "paragraphs": [
-        "Achieving a decisive turnaround in parent guide to neet mock scores requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of educating parents on the nature of competitive mock exams, psychological safety, and realistic score trajectory expectations into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Daily routine observation, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Parents control the three invisible pillars toppers quietly enjoy: predictable nutrition, quiet sleep boundaries, and emotional safety. Keep regular meals lightly spaced (avoid heavy late-night greasy dinners), protect bedroom silence between 10:30 PM and 6:30 AM, and lower TV volume inside common walls during afternoon 2:00–5:00 PM mock blocks. Kindly run interference with well-meaning aunts, uncles, and neighbors—shut down probing 'how many marks now?' wedding conversations politely yourself so your child doesn't carry them alone.",
+        "Replace hourly room-checking with one predictable 15-minute Sunday check-in reviewing three neutral items: chapters revised, mock accuracy trend, and whether any subject needs an external mentor or doubt tutor. If your child hits persistent sleeplessness, hopelessness, or tearfulness across multiple weeks, consult a qualified counselor or family physician immediately—no medical degree outweighs a child's wellbeing."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Shield Against Relatives",
+          "detail": "Handle curious family inquiries neutrally yourself ('She's preparing steadily, exams are in May') without relaying pressure."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Keep Phone Rules Fair",
+          "detail": "Encourage family-wide screen downtime during late evening so rules feel supportive rather than punitive policing."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Discuss Backup Paths Gently",
+          "detail": "Knowing parents respect them beyond one rank—with options like BDS, BVSc, research, or allied health—actually lowers fear and lifts NEET scores!"
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Practical Action Steps Parents Can Take When Scores Plateau Below 450",
+      "subheading": "Channel parental energy into real support instead of panic-buying new courses.",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in parent guide to neet mock scores, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Recent mock score reports,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Avoid the panic instinct of buying two extra crash courses, ten fresh books, or forcing 4 AM wake-ups the morning after a low test—fragmented materials bury struggling students deeper. Instead, sit beside your child briefly (or book a neutral 1:1 call with a verified medical mentor who isn't emotionally charged like family!) to shrink focus strictly onto the rationalized NEET UG 2027 syllabus (check official scope at https://www.nmc.org.in/ and https://neet.nta.nic.in/), rebuild Biology NCERT mastery first, and fix Physics foundational numericals step by step.",
+        "Also stay grounded on realistic seat math: India offers roughly ~1,36,939 total MBBS seats (~63,296 government), and steady +35–50 mark monthly climbs built across five disciplined months routinely transform a shaky 420 into a competitive 580–630+ contender—while calmer communication preserves family trust regardless of final counseling outcomes."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Resist Crash-Course Hoarding",
+          "detail": "More videos rarely fix 400 scores; calm NCERT revision, targeted doubt help, and fewer negative marks do."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Use a Neutral Mentor",
+          "detail": "Teenagers often hear routine and mock critiques far more openly from a recent MBBS senior than from anxious parents."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Track Real Exam Dates",
+          "detail": "Follow authentic NEET UG notices exclusively at https://neet.nta.nic.in/ instead of alarming WhatsApp forwards."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding parent guide to neet mock scores for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Parent Guide to NEET Mock Scores?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "My child studies 10 hours a day yet still scores 420 in mocks—why isn't effort showing?",
+      "answer": "Long desk hours often hide passive habits: watching recorded lectures at 2x without pausing, re-reading Biology passively without MCQ testing, or bleeding 70+ marks to careless negative clicks. Ask gently to review how those hours split between active MCQ practice and passive reading."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should we confiscate my child's phone permanently until NEET UG 2027?",
+      "answer": "Forced abrupt confiscation frequently sparks resentment and sneaky late-night habits. Collaborating on practical rules—like leaving phones outside the study room during 2–5 PM mock blocks and charging in the hall overnight—works far better long term."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Is it wrong to tell my child 'just do your best, we will figure out alternatives too'?",
+      "answer": "Not at all—in fact, emotional safety cuts test-day panic dramatically. Teenagers rarely slack off when loved unconditionally; knowing their entire worth does not hang on one Sunday paper actually unlocks steadier focus and sharper recall."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "When should parents worry about burnout versus normal pre-exam nervousness?",
+      "answer": "Normal nervousness spikes around mock mornings and settles once the paper ends. Burnout looks like two or more weeks of persistent insomnia, flat apathy, crying spells, headaches, or zero recall even on familiar Biology lines—warranting rest days and professional support."
     }
   ],
   "relatedLinks": [

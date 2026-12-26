@@ -20,18 +20,10 @@ import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "NEET 2028 2-Year Preparation Roadmap: Class 11 Foundation to AIIMS MBBS",
+  title: "NEET 2028 2-Year Preparation Roadmap",
   description:
     "Comprehensive 24-month NEET UG 2028 study plan for Class 11 medical aspirants. Master NCERT Biology line-by-line, eliminate Physics fear, and secure 680+ marks with an AIIMS doctor mentor.",
-  keywords: [
-    "neet 2028 roadmap",
-    "neet 2028 study plan",
-    "class 11 neet 2028 preparation",
-    "2 year study plan for neet 2028",
-    "how to start preparing for neet in class 11",
-    "neet 2028 syllabus schedule",
-    "neet 2028 exam date",
-  ],
+  keywords: ["neet 2028 roadmap", "neet 2028 study plan", "class 11 neet 2028 preparation", "2 year study plan for neet 2028", "how to start preparing for neet in class 11", "neet 2028 syllabus schedule", "neet 2028 exam date"],
   alternates: {
     canonical: "https://mentskool.com/neet-2028-exam-dates-roadmap",
   },

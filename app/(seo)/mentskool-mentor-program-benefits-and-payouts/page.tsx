@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Mentskool Mentor Program: Payouts, Cohort Seat Caps, UPI & Benefits | Mentskool",
+  title: "Mentskool Mentor Program",
   description:
     "Explore Mentskool's Mentor Program benefits: flexible monthly cohort pricing, atomic 30-student seat cap, direct UPI/bank payouts, verified IIT/AIIMS badges, and zero upfront cost.",
-  keywords: [
-    "Mentskool mentor program",
-    "Mentskool mentor payouts",
-    "Mentskool mentor salary and fees",
-    "how much does Mentskool pay mentors",
-    "Mentskool benefits for IIT and AIIMS mentors",
-  ],
+  keywords: ["Mentskool mentor program", "Mentskool mentor payouts", "Mentskool mentor salary and fees", "how much does Mentskool pay mentors", "Mentskool benefits for IIT and AIIMS mentors"],
   alternates: {
     canonical: "https://mentskool.com/mentskool-mentor-program-benefits-and-payouts",
   },

@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-advanced-thermodynamics-problem-solving-guide",
   "breadcrumbLabel": "JEE Advanced Thermodynamics Guide",
   "examFocus": "JEE",
-  "metaTitle": "JEE Advanced Thermodynamics Problem-Solving Guide: Physics & Chemistry Unified",
+  "metaTitle": "JEE Advanced Thermodynamics Problem-Solving Guide",
   "metaDescription": "Master JEE Advanced Thermodynamics across Physics and Chemistry. Learn sign conventions, cyclic P-V-T conversions, adiabatic mixing, and entropy/Gibbs calculations.",
   "keywords": [
     "JEE Advanced thermodynamics problem solving",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "Carnot cycle entropy JEE"
   ],
   "h1": "JEE Advanced Thermodynamics: Unified Physics & Chemistry Problem-Solving Guide",
-  "readTime": "12 min read",
+  "readTime": "17 min read",
   "quickSummary": "Thermodynamics is unique in JEE Advanced: it is heavily tested in BOTH Physics (KTG + Laws of Thermodynamics) and Physical Chemistry (Thermochemistry + 2nd/3rd Laws), representing 10% to 14% of the entire paper. Mastering the subtle sign convention bridge, non-quasi-static irreversible expansions, and cyclic graph transformations unlocks massive dual-subject marks.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for JEE Advanced Thermodynamics Guide",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Week 1 (KTG & 1st Law)",
-            "Degrees of Freedom & Energy Conservation",
-            "Master equipartition theorem, gas mixtures (Cv_mix, γ_mix), and First Law applications across isobaric, isochoric, isothermal, and adiabatic paths.",
-            "Compute C_v and γ for gas mixtures; Solve 25 polytropic PV^x problems; Master adiabatic vs isothermal slope ratio; Eliminate Physics/Chem sign confusion"
-          ],
-          [
-            "Week 2 (Irreversible & Pistons)",
-            "Mechanics-Coupled Pistons & Sudden Expansion",
-            "Solve JEE Advanced piston-spring cylinders, mercury-column traps, and sudden partition-removal mixing problems.",
-            "Solve 20 spring-loaded piston problems; Master free expansion (W=0, ΔU=0) traps; Analyze two-chamber adiabatic mixing; Apply ΔU = 0 for isolated total system"
-          ],
-          [
-            "Week 3 (Cycles & Graphs)",
-            "Graph Conversions & Engine Efficiency",
-            "Convert P-V cycles into P-T, V-T, and P-ρ graphs, and compute exact thermal efficiency η = W_net / Q_absorbed.",
-            "Convert 15 cyclic graphs across axes; Identify heat-absorbed vs heat-rejected legs; Master Carnot vs non-Carnot efficiency; Verify ΔU_cycle = 0 in all closed loops"
-          ],
-          [
-            "Week 4 (2nd Law & Chem)",
-            "Entropy, Gibbs Free Energy & PYQs",
-            "Master ΔS_sys, ΔS_surr, ΔS_universe ≥ 0, ΔG = ΔH - TΔS, and Kirchhoff's equation across 2016–2026 JEE Advanced papers.",
-            "Compute ΔS for irreversible mixing; Master ΔG° = -RT ln(K) coupling; Solve 2020-2026 Advanced Thermo PYQs; Final formula & pitfall audit with mentor"
-          ]
-        ]
       }
     },
     {
@@ -413,6 +371,13 @@ const config: EditorialGuideConfig = {
       "label": "Book Free Strategy Call (₹0)",
       "href": "/free-mentorship-session",
       "tag": "Free"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JEE Advanced Official Portal (Brochure & Past Papers)",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official information brochure, syllabus PDF, and archive papers."
     }
   ]
 };

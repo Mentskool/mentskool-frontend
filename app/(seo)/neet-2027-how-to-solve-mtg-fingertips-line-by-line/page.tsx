@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Solve MTG Fingertips Line-by-Line for NEET 2027 | Mentskool",
-  description: "The definitive methodology to solve MTG NCERT at your Fingertips. Master the Triple-Pass system to lock in 360/360 in Biology and 160+ in Chemistry.",
-  keywords: ["how to solve mtg fingertips line by line", "is mtg fingertips enough for neet biology", "best way to practice mtg fingertips", "triple pass method for mcqs neet", "mtg fingertips vs coaching modules", "score 360 in biology with mtg"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-how-to-solve-mtg-fingertips-line-by-line",
+  "title": "How to Solve MTG Fingertips Line-by-Line for NEET 2027",
+  "description": "The definitive methodology to solve MTG NCERT at your Fingertips. Master the Triple-Pass system to lock in 360/360 in Biology and 160+ in Chemistry.",
+  "keywords": [
+    "how to solve mtg fingertips line by line",
+    "is mtg fingertips enough for neet biology",
+    "best way to practice mtg fingertips",
+    "triple pass method for mcqs neet",
+    "mtg fingertips vs coaching modules",
+    "score 360 in biology with mtg"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-how-to-solve-mtg-fingertips-line-by-line"
   },
-  openGraph: {
-    title: "How to Solve MTG Fingertips Line-by-Line for NEET 2027 | Mentskool",
-    description: "The definitive methodology to solve MTG NCERT at your Fingertips. Master the Triple-Pass system to lock in 360/360 in Biology and 160+ in Chemistry.",
-    url: "https://mentskool.com/neet-2027-how-to-solve-mtg-fingertips-line-by-line",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Solve MTG Fingertips Line-by-Line for NEET 2027",
+    "description": "The definitive methodology to solve MTG NCERT at your Fingertips. Master the Triple-Pass system to lock in 360/360 in Biology and 160+ in Chemistry.",
+    "url": "https://mentskool.com/neet-2027-how-to-solve-mtg-fingertips-line-by-line",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Triple-Pass Line-by-Line Mastery Method",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Solve MTG NCERT at Your Fingertips for NEET 2027: The Triple-Pass Line-by-Line Mastery Method"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-2027-how-to-solve-mtg-fingertips-line-by-line",
   "breadcrumbLabel": "How to Solve MTG Fingertips",
   "examFocus": "NEET",
-  "metaTitle": "How to Solve MTG Fingertips Line-by-Line for NEET 2027 | Mentskool",
+  "metaTitle": "How to Solve MTG Fingertips Line-by-Line for NEET 2027",
   "metaDescription": "The definitive methodology to solve MTG NCERT at your Fingertips. Master the Triple-Pass system to lock in 360/360 in Biology and 160+ in Chemistry.",
   "keywords": [
     "how to solve mtg fingertips line by line",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Walk through 20 tricky questions with an AIIMS doctor mentor to learn how to highlight line-level traps and tag recurring errors.",
   "quickStats": [
     {
-      "label": "Total MCQs",
-      "value": "100+ per Chapter",
-      "hint": "NCERT extract questions"
+      "label": "System",
+      "value": "3 Passes",
+      "hint": "Blind solve, trap audit, redo"
     },
     {
-      "label": "Triple-Pass Method",
-      "value": "Pass 1, 2 & 3",
-      "hint": "Timed, Diagnostic, Error Review"
+      "label": "Clean Sheet",
+      "value": "No Ticks",
+      "hint": "Mark options on rough paper only"
     },
     {
-      "label": "Answering Rule",
-      "value": "Never Mark in Book",
-      "hint": "Use clean rough sheets"
+      "label": "Pass Gap",
+      "value": "1–7–30 Days",
+      "hint": "Lock line-level NCERT phrasing"
     },
     {
-      "label": "Error Capture",
-      "value": "Star Tagging",
-      "hint": "Re-solve only starred questions"
+      "label": "Ideal Timer",
+      "value": "45 min / 100 Q",
+      "hint": "Build brisk Biology pace"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in How to Solve MTG Fingertips",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with how to solve mtg fingertips are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that systematic question bank execution: unassisted solving, delayed answer key verification, and error tag archiving requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Triple-Pass Fingertips Mastery Method",
+  "overviewIntro": "MTG NCERT at Your Fingertips sits on nearly every NEET aspirant's shelf, yet most students waste its sharpest value by peeking at the answer key after every third item, ticking correct letters directly in pencil inside the book, and never revisiting tricky statement misses. Using a clean Triple-Pass workflow turns a single chapter bank into rapid line-by-line diagnostic recall across Biology and NCERT Chemistry.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in MTG NCERT at your Fingertips (Bio/Chem) stem from concept failure or calculation slips."
+      "title": "Keep the Question Pages Unmarked",
+      "detail": "Write 1-to-100 answer letters strictly on a separate blank sheet so future re-solves stay completely blind and unbiased."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is looking at the answer key immediately after reading a question, giving a false feeling of knowing the answer. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Separate Active Syllabus Chapters",
+      "detail": "Verify your edition against the rationalized NEET UG 2027 syllabus—skip removed chapters even if printed in older editions."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Trace Every Miss Back to NCERT",
+      "detail": "Do not memorize the Fingertips solution line blindly; locate the exact sentence inside your NCERT book and bracket it lightly."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Re-Test Only Flagged Items",
+      "detail": "Pass 2 and Pass 3 ignore trivial hits, slashing total chapter revision time down to 20 laser-focused minutes."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in MTG NCERT at your Fingertips (Bio/Chem) and Blank answer sheets.",
-      "deliverables": [
-        "Itemized diagnostic audit of How to Solve MTG Fingertips",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Systematic question bank execution.",
-      "deliverables": [
-        "Mastery of core concepts in MTG NCERT at your Fingertips (Bio/Chem) and Blank answer sheets",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to How to Solve MTG Fingertips",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in MTG NCERT at your Fingertips (Bio/Chem) and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing How to Solve MTG Fingertips: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Pass 1: Timed Blind Execution Directly After Fresh NCERT Reading",
+      "subheading": "Diagnose what actually stuck in memory versus what merely felt familiar.",
       "paragraphs": [
-        "When students and parents confront challenges around how to solve mtg fingertips, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by looking at the answer key immediately after reading a question, giving a false feeling of knowing the answer.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in MTG NCERT at your Fingertips (Bio/Chem), the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Finish one sharp NCERT chapter read first (text, blue boxes, summary, diagram captions, tables). Immediately shut the textbook, set a physical countdown timer (45 minutes for 90–100 Biology MCQs; 55–65 minutes for Chemistry depending on numericals), and answer straight down a blank numbered paper strip—no pausing to verify Q14 before Q15, and zero pencil ticks next to printed choices A/B/C/D.",
+        "When the alarm rings, grade the entire batch at once with a red pen. Circle solely the question NUMBER (not the winning letter!) using two tiny codes: 'C' for genuine conceptual/fact miss (missed NCERT line), and 'T' for reading trap (knew the fact yet misread 'incorrect', 'except', or figure arrow)."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Grade in Batch, Never Live",
+          "detail": "Checking keys after every single question spoils timed momentum and prevents honest stamina tracking."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve how to solve mtg fingertips until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Preserve Fresh Book Pages",
+          "detail": "Marking only tiny circle symbols next to missed question numbers keeps the book reusable for months."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Filter Out Out-of-Scope Trivia",
+          "detail": "If an older Fingertips print includes a niche deleted line or off-NCERT taxonomy fact, cross it out once rather than cramming useless clutter."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Pass 2 (Day 7): NCERT Cross-Mapping & HOTS / Statement Attack",
+      "subheading": "Turn every circled number into permanent textbook recognition.",
       "paragraphs": [
-        "Achieving a decisive turnaround in how to solve mtg fingertips requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of systematic question bank execution: unassisted solving, delayed answer key verification, and error tag archiving into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Blank answer sheets, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Wait roughly seven days so fading short-term echo disappears, then re-open ONLY the circled 'C' and 'T' questions plus any skipped Assertion-Reason, Exemplar corner, or HOTS items at the chapter tail. Answer them blind again on fresh scratch paper without peeking at NCERT first.",
+        "For any question you miss a second time, place a crisp highlighter dot next to the corresponding question number AND open your physical NCERT textbook (or rationalized PDF from https://ncert.nic.in/textbook.php) to bracket that exact underlying sentence or diagram caption—adding a tiny margin note explaining why NTA/MTG could twist that word. Notice how this immediately exposes blind spots like hormone origins, enzyme cofactors, or periodic exceptions."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Double-Miss Dot Flag",
+          "detail": "A second failure marks an ultra-high-priority trap you must transfer onto a flashcard or compact error register."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Prioritize Exemplar Corner",
+          "detail": "Do not stop after Topic-wise MCQs; Assertion-Reason and NCERT Exemplar sections mirror modern NEET wording closest."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Link Directly to Text",
+          "detail": "Tracing answers back inside NCERT trains spatial visual memory of exactly where facts sit on the page."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Pass 3 (Day 30 & Pre-Mock Sweep): Ultra-Fast Trap Clearance",
+      "subheading": "Compress a 100-question chapter audit into 15 rapid-fire minutes.",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in how to solve mtg fingertips, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in MTG NCERT at your Fingertips (Bio/Chem),' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Right before a part-syllabus coaching test—or 30 days later during your cumulative Class 11/12 sweep—flip swiftly through the chapter hitting solely double-dotted traps and marked Statement/A&R prompts. Because 75–85% of easy baseline questions were already mastered during Pass 1, you clear five whole chapters in a single relaxed hour instead of drowning in 500 repetitive questions.",
+        "Pair Fingertips Chemistry thoughtfully with active NCERT intext/back exercises and recent NEET PYQs—remembering that Physical Chemistry requires stronger numerical drilling than Fingertips alone provides, and Biology should always finish with real NTA past papers (last 6–8 years, active syllabus only) so exact official tone stays locked."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Know the Book's Limits",
+          "detail": "Use Fingertips heavily for Biology & Inorganic/Organic recall, supplementing Physical Chem numericals with PYQs and module sets."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Cross-Out Deleted Units",
+          "detail": "Skip outdated chapters like States of Matter, Surface Chem, Hydrogen, s-Block, Metallurgy, Polymers, Everyday Life, and Environmental Chem."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Finish With Real PYQs",
+          "detail": "Always cap every chapter cycle with actual NEET papers to calibrate authentic phrasing and difficulty."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding how to solve mtg fingertips for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in How to Solve MTG Fingertips?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is MTG NCERT at Your Fingertips enough by itself for 340+ in NEET Biology?",
+      "answer": "Combined with deep repeated NCERT readings, genuine NTA past-year papers, and full-length OMR mock tests covering modern Statement I/II and A&R formats, yes—it covers line-level Biology thoroughly without dragging you into unnecessary encyclopedic coaching trivia."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should I solve MTG Fingertips for Physics as well?",
+      "answer": "It works nicely for quick NCERT-aligned theory and basic starter MCQs, though Physics typically benefits more from pairing NCERT + coaching numerical modules + last 15 years of NEET PYQs (and easy active JEE Main PYQs)."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "I am using an older 2023/2024 edition of Fingertips—can I still use it for NEET 2027?",
+      "answer": "Yes, just cross-check the table of contents against the official rationalized NEET UG syllabus on https://www.nmc.org.in/ and https://neet.nta.nic.in/, and skip deleted chapters and obsolete sub-topics cleanly."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How fast should I aim to solve 100 Biology questions in Fingertips?",
+      "answer": "Build up gradually toward 40 to 45 minutes with 90%+ accuracy so you leave comfortable breathing room inside the real 180-minute exam for Chemistry, Physics, and error-free OMR bubbling."
     }
   ],
   "relatedLinks": [

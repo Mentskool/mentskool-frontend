@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "neet-dropper-success-rate-percentage-data-india",
   "breadcrumbLabel": "NEET Dropper Success Rate",
   "examFocus": "NEET",
-  "metaTitle": "NEET Dropper Success Rate in India: Honest Data, Trends & What Actually Moves the Needle",
+  "metaTitle": "NEET Dropper Success Rate in India",
   "metaDescription": "What percentage of NEET droppers actually crack a government MBBS seat? Honest analysis of dropper share, pitfalls, and success factors.",
   "keywords": [
     "NEET dropper success rate percentage",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "NEET repeater statistics India"
   ],
   "h1": "NEET Dropper Success Rate in India: Honest Data, Trends & What Actually Moves the Needle",
-  "readTime": "11 min read",
+  "readTime": "3 min read",
   "quickSummary": "With 22–24+ lakh NEET applicants competing for ~56,000–60,000 government MBBS seats, overall selection is ~2.5%—yet droppers win over half of all govt MBBS seats because repeaters who fix NCERT and Physics outperform freshers.",
   "sections": [
     {
@@ -71,90 +71,6 @@ const config: EditorialGuideConfig = {
         {
           "lead": "Keep State Quota & Backup Options Mapped",
           "text": "Knowing your state's 85% govt cutoff reduces exam-day panic."
-        }
-      ]
-    },
-    {
-      "heading": "Weekly Execution Framework for NEET Dropper Success Rate",
-      "paragraphs": [
-        "Consistency in NEET Dropper Success Rate comes from daily NCERT discipline paired with timed MCQ output—not endless 8-hour lecture marathons.",
-        "Structure every week around three anchors: daily Biology NCERT active recall, sequential Chemistry/Physics MCQs, and Sunday 2:00 PM OMR testing."
-      ],
-      "table": {
-        "caption": "Weekly NEET Dropper Execution Plan (NEET Dropper Success Rate)",
-        "headers": [
-          "Slot",
-          "Primary Activity",
-          "Target Output"
-        ],
-        "rows": [
-          [
-            "Morning Block",
-            "Biology NCERT Line-by-Line + Diagrams",
-            "1–2 chapters + 100 NCERT MCQs"
-          ],
-          [
-            "Afternoon (2–5 PM)",
-            "Physics Numericals / OMR Practice",
-            "Train peak focus during real NEET hours"
-          ],
-          [
-            "Evening Block",
-            "Organic / Inorganic / Physical Chem",
-            "Reactions + 60 timed MCQs"
-          ],
-          [
-            "Night (30 mins)",
-            "Flashcards & Mistake Margin Review",
-            "Lock Kingdom examples & exceptions"
-          ],
-          [
-            "Sunday 2:00 PM",
-            "Timed OMR Test + 75-Min NCERT Tagging",
-            "Mark every missed line directly in NCERT"
-          ]
-        ]
-      }
-    },
-    {
-      "heading": "Why NCERT Margin Tagging Beats Thick Coaching Modules",
-      "paragraphs": [
-        "Whenever you get a Biology or Chemistry question wrong in a mock test, do not just read the answer key and move on.",
-        "Open your NCERT to that exact paragraph, underline the missed qualifier ('only', 'usually', 'except'), and write '[MOCK]' in the margin. By April, your NCERT becomes a personalized high-yield map."
-      ],
-      "formulaBox": {
-        "label": "NEET Dropper Accuracy Rule",
-        "formula": "Active NCERT Passes (6x) + 15-Yr PYQs + 25 OMR Mocks = 640+ Govt MBBS Execution",
-        "example": "Tagging missed mock lines directly in NCERT cuts repeat Biology slips by more than half."
-      },
-      "bullets": [
-        {
-          "lead": "Practice OMR Bubbling Early",
-          "text": "Always bubble answers in 10-question batches so you never lose 15 marks to shifted rows."
-        },
-        {
-          "lead": "Guard 2:00–5:00 PM Alertness",
-          "text": "Never sleep during afternoon NEET exam hours during your drop year."
-        }
-      ]
-    },
-    {
-      "heading": "3-Step Resource Priority for NEET Repeaters",
-      "paragraphs": [
-        "Avoid drowning in five coaching modules per subject. Stick to the exact three-layer stack that produces 650+ scorers every year."
-      ],
-      "bullets": [
-        {
-          "lead": "Layer 1 — NCERT Textbooks & Exemplar",
-          "text": "Read Biology and Chemistry NCERT word-for-word, including summary boxes, tables, and diagram labels."
-        },
-        {
-          "lead": "Layer 2 — 15-Year Official NEET PYQs",
-          "text": "Master every repeated concept and NTA statement/assertion twist."
-        },
-        {
-          "lead": "Layer 3 — 1:1 AIIMS/GMC Mentor Check-Ins",
-          "text": "Review mock accuracy and subject time-splits with a senior who already cleared NEET."
         }
       ]
     }

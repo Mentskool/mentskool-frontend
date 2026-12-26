@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "Can I Get an NIT With 85 to 90 Percentile? Category & Home State Quota Cutoff Analysis",
+  title: "Can I Get an NIT With 85 to 90 Percentile? Category & Home",
   description:
     "Discover whether you can secure an NIT with 85 to 90 percentile in JEE Main. Detailed cutoff breakdown for General, OBC, EWS, SC, ST, Female Supernumerary, and Home State quotas in CSAB rounds.",
-  keywords: [
-    "can i get nit with 85 percentile",
-    "can i get nit with 90 percentile",
-    "nit cutoffs for 85 percentile general obc sc st",
-    "nit home state quota cutoffs",
-    "which nit can i get at 88 percentile",
-    "csab special rounds nit cutoffs",
-    "lowest percentile to get an nit",
-  ],
+  keywords: ["can i get nit with 85 percentile", "can i get nit with 90 percentile", "nit cutoffs for 85 percentile general obc sc st", "nit home state quota cutoffs", "which nit can i get at 88 percentile", "csab special rounds nit cutoffs", "lowest percentile to get an nit"],
   alternates: {
     canonical: "https://mentskool.com/can-i-get-nit-with-85-to-90-percentile",
   },

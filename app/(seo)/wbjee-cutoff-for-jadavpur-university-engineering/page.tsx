@@ -6,35 +6,47 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "WBJEE Cutoff for Jadavpur University: Branch Ranks & Fee ROI | Mentskool",
-  description: "The definitive guide to securing Jadavpur University Engineering—exam syllabus overlap with JEE, domicile rules, closing ranks, and legendary ROI.",
-  keywords: ["wbjee jadavpur university cutoff", "jadavpur university cse cutoff wbjee", "jadavpur university fees roi", "wbjee other state quota jadavpur", "wbjee vs jee main syllabus"],
-  alternates: {
-    canonical: "https://mentskool.com/wbjee-cutoff-for-jadavpur-university-engineering",
+  "title": "WBJEE Cutoff for Jadavpur University: Branch Ranks & Fee ROI",
+  "description": "The definitive guide to securing Jadavpur University Engineering—exam syllabus overlap with JEE, domicile rules, closing ranks, and legendary ROI.",
+  "keywords": [
+    "wbjee jadavpur university cutoff",
+    "jadavpur university cse cutoff wbjee",
+    "jadavpur university fees roi",
+    "wbjee other state quota jadavpur",
+    "wbjee vs jee main syllabus"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/wbjee-cutoff-for-jadavpur-university-engineering"
   },
-  openGraph: {
-    title: "WBJEE Cutoff for Jadavpur University: Branch Ranks & Fee ROI | Mentskool",
-    description: "The definitive guide to securing Jadavpur University Engineering—exam syllabus overlap with JEE, domicile rules, closing ranks, and legendary ROI.",
-    url: "https://mentskool.com/wbjee-cutoff-for-jadavpur-university-engineering",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "WBJEE Cutoff for Jadavpur University: Branch Ranks & Fee ROI",
+    "description": "The definitive guide to securing Jadavpur University Engineering—exam syllabus overlap with JEE, domicile rules, closing ranks, and legendary ROI.",
+    "url": "https://mentskool.com/wbjee-cutoff-for-jadavpur-university-engineering",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Branch-Wise Rank Cutoffs, Other State Quota & Fee ROI",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "WBJEE Cutoff for Jadavpur University: Branch-Wise Rank Cutoffs, Other State Quota & Fee ROI"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "wbjee-cutoff-for-jadavpur-university-engineering",
   "breadcrumbLabel": "WBJEE Jadavpur University Cutoffs",
   "examFocus": "JEE",
-  "metaTitle": "WBJEE Cutoff for Jadavpur University: Branch Ranks & Fee ROI | Mentskool",
+  "metaTitle": "WBJEE Cutoff for Jadavpur University: Branch Ranks & Fee ROI",
   "metaDescription": "The definitive guide to securing Jadavpur University Engineering—exam syllabus overlap with JEE, domicile rules, closing ranks, and legendary ROI.",
-  "keywords": ["wbjee jadavpur university cutoff", "jadavpur university cse cutoff wbjee", "jadavpur university fees roi", "wbjee other state quota jadavpur", "wbjee vs jee main syllabus"],
+  "keywords": [
+    "wbjee jadavpur university cutoff",
+    "jadavpur university cse cutoff wbjee",
+    "jadavpur university fees roi",
+    "wbjee other state quota jadavpur",
+    "wbjee vs jee main syllabus"
+  ],
   "badgeText": "WBJEE • High ROI Engineering",
   "h1Prefix": "WBJEE Cutoff for Jadavpur University:",
   "h1Highlight": "Branch-Wise Rank Cutoffs, Other State Quota & Fee ROI",
@@ -43,248 +55,151 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Evaluate your WBJEE mock scores and master West Bengal state counseling rules with a senior engineering mentor.",
   "quickStats": [
     {
-      "label": "Target Score / Rank",
-      "value": "Top 1%ile / Top Med",
-      "hint": "Proven roadmap"
+      "label": "JU CSE (HS 2026)",
+      "value": "161–240",
+      "hint": "General domicile WBJEE rank"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "JU CSE (AI 2026)",
+      "value": "14–78",
+      "hint": "All India non-domicile rank"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Fee Advantage",
+      "value": "Ultra-Low",
+      "hint": "State-subsidized tuition"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Exam Overlap",
+      "value": "JEE Main+",
+      "hint": "Heavy Math weightage"
     }
   ],
-  "overviewHeading": "Why Most Students Struggle with WBJEE Jadavpur University Cutoffs",
-  "overviewIntro": "In coaching institutes across India, students dealing with WBJEE rank cutoffs and admission criteria for Jadavpur University frequently get lost in generalized advice, massive problem sheets, and confusing peer discussions. Top rankers approach WBJEE rank cutoffs and admission criteria for Jadavpur University not by brute-force memorization, but through a structured, repeatable methodology: recognizing recurring problem patterns, managing time with surgical precision, and eliminating silly mistakes. The comparison below illustrates why personal 1-on-1 mentorship with someone who has actually cracked the exam produces immediate, measurable score gains.",
+  "overviewHeading": "Why Jadavpur University Delivers India's Tightest Engineering ROI",
+  "overviewIntro": "Few campuses rival Jadavpur University's ROI: heavily subsidized state tuition sits far below private peers (compare BITS Pilani's ~₹32–35 Lakh total) and even NITs (~₹1.25–2.0 Lakh/yr). 2026 WBJEE CSE closed near 161–240 for Bengal domicile General versus 14–78 for All India—shifting every cycle.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Passive Lecture Watching",
-      "detail": "Watching another 3-hour marathon lecture will not fix your test-hall slips. A senior mentor inspects your rough work sheets line-by-line to diagnose whether mistakes in WBJEEB Official Seat Matrix & Jadavpur Academic Information stem from conceptual gaps, calculation errors, or time panic."
+      "title": "Sharp Domicile Gap",
+      "detail": "Most Jadavpur engineering seats reserve heavily for verified West Bengal domicile candidates; outside-state aspirants face tiny All-India quotas."
     },
     {
-      "title": "Overcoming the Primary Obstacle",
-      "detail": "The most common issue students face is misunderstanding the other-state general category seat reservation versus West Bengal home domicile requirements. Your mentor deconstructs this challenge into clear, actionable daily drills so you know exactly what to execute every morning."
+      "title": "Math Carries Half the Score",
+      "detail": "WBJEE weights Mathematics at 100 out of 200 marks alongside 50 each for Physics and Chemistry—rewarding fast, clean JEE math fluency."
     },
     {
-      "title": "Systematic Problem-Solving Speed",
-      "detail": "Rather than copying teacher solutions passively, you practice active problem deconstruction out loud with your mentor, mastering targeting a top 100 GMR for outside-state CSE and top 1,500 GMR for electrical and mechanical branches under timed exam conditions."
+      "title": "Unique Multi-Category Marking",
+      "detail": "Category-1, Category-2, and multiple-correct Category-3 items introduce nuanced partial-marking strategy distinct from JEE Main."
     },
     {
-      "title": "Weekly Accountability & Score Tracking",
-      "detail": "Without weekly check-ins, study plans collapse into backlogs. Your mentor audits your daily question logs, mock percentiles, and revision notebooks every 7 days to keep you on track."
+      "title": "Check Decentralized Rounds",
+      "detail": "After regular WBJEEB rounds wrap up, isolated leftover JU vacancies sometimes reopen via physical decentralized counseling."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Diagnostic Paper Audit & Gap Identification",
-      "description": "Your mentor analyzes your recent mock papers, study routine, and rough notes to map out the exact deficiencies in WBJEEB Official Seat Matrix & Jadavpur Academic Information.",
-      "deliverables": [
-        "Itemized diagnostic review of WBJEE Jadavpur University Cutoffs",
-        "Pinpointing your top 3 recurring mistake patterns",
-        "Personalized daily timetable tailored to your peak focus hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & Pattern Mastery",
-      "description": "Focused problem-solving sprints targeting recurring questions using verified previous years' papers and exam frameworks.",
-      "deliverables": [
-        "Mastering high-yield concepts and recurring formats in WBJEEB Official Seat Matrix & Jadavpur Academic Information",
-        "Setting up and organizing your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Speed Optimization & Negative Marking Control",
-      "description": "Simulating full-length test papers under strict exam conditions to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Eliminating silly calculation, reading, and unit conversion slips",
-        "Hitting a consistent solving pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision Vault & Exam-Day Strategy",
-      "description": "Consolidating core formulas, short revision notes, and exam-hall calming techniques to ensure peak performance on exam day.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple breathing and refocusing techniques for handling tough streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Gives you a total score and batch rank without diagnosing why you lost marks.",
-      "mentskool1on1": "Examines your rough sheets line by line to identify exactly why you slipped in WBJEEB Official Seat Matrix & Jadavpur Academic Information."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "One rigid schedule for 150 students that leaves you behind if you miss a topic.",
-      "mentskool1on1": "A custom daily timetable built around your personal strengths, weaknesses, and target score."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video call where your mentor walks you through core concepts step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "Zero follow-up on whether you completed homework or retained previous chapters.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Practical Reality of WBJEE Jadavpur University Cutoffs",
-      "subheading": "What Actually Drives High Ranks vs Common Coaching Myths",
+      "heading": "Branch-Wise Cutoff Reality: Home State vs All India",
+      "subheading": "Navigating steep non-domicile thresholds honestly",
       "paragraphs": [
-        "Preparing for national entrance exams like JEE and NEET is fundamentally an exercise in precision and consistency, not endless book collecting. When dealing with WBJEE rank cutoffs and admission criteria for Jadavpur University, thousands of sincere students study 10 to 12 hours every day yet see their test scores stagnate. They spend weeks reading heavy reference volumes while examiners repeatedly test core fundamentals, standard question templates, and clean conceptual execution.",
-        "The primary bottleneck that holds students back is misunderstanding the other-state general category seat reservation versus West Bengal home domicile requirements. When faced with difficult questions or complex mock scores, many students panic and cycle between random YouTube lectures, Telegram channels, and new books without solving problems on paper. In a timed competitive examination where every mark determines college allotment, passive video watching will never build exam-hall speed. You need active, timed problem practice under realistic exam conditions.",
-        "Connecting directly with an IITian Senior Mentor or AIIMS Doctor transforms your entire preparation trajectory. A verified mentor who recently scored in the top 1% can inspect your test papers, show you which questions to attempt first and which to skip, and help you lock in consistent marks through simple, proven protocols."
+        "For West Bengal domicile General candidates, CSE closed roughly around 161–240 in 2026—with IT, Electronics & Telecommunication (ETCE), Electrical, and Instrumentation opening progressively wider across the high hundreds into early thousands, while core branches like Mechanical, Civil, Chemical, Power, and Printing extend further. All India (non-domicile) candidates enjoy no category reservation and see CSE squeeze sharply into roughly 14–78, with ETCE/IT also closing tightly inside low hundreds.",
+        "Always download the exact official WBJEEB round-wise opening and closing ranks published on the West Bengal Joint Entrance Examinations Board website each cycle, because seat matrix shifts and overlapping JoSAA withdrawals (josaa.nic.in) swing late rounds dramatically."
       ],
       "keyTakeaways": [
         {
-          "title": "Master Predictable Question Formats",
-          "detail": "Over 70% of exam questions follow recognizable patterns from past 5 years' papers."
+          "title": "Domicile Proof Precision",
+          "detail": "WBJEEB scrutinizes Proforma a1/a2/b domicile certificates rigorously—secure authorized signatures weeks ahead of counseling."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of lectures."
+          "title": "Don't Ignore JU IT/ETCE",
+          "detail": "Adjacent circuit branches enjoy vibrant software and electronics exposure alongside ultra-low fees."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Performance",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Syllabus Overlap & Tackling WBJEE's 200-Mark Pattern",
+      "subheading": "Converting JEE Main preparation smoothly into a top-200 WBJEE rank",
       "paragraphs": [
-        "To truly conquer WBJEE rank cutoffs and admission criteria for Jadavpur University, you need a simple 3-part routine: Concept Verification, Timed Sprints, and Mistake Audits. First, verify your foundational concepts from WBJEEB Official Seat Matrix & Jadavpur Academic Information. Write down key equations, boundary conditions, and definitions on a single blank sheet without consulting your books. If you cannot write them from memory, you do not truly own them yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without peeking at the solutions. If you cannot identify the solving pathway within 60 seconds, circle the question, move to the next one immediately, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time on exam day.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "WBJEE mirrors NCERT/JEE Main tightly. Mathematics contributes half the paper (100/200 marks) via a dedicated morning session—speed in Calculus, Coordinate Geometry, Algebra, and Matrices dominates rankings.",
+        "Master three marking tiers: Cat 1 (+1/−0.25), Cat 2 (+2/−0.5), and Cat 3 (+2/0 multiple-correct with partial credit). Confirm current brochure clauses before exam day—smart Cat 3 scoring boosts ranks cleanly."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you do not see the method within 60 seconds, skip immediately. Never let one difficult problem steal time from three easy ones."
+          "title": "Practice OMR Pacing",
+          "detail": "Unlike computer-based JEE Main, WBJEE runs pen-and-paper—practice crisp bubbling speed on mock mornings."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Zero Blind Math Skips",
+          "detail": "Dedicate two focused weeks post-JEE Main Session 2 exclusively to past 10-year WBJEE Math papers."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Campus Life, Fees & When to Pick JU Over an NIT",
+      "subheading": "Comparing subsidized Kolkata life against residential NIT campuses",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you do not have a battle-tested strategy. When taking high-stakes papers, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle longer numericals or complex problems if time permits. This ensures you never leave easy marks unattempted.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Jadavpur's legendary fee advantage frees students completely from debt—letting graduates explore research fellowships, global MS programs, startups, or public-sector exams without loan pressure. Remember campus life leans urban and lively rather than gated-township style, with modest hostel capacity (local PGs near Jadavpur remain widely available and affordable).",
+        "If you hold a Bengal domicile and weigh Jadavpur CSE/IT against mid-tier NIT non-circuit branches or high-fee private options like COMEDK/BITSAT, JU's combination of peer quality, Kolkata tech/research access, and negligible tuition makes a remarkably compelling case. Outside-state candidates scoring near AIR 14–78 typically compare it directly against flagship IITs and NIT Trichy/Surathkal (josaa.nic.in)."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Audit Hostel Plans",
+          "detail": "Verify out-of-city distance criteria early if applying for campus hostels inside Kolkata."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking national competitive exams is about daily consistency, not pulling all-nighters. To master WBJEE rank cutoffs and admission criteria for Jadavpur University while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Monitor Overlapping Dates",
+          "detail": "Sync WBJEEB physical verification windows smoothly beside JoSAA and CSAB (csab.nic.in) refund dates."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian and AIIMS Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with WBJEE Jadavpur University Cutoffs?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in WBJEE rank cutoffs and admission criteria for Jadavpur University, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Can an outside-state candidate claim OBC/SC/ST reservation at Jadavpur University?",
+      "answer": "No. Outside West Bengal (All India) applicants compete exclusively in the unreserved general pool—and face very tight closing ranks (2026 CSE roughly 14–78)."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Does preparing for JEE Main cover the WBJEE syllabus?",
+      "answer": "Yes, nearly completely. Focus extra speed drills on Mathematics (50% of total marks), Category-3 multiple-correct partial-credit questions, and pen-and-paper OMR accuracy."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How do Jadavpur fees compare with NITs and BITS Pilani?",
+      "answer": "Jadavpur's state-subsidized annual tuition runs substantially below both NITs (~₹1.25–2.0 Lakh/year typical incl. hostel without waivers) and BITS Pilani (~₹32–35 Lakh 4-year total in 2026), creating extraordinary ROI."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "What happens if Jadavpur seats remain vacant after central WBJEEB rounds?",
+      "answer": "The university periodically conducts offline decentralized counseling for unfilled seats—monitor Jadavpur University's official admission notices closely after regular counseling finishes."
     }
   ],
   "relatedLinks": [
     {
-        "label": "Can I Get Tier-1 Without JEE Advanced?",
-        "href": "/can-i-get-tier-1-engineering-without-jee-advanced"
+      "label": "Can I Get Tier-1 Without JEE Advanced?",
+      "href": "/can-i-get-tier-1-engineering-without-jee-advanced"
     },
     {
-        "label": "CSAB Special Round Counseling Guide",
-        "href": "/csab-special-round-cutoff-and-counseling-guide"
+      "label": "CSAB Special Round Counseling Guide",
+      "href": "/csab-special-round-cutoff-and-counseling-guide"
     },
     {
-        "label": "Free 1:1 Strategy Session",
-        "href": "/free-mentorship-session"
+      "label": "Free 1:1 Strategy Session",
+      "href": "/free-mentorship-session"
     }
-]
+  ],
+  "officialResources": [
+    {
+      "label": "JoSAA Official Counseling & Cutoff Archive",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening & closing ranks (OR-CR) for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Official Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round vacancy matrices and counseling schedules for NIT+ system seats."
+    }
+  ]
 };
 
 export default function Page() {

@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Survive NEET Repeat & Drop Year Pressure: The Dropper's Emotional & Academic Armor | Mentskool",
-  description: "Dropper students carry intense social stigma, parental financial sacrifice, and self-doubt. Build the unshakeable daily routine, peer boundary rules, and m",
-  keywords: ["how to survive neet repeat drop year pressure", "surviving neet drop year pressure", "neet exam strategy guide", "neet 2027 high score blueprint", "neet 1 on 1 personal mentor", "neet topper error reduction"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-survive-neet-repeat-drop-year-pressure",
+  "title": "How to Survive NEET Repeat & Drop Year Pressure",
+  "description": "Navigate NEET drop-year pressure, family sacrifice guilt, and social stigma with steady daily armor, realistic NMC benchmarks, and emotional support.",
+  "keywords": [
+    "how to survive neet repeat drop year pressure",
+    "surviving neet drop year pressure",
+    "neet exam strategy guide",
+    "neet 2027 high score blueprint",
+    "neet 1 on 1 personal mentor",
+    "neet topper error reduction"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-survive-neet-repeat-drop-year-pressure"
   },
-  openGraph: {
-    title: "How to Survive NEET Repeat & Drop Year Pressure: The Dropper's Emotional & Academic Armor | Mentskool",
-    description: "Dropper students carry intense social stigma, parental financial sacrifice, and self-doubt. Build the unshakeable daily routine, peer boundary rules, and m",
-    url: "https://mentskool.com/how-to-survive-neet-repeat-drop-year-pressure",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Survive NEET Repeat & Drop Year Pressure",
+    "description": "Navigate NEET drop-year pressure, family sacrifice guilt, and social stigma with steady daily armor, realistic NMC benchmarks, and emotional support.",
+    "url": "https://mentskool.com/how-to-survive-neet-repeat-drop-year-pressure",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Dropper's Emotional & Academic Armor",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Survive NEET Repeat & Drop Year Pressure: The Dropper's Emotional & Academic Armor"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-survive-neet-repeat-drop-year-pressure",
   "breadcrumbLabel": "Surviving NEET Drop Year Pressure",
   "examFocus": "NEET",
-  "metaTitle": "How to Survive NEET Repeat & Drop Year Pressure: The Dropper's Emotional & Academic Armor | Mentskool",
-  "metaDescription": "Dropper students carry intense social stigma, parental financial sacrifice, and self-doubt. Build the unshakeable daily routine, peer boundary rules, and m",
+  "metaTitle": "How to Survive NEET Repeat & Drop Year Pressure",
+  "metaDescription": "Navigate NEET drop-year pressure, family sacrifice guilt, and social stigma with steady daily armor, realistic NMC benchmarks, and emotional support.",
   "keywords": [
     "how to survive neet repeat drop year pressure",
     "surviving neet drop year pressure",
@@ -47,235 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The Dropper's Emotional & Academic Armor",
   "heroDescription": "Dropper students carry intense social stigma, parental financial sacrifice, and self-doubt. Build the unshakeable daily routine, peer boundary rules, and mentor accountability needed to conquer NEET.",
   "serviceTitle": "1:1 Surviving NEET Drop Year Pressure Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Dropper students carry intense social stigma, parental financial sacrifice, and self-doubt. Build the unshakeable daily routine, peer boundary rules, and mentor accountability needed to conquer NEET.",
   "quickStats": [
     {
-      "label": "Target Score Milestone",
-      "value": "650+ / 99%ile",
-      "hint": "Top college cutoff"
+      "label": "MBBS Landscape",
+      "value": "~1,36,939",
+      "hint": "Total seats / 823 colleges (NMC 2026)"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Govt Seat Pool",
+      "value": "~63,296",
+      "hint": "MCC AIQ + 85% State Quota"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS Doctors"
+      "label": "Daily Anchor",
+      "value": "1 Controlled Day",
+      "hint": "Shrink big year into 24 hrs"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Key Protection",
+      "value": "Open Support",
+      "hint": "Trusted adult, parent, or counselor"
     }
   ],
-  "overviewHeading": "Why Traditional Methods Fail in Surviving NEET Drop Year Pressure",
-  "overviewIntro": "In conventional coaching classrooms across India, students dealing with surviving neet drop year pressure are subjected to passive lectures, mass test rankings, and public anxiety. Empirical examination of top rankers reveals that managing relative scrutiny, isolating from negative peers, establishing a rigid 10-hour home routine, and viewing the drop year as a professional apprenticeship requires personalized diagnostic analysis, rapid error correction, and step-by-step problem solving. The table below illustrates why 1-on-1 mentorship consistently yields superior outcomes.",
+  "overviewHeading": "Building Emotional & Practical Armor for a NEET Repeat Year",
+  "overviewIntro": "Repeating for NEET asks far more than solving Physics numericals a second time. Dropper students quietly shoulder neighbors' awkward sympathy, awareness of parental coaching bills, self-doubt from last May's scorecard, and the relentless echo of watching friends move into colleges. Surviving—and steadily growing—through a repeat year starts by separating your human dignity from a single exam attempt.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Mass Lectures",
-      "detail": "Mass batches assume all 120 students have identical learning bottlenecks. A dedicated AIIMS Doctor Mentor audits your exact rough work to verify whether errors in Clear diagnostic analysis of previous attempt arise from conceptual gaps or time-pressure slips."
+      "title": "Unpack Financial Guilt Gently",
+      "detail": "Remember parents invest out of love and trust in your effort, not as a courtroom debt requiring silent suffering."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central barrier is crippling fear of 'what if i fail again' causing paralysis, avoidance of mock tests, and severe score regression. Rather than superficial motivational cliches, 1-on-1 mentorship breaks this obstacle into clear daily micro-milestones."
+      "title": "Script Social Boundaries Once",
+      "detail": "Short, calm, repetitive answers neutralize nosy neighborhood or relative grilling before it derails your afternoon."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship requires you to articulate your reasoning live, cementing long-term active memory."
+      "title": "Shrink the Horizon to Today",
+      "detail": "Replace heavy 'What if I fail again?' forecasts with crisp chapter checklists covering the next 7 days."
     },
     {
-      "title": "Continuous Accountability & Weekly Audits",
-      "detail": "Without external accountability, self-study schedules collapse into procrastination. Your mentor conducts weekly reviews of your error notebooks, study hours, and mock test post-mortems."
+      "title": "Lean Into Real Support",
+      "detail": "When pressure feels suffocating or persistently heavy, confiding in a trusted adult, parent, counselor, or healthcare professional steadies the ground beneath you."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily routine to uncover hidden vulnerabilities in Clear diagnostic analysis of previous attempt and Parental alignment on expectations.",
-      "deliverables": [
-        "Itemized diagnostic audit of Surviving NEET Drop Year Pressure",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with peak energy hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Core Reconstruction & Speed Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Managing relative scrutiny, isolating from negative peers, establishing a rigid 10-hour home routine, and viewing the drop year as a professional apprenticeship.",
-      "deliverables": [
-        "Mastery of core concepts in Clear diagnostic analysis of previous attempt and Parental alignment on expectations",
-        "Creation of a physical Error Vault / Mistake Notebook",
-        "Timed 45-minute problem-solving sprints without solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Advanced Application & Mock Calibration",
-      "description": "Transition from single-concept practice to mixed multi-chapter questions and full-length exam simulations under strict NTA conditions.",
-      "deliverables": [
-        "Full-length timed mock tests with itemized mistake classification",
-        "Elimination of recurring calculation and reading slips",
-        "Pacing calibration: under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Peak Performance & Exam Hall Strategy",
-      "description": "Consolidation of high-frequency formulas, memorized reaction maps, and mental resilience drills to guarantee peak performance on test day.",
-      "deliverables": [
-        "Final 1-page formula summaries and NCERT exception sheets",
-        "Psychological de-escalation protocols for handling difficult question streaks",
-        "Final strategy calibration with your personal mentor"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Precision",
-      "genericCoaching": "Generic percentage scores without granular classification of conceptual, calculation, or reading errors.",
-      "mentskool1on1": "Line-by-line inspection of your rough work to pinpoint the exact failure point in Clear diagnostic analysis of previous attempt."
-    },
-    {
-      "aspect": "Pacing & Customization",
-      "genericCoaching": "Strict syllabus schedule dictated by top batch pace, leaving behind students who fall sick or struggle.",
-      "mentskool1on1": "100% personalized pacing designed around your exact strengths, target score, and available daily hours."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Waiting in 30-student queues at coaching doubt counters for brief 2-minute formula explanations.",
-      "mentskool1on1": "Private screen-sharing video sessions where your mentor breaks down multi-step logic from first principles."
-    },
-    {
-      "aspect": "Behavioral Accountability",
-      "genericCoaching": "Zero tracking of daily study hours, phone screentime, or emotional burnout between tests.",
-      "mentskool1on1": "Weekly check-ins, study habit tracking, and direct parental alignment to maintain unshakeable focus."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Understanding the Anatomy of Surviving NEET Drop Year Pressure",
-      "subheading": "Deconstructing Common Misconceptions and Exam Realities",
+      "heading": "Defusing Stigma, Relatives & Internalized Shame",
+      "subheading": "Thousands of practising Indian doctors took one or more drop years",
       "paragraphs": [
-        "In the high-stakes environment of NEET-UG, many students spend months working relentlessly without realizing that their core methodology is fundamentally flawed. When tackling surviving neet drop year pressure, traditional advice often emphasizes brute-force memorization and passive video watching. However, top percentile rankers view this topic through an analytical lens: breaking down complex concepts into verifiable rules and systematic problem-solving heuristics.",
-        "The central bottleneck is that crippling fear of 'what if i fail again' causing paralysis, avoidance of mock tests, and severe score regression. When students encounter friction in Clear diagnostic analysis of previous attempt, their natural instinct is either to avoid the chapter entirely or to copy solutions passively. In a competitive examination where single-mark differences alter college allotments by thousands of ranks, this passive approach is fatal. What is required instead is hands-on problem practice: testing assumptions, sketching flowcharts, and applying concepts under strict time limits.",
-        "Personalized 1-on-1 mentorship replaces guesswork with scientific structure. By auditing your specific problem attempts in real time, a dedicated AIIMS Doctor Mentor identifies whether your errors stem from foundational knowledge deficits, misreading of question constraints, or algebraic execution errors. This precision intervention saves dozens of hours of futile study and directly accelerates score improvement."
+        "Walk onto any MBBS campus across India—state GMCs, central institutes, even AIIMS—and talk honestly with second-year students: a huge share entered after taking a focused drop year. Taking twelve deliberate months to build sharper Physics, Chemistry, and NCERT Biology maturity is an ordinary academic investment, never a mark of shame.",
+        "Around festivals or weddings, protect peace proactively. Keep one polite, boring sentence ready ('Prep is going steadily, focusing on mock accuracy—thank you for asking!') and redirect straight toward food, cricket, or their news. Ask your parents privately to shield you from unsolicited advice sessions."
       ],
       "keyTakeaways": [
         {
-          "title": "Active Reconstruction Over Passive Consumption",
-          "detail": "Watching lectures creates an false sense of confidence; only unassisted timed problem solving creates true neural pathways."
+          "title": "Treat Repeat Status as Ordinary",
+          "detail": "Nobody asks a resident doctor whether they cleared NEET at 17 or 19."
         },
         {
-          "title": "Root Cause Diagnosis",
-          "detail": "Every mistake in Clear diagnostic analysis of previous attempt has an identifiable trigger that can be permanently corrected with targeted drills."
+          "title": "Mute Triggering Social Accounts",
+          "detail": "Pause college-freshers' stories guilt-free until after May 2027 concludes."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Strategic Framework for Mastery",
-      "subheading": "Building a Robust, Repeatable System for High-Pressure Exams",
+      "heading": "Trading Self-Punishment for Honest Academic Precision",
+      "subheading": "Do not repeat last year's exact routine expecting a new result",
       "paragraphs": [
-        "Achieving mastery in managing relative scrutiny, isolating from negative peers, establishing a rigid 10-hour home routine, and viewing the drop year as a professional apprenticeship requires a structured 3-stage protocol: Conceptual Stabilization, Timed Execution, and Error Surgery. During Conceptual Stabilization, you must verify that all definitions, core formulas, and boundary assumptions in Clear diagnostic analysis of previous attempt are thoroughly understood. Rather than highlighting textbooks passively, summarize the core theorems on a single blank sheet from memory.",
-        "Once concepts are stabilized, transition immediately to Timed Execution. In NEET-UG, having 10 minutes to solve a problem is meaningless if the actual exam permits only 90 to 120 seconds. Practice with 25-question problem sprints, strictly enforcing zero-peeking at solution manuals. If you cannot make meaningful progress on a problem within 60 seconds, mark it, skip it, and return during your review cycle.",
-        "The final and most crucial pillar is Error Surgery. Every evening, spend 30 minutes transcribing incorrect and skipped questions into your Error Vault. Categorize each error: Was it a Conceptual Deficit, a Calculation Slip, a Question Misinterpretation, or Panic-Induced Guessing? By reviewing this ledger twice a week with your mentor, you systematically eliminate the exact traps that cost you marks."
+        "Drop-year anxiety drops dramatically the moment vague fear turns into concrete diagnosis. Pull out last year's scorecard honestly: Did you bleed marks on Physics fear? Did Biology statement traps cost 40 points? Did 200-minute old mocks spoil your 180-minute clock composure? Fixing those specific two bottlenecks immediately replaces helplessness with momentum.",
+        "Keep realistic seat facts in calm focus: NMC 2026 lists ~1,36,939 total MBBS seats (~63,296 government) across 823 colleges, with MCC 2026 UR AIQ closing ranks ranging from AIIMS Delhi (52, ~695) and JIPMER (407, ~675) to strong state institutes like KGMU (~1,349–1,600+, ~650+)—plus broader 85% state-quota paths depending on category and state. Progressing week over week matters vastly more than chasing someone else's perfection."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Rule",
-          "detail": "If you cannot identify the governing theorem and setup within 60 seconds, skip the question immediately to preserve momentum."
+          "title": "Audit Last Year First",
+          "detail": "Write the top 3 concrete mistakes from your prior attempt on page one of your planner."
         },
         {
-          "title": "The Error Ledger Habit",
-          "detail": "Documenting error triggers in an Error Vault reduces recurring mistakes by up to 80% within three weeks."
+          "title": "Match Current Format Strictly",
+          "detail": "Drill 180 compulsory MCQs in 180 minutes (+4/-1, zero optional Section B)."
         }
       ]
     },
     {
-      "heading": "Exam-Day Psychology and Pacing Optimization",
-      "subheading": "Preventing Cognitive Fatigue and Pressure-Induced Blankouts",
+      "heading": "Protecting Mental Health When Drop-Year Weight Feels Heavy",
+      "subheading": "You are always bigger than one exam cycle",
       "paragraphs": [
-        "Test temperament is often the invisible differentiator between students who score at their potential and those who underperform by 40 to 60 marks. When facing NEET-UG, many test-takers experience sudden adrenaline surges, panic and tunnel vision, and racing thoughts—particularly when confronted with an unfamiliar question in surviving neet drop year pressure.",
-        "To maintain peak cognitive state throughout the multi-hour test, adopt the 3-Round Clockwork Strategy. In Round 1, sweep through the paper solving only the direct, single-step questions you can crack with 100% certainty in under 45 seconds. In Round 2, tackle questions requiring standard 2-step calculations. Reserve Round 3 for lengthier numerical challenges. This structure ensures that easy marks are banked early, establishing calm confidence.",
-        "If you notice cognitive fatigue or panic setting in, execute the physiological sigh: two rapid nasal inhales followed by a prolonged, patient mouth exhale. This immediately reduces sympathetic nervous system arousal, restores prefrontal cortex activity, and clears mental fog within 15 seconds."
+        "Build ordinary human anchors into every week: seven hours of protected sleep, daily sunlight and movement, honest non-exam conversations at dinner, and one calm hobby touch every Sunday. Also give yourself permission privately to hold a healthy Plan B perspective—medicine is wonderful, and meaningful healthcare, research, and science careers exist far beyond a single cutoff afternoon.",
+        "If guilt, fear, exhaustion, or sadness start feeling overwhelming—lingering across weeks, disturbing sleep or appetite, or leaving you hopeless—please talk openly with family, a mentor you trust, a campus counselor, or a qualified healthcare professional. Sharing the load is real courage, and your safety and well-being always come first."
       ],
       "keyTakeaways": [
         {
-          "title": "3-Round Attempting Discipline",
-          "detail": "Bank high-confidence easy marks in Round 1 before investing energy into multi-step problems."
+          "title": "Separate Worth From Marks",
+          "detail": "A rough mock reveals an academic gap, never your value as a son, daughter, or future professional."
         },
         {
-          "title": "Physiological Reset",
-          "detail": "Two quick nasal inhales followed by a long exhale resets your heart rate and restores analytical focus during exam hall anxiety."
-        }
-      ]
-    },
-    {
-      "heading": "Long-Term Retention and Weekly Habit Architecture",
-      "subheading": "Maintaining High Energy and Consistent Output Across the Preparation Journey",
-      "paragraphs": [
-        "Competitive exam preparation is a marathon where consistency consistently defeats sporadic 14-hour study sprints. To sustain elite focus without burning out while managing surviving neet drop year pressure, organize your study day into 90-minute focused study blocks separated by 15-minute active recovery breaks.",
-        "During focus blocks, your smartphone must be physically placed in another room with all notifications silenced. Deep problem solving in Parental alignment on expectations demands undivided working memory. When you divide attention between social media notifications and physics calculations, cognitive switching penalties degrade problem-solving speed by over 30%.",
-        "Your weekly schedule must also incorporate mandatory active recall sessions. Instead of re-reading chapters, utilize flashcards or blank-sheet retrieval drills. Schedule a weekly 1-on-1 video session with your AIIMS Doctor Mentor to review completed DPPs, audit mock score trajectories, and recalibrate goals for the upcoming week."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work in 90-minute distraction-free blocks with physical phone isolation to achieve deep cognitive engagement."
-        },
-        {
-          "title": "External Accountability",
-          "detail": "Weekly audits with a verified ranker provide the behavioral guardrails necessary to maintain relentless consistency."
+          "title": "Talk Before Breaking Point",
+          "detail": "One honest conversation with a parent or counselor prevents weeks of silent isolation."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from premier institutes who mastered your exact target exam and match your academic learning style."
-    },
-    {
-      "step": "02",
-      "title": "Choose an Open Slot",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits seamlessly around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Upload Diagnostic Materials",
-      "description": "Share your recent mock test scorecards, rough work samples, and top 3 academic pain points for your mentor to pre-analyze."
-    },
-    {
-      "step": "04",
-      "title": "Execute Your Strategy Plan",
-      "description": "Join the private 1-on-1 video session, receive your customized 30-day comeback blueprint, and begin your score transformation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me improve in Surviving NEET Drop Year Pressure?",
-      "answer": "Most students experience immediate relief and clarity during the very first 45-minute diagnostic session, as their mentor identifies hidden error triggers and establishes an exact daily study blueprint. Within 14 to 21 days of disciplined execution, students consistently report measurable score increases and reduced test anxiety."
+      "question": "What if I feel crushing guilt thinking about the money my parents spent on my drop year?",
+      "answer": "Channel that gratitude gently into steady honest effort, sleep, and transparency rather than self-punishment. Talk openly with them—most parents want you healthy and steady far more than living in quiet fear."
     },
     {
-      "question": "Is this strategy session helpful if I am already enrolled in an offline coaching institute?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students attend offline coaching institutes (Allen, Aakash, FIITJEE). Your mentor will audit which coaching materials and lectures are truly benefiting you and which are causing unproductive fatigue, helping you optimize your self-study hours."
+      "question": "How do I rebuild confidence after scoring below 450 in my previous attempt?",
+      "answer": "Start with quick high-yield wins—Biology Genetics/Cell/Ecology plus direct Physics/Chemistry formulas—taking chapter tests first so rising accuracy restores self-trust before facing intimidating full-syllabus mocks."
     },
     {
-      "question": "Will I speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool never uses sales counselors or junior coordinators for academic sessions. Every 1-on-1 consultation is conducted personally by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the competitive exam."
+      "question": "Should I stay home or move to a coaching hostel for a repeat year?",
+      "answer": "Choose whichever environment protects sleep, reliable food, emotional warmth, and fewer distractions. Many repeaters actually thrive calmer at home with structured online mocks and occasional mentor check-ins."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy call?",
-      "answer": "Yes, parents are warmly invited to participate, especially in the opening 10 minutes and concluding 15 minutes of the session. Your mentor will share objective insights on realistic cutoffs, marks trends, and how to create a supportive home study environment."
-    },
-    {
-      "question": "What documents or materials should I prepare before attending the session?",
-      "answer": "To get the highest value from your session, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What should I do if drop-year stress feels too heavy to manage alone?",
+      "answer": "Speak immediately with a parent, trusted adult, school or coaching counselor, or a qualified healthcare professional. Early, compassionate support protects your health and restores perspective safely."
     }
   ],
   "relatedLinks": [

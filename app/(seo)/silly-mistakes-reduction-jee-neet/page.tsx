@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "How to Eliminate Silly Mistakes & Calculation Errors in JEE & NEET (Error-Book Protocol)",
+  title: "How to Eliminate Silly Mistakes & Calculation Errors in JEE ",
   description:
     "Master the Ranker Error-Book Protocol to eliminate calculation blunders, misread question stems, and bubbling slips. Discover how top rankers gain 25+ unearned marks across JEE and NEET mock tests.",
-  keywords: [
-    "how to avoid silly mistakes in jee",
-    "reduce calculation errors neet",
-    "ranker mistake notebook protocol",
-    "error book for jee preparation",
-    "how to stop making silly mistakes in mocks",
-    "avoid calculation mistakes in physics and maths",
-    "jee neet test analysis technique",
-  ],
+  keywords: ["how to avoid silly mistakes in jee", "reduce calculation errors neet", "ranker mistake notebook protocol", "error book for jee preparation", "how to stop making silly mistakes in mocks", "avoid calculation mistakes in physics and maths", "jee neet test analysis technique"],
   alternates: {
     canonical: "https://mentskool.com/silly-mistakes-reduction-jee-neet",
   },

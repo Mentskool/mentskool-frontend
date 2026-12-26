@@ -26,22 +26,15 @@ import { batchB2Extensions } from "@/lib/seo/extensions/batchB2";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "Best Mentorship for JEE Droppers & Repeaters — 1:1 IITian Accountability",
+  title: "Best Mentorship for JEE Droppers & Repeaters",
   description:
     "Turn your JEE drop year into a top IIT rank. 1:1 personalized mentorship for JEE droppers with daily problem accountability, mock test error audits, and burnout prevention by IIT Bombay & Delhi rankers.",
-  keywords: [
-    "best mentorship program for JEE droppers",
-    "JEE repeater mentorship",
-    "JEE dropper accountability",
-    "drop year strategy JEE Advanced",
-    "IIT JEE repeater study plan",
-    "JEE dropper timetable 11 hours",
-  ],
+  keywords: ["best mentorship program for JEE droppers", "JEE repeater mentorship", "JEE dropper accountability", "drop year strategy JEE Advanced", "IIT JEE repeater study plan", "JEE dropper timetable 11 hours"],
   alternates: {
     canonical: "https://mentskool.com/jee-droppers",
   },
   openGraph: {
-    title: "Best Mentorship for JEE Droppers & Repeaters | Mentskool",
+    title: "Best Mentorship for JEE Droppers & Repeaters",
     description:
       "Daily discipline, syllabus calibration, and test error audits from mentors who turned their own drop year into top IIT ranks.",
     url: "https://mentskool.com/jee-droppers",

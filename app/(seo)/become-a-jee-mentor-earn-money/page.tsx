@@ -6,17 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Become a JEE Mentor & Earn ₹15,000–₹45,000/Month in College | Mentskool",
+  title: "Become a JEE Mentor & Earn ₹15,000–₹45,000/Month in College",
   description:
     "IIT, NIT & IIIT rankers: learn how to become a paid JEE mentor on Mentskool and earn ₹15,000 to ₹45,000/month working just 4–6 hours weekly from your hostel room.",
-  keywords: [
-    "become a JEE mentor",
-    "earn money as JEE mentor",
-    "paid JEE mentorship job for IITians",
-    "online mentoring jobs for IIT students",
-    "how IITians earn money by mentoring JEE aspirants",
-    "Mentskool mentor signup",
-  ],
+  keywords: ["become a JEE mentor", "earn money as JEE mentor", "paid JEE mentorship job for IITians", "online mentoring jobs for IIT students", "how IITians earn money by mentoring JEE aspirants", "Mentskool mentor signup"],
   alternates: {
     canonical: "https://mentskool.com/become-a-jee-mentor-earn-money",
   },

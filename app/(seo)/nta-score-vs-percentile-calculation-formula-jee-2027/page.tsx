@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NTA Score vs Percentile Calculation: How NTA Normalizes Marks Across Shifts & Resolves Percentile Ties | Mentskool",
-  description: "Demystify NTA's percentile calculation algorithm for JEE Main 2027. Understand why equal marks yield different percentiles across shifts and how the multi-",
-  keywords: ["how nta calculates jee main percentile formula", "how nta calculates jee main percentile formula 2027", "nta score vs percentile calculation formula jee 2027", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/nta-score-vs-percentile-calculation-formula-jee-2027",
-  },
-  openGraph: {
-    title: "NTA Score vs Percentile Calculation: How NTA Normalizes Marks Across Shifts & Resolves Percentile Ties | Mentskool",
-    description: "Demystify NTA's percentile calculation algorithm for JEE Main 2027. Understand why equal marks yield different percentiles across shifts and how the multi-",
-    url: "https://mentskool.com/nta-score-vs-percentile-calculation-formula-jee-2027",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NTA Percentile Calculation Formula",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "nta-score-vs-percentile-calculation-formula-jee-2027",
-  "breadcrumbLabel": "NTA Percentile Calculation Formula",
-  "examFocus": "JEE",
-  "metaTitle": "NTA Score vs Percentile Calculation: How NTA Normalizes Marks Across Shifts & Resolves Percentile Ties | Mentskool",
-  "metaDescription": "Demystify NTA's percentile calculation algorithm for JEE Main 2027. Understand why equal marks yield different percentiles across shifts and how the multi-",
+  "title": "NTA Score vs Percentile Calculation",
+  "description": "Exact JEE Main 2027 NTA score vs percentile formula: 7-decimal rounding, shift normalization math, why subject percentiles never add, and tie-breaks.",
   "keywords": [
     "how nta calculates jee main percentile formula",
     "how nta calculates jee main percentile formula 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Shift Normalization \u2022 Mathematical Breakdown",
+  "alternates": {
+    "canonical": "https://mentskool.com/nta-score-vs-percentile-calculation-formula-jee-2027"
+  },
+  "openGraph": {
+    "title": "NTA Score vs Percentile Calculation",
+    "description": "Exact JEE Main 2027 NTA score vs percentile formula: 7-decimal rounding, shift normalization math, why subject percentiles never add, and tie-breaks.",
+    "url": "https://mentskool.com/nta-score-vs-percentile-calculation-formula-jee-2027",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NTA Score vs Percentile Calculation: How NTA Normalizes Marks Across Shifts & Resolves Percentile Ties"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "nta-score-vs-percentile-calculation-formula-jee-2027",
+  "breadcrumbLabel": "NTA Percentile Calculation Formula",
+  "examFocus": "JEE",
+  "metaTitle": "NTA Score vs Percentile Calculation",
+  "metaDescription": "Exact JEE Main 2027 NTA score vs percentile formula: 7-decimal rounding, shift normalization math, why subject percentiles never add, and tie-breaks.",
+  "keywords": [
+    "how nta calculates jee main percentile formula",
+    "how nta calculates jee main percentile formula 2027",
+    "nta score vs percentile calculation formula jee 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "Shift Normalization • Mathematical Breakdown",
   "h1Prefix": "NTA Score vs Percentile Calculation:",
   "h1Highlight": "How NTA Normalizes Marks Across Shifts & Resolves Percentile Ties",
   "heroDescription": "Demystify NTA's percentile calculation algorithm for JEE Main 2027. Understand why equal marks yield different percentiles across shifts and how the multi-tiered tie-breaking system works.",
   "serviceTitle": "1:1 JEE 2027 Marks-to-Percentile Strategy Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Demystify NTA's percentile calculation algorithm for JEE Main 2027. Understand why equal marks yield different percentiles across shifts and how the multi-tiered tie-breaking system works.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Formula Scale",
+      "value": "0–100",
+      "hint": "Relative rank within your single shift"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Rounding Rule",
+      "value": "7 Decimals",
+      "hint": "Minimizes ties across lakh-scale pools"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Raw Score Max",
+      "value": "300 Marks",
+      "hint": "75 compulsory Qs (+4 / -1 uniform)"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Session Merge",
+      "value": "Best-of-2",
+      "hint": "Higher overall NTA score retained"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NTA Percentile Calculation Formula",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting nta percentile calculation formula are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering nta percentile calculation formula requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "The Exact Mathematics Behind Every JEE Main Scorecard",
+  "overviewIntro": "An NTA Score is NOT your percentage of marks out of 300—it is a relative percentile measuring what fraction of test-takers seated in your exact shift scored equal to or below you. Understanding the formula explains decimal precision, why summing subject percentiles fails, and how both 2027 sessions merge.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NTA Percentile Calculation Formula."
+      "title": "Core Equipercentile Equation",
+      "detail": "NTA Score = (100 × Number of candidates in the session with raw score ≤ yours) ÷ (Total candidates who actually appeared in that shift)."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NTA Percentile Calculation Formula is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Always Computed Up to 7 Decimal Places",
+      "detail": "Truncation/rounding to 7 decimals separates crowded bands near 99.0000000—where even 0.001%ile shifts roughly a dozen-plus AIR slots."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Overall Score ≠ Mean of Three Subjects",
+      "detail": "NTA ranks your aggregate mark out of 300 independently—you cannot average Maths, Physics, and Chemistry percentiles to predict your total."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Best Single Session Governs AIR",
+      "detail": "Write both Jan 20–28 and Apr 2–7, 2027? Whichever attempt yields the higher overall NTA score becomes your final merit entry."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NTA Percentile Calculation Formula.",
-      "deliverables": [
-        "Itemized diagnostic report for NTA Percentile Calculation Formula",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NTA Percentile Calculation Formula without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Exam Analytics",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NTA Percentile Calculation Formula."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NTA Percentile Calculation Formula: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Walking Through the Official Percentile Equation With Numbers",
+      "subheading": "Seeing why shift toppers always hit 100.0000000",
       "paragraphs": [
-        "When students and parents face challenges surrounding nta percentile calculation formula, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Suppose 1,10,000 candidates physically appear in your morning shift on January 22, 2027 (remember absentees are excluded completely). If 1,07,800 candidates inside that exact hall score equal to or less than your 182/300 raw total, your NTA Score computes as (100 × 1,07,800) ÷ 1,10,000 = 98.0000000. Notice the highest scorer inside ANY shift has 100% of that room scoring ≤ them—producing exactly 100.0000000 regardless of whether the top raw score was 300/300 or 281/300.",
+        "Notice the sharp gap between percentage and percentile: scoring 150 out of 300 equals 50% raw marks, yet in a moderately challenging shift it frequently produces a 97–98+ percentile depending on paper toughness and peer distribution. Every shift runs this exact formula four times independently: once for Mathematics, once for Physics, once for Chemistry, and once for aggregate total."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Decimals Translate Directly Into Ranks",
+          "detail": "Among ~13–14 lakh unique candidates, every 0.01 percentile swing shifts roughly 130–140 All India Rank positions."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix nta percentile calculation formula until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Percentage Never Predicts Rank Directly",
+          "detail": "Track your relative percentile distribution on realistic full-length mocks instead of worrying about raw percentage out of 300."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Why Averaging Subject Percentiles Produces Wrong Predictions",
+      "subheading": "Common spreadsheet blunder when reading scorecards",
       "paragraphs": [
-        "Achieving a decisive breakthrough in nta percentile calculation formula requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "A student often opens their scorecard showing Maths 99.1, Physics 97.4, and Chemistry 95.5, averages them to 97.3, and wonders why their printed Total NTA Score jumped to 98.4 (or dipped to 96.8). That happens because top scorers in Maths aren't always the same individuals topping Chemistry!",
+        "Overall NTA Score looks strictly at the sum of raw marks (Maths + Physics + Chemistry out of 300) ranked across your entire shift. In particular, strong balanced performers scoring solid marks in every subject routinely outrank lopsided single-subject specialists whose average of three subject percentiles looks superficially higher."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Cannot Cherry-Pick Peaks Across Sessions",
+          "detail": "NTA never pairs January Physics with April Maths; your highest overall single-session scorecard moves forward intact."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Check Final Tie-Break Cascade",
+          "detail": "When overall NTA scores tie down to 7 decimals, order resolves via Maths → Physics → Chemistry → lower incorrect/correct overall → Maths → Physics → Chemistry → shared rank."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Estimating Your Approximate AIR From Percentile",
+      "subheading": "Sanity-checking college bands before JoSAA opens",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to nta percentile calculation formula, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "Use the quick approximation formula: Approximate AIR ≈ (100 − Your Final Percentile) × (Total Unique Candidates ÷ 100) + 1. Keep in mind 'total unique candidates' counts students appearing across Session 1 and Session 2 once each (not double-counted attempts)—published officially alongside Session 2 results on jeemain.nta.nic.in.",
+        "With 75 compulsory questions (20 MCQ + 5 numericals per subject, uniform +4/-1), turning two wrong guesses into accurate solves swings your raw mark by +10 (and simply skipping them saves +2) inside your shift AND improves your Step 4 accuracy ratio if a 7-decimal tie emerges."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NTA Percentile Calculation Formula."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NTA Percentile Calculation Formula?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NTA Percentile Calculation Formula, and builds a personalized daily timetable."
+      "question": "If I score 100%ile in Shift 1 and 99.98%ile in Shift 2, which counts?",
+      "answer": "100.0000000 counts—NTA always retains the higher of your two overall session NTA scores without penalizing a weaker second attempt."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Why does NTA publish 7 decimal places instead of rounding to 2 decimals?",
+      "answer": "At 13+ lakh total test-takers, rounding to 2 decimals would lump over a hundred students onto the exact same number per step; 7 decimals sharply reduces unnecessary ties before tie-breaking begins."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Does a candidate absent from my shift affect my percentile denominator?",
+      "answer": "No. Only candidates who physically sat for and submitted the test inside your shift enter the calculation denominator."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Where is the official NTA normalization calculation document hosted?",
+      "answer": "Official normalization methodology notes and scorecards are published directly on https://jeemain.nta.nic.in/ and https://nta.ac.in/."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, normalization formula PDFs, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, scoring guidelines, and public announcements."
     }
   ]
 };

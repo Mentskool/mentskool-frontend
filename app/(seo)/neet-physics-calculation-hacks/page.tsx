@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC2Extensions } from "@/lib/seo/extensions/batchC2";
 
 export const metadata: Metadata = {
-  title: "NEET Physics Calculation Speed Tricks: Save 25 Minutes with Constant Hacks",
+  title: "NEET Physics Calculation Speed Tricks",
   description:
     "Master fast calculation hacks for NEET Physics. Learn order-of-magnitude exponent solving, $hc = 1240\\text{ eV}\\cdot\\text{nm}$ shortcuts, small angle approximations, and decimal elimination to save 25 minutes on exam day.",
-  keywords: [
-    "neet physics calculation tricks",
-    "speed up physics calculation neet",
-    "physics shortcuts neet",
-    "hc value shortcut in modern physics",
-    "order of magnitude trick neet physics",
-    "how to solve neet physics fast",
-    "physics calculation speed for biology students",
-  ],
+  keywords: ["neet physics calculation tricks", "speed up physics calculation neet", "physics shortcuts neet", "hc value shortcut in modern physics", "order of magnitude trick neet physics", "how to solve neet physics fast", "physics calculation speed for biology students"],
   alternates: {
     canonical: "https://mentskool.com/neet-physics-calculation-hacks",
   },

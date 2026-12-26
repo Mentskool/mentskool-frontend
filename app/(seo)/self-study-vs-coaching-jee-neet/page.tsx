@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC2Extensions } from "@/lib/seo/extensions/batchC2";
 
 export const metadata: Metadata = {
-  title: "Self-Study vs Coaching for JEE & NEET: Can You Crack It Without Coaching?",
+  title: "Self-Study vs Coaching for JEE & NEET",
   description:
     "An objective blueprint on cracking JEE and NEET through self-study alone. Compare expenses (₹25k vs ₹3.5L), explore curated free/affordable resources, test series strategies, and the critical role of personal mentorship.",
-  keywords: [
-    "self study vs coaching jee neet",
-    "can i crack jee without coaching",
-    "neet self study strategy",
-    "self study books for jee main",
-    "how to clear neet by self study at home",
-    "cost of jee preparation self study vs coaching",
-    "self study routine for iit jee",
-  ],
+  keywords: ["self study vs coaching jee neet", "can i crack jee without coaching", "neet self study strategy", "self study books for jee main", "how to clear neet by self study at home", "cost of jee preparation self study vs coaching", "self study routine for iit jee"],
   alternates: {
     canonical: "https://mentskool.com/self-study-vs-coaching-jee-neet",
   },

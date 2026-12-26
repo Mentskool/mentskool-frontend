@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 JEE Advanced Problem Deconstruction Call | Mentskool",
-  description: "Transition from JEE Main 99 percentile to Top 2000 in JEE Advanced. Book a 1-on-1 problem solving breakdown call with top IIT Bombay and Delhi rankers.",
-  keywords: ["jee advanced 1 on 1 strategy call", "jee advanced problem solving session iitian", "jee advanced paper 1 paper 2 triage", "how to prepare for jee advanced", "iit jee advanced mentorship call"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-advanced-1-on-1-strategy-call",
+  "title": "Book 1:1 JEE Advanced Problem Deconstruction Call",
+  "description": "Transition from JEE Main 99 percentile to Top 2000 in JEE Advanced. Book a 1-on-1 problem solving breakdown call with top IIT Bombay and Delhi rankers.",
+  "keywords": [
+    "jee advanced 1 on 1 strategy call",
+    "jee advanced problem solving session iitian",
+    "jee advanced paper 1 paper 2 triage",
+    "how to prepare for jee advanced",
+    "iit jee advanced mentorship call"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-advanced-1-on-1-strategy-call"
   },
-  openGraph: {
-    title: "Book 1:1 JEE Advanced Problem Deconstruction Call | Mentskool",
-    description: "Transition from JEE Main 99 percentile to Top 2000 in JEE Advanced. Book a 1-on-1 problem solving breakdown call with top IIT Bombay and Delhi rankers.",
-    url: "https://mentskool.com/jee-advanced-1-on-1-strategy-call",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 JEE Advanced Problem Deconstruction Call",
+    "description": "Transition from JEE Main 99 percentile to Top 2000 in JEE Advanced. Book a 1-on-1 problem solving breakdown call with top IIT Bombay and Delhi rankers.",
+    "url": "https://mentskool.com/jee-advanced-1-on-1-strategy-call",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 JEE Advanced Strategic Problem Deconstruction Session",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 JEE Advanced Problem Deconstruction Call with Top 1000 IITian Rankers"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-advanced-1-on-1-strategy-call",
   "breadcrumbLabel": "JEE Advanced Strategy Call",
   "examFocus": "JEE",
-  "metaTitle": "Book 1:1 JEE Advanced Problem Deconstruction Call | Mentskool",
+  "metaTitle": "Book 1:1 JEE Advanced Problem Deconstruction Call",
   "metaDescription": "Transition from JEE Main 99 percentile to Top 2000 in JEE Advanced. Book a 1-on-1 problem solving breakdown call with top IIT Bombay and Delhi rankers.",
   "keywords": [
     "jee advanced 1 on 1 strategy call",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "JEE Advanced Readiness Audit",
       "description": "Review current JEE Main percentile, test series scores (FIITJEE AITS, Allen score), and strongest subject.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Live Problem Deconstruction",
       "description": "Screen-share an unseen multi-concept JEE Advanced question; observe how the IITian reads and constructs boundary equations.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Partial Marking & Option Triage",
       "description": "Formulate strict decision rules for multiple-correct, matrix-match, and integer-type question formats.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "30-Day Advanced Roadmap & Q&A",
       "description": "Finalize an advanced problem quota (30 quality problems/day) and review official PYQ schedules, followed by Q&A.",
       "deliverables": [
@@ -165,7 +171,7 @@ const config: BookCallPageConfig = {
       "heading": "The Multiple-Correct Dilemma: Mastering the +4/-2 Risk Matrix",
       "subheading": "How Strategic Partial Marking Secures Top 2000 IIT Ranks",
       "paragraphs": [
-        "In JEE Advanced, multiple-correct questions are where ranks are made or destroyed. If a question has options A, B, and C as correct, marking only A and B earns +2 partial marks. Marking A, B, and D earns -2 marks\u2014a net penalty swing of 4 marks on a single question.",
+        "In JEE Advanced, multiple-correct questions are where ranks are made or destroyed. If a question has options A, B, and C as correct, marking only A and B earns +2 partial marks. Marking A, B, and D earns -2 marks—a net penalty swing of 4 marks on a single question.",
         "Your IITian mentor teaches you the 'Conservative Aggression' rule. Unless you can prove the 3rd or 4th option with 95% mathematical certainty, take the guaranteed +2 partial marks and move on. In a paper with 12 multiple-correct questions, banking +18 partial marks with zero negatives outperforms reckless guessing by 30+ marks."
       ],
       "keyTakeaways": [
@@ -296,6 +302,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Free Mentorship Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JEE Advanced Official Website",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official JEE Advanced information brochure, past papers, and eligibility rules."
     }
   ]
 };

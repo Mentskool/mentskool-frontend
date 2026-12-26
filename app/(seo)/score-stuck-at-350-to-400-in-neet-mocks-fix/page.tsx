@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Score Stuck at 350 to 400 in NEET Mocks? The 45-Day Protocol to Cross 550+ by Fixing NCERT Retention | Mentskool",
-  description: "Scores in the 350-400 band mean you are losing 100+ marks in Biology recall and skipping Physics entirely. An AIIMS doctor outlines how to secure 320 in Bi",
-  keywords: ["score stuck at 350 to 400 in neet mocks fix", "score stuck at 350 to 400 in neet mocks fix 2027", "score stuck at 350 to 400 in neet mocks fix", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/score-stuck-at-350-to-400-in-neet-mocks-fix",
+  "title": "Score Stuck at 350 to 400 in NEET Mocks? The 45-Day Protocol",
+  "description": "Stuck at 350–400 in NEET mocks? Use this practical 45-day reset plan to lock Biology above 300, recover core Chemistry, and unlock easy Physics marks.",
+  "keywords": [
+    "score stuck at 350 to 400 in neet mocks fix",
+    "score stuck at 350 to 400 in neet mocks fix 2027",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/score-stuck-at-350-to-400-in-neet-mocks-fix"
   },
-  openGraph: {
-    title: "Score Stuck at 350 to 400 in NEET Mocks? The 45-Day Protocol to Cross 550+ by Fixing NCERT Retention | Mentskool",
-    description: "Scores in the 350-400 band mean you are losing 100+ marks in Biology recall and skipping Physics entirely. An AIIMS doctor outlines how to secure 320 in Bi",
-    url: "https://mentskool.com/score-stuck-at-350-to-400-in-neet-mocks-fix",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Score Stuck at 350 to 400 in NEET Mocks? The 45-Day Protocol",
+    "description": "Stuck at 350–400 in NEET mocks? Use this practical 45-day reset plan to lock Biology above 300, recover core Chemistry, and unlock easy Physics marks.",
+    "url": "https://mentskool.com/score-stuck-at-350-to-400-in-neet-mocks-fix",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Score Stuck at 350-400 in NEET Mocks",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Score Stuck at 350 to 400 in NEET Mocks? The 45-Day Protocol to Cross 550+ by Fixing NCERT Retention"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "score-stuck-at-350-to-400-in-neet-mocks-fix",
   "breadcrumbLabel": "Score Stuck at 350-400 in NEET",
   "examFocus": "NEET",
-  "metaTitle": "Score Stuck at 350 to 400 in NEET Mocks? The 45-Day Protocol to Cross 550+ by Fixing NCERT Retention | Mentskool",
-  "metaDescription": "Scores in the 350-400 band mean you are losing 100+ marks in Biology recall and skipping Physics entirely. An AIIMS doctor outlines how to secure 320 in Bi",
+  "metaTitle": "Score Stuck at 350 to 400 in NEET Mocks? The 45-Day Protocol",
+  "metaDescription": "Stuck at 350–400 in NEET mocks? Use this practical 45-day reset plan to lock Biology above 300, recover core Chemistry, and unlock easy Physics marks.",
   "keywords": [
     "score stuck at 350 to 400 in neet mocks fix",
     "score stuck at 350 to 400 in neet mocks fix 2027",
-    "score stuck at 350 to 400 in neet mocks fix",
     "1 on 1 neet mentorship call",
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "Foundational Breakthrough \u2022 550+ Roadmap",
+  "badgeText": "Foundational Breakthrough • 550+ Roadmap",
   "h1Prefix": "Score Stuck at 350 to 400 in NEET Mocks?",
   "h1Highlight": "The 45-Day Protocol to Cross 550+ by Fixing NCERT Retention",
   "heroDescription": "Scores in the 350-400 band mean you are losing 100+ marks in Biology recall and skipping Physics entirely. An AIIMS doctor outlines how to secure 320 in Bio and 100 in Physics.",
   "serviceTitle": "1:1 350-400 Score Breakthrough Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Scores in the 350-400 band mean you are losing 100+ marks in Biology recall and skipping Physics entirely. An AIIMS doctor outlines how to secure 320 in Bio and 100 in Physics.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Current Gap Zone",
+      "value": "350–400 / 720",
+      "hint": "Base retention + skipped Phys"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "45-Day Target Split",
+      "value": "310B / 135C / 105P",
+      "hint": "Realistic 550+ stepping stone"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Primary Leak Source",
+      "value": "Unrevised NCERT",
+      "hint": "Not 'lack of tough books'"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Weekly Mock Rhythm",
+      "value": "1 Timed Paper",
+      "hint": "More hours spent fixing basics"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Score Stuck at 350-400 in NEET Mocks",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting score stuck at 350-400 in neet mocks are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering score stuck at 350-400 in neet mocks requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Diagnosing Why 350–400 Happens (It Is Almost Never Intelligence)",
+  "overviewIntro": "Scoring between 350 and 400 out of 720 usually reflects two concrete habits: reading Biology passively without retaining exact NCERT phrasing, and abandoning Physics almost completely out of fear. The good news is that this band responds faster to disciplined resets than any other score zone—because you are chasing high-yield fundamentals, not obscure rank-decider puzzles.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Score Stuck at 350-400 in NEET Mocks."
+      "title": "Stop Taking 3 Full Mocks Weekly",
+      "detail": "Repeatedly scoring 380 drains confidence and wastes 12 hours weekly without filling missing chapters. Drop to one diagnostic mock every 7 to 10 days while rebuilding."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Score Stuck at 350-400 in NEET Mocks is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Biology First = Instant 100-Mark Engine",
+      "detail": "Most 370-scorers sit near 210–240 in Biology. Moving to 305–320 purely through crisp NCERT recall unlocks the single quickest leap inside 45 days."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Capture Easy Tier-1 Physics Chapters",
+      "detail": "Units & Dimensions, Semiconductors (basics only, no transistors), Modern Physics, Dual Nature (no Davisson-Germer), Gravitation, and Current Electricity pay massive marks per hour."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Cut Wild Guessing Immediately",
+      "detail": "In a 180-compulsory-MCQ, 180-minute paper (+4/-1), guessing 30 uncertain questions destroys 30–40 recoverable marks before you even finish checking."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Score Stuck at 350-400 in NEET Mocks.",
-      "deliverables": [
-        "Itemized diagnostic report for Score Stuck at 350-400 in NEET Mocks",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Score Stuck at 350-400 in NEET Mocks without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Score Improvement",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Score Stuck at 350-400 in NEET Mocks."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Score Stuck at 350-400 in NEET Mocks: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Days 1–15: Stopping the Bleeding in Biology and Basic Chemistry",
+      "subheading": "Active recall loops that lift retention immediately",
       "paragraphs": [
-        "When students and parents face challenges surrounding score stuck at 350-400 in neet mocks, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Clear your desk of bulky coaching supplements. Open strictly rationalized NCERT Biology (Class 11 and 12) and treat every single line, diagram label, and bolded table as a potential MCQ. Read 4 pages, close the book, and speak or scribble every fact onto blank paper—then immediately test 50 NCERT-framed MCQs on that chapter. Log every missed sentence inside a slim spiral notebook.",
+        "Simultaneously allocate 90 minutes daily to high-weightage, formula-light Chemistry: Periodic Table, Chemical Bonding, Coordination Compounds, d/f-Block, Biomolecules, and clean Mole/Solutions basics. Ignore deleted chapters completely—every wasted afternoon on Polymers or States of Matter steals precious recovery time."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Target 2 Bio Chapters Daily",
+          "detail": "Pair one lighter unit (Ecology/Microbes) with one heavier unit (Genetics/Physiology) so momentum stays alive."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix score stuck at 350-400 in neet mocks until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Memorize Name Reactions + Reagents Flat",
+          "detail": "Build a clean two-page Organic reagent card and read it aloud every morning for 10 minutes."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Days 16–30: Unlocking Your First 80–105 Reliable Physics Marks",
+      "subheading": "Formula-application confidence without drowning in tough derivations",
       "paragraphs": [
-        "Achieving a decisive breakthrough in score stuck at 350-400 in neet mocks requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Most 380-scorers lose because they leave 35 Physics questions blank or panic blindly. You do NOT need to conquer Rotational Dynamics or tough Electromagnetic Induction right now. Spend two focused hours daily on direct formula-substitution chapters: Units/Errors, Kinematics graphs, Modern Physics (Photoelectric, Atoms, Nuclei), Logic Gates/Semiconductors, Gravitation, Thermal Physics, and Ray Optics basics.",
+        "For each chapter, write a single postcard containing only the 8–10 core equations plus unit caveats. Solve 30 direct NEET PYQs from the past decade until standard question shapes feel recognizable. Twenty-five clean Physics attempts at +4 earn 100 marks—immediately catapulting a 380 student past 500+."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Skip 3-Step Calculus Physics Problems",
+          "detail": "Protect confidence by banking single-formula direct questions first during both practice and live mocks."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Revise Wrong Biology Notes Every 3 Days",
+          "detail": "Spaced repetition on day 1, 3, and 7 stops freshly learned examples and phyla from slipping away."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Days 31–45: Converting Knowledge Into Calm 180-Minute Execution",
+      "subheading": "Testing order and realistic jump expectations",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to score stuck at 350-400 in neet mocks, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Shift to one timed 2:00 PM–5:00 PM mock every 4 to 5 days in the final fortnight, practicing the clean sequence: Biology (45 min) -> Chemistry (45 min) -> Easy Physics Round 1 (50 min) -> OMR Double-Check + Round 2 (40 min). Notice how banking ~85 solid Biology questions first removes panic when you open numerical sections.",
+        "Be honest about outcomes: crossing from 370 to 530–560 in 45 days is genuinely achievable with ruthless daily consistency, though pushing straight into 660+ UR AIQ seats usually requires a longer multi-month cycle. Measure progress every Sunday—even +35 marks per fortnight proves your system is working."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Audit Unattempted vs Wrong Separately",
+          "detail": "Every mock report must split lost marks into Never Studied, Forgot Fact, and Rushed/Guessed."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Respect Sleep and Meals During the Sprint",
+          "detail": "Six crisp, rested hours of active recall beat exhausted 12-hour cramming sessions every time."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Score Stuck at 350-400 in NEET Mocks."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Score Stuck at 350-400 in NEET Mocks?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Score Stuck at 350-400 in NEET Mocks, and builds a personalized daily timetable."
+      "question": "Should I watch 8-hour one-shot YouTube videos to fix my 370 mock score?",
+      "answer": "Use short topic clips strictly when a specific concept (like Hardy-Weinberg or Kirchoff's loops) refuses to click. Passive 8-hour marathons rarely lift scores unless paired with closed-book NCERT reading and immediate MCQ drilling."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Why does my mock score fluctuate wildly between 340 and 420?",
+      "answer": "Fluctuations indicate patchy syllabus coverage—when a test happens to match chapters you memorized recently, you surge; when it shifts to Genetics or Electrostatics, scores collapse. Standardizing weak Biology units stabilizes your floor fast."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Can I reach 550+ without solving Rotational Motion and Wave Optics?",
+      "answer": "Yes. You can build a 550+ blueprint by securing ~310–320 in Biology, ~130–140 in Chemistry, and ~100–110 from high-ROI, direct-formula Physics chapters—then tackling heavier Physics units afterward."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "How many MCQs should I solve daily during this 45-day protocol?",
+      "answer": "Aim for roughly 120 to 160 quality MCQs daily (80 Biology, 40 Chemistry, 30–40 Physics) where every single wrong answer is reviewed and written down—quality correction beats 400 blind clicks."
     }
   ],
   "relatedLinks": [
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

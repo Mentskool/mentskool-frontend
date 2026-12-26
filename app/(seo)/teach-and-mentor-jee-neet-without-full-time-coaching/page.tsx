@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Mentor & Guide JEE/NEET Aspirants Online Without Joining Coaching Institutes | Mentskool",
+  title: "Mentor & Guide JEE/NEET Aspirants Online Without Joining",
   description:
     "Love guiding students toward JEE & NEET ranks without working full-time at Kota/Delhi coaching chains? Build your own independent 1:1 mentor cohort on Mentskool.",
-  keywords: [
-    "teach JEE NEET without coaching job",
-    "independent JEE NEET mentor platform",
-    "mentoring without coaching institute contract",
-    "part time JEE NEET mentor India",
-    "freelance JEE NEET academic mentor",
-  ],
+  keywords: ["teach JEE NEET without coaching job", "independent JEE NEET mentor platform", "mentoring without coaching institute contract", "part time JEE NEET mentor India", "freelance JEE NEET academic mentor"],
   alternates: {
     canonical: "https://mentskool.com/teach-and-mentor-jee-neet-without-full-time-coaching",
   },

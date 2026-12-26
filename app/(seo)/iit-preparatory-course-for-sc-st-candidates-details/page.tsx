@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "iit-preparatory-course-for-sc-st-candidates-details",
   "breadcrumbLabel": "IIT Preparatory Course Guide",
   "examFocus": "JEE",
-  "metaTitle": "IIT Preparatory Course for SC/ST & PwD (2027): Rules, Passing Criteria & B.Tech Transition",
+  "metaTitle": "IIT Preparatory Course for SC/ST & PwD (2027)",
   "metaDescription": "Complete guide to the 1-year IIT Preparatory Course: Eligibility cutoffs in JEE Advanced, curriculum, evaluation rules, pass percentages, and direct transition to B.Tech seats.",
   "keywords": [
     "IIT preparatory course details",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "JoSAA preparatory seat allotment"
   ],
   "h1": "IIT Preparatory Course 2027: Eligibility, Passing Rules & B.Tech Transition",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "The IIT Preparatory Course is a unique, legally mandated academic bridge program designed to fill reserved SC, ST, and PwD seats that remain vacant after regular JEE Advanced counseling rounds. Discover how this 1-year residential program provides intensive training in Physics, Chemistry, Mathematics, and English, leading directly to guaranteed first-year B.Tech admission upon passing.",
   "sections": [
     {
@@ -83,48 +83,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for IIT Preparatory Course Guide",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Stage 1 (July)",
-            "JoSAA Seat Allotment & Campus Reporting",
-            "Accept the preparatory seat allotment on JoSAA portal, complete online document verification, and report to the designated IIT campus.",
-            "Download preparatory allotment letter; Submit caste & medical certificates; Hostel room allocation; Attend dean's orientation"
-          ],
-          [
-            "Semester 1 (Aug - Dec)",
-            "Foundations in Physics, Chemistry & Math",
-            "Intensive coursework covering Class 11 and 12 fundamentals with daily tutorial sheets, weekly quizzes, and mid-semester evaluations.",
-            "Maintain 75%+ attendance; Complete weekly problem sheets; Mid-semester exam clearance; Faculty feedback audits"
-          ],
-          [
-            "Semester 2 (Jan - May)",
-            "Advanced Problem Solving & English Skills",
-            "Tackle advanced calculus, mechanics, chemical reactions, and professional English communication to ensure complete engineering readiness.",
-            "End-semester comprehensive exams; Secure minimum Grade C in all subjects; Laboratory practical assessments; Final passing notification"
-          ],
-          [
-            "Transition (July Year 2)",
-            "B.Tech Year 1 Onboarding",
-            "Transition seamlessly into the regular first-year B.Tech program in your allotted engineering branch (CSE, EE, ME, etc.).",
-            "Receive regular B.Tech roll number; Join freshman orientation; Alumni mentorship network; Academic career roadmap"
-          ]
-        ]
       }
     },
     {

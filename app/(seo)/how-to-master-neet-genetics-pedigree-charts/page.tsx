@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Master NEET Genetics Pedigree Charts: The 30-Second Elimination Algorithm | Mentskool",
-  description: "Pedigree analysis questions often trigger panic and time loss. Learn the 4-step elimination heuristic that identifies Autosomal vs X-linked and Dominant vs",
-  keywords: ["how to master neet genetics pedigree charts", "master pedigree charts for neet", "neet exam strategy guide", "neet 2027 high score blueprint", "neet 1 on 1 personal mentor", "neet topper error reduction"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-master-neet-genetics-pedigree-charts",
+  "title": "How to Master NEET Genetics Pedigree Charts",
+  "description": "Solve any NEET pedigree chart in under 30 seconds with a 4-step elimination tree covering generation skips, father-daughter locks, and carrier odds.",
+  "keywords": [
+    "how to master neet genetics pedigree charts",
+    "master pedigree charts for neet",
+    "neet exam strategy guide",
+    "neet 2027 high score blueprint",
+    "neet 1 on 1 personal mentor",
+    "neet topper error reduction"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-master-neet-genetics-pedigree-charts"
   },
-  openGraph: {
-    title: "How to Master NEET Genetics Pedigree Charts: The 30-Second Elimination Algorithm | Mentskool",
-    description: "Pedigree analysis questions often trigger panic and time loss. Learn the 4-step elimination heuristic that identifies Autosomal vs X-linked and Dominant vs",
-    url: "https://mentskool.com/how-to-master-neet-genetics-pedigree-charts",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Master NEET Genetics Pedigree Charts",
+    "description": "Solve any NEET pedigree chart in under 30 seconds with a 4-step elimination tree covering generation skips, father-daughter locks, and carrier odds.",
+    "url": "https://mentskool.com/how-to-master-neet-genetics-pedigree-charts",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 30-Second Elimination Algorithm",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Master NEET Genetics Pedigree Charts: The 30-Second Elimination Algorithm"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-master-neet-genetics-pedigree-charts",
   "breadcrumbLabel": "Master Pedigree Charts for NEET",
   "examFocus": "NEET",
-  "metaTitle": "How to Master NEET Genetics Pedigree Charts: The 30-Second Elimination Algorithm | Mentskool",
-  "metaDescription": "Pedigree analysis questions often trigger panic and time loss. Learn the 4-step elimination heuristic that identifies Autosomal vs X-linked and Dominant vs",
+  "metaTitle": "How to Master NEET Genetics Pedigree Charts",
+  "metaDescription": "Solve any NEET pedigree chart in under 30 seconds with a 4-step elimination tree covering generation skips, father-daughter locks, and carrier odds.",
   "keywords": [
     "how to master neet genetics pedigree charts",
     "master pedigree charts for neet",
@@ -47,235 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The 30-Second Elimination Algorithm",
   "heroDescription": "Pedigree analysis questions often trigger panic and time loss. Learn the 4-step elimination heuristic that identifies Autosomal vs X-linked and Dominant vs Recessive inheritance in under 30 seconds.",
   "serviceTitle": "1:1 Master Pedigree Charts for NEET Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Pedigree analysis questions often trigger panic and time loss. Learn the 4-step elimination heuristic that identifies Autosomal vs X-linked and Dominant vs Recessive inheritance in under 30 seconds.",
   "quickStats": [
     {
-      "label": "Target Score Milestone",
-      "value": "650+ / 99%ile",
-      "hint": "Top college cutoff"
+      "label": "Target Time",
+      "value": "< 30 Sec",
+      "hint": "Deterministic 4-step check"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Core Modes",
+      "value": "4 Types",
+      "hint": "AR, AD, XR, XD (plus Y-linked)"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS Doctors"
+      "label": "Exam Weight",
+      "value": "4–8 Marks",
+      "hint": "Recurring Genetics unit staple"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Classic Trap",
+      "value": "2/3 Odds",
+      "hint": "Unaffected sibling carrier chance"
     }
   ],
-  "overviewHeading": "Why Traditional Methods Fail in Master Pedigree Charts for NEET",
-  "overviewIntro": "In conventional coaching classrooms across India, students dealing with master pedigree charts for neet are subjected to passive lectures, mass test rankings, and public anxiety. Empirical examination of top rankers reveals that skipping generation checks (recessive vs dominant), affected father to daughter transmission (x-linked dominant), and male-to-male transmission rules requires personalized diagnostic analysis, rapid error correction, and step-by-step problem solving. The table below illustrates why 1-on-1 mentorship consistently yields superior outcomes.",
+  "overviewHeading": "Replacing Punnett Trial-and-Error With Fast Boolean Logic",
+  "overviewIntro": "Drawing full Punnett squares wastes two minutes per pedigree MCQ. Pedigrees obey deterministic falsification: locate one impossible parent-child trio to eliminate three distractors in under 30 seconds.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Mass Lectures",
-      "detail": "Mass batches assume all 120 students have identical learning bottlenecks. A dedicated AIIMS Doctor Mentor audits your exact rough work to verify whether errors in Principles of Inheritance & Variation NCERT chapter arise from conceptual gaps or time-pressure slips."
+      "title": "1. Generation Skip",
+      "detail": "Unaffected × Unaffected → Affected proves Recessive. Affected × Affected → Unaffected proves Dominant."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central barrier is testing random genotypes by trial and error for 4 minutes instead of applying systematic genealogical deduction rules. Rather than superficial motivational cliches, 1-on-1 mentorship breaks this obstacle into clear daily micro-milestones."
+      "title": "2. Y-Linked Screen",
+      "detail": "Exclusively males, father to every son; one affected female rules out Y-linked instantly."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship requires you to articulate your reasoning live, cementing long-term active memory."
+      "title": "3. XR vs AR Lock",
+      "detail": "Recessive: affected mother → ALL sons affected; affected daughter → affected father. Fail once → AR."
     },
     {
-      "title": "Continuous Accountability & Weekly Audits",
-      "detail": "Without external accountability, self-study schedules collapse into procrastination. Your mentor conducts weekly reviews of your error notebooks, study hours, and mock test post-mortems."
+      "title": "4. XD vs AD Lock",
+      "detail": "Dominant: affected father → ALL daughters affected; affected son → affected mother. Fail once → AD."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily routine to uncover hidden vulnerabilities in Principles of Inheritance & Variation NCERT chapter and Mendelian disorder templates (Hemophilia, Sickle Cell, Thalassemia).",
-      "deliverables": [
-        "Itemized diagnostic audit of Master Pedigree Charts for NEET",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with peak energy hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Core Reconstruction & Speed Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Skipping generation checks (Recessive vs Dominant), affected father to daughter transmission (X-linked dominant), and male-to-male transmission rules.",
-      "deliverables": [
-        "Mastery of core concepts in Principles of Inheritance & Variation NCERT chapter and Mendelian disorder templates (Hemophilia, Sickle Cell, Thalassemia)",
-        "Creation of a physical Error Vault / Mistake Notebook",
-        "Timed 45-minute problem-solving sprints without solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Advanced Application & Mock Calibration",
-      "description": "Transition from single-concept practice to mixed multi-chapter questions and full-length exam simulations under strict NTA conditions.",
-      "deliverables": [
-        "Full-length timed mock tests with itemized mistake classification",
-        "Elimination of recurring calculation and reading slips",
-        "Pacing calibration: under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Peak Performance & Exam Hall Strategy",
-      "description": "Consolidation of high-frequency formulas, memorized reaction maps, and mental resilience drills to guarantee peak performance on test day.",
-      "deliverables": [
-        "Final 1-page formula summaries and NCERT exception sheets",
-        "Psychological de-escalation protocols for handling difficult question streaks",
-        "Final strategy calibration with your personal mentor"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Precision",
-      "genericCoaching": "Generic percentage scores without granular classification of conceptual, calculation, or reading errors.",
-      "mentskool1on1": "Line-by-line inspection of your rough work to pinpoint the exact failure point in Principles of Inheritance & Variation NCERT chapter."
-    },
-    {
-      "aspect": "Pacing & Customization",
-      "genericCoaching": "Strict syllabus schedule dictated by top batch pace, leaving behind students who fall sick or struggle.",
-      "mentskool1on1": "100% personalized pacing designed around your exact strengths, target score, and available daily hours."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Waiting in 30-student queues at coaching doubt counters for brief 2-minute formula explanations.",
-      "mentskool1on1": "Private screen-sharing video sessions where your mentor breaks down multi-step logic from first principles."
-    },
-    {
-      "aspect": "Behavioral Accountability",
-      "genericCoaching": "Zero tracking of daily study hours, phone screentime, or emotional burnout between tests.",
-      "mentskool1on1": "Weekly check-ins, study habit tracking, and direct parental alignment to maintain unshakeable focus."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Understanding the Anatomy of Master Pedigree Charts for NEET",
-      "subheading": "Deconstructing Common Misconceptions and Exam Realities",
+      "heading": "Executing the 30-Second Falsification Tree",
+      "subheading": "Kill impossible modes systematically instead of guessing patterns",
       "paragraphs": [
-        "In the high-stakes environment of NEET-UG, many students spend months working relentlessly without realizing that their core methodology is fundamentally flawed. When tackling master pedigree charts for neet, traditional advice often emphasizes brute-force memorization and passive video watching. However, top percentile rankers view this topic through an analytical lens: breaking down complex concepts into verifiable rules and systematic problem-solving heuristics.",
-        "The central bottleneck is that testing random genotypes by trial and error for 4 minutes instead of applying systematic genealogical deduction rules. When students encounter friction in Principles of Inheritance & Variation NCERT chapter, their natural instinct is either to avoid the chapter entirely or to copy solutions passively. In a competitive examination where single-mark differences alter college allotments by thousands of ranks, this passive approach is fatal. What is required instead is hands-on problem practice: testing assumptions, sketching flowcharts, and applying concepts under strict time limits.",
-        "Personalized 1-on-1 mentorship replaces guesswork with scientific structure. By auditing your specific problem attempts in real time, a dedicated AIIMS Doctor Mentor identifies whether your errors stem from foundational knowledge deficits, misreading of question constraints, or algebraic execution errors. This precision intervention saves dozens of hours of futile study and directly accelerates score improvement."
+        "Jump straight to parents sharing one phenotype whose child shows the opposite. Two unaffected parents producing an affected child must hide recessive alleles—proving Recessive immediately. Two affected parents producing an unaffected child must carry hidden normal alleles—proving Dominant.",
+        "Next check sex-linkage in five seconds: for X-linked Recessive (XR), affected mothers (XᵃXᵃ) must pass Xᵃ to EVERY son, and affected daughters must have affected fathers; break either once and XR dies, confirming Autosomal Recessive (AR). Flip for X-linked Dominant (XD): affected fathers (XᴬY) must affect EVERY daughter, and affected sons require affected mothers; break either once to confirm Autosomal Dominant (AD)."
       ],
       "keyTakeaways": [
         {
-          "title": "Active Reconstruction Over Passive Consumption",
-          "detail": "Watching lectures creates an false sense of confidence; only unassisted timed problem solving creates true neural pathways."
+          "title": "Father-to-Son Kill",
+          "detail": "Direct father-to-son transmission immediately eliminates both XR and XD since dads pass only Y to sons."
         },
         {
-          "title": "Root Cause Diagnosis",
-          "detail": "Every mistake in Principles of Inheritance & Variation NCERT chapter has an identifiable trigger that can be permanently corrected with targeted drills."
+          "title": "No-Skip Caution",
+          "detail": "Vertical appearance in every generation suggests Dominant, yet always test married-in carrier assumptions."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Strategic Framework for Mastery",
-      "subheading": "Building a Robust, Repeatable System for High-Pressure Exams",
+      "heading": "NCERT Disease Pairs & the Classic 2/3 Carrier Trap",
+      "subheading": "Memorizing named textbook diagrams plus conditional probability",
       "paragraphs": [
-        "Achieving mastery in skipping generation checks (recessive vs dominant), affected father to daughter transmission (x-linked dominant), and male-to-male transmission rules requires a structured 3-stage protocol: Conceptual Stabilization, Timed Execution, and Error Surgery. During Conceptual Stabilization, you must verify that all definitions, core formulas, and boundary assumptions in Principles of Inheritance & Variation NCERT chapter are thoroughly understood. Rather than highlighting textbooks passively, summarize the core theorems on a single blank sheet from memory.",
-        "Once concepts are stabilized, transition immediately to Timed Execution. In NEET-UG, having 10 minutes to solve a problem is meaningless if the actual exam permits only 90 to 120 seconds. Practice with 25-question problem sprints, strictly enforcing zero-peeking at solution manuals. If you cannot make meaningful progress on a problem within 60 seconds, mark it, skip it, and return during your review cycle.",
-        "The final and most crucial pillar is Error Surgery. Every evening, spend 30 minutes transcribing incorrect and skipped questions into your Error Vault. Categorize each error: Was it a Conceptual Deficit, a Calculation Slip, a Question Misinterpretation, or Panic-Induced Guessing? By reviewing this ledger twice a week with your mentor, you systematically eliminate the exact traps that cost you marks."
+        "Anchor canonical disorders: Autosomal Recessive covers sickle-cell anaemia, phenylketonuria, thalassemia, cystic fibrosis; Autosomal Dominant highlights myotonic dystrophy; X-linked Recessive includes haemophilia and colour blindness. Note NCERT's side-by-side pedigree figures comparing myotonic dystrophy (AD) against sickle-cell anaemia (AR).",
+        "Watch the top NEET trap: two carrier parents (Aa × Aa) have an unaffected child—what is the chance she is a carrier? Not 1/2! Knowing she is unaffected removes 'aa' from the sample space, leaving three outcomes (AA, Aa, aA), so carrier probability is 2/3."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Rule",
-          "detail": "If you cannot identify the governing theorem and setup within 60 seconds, skip the question immediately to preserve momentum."
+          "title": "Male Hemizygosity",
+          "detail": "Males cannot hide XR alleles as carriers—either XᵃY affected or XᴬY normal."
         },
         {
-          "title": "The Error Ledger Habit",
-          "detail": "Documenting error triggers in an Error Vault reduces recurring mistakes by up to 80% within three weeks."
+          "title": "Married-In Norm",
+          "detail": "Treat unrelated spouses entering rare-trait pedigrees as homozygous normal unless flagged consanguineous."
         }
       ]
     },
     {
-      "heading": "Exam-Day Psychology and Pacing Optimization",
-      "subheading": "Preventing Cognitive Fatigue and Pressure-Induced Blankouts",
+      "heading": "Handling Ambiguous Charts & Speed Drilling",
+      "subheading": "Breaking ties when compact 3-generation figures fit two modes",
       "paragraphs": [
-        "Test temperament is often the invisible differentiator between students who score at their potential and those who underperform by 40 to 60 marks. When facing NEET-UG, many test-takers experience sudden adrenaline surges, panic and tunnel vision, and racing thoughts—particularly when confronted with an unfamiliar question in master pedigree charts for neet.",
-        "To maintain peak cognitive state throughout the multi-hour test, adopt the 3-Round Clockwork Strategy. In Round 1, sweep through the paper solving only the direct, single-step questions you can crack with 100% certainty in under 45 seconds. In Round 2, tackle questions requiring standard 2-step calculations. Reserve Round 3 for lengthier numerical challenges. This structure ensures that easy marks are banked early, establishing calm confidence.",
-        "If you notice cognitive fatigue or panic setting in, execute the physiological sigh: two rapid nasal inhales followed by a prolonged, patient mouth exhale. This immediately reduces sympathetic nervous system arousal, restores prefrontal cortex activity, and clears mental fog within 15 seconds."
+        "When a tiny chart satisfies both AR and XR without contradiction, read the four answer choices immediately—exam prompts either isolate one listed mode or ask which option cannot explain the diagram.",
+        "Drill by converting text stems ('colour-blind woman × normal man') into shaded circles/squares in five seconds, running 15 mixed charts in 8-minute sprints."
       ],
       "keyTakeaways": [
         {
-          "title": "3-Round Attempting Discipline",
-          "detail": "Bank high-confidence easy marks in Round 1 before investing energy into multi-step problems."
+          "title": "Maternal Pattern Note",
+          "detail": "100% mother-to-all-children and 0% father-to-child points to rare cytoplasmic/mitochondrial inheritance."
         },
         {
-          "title": "Physiological Reset",
-          "detail": "Two quick nasal inhales followed by a long exhale resets your heart rate and restores analytical focus during exam hall anxiety."
-        }
-      ]
-    },
-    {
-      "heading": "Long-Term Retention and Weekly Habit Architecture",
-      "subheading": "Maintaining High Energy and Consistent Output Across the Preparation Journey",
-      "paragraphs": [
-        "Competitive exam preparation is a marathon where consistency consistently defeats sporadic 14-hour study sprints. To sustain elite focus without burning out while managing master pedigree charts for neet, organize your study day into 90-minute focused study blocks separated by 15-minute active recovery breaks.",
-        "During focus blocks, your smartphone must be physically placed in another room with all notifications silenced. Deep problem solving in Mendelian disorder templates (Hemophilia, Sickle Cell, Thalassemia) demands undivided working memory. When you divide attention between social media notifications and physics calculations, cognitive switching penalties degrade problem-solving speed by over 30%.",
-        "Your weekly schedule must also incorporate mandatory active recall sessions. Instead of re-reading chapters, utilize flashcards or blank-sheet retrieval drills. Schedule a weekly 1-on-1 video session with your AIIMS Doctor Mentor to review completed DPPs, audit mock score trajectories, and recalibrate goals for the upcoming week."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work in 90-minute distraction-free blocks with physical phone isolation to achieve deep cognitive engagement."
-        },
-        {
-          "title": "External Accountability",
-          "detail": "Weekly audits with a verified ranker provide the behavioral guardrails necessary to maintain relentless consistency."
+          "title": "Legend Check",
+          "detail": "Verify shading, marriage double-lines, and sex symbols before launching Step 1."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from premier institutes who mastered your exact target exam and match your academic learning style."
-    },
-    {
-      "step": "02",
-      "title": "Choose an Open Slot",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits seamlessly around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Upload Diagnostic Materials",
-      "description": "Share your recent mock test scorecards, rough work samples, and top 3 academic pain points for your mentor to pre-analyze."
-    },
-    {
-      "step": "04",
-      "title": "Execute Your Strategy Plan",
-      "description": "Join the private 1-on-1 video session, receive your customized 30-day comeback blueprint, and begin your score transformation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me improve in Master Pedigree Charts for NEET?",
-      "answer": "Most students experience immediate relief and clarity during the very first 45-minute diagnostic session, as their mentor identifies hidden error triggers and establishes an exact daily study blueprint. Within 14 to 21 days of disciplined execution, students consistently report measurable score increases and reduced test anxiety."
+      "question": "Can a fully penetrant dominant trait ever skip a generation?",
+      "answer": "No—under standard Mendelian NEET assumptions, every affected child needs at least one affected parent, so a true skip guarantees recessive inheritance."
     },
     {
-      "question": "Is this strategy session helpful if I am already enrolled in an offline coaching institute?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students attend offline coaching institutes (Allen, Aakash, FIITJEE). Your mentor will audit which coaching materials and lectures are truly benefiting you and which are causing unproductive fatigue, helping you optimize your self-study hours."
+      "question": "Do more affected males automatically prove X-linked recessive?",
+      "answer": "Never judge small 6–10 person families by sex ratio alone—always test parent-child transmission rules first."
     },
     {
-      "question": "Will I speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool never uses sales counselors or junior coordinators for academic sessions. Every 1-on-1 consultation is conducted personally by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the competitive exam."
+      "question": "How do haemophilia and sickle-cell anaemia contrast in word problems?",
+      "answer": "Sickle-cell is autosomal recessive affecting sexes equally; haemophilia is X-linked recessive showing criss-cross mother-to-son and father-to-carrier-daughter hops."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy call?",
-      "answer": "Yes, parents are warmly invited to participate, especially in the opening 10 minutes and concluding 15 minutes of the session. Your mentor will share objective insights on realistic cutoffs, marks trends, and how to create a supportive home study environment."
-    },
-    {
-      "question": "What documents or materials should I prepare before attending the session?",
-      "answer": "To get the highest value from your session, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "When is carrier probability 1/2 versus 2/3 for Aa × Aa parents?",
+      "answer": "Before birth (all 4 genotypes open), carrier odds equal 2/4 = 1/2. Given the child is already unaffected (aa eliminated), carrier odds jump to 2/3."
     }
   ],
   "relatedLinks": [
@@ -294,6 +192,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

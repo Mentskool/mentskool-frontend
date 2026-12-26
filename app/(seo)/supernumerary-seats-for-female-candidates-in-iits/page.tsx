@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "supernumerary-seats-for-female-candidates-in-iits",
   "breadcrumbLabel": "Female Supernumerary Seats in IITs",
   "examFocus": "JEE",
-  "metaTitle": "Female Supernumerary Seats in IITs (2027): 20% Quota Rules, Cutoffs & JoSAA Allocation",
+  "metaTitle": "Female Supernumerary Seats in IITs (2027)",
   "metaDescription": "Exhaustive guide to Female Supernumerary Seats in IITs: How the 20% quota works, closing rank shifts across branches, dual merit lists, and gender diversity impact.",
   "keywords": [
     "female supernumerary seats in IITs",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "supernumerary seats meaning JoSAA"
   ],
   "h1": "Female Supernumerary Seats in IITs: 20% Quota Rules, Cutoff Shifts & Allocation (2027)",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "Introduced by the Ministry of Education to correct historical gender imbalances across premier technical institutions, the Female Supernumerary Seat policy guarantees at least 20% female enrollment in every IIT B.Tech program without reducing seats available to male aspirants. Understand how dual rank lists, cutoff shifts, and JoSAA algorithms operate.",
   "sections": [
     {
@@ -83,48 +83,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Female Supernumerary Seats in IITs",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Stage 1 (June)",
-            "JEE Advanced Rank & Female Pool Audit",
-            "Review both your Common Rank List (CRL) rank and your specific position on the Female-Only merit list following JEE Advanced results.",
-            "CRL rank card download; Female category rank verification; JoSAA registration readiness; Supernumerary seat matrix analysis"
-          ],
-          [
-            "Stage 2 (June - July)",
-            "Two-Tier JoSAA Choice Filling",
-            "Construct an ambitious choice list ordering premier branches at top-tier IITs where female cutoffs extend significantly beyond standard Gender-Neutral limits.",
-            "Comprehensive choice preference list; Dual-pool cutoff benchmarking; Simulated mock allotment audit; Final preference lock"
-          ],
-          [
-            "Stage 3 (July)",
-            "JoSAA Allocation & Float Strategy",
-            "Monitor Round 1 through Round 6 allotments. Leverage 'Float' to capture upward seat movements in the female supernumerary pool across subsequent rounds.",
-            "Seat acceptance fee payment; Online document verification; Strategic Float selection; Provisional admission letter"
-          ],
-          [
-            "Stage 4 (August)",
-            "Physical Reporting & Women-in-Tech Onboarding",
-            "Report to the allotted IIT campus, complete physical registration, and connect with the institute's Women in Science and Engineering (WISE) network.",
-            "Physical document submission; Hostel room possession; Dean's orientation attendance; Freshman academic roadmap"
-          ]
-        ]
       }
     },
     {

@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Crash Course vs 1:1 Mentorship: Which Secures an MBBS Seat? | Mentskool",
-  description: "Comparing mass classroom NEET crash courses with 1-on-1 AIIMS doctor mentorship. Why passive lectures fail medical aspirants and how personalized error audits unlock 650+ scores.",
-  keywords: ["neet crash course vs 1 on 1 mentorship", "is neet crash course worth it", "best crash course for neet 2026", "how to score 650 plus in neet", "aiims doctor 1 on 1 mentorship neet", "neet score improvement blueprint 60 days"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-crash-course-vs-1-on-1-mentorship",
+  "title": "NEET Crash Course vs 1:1 Mentorship",
+  "description": "Comparing mass classroom NEET crash courses with 1-on-1 AIIMS doctor mentorship. Why passive lectures fail medical aspirants and how personalized error audits unlock 650+ scores.",
+  "keywords": [
+    "neet crash course vs 1 on 1 mentorship",
+    "is neet crash course worth it",
+    "best crash course for neet 2026",
+    "how to score 650 plus in neet",
+    "aiims doctor 1 on 1 mentorship neet",
+    "neet score improvement blueprint 60 days"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-crash-course-vs-1-on-1-mentorship"
   },
-  openGraph: {
-    title: "NEET Crash Course vs 1:1 Mentorship: Which Secures an MBBS Seat? | Mentskool",
-    description: "Comparing mass classroom NEET crash courses with 1-on-1 AIIMS doctor mentorship. Why passive lectures fail medical aspirants and how personalized error audits unlock 650+ scores.",
-    url: "https://mentskool.com/neet-crash-course-vs-1-on-1-mentorship",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Crash Course vs 1:1 Mentorship",
+    "description": "Comparing mass classroom NEET crash courses with 1-on-1 AIIMS doctor mentorship. Why passive lectures fail medical aspirants and how personalized error audits unlock 650+ scores.",
+    "url": "https://mentskool.com/neet-crash-course-vs-1-on-1-mentorship",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Which Actually Wins an MBBS Seat?",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Crash Course vs 1-on-1 Mentorship: Which Actually Wins an MBBS Seat?"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-crash-course-vs-1-on-1-mentorship",
   "breadcrumbLabel": "NEET Crash Course vs 1:1 Mentorship",
   "examFocus": "NEET",
-  "metaTitle": "NEET Crash Course vs 1:1 Mentorship: Which Secures an MBBS Seat? | Mentskool",
+  "metaTitle": "NEET Crash Course vs 1:1 Mentorship",
   "metaDescription": "Comparing mass classroom NEET crash courses with 1-on-1 AIIMS doctor mentorship. Why passive lectures fail medical aspirants and how personalized error audits unlock 650+ scores.",
   "keywords": [
     "neet crash course vs 1 on 1 mentorship",

@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 JEE Maths Speed & Question Triage Session | Mentskool",
-  description: "Crack the toughest section of modern JEE Main & Advanced. Book a 1-on-1 strategy call with an IITian ranker to master question selection and speed in Maths.",
-  keywords: ["jee maths 1 on 1 strategy session", "jee main maths speed tricks call", "improve jee maths score 1 on 1", "how to score 50 in jee main maths", "iit jee mathematics mentor call"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-maths-1-on-1-strategy-session",
+  "title": "Book 1:1 JEE Maths Speed & Question Triage Session",
+  "description": "Crack the toughest section of modern JEE Main & Advanced. Book a 1-on-1 strategy call with an IITian ranker to master question selection and speed in Maths.",
+  "keywords": [
+    "jee maths 1 on 1 strategy session",
+    "jee main maths speed tricks call",
+    "improve jee maths score 1 on 1",
+    "how to score 50 in jee main maths",
+    "iit jee mathematics mentor call"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-maths-1-on-1-strategy-session"
   },
-  openGraph: {
-    title: "Book 1:1 JEE Maths Speed & Question Triage Session | Mentskool",
-    description: "Crack the toughest section of modern JEE Main & Advanced. Book a 1-on-1 strategy call with an IITian ranker to master question selection and speed in Maths.",
-    url: "https://mentskool.com/jee-maths-1-on-1-strategy-session",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 JEE Maths Speed & Question Triage Session",
+    "description": "Crack the toughest section of modern JEE Main & Advanced. Book a 1-on-1 strategy call with an IITian ranker to master question selection and speed in Maths.",
+    "url": "https://mentskool.com/jee-maths-1-on-1-strategy-session",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 JEE Mathematics Speed & Question Triage Consultation",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 JEE Maths Speed & Triage Session with an IITian Ranker"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-maths-1-on-1-strategy-session",
   "breadcrumbLabel": "JEE Maths 1:1 Strategy Session",
   "examFocus": "JEE",
-  "metaTitle": "Book 1:1 JEE Maths Speed & Question Triage Session | Mentskool",
+  "metaTitle": "Book 1:1 JEE Maths Speed & Question Triage Session",
   "metaDescription": "Crack the toughest section of modern JEE Main & Advanced. Book a 1-on-1 strategy call with an IITian ranker to master question selection and speed in Maths.",
   "keywords": [
     "jee maths 1 on 1 strategy session",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Maths Score Diagnostic",
       "description": "Review recent mock test math scores, attempt numbers, negative mark counts, and time spent per problem.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Live Question Triage Exercise",
       "description": "Screen-share an actual JEE Main Maths section; the mentor trains you to classify questions into Green, Yellow, and Red within 20 seconds.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Shortcut Substitution Techniques",
       "description": "Demonstrate value-substitution, symmetry shortcuts, and graph sketching to solve complex calculus and algebra problems.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "30-Day Maths Action Plan",
       "description": "Establish a daily 25-problem timed drill routine and set benchmark attempt quotas for your next mock test.",
       "deliverables": [
@@ -265,7 +271,7 @@ const config: BookCallPageConfig = {
     },
     {
       "question": "Is this session suitable for JEE Advanced as well?",
-      "answer": "Yes, mentors adapt the session based on your target exam\u2014focusing on speed and triage for JEE Main, or multi-concept proofs and matrix matches for JEE Advanced."
+      "answer": "Yes, mentors adapt the session based on your target exam—focusing on speed and triage for JEE Main, or multi-concept proofs and matrix matches for JEE Advanced."
     },
     {
       "question": "Can I book follow-up math strategy sessions?",

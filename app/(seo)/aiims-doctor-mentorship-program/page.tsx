@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "AIIMS Doctor Mentorship Program for NEET: Learn NCERT Line-by-Line Mastery from Top AIIMS Delhi Rankers | Mentskool",
-  description: "Experience direct 1-on-1 guidance from recent AIIMS New Delhi, Rishikesh, and JIPMER doctors who mastered the modern 3-hour 20-minute NEET exam format.",
-  keywords: ["aiims doctor mentorship program neet", "aiims doctor mentorship program neet 2027", "aiims doctor mentorship program", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/aiims-doctor-mentorship-program",
-  },
-  openGraph: {
-    title: "AIIMS Doctor Mentorship Program for NEET: Learn NCERT Line-by-Line Mastery from Top AIIMS Delhi Rankers | Mentskool",
-    description: "Experience direct 1-on-1 guidance from recent AIIMS New Delhi, Rishikesh, and JIPMER doctors who mastered the modern 3-hour 20-minute NEET exam format.",
-    url: "https://mentskool.com/aiims-doctor-mentorship-program",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "AIIMS Doctor Mentorship Program",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "aiims-doctor-mentorship-program",
-  "breadcrumbLabel": "AIIMS Doctor Mentorship Program",
-  "examFocus": "NEET",
-  "metaTitle": "AIIMS Doctor Mentorship Program for NEET: Learn NCERT Line-by-Line Mastery from Top AIIMS Delhi Rankers | Mentskool",
-  "metaDescription": "Experience direct 1-on-1 guidance from recent AIIMS New Delhi, Rishikesh, and JIPMER doctors who mastered the modern 3-hour 20-minute NEET exam format.",
+  "title": "AIIMS Doctor Mentorship Program for NEET",
+  "description": "Experience direct 1-on-1 guidance from recent AIIMS New Delhi, Rishikesh, and JIPMER doctors who mastered the 3-hour (180-minute, 180-question) NEET exam format.",
   "keywords": [
     "aiims doctor mentorship program neet",
     "aiims doctor mentorship program neet 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "AIR < 500 Medicos \u2022 Direct Video Guidance",
+  "alternates": {
+    "canonical": "https://mentskool.com/aiims-doctor-mentorship-program"
+  },
+  "openGraph": {
+    "title": "AIIMS Doctor Mentorship Program for NEET",
+    "description": "Experience direct 1-on-1 guidance from recent AIIMS New Delhi, Rishikesh, and JIPMER doctors who mastered the 3-hour (180-minute, 180-question) NEET exam format.",
+    "url": "https://mentskool.com/aiims-doctor-mentorship-program",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "AIIMS Doctor Mentorship Program for NEET: Learn NCERT Line-by-Line Mastery from Top AIIMS Delhi Rankers"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "aiims-doctor-mentorship-program",
+  "breadcrumbLabel": "AIIMS Doctor Mentorship Program",
+  "examFocus": "NEET",
+  "metaTitle": "AIIMS Doctor Mentorship Program for NEET",
+  "metaDescription": "Experience direct 1-on-1 guidance from recent AIIMS New Delhi, Rishikesh, and JIPMER doctors who mastered the 3-hour (180-minute, 180-question) NEET exam format.",
+  "keywords": [
+    "aiims doctor mentorship program neet",
+    "aiims doctor mentorship program neet 2027",
+    "aiims doctor mentorship program",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "AIR < 500 Medicos • Direct Video Guidance",
   "h1Prefix": "AIIMS Doctor Mentorship Program for NEET:",
   "h1Highlight": "Learn NCERT Line-by-Line Mastery from Top AIIMS Delhi Rankers",
-  "heroDescription": "Experience direct 1-on-1 guidance from recent AIIMS New Delhi, Rishikesh, and JIPMER doctors who mastered the modern 3-hour 20-minute NEET exam format.",
+  "heroDescription": "Experience direct 1-on-1 guidance from recent AIIMS New Delhi, Rishikesh, and JIPMER doctors who mastered the 3-hour (180-minute, 180-question) NEET exam format.",
   "serviceTitle": "1:1 AIIMS Doctor Mentorship Program Strategy Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Experience direct 1-on-1 guidance from recent AIIMS New Delhi, Rishikesh, and JIPMER doctors who mastered the 3-hour (180-minute, 180-question) NEET exam format.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "AIIMS Delhi 2026",
+      "value": "AIR 52",
+      "hint": "MCC Final UR (~695 marks)"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "AIIMS Jodhpur",
+      "value": "AIR 344",
+      "hint": "~676 marks (2026 Final)"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "JIPMER Cutoff",
+      "value": "AIR 407",
+      "hint": "~675 marks (2026 Final)"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "NEET Clock",
+      "value": "180 min",
+      "hint": "180 compulsory questions"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in AIIMS Doctor Mentorship Program",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting aiims doctor mentorship program are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering aiims doctor mentorship program requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "What Active Medical Rankers Catch That Mass Batches Miss",
+  "overviewIntro": "Large NEET coaching rooms teach identical slides to two hundred learners sitting at completely different accuracy ceilings. Pairing directly with undergraduates who recently crossed AIR 52 (AIIMS Delhi), 344 (AIIMS Jodhpur), 407 (JIPMER Puducherry), or 573 (AIIMS Bhopal) under 2026 MCC standards turns vague effort into forensic test-paper correction. Mentorship does not replace hard self-study; it directs every hour toward the exact marks you are leaving on the table, while reminding you cutoffs shift annually.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in AIIMS Doctor Mentorship Program."
+      "title": "NCERT Trap Spotting",
+      "detail": "Learn how top scorers turn dense paragraphs, bold terms, and chart footnotes into active-recall question triggers."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in AIIMS Doctor Mentorship Program is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Rough-Work Diagnosis",
+      "detail": "Mentors inspect your scratch sheets from timed mocks to pinpoint slow algebra, skipped units, and OMR transfer rush."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Realistic Speed Drills",
+      "detail": "Rebuild question sequence around today's 180 compulsory items in 180 minutes instead of obsolete extended-buffer habits."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Emotional Grounding",
+      "detail": "Talking candidly with someone who survived mock plateaus calms late-year comparison panic without sugar-coating weak units."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in AIIMS Doctor Mentorship Program.",
-      "deliverables": [
-        "Itemized diagnostic report for AIIMS Doctor Mentorship Program",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in AIIMS Doctor Mentorship Program without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Mentorship Program",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in AIIMS Doctor Mentorship Program."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing AIIMS Doctor Mentorship Program: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Moving Beyond Passive NCERT Highlighting",
+      "subheading": "Converting reading hours into zero-hesitation recall",
       "paragraphs": [
-        "When students and parents face challenges surrounding aiims doctor mentorship program, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Highlighting whole yellow paragraphs feels productive until an assertion-reason item flips a single qualifier like 'always' or 'exclusively'. In 1:1 sessions, AIIMS mentors quiz you on exception rows, plant morphology examples, enzymatic cofactors, and p-block/coordination nuances straight from NCERT phrasing so passive familiarity hardens into crisp recall.",
+        "Rather than prescribing five supplementary guidebooks, mentors prune your stack down to NCERT, verified PYQs, and a targeted question bank aligned to official neet.nta.nic.in paper trends—cutting reading clutter so you complete multiple clean revisions before the tentative May 2, 2027 test date."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Active Self-Testing",
+          "detail": "Close the page after every two subtopics and reconstruct key exceptions from memory."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix aiims doctor mentorship program until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Trim Study Clutter",
+          "detail": "Four thorough NCERT cycles outperform one rushed pass across three thick coaching modules."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Physics & Chemistry Triage for Medical Aspirants",
+      "subheading": "Closing the gap between 580 and 660+ under tight time",
       "paragraphs": [
-        "Achieving a decisive breakthrough in aiims doctor mentorship program requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Most bright NEET aspirants already score reliably in Biology; separation into top government colleges usually happens in numerical Physics and multi-step Physical Chemistry. A mentor helps map your personal time sinks—perhaps spending four minutes fighting an unfamiliar rotational problem while leaving three direct modern-physics questions rushed at the end.",
+        "Sessions establish a two-pass attempting protocol: sweep high-certainty items first to bank calm confidence, circle medium calculations cleanly, and never sacrifice Chemistry accuracy for ego-driven Physics battles."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Formula Context Over Rote",
+          "detail": "Attach every formula to its boundary conditions so twisted wordings cannot trigger wrong substitutions."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Timed Micro-Sets",
+          "detail": "Practice 25 mixed Physics questions in 35 minutes twice weekly to build calculation poise."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Weekly Accountability Loop Until Counseling",
+      "subheading": "Sustaining focus from mock plateaus through MCC choice locking",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to aiims doctor mentorship program, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Each check-in compares planned chapter targets against actual completed output and mock error logs—no generic motivational slogans, just measurable repair items for the next seven days. If a test drops unexpectedly, you troubleshoot root causes immediately rather than spiraling for a week.",
+        "As results arrive, experienced seniors also help interpret NMC seat matrices (nmc.org.in) and MCC AIQ choices (mcc.nic.in) objectively, distinguishing clinical exposure, hostel life, and internal PG quota rules across AIIMS, JIPMER, and leading state colleges."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Written Action Cards",
+          "detail": "End every call with three non-negotiable repair drills assigned to specific calendar days."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Post-Exam Clarity",
+          "detail": "Ask candid questions about bond rules, ward load, and hostel realities before locking preferences."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in AIIMS Doctor Mentorship Program."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with AIIMS Doctor Mentorship Program?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in AIIMS Doctor Mentorship Program, and builds a personalized daily timetable."
+      "question": "Will an AIIMS mentor teach every syllabus chapter from scratch?",
+      "answer": "No—mentorship works best alongside your school, coaching, or self-study lectures. Your mentor focuses on strategy, resource pruning, mock post-mortems, recall systems, and accountability."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Is 1:1 medical mentorship useful if my current mock score is around 480?",
+      "answer": "Yes. Mid-range scorers often gain the fastest initial jump by cutting redundant books, locking down Biology NCERT errors, and establishing consistent weekly revision cycles."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "How do sessions reflect the current NEET exam pattern?",
+      "answer": "Every pacing plan enforces 180 compulsory items across 180 strict minutes—dropping outdated optional-section skips and extra-time buffers."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Can mentors advise on AIQ vs state counseling choices after NEET?",
+      "answer": "Yes. Seniors can explain their firsthand campus experiences and walk you through comparing verified official brochures on mcc.nic.in and state counseling portals, though final decisions always rest with you and your family."
     }
   ],
   "relatedLinks": [
@@ -301,7 +194,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

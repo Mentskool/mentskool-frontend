@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET 2027 Minimum Qualifying Marks: Category-wise Cutoff Percentiles vs Actual Marks Required for MBBS | Mentskool",
-  description: "Understand the difference between merely qualifying in NEET (50th percentile) and actually securing a government medical college seat (650+ marks). Categor",
-  keywords: ["neet 2027 minimum qualifying marks category", "neet 2027 minimum qualifying marks category 2027", "nta neet 2027 minimum qualifying marks by category", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/nta-neet-2027-minimum-qualifying-marks-by-category",
-  },
-  openGraph: {
-    title: "NEET 2027 Minimum Qualifying Marks: Category-wise Cutoff Percentiles vs Actual Marks Required for MBBS | Mentskool",
-    description: "Understand the difference between merely qualifying in NEET (50th percentile) and actually securing a government medical college seat (650+ marks). Categor",
-    url: "https://mentskool.com/nta-neet-2027-minimum-qualifying-marks-by-category",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET 2027 Qualifying Marks by Category",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "nta-neet-2027-minimum-qualifying-marks-by-category",
-  "breadcrumbLabel": "NEET 2027 Qualifying Marks by Category",
-  "examFocus": "NEET",
-  "metaTitle": "NEET 2027 Minimum Qualifying Marks: Category-wise Cutoff Percentiles vs Actual Marks Required for MBBS | Mentskool",
-  "metaDescription": "Understand the difference between merely qualifying in NEET (50th percentile) and actually securing a government medical college seat (650+ marks). Categor",
+  "title": "NEET 2027 Minimum Qualifying Marks",
+  "description": "NEET 2027 minimum qualifying percentiles vs real government MBBS marks. Check NMC 2026 seat pool (~1,36,939) and MCC 2026 UR AIQ closing ranks honestly.",
   "keywords": [
     "neet 2027 minimum qualifying marks category",
     "neet 2027 minimum qualifying marks category 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "50th vs 40th Percentile \u2022 Reality Check",
+  "alternates": {
+    "canonical": "https://mentskool.com/nta-neet-2027-minimum-qualifying-marks-by-category"
+  },
+  "openGraph": {
+    "title": "NEET 2027 Minimum Qualifying Marks",
+    "description": "NEET 2027 minimum qualifying percentiles vs real government MBBS marks. Check NMC 2026 seat pool (~1,36,939) and MCC 2026 UR AIQ closing ranks honestly.",
+    "url": "https://mentskool.com/nta-neet-2027-minimum-qualifying-marks-by-category",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET 2027 Minimum Qualifying Marks: Category-wise Cutoff Percentiles vs Actual Marks Required for MBBS"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "nta-neet-2027-minimum-qualifying-marks-by-category",
+  "breadcrumbLabel": "NEET 2027 Qualifying Marks by Category",
+  "examFocus": "NEET",
+  "metaTitle": "NEET 2027 Minimum Qualifying Marks",
+  "metaDescription": "NEET 2027 minimum qualifying percentiles vs real government MBBS marks. Check NMC 2026 seat pool (~1,36,939) and MCC 2026 UR AIQ closing ranks honestly.",
+  "keywords": [
+    "neet 2027 minimum qualifying marks category",
+    "neet 2027 minimum qualifying marks category 2027",
+    "nta neet 2027 minimum qualifying marks by category",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "50th vs 40th Percentile • Reality Check",
   "h1Prefix": "NEET 2027 Minimum Qualifying Marks:",
   "h1Highlight": "Category-wise Cutoff Percentiles vs Actual Marks Required for MBBS",
   "heroDescription": "Understand the difference between merely qualifying in NEET (50th percentile) and actually securing a government medical college seat (650+ marks). Category breakdowns for General, OBC, SC, and ST.",
   "serviceTitle": "1:1 NEET 2027 Score Calibration & MBBS Planning Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Understand the difference between merely qualifying in NEET (50th percentile) and actually securing a government medical college seat (650+ marks). Category breakdowns for General, OBC, SC, and ST.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "India MBBS Pool",
+      "value": "~1,36,939 Seats",
+      "hint": "823 colleges (NMC 2026)"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Govt MBBS Share",
+      "value": "~63,296 Seats",
+      "hint": "~73,643 Private / Management"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "UR Qualifying",
+      "value": "50th Percentile",
+      "hint": "OBC/SC/ST: 40th | UR-PwD: 45th"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Top AIQ UR 2026",
+      "value": "650–695 Marks",
+      "hint": "KGMU ~650+ to AIIMS Delhi ~695"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET 2027 Qualifying Marks by Category",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet 2027 qualifying marks by category are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet 2027 qualifying marks by category requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "The Crucial Gap Between 'Qualifying' NEET and Winning a Government MBBS Seat",
+  "overviewIntro": "Every summer, parents read 'General qualifying cutoff = ~140–165 marks' in headlines and feel brief relief—until counseling opens and reveals government MBBS seats close hundreds of marks higher. Separating minimum statutory eligibility from real competitive seat marks prevents painful summer surprises.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET 2027 Qualifying Marks by Category."
+      "title": "Qualifying Percentile Stays Fixed",
+      "detail": "Under NMC rules, minimum qualifying sits at 50th percentile (UR/EWS), 45th (UR-PwD), and 40th (OBC/SC/ST/PwD reserved)—absolute mark thresholds shift with paper difficulty."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET 2027 Qualifying Marks by Category is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Qualifying ≠ Government Seat",
+      "detail": "Merely crossing the 50th percentile grants eligibility to enter mcc.nic.in/state counseling, private/deemed MBBS fees, or NMC-compliant abroad MBBS—not free government seats."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Track Both Total & Govt Pools",
+      "detail": "NMC 2026 counts ~1,36,939 MBBS seats across 823 colleges, yet ~63,296 are government seats while ~73,643 carry private/management fees."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Use MCC 2026 AIQ as Real Anchor",
+      "detail": "Recent UR AIQ closing marks ranged from ~650+ (KGMU) up to ~695 (AIIMS Delhi), though state quotas differ markedly by domicile."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET 2027 Qualifying Marks by Category.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET 2027 Qualifying Marks by Category",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET 2027 Qualifying Marks by Category without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Cutoffs & Percentiles",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET 2027 Qualifying Marks by Category."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET 2027 Qualifying Marks by Category: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Category-Wise Minimum Qualifying Percentiles Explained",
+      "subheading": "What those percentile rules actually allow you to apply for",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet 2027 qualifying marks by category, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Per NMC Graduate Medical Education regulations, NTA calculates qualifying cutoffs strictly by percentile relative to total test-takers—NOT fixed percentages of 720 (even though headlines call them cutoffs). Specifically: Unreserved (UR) and EWS candidates require the 50th percentile; UR-PwD requires the 45th percentile; and SC, ST, OBC (NCL), plus PwD within those categories require the 40th percentile.",
+        "Depending on how tough or clean a given year's 180-MCQ paper turns out, the 50th percentile raw mark fluctuates (historically swinging anywhere roughly between 117 and 164 marks out of 720 in recent cycles). Exact NEET UG 2027 qualifying marks will only be calculated after tentative May 2, 2027 exam results drop on neet.nta.nic.in."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Relative, Never Fixed",
+          "detail": "Do not assume '160 marks always qualifies UR'—a cleaner paper lifts the 50th percentile raw mark upward automatically."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet 2027 qualifying marks by category until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Abroad MBBS Still Needs It",
+          "detail": "Indian students seeking NMC-recognized overseas MBBS admission must still pass the NEET qualifying percentile that admission year."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Actual Competitive Marks for Top Government MBBS (MCC 2026 Benchmarks)",
+      "subheading": "Comparing real closing ranks against headline qualifying floors",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet 2027 qualifying marks by category requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Real competition centers inside the ~63,296 government MBBS seats (leaving ~73,643 private/management seats out of ~1,36,939 total across 823 colleges per NMC 2026). Looking at MCC 2026 Unreserved AIQ closing ranks gives honest context: AIIMS Delhi closed around Rank 52 (~695 marks), VMMC Delhi at 124 (~690), MAMC Delhi at 129 (~690), AIIMS Jodhpur at 344 (~676), JIPMER Puducherry at 407 (~675), AIIMS Bhopal at 573 (~669), and KGMU Lucknow around 1,349–1,600+ (~650+).",
+        "Beyond those elite national institutes, general-category AIQ seats in newer peripheral government colleges extend deeper down the rank list, while 85% State Quota cutoffs swing dramatically—states with high applicant density (Rajasthan, Delhi, UP, Kerala, Haryana) close higher than states with more seats per applicant (such as Karnataka, Tamil Nadu, or select Northeastern states)."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Track Rank First, Marks Second",
+          "detail": "Raw marks rise or drop with paper toughness; All-India Rank vs MCC/state closing ranks reveals true seat security."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Verify Reserved Cutoffs Live",
+          "detail": "OBC-NCL, EWS, SC, and ST closing ranks differ noticeably across AIQ and state quotas—always inspect official mcc.nic.in round PDFs."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Setting Practical NEET 2027 Preparation Targets Today",
+      "subheading": "Turning realistic seat benchmarks into calm daily mock goals",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet 2027 qualifying marks by category, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Ignore minimum qualifying numbers completely when setting study goals for tentative May 2, 2027. Aim cleanly for the safe band tied to your ambition: targeting top AIIMS/Delhi institutes requires pushing toward 675–700+ inside authentic 180-compulsory-MCQ mocks (no Section B, no 200-minute cushion); targeting solid mid-tier government MBBS under UR/OBC/EWS typically rewards pushing stably into 620–660+ (adjusting for your home state).",
+        "If current mock scores sit nearer 350–450, plan calmly around steady monthly leaps alongside realistic family discussions on state quotas, BVSc/BDS/BAMS/BSc Nursing backups, or private fee limits well ahead of summer counseling pressure."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Use Official Portals Solely",
+          "detail": "Bookmark neet.nta.nic.in (scorecards), mcc.nic.in (AIQ/deemed/central seats), and nmc.org.in (seat matrix & rules)."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Keep 180-Min Accuracy Sharp",
+          "detail": "Remember 180 compulsory MCQs make every single +4 / −1 swing shift rank by hundreds to thousands at 640+ scores."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET 2027 Qualifying Marks by Category."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET 2027 Qualifying Marks by Category?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET 2027 Qualifying Marks by Category, and builds a personalized daily timetable."
+      "question": "If I pass the 50th percentile in NEET 2027, am I guaranteed any medical seat?",
+      "answer": "You become eligible to register for MCC and state counseling—including private, management, and deemed university seats—plus AYUSH and abroad MBBS (subject to NMC rules). However, low qualifying scores carry zero guarantee of a government seat and private seats charge substantial tuition."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Why did MCC 2026 UR AIQ closing marks stay so high around 650–695 for top colleges?",
+      "answer": "Elite institutes like AIIMS Delhi (~695), VMMC (~690), MAMC (~690), AIIMS Jodhpur (~676), JIPMER (~675), AIIMS Bhopal (~669), and KGMU (~650+) attract top scorers across India chasing minimal fees, massive hospital case exposure, and premier PG ecosystems."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Does the NEET qualifying percentile ever get reduced later in the year?",
+      "answer": "Occasionally authorities have revised qualifying percentiles for specific vacant postgraduate or AYUSH/dental mop-up cycles, though standard undergraduate MBBS follows NMC's core 50th/45th/40th rules unless an official government notice states otherwise."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "What is the minimum Class 12 PCB mark requirement alongside NEET qualifying?",
+      "answer": "Historically NMC sets 50% aggregate in Physics, Chemistry, and Biology/Biotechnology for UR candidates (40% for SC/ST/OBC-NCL, 45% for UR-PwD) plus passing English—always verify exact eligibility clauses inside the official NEET 2027 bulletin."
     }
   ],
   "relatedLinks": [
@@ -301,7 +194,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

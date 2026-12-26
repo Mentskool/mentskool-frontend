@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "mbbs-to-md-ms-timeline-and-career-earnings-projection",
   "breadcrumbLabel": "MBBS to MD/MS Career & Earnings",
   "examFocus": "NEET",
-  "metaTitle": "MBBS to MD/MS Timeline & Career Earnings Projection in India (2027 Honest Reality)",
+  "metaTitle": "MBBS to MD/MS Timeline & Career Earnings Projection in India",
   "metaDescription": "Realistic 10-year roadmap from NEET UG to MBBS, Internship, NEET PG (MD/MS), Senior Residency, and DM/MCh. Check real doctor stipends, starting salaries, and financial ROI.",
   "keywords": [
     "MBBS to MD MS timeline India",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "is MBBS worth it financially"
   ],
   "h1": "MBBS to MD/MS Timeline: 10-Year Roadmap & Realistic Doctor Earnings",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "Cracking NEET UG is only the starting line of a marathon medical career. Many students and parents enter MBBS expecting instant ₹2 Lakh/month salaries right after graduation—only to discover the long training arc through Internship, NEET PG/INI-CET, 3-year MD/MS Residency, and Super-Specialty (DM/MCh). Here is the exact, transparent 10-year timeline and realistic Indian doctor salary progression.",
   "sections": [
     {
@@ -83,48 +83,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for MBBS to MD/MS Career & Earnings",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Years 1 - 4.5 (MBBS Profs)",
-            "Pre-Clinical, Para-Clinical & Clinical MBBS",
-            "Complete 19 MBBS subjects across 4 Professional University Exams while building strong clinical ward foundations.",
-            "Clear 1st, 2nd, 3rd & Final Profs; Build USMLE/NEET PG concepts early; Earn zero salary (tuition phase); Maintain top academic standing"
-          ],
-          [
-            "Year 5.5 (CRMI Intern)",
-            "12-Month Paid Clinical Internship",
-            "Rotate across Medicine, Surgery, OBGYN, Pediatrics, and Rural Health while preparing for NEET PG / NExT.",
-            "Earn ₹15k–₹30k/mo Govt stipend; Gain independent emergency ward skills; Attempt NEET PG / INI-CET; Earn permanent NMC registration"
-          ],
-          [
-            "Years 6 - 9 (MD/MS PG)",
-            "3-Year Specialty Residency Training",
-            "Train intensively in Radiology, Medicine, Dermatology, Pediatrics, Ortho, or General Surgery as a paid Resident Doctor.",
-            "Earn ₹75k–₹1.15L/mo Govt PG stipend; Complete mandatory MD/MS thesis; Manage ICU & emergency wards; Clear Final MD/MS University Exams"
-          ],
-          [
-            "Years 10+ (Consultant / DM)",
-            "Senior Residency, Super-Specialty or Practice",
-            "Advance to DM/MCh super-specialty (3 yrs) or enter Consultant practice in corporate/government hospitals or own clinic.",
-            "Senior Resident: ₹1.1L–₹1.4L/mo; Consultant: ₹1.5L–₹3.5L+/mo; Tier-2/3 cities offer 2x faster growth; Long-term stability & social respect"
-          ]
-        ]
       }
     },
     {

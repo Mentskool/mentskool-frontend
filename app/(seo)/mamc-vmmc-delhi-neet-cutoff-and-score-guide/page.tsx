@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "MAMC & VMMC Delhi NEET Cutoff, Marks & Strategy Guide | Mentskool",
-  description: "Category-wise closing ranks, marks required, Delhi state quota vs All India quota, and preparation strategies for Maulana Azad (MAMC) and Safdarjung (VMMC).",
-  keywords: ["mamc vmmc delhi neet cutoff and score guide", "marks required for mamc delhi neet", "vmmc safdarjung hospital neet cutoff", "delhi state quota vs all india quota neet", "how to score 700 plus in neet for mamc", "top medical colleges in delhi cutoff marks"],
-  alternates: {
-    canonical: "https://mentskool.com/mamc-vmmc-delhi-neet-cutoff-and-score-guide",
+  "title": "MAMC & VMMC Delhi NEET Cutoff, Marks & Strategy Guide",
+  "description": "Category-wise closing ranks, marks required, Delhi state quota vs All India quota, and preparation strategies for Maulana Azad (MAMC) and Safdarjung (VMMC).",
+  "keywords": [
+    "mamc vmmc delhi neet cutoff and score guide",
+    "marks required for mamc delhi neet",
+    "vmmc safdarjung hospital neet cutoff",
+    "delhi state quota vs all india quota neet",
+    "how to score 700 plus in neet for mamc",
+    "top medical colleges in delhi cutoff marks"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/mamc-vmmc-delhi-neet-cutoff-and-score-guide"
   },
-  openGraph: {
-    title: "MAMC & VMMC Delhi NEET Cutoff, Marks & Strategy Guide | Mentskool",
-    description: "Category-wise closing ranks, marks required, Delhi state quota vs All India quota, and preparation strategies for Maulana Azad (MAMC) and Safdarjung (VMMC).",
-    url: "https://mentskool.com/mamc-vmmc-delhi-neet-cutoff-and-score-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "MAMC & VMMC Delhi NEET Cutoff, Marks & Strategy Guide",
+    "description": "Category-wise closing ranks, marks required, Delhi state quota vs All India quota, and preparation strategies for Maulana Azad (MAMC) and Safdarjung (VMMC).",
+    "url": "https://mentskool.com/mamc-vmmc-delhi-neet-cutoff-and-score-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Cutoff & Strategy Blueprint",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "MAMC & VMMC Delhi: The Cutoff & Strategy Blueprint"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "mamc-vmmc-delhi-neet-cutoff-and-score-guide",
   "breadcrumbLabel": "MAMC & VMMC Delhi Cutoff Guide",
   "examFocus": "NEET",
-  "metaTitle": "MAMC & VMMC Delhi NEET Cutoff, Marks & Strategy Guide | Mentskool",
+  "metaTitle": "MAMC & VMMC Delhi NEET Cutoff, Marks & Strategy Guide",
   "metaDescription": "Category-wise closing ranks, marks required, Delhi state quota vs All India quota, and preparation strategies for Maulana Azad (MAMC) and Safdarjung (VMMC).",
   "keywords": [
     "mamc vmmc delhi neet cutoff and score guide",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 NEET Mentorship Call",
       "href": "/book-1-on-1-neet-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "All India Quota (15%), AIIMS, JIPMER, BHU, AMU, and Deemed University counseling notices."
     }
   ]
 };

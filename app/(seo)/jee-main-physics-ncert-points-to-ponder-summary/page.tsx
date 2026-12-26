@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main Physics NCERT Points to Ponder Summary: The Theoretical Treasure for Assertion & Reasoning | Mentskool",
-  description: "Don't lose easy marks on theoretical physics questions. Complete summary of high-yield conceptual points from NCERT Class 11 & 12 'Points to Ponder' boxes.",
-  keywords: ["jee main physics ncert points to ponder summary", "ncert points to ponder for jee physics", "jee exam strategy guide", "jee 2027 preparation plan", "jee 1 on 1 mentor call", "jee topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-physics-ncert-points-to-ponder-summary",
+  "title": "JEE Main Physics NCERT Points to Ponder Summary",
+  "description": "Don't lose easy marks on theoretical physics questions. Complete summary of high-yield conceptual points from NCERT Class 11 & 12 'Points to Ponder' boxes.",
+  "keywords": [
+    "jee main physics ncert points to ponder summary",
+    "ncert points to ponder for jee physics",
+    "jee exam strategy guide",
+    "jee 2027 preparation plan",
+    "jee 1 on 1 mentor call",
+    "jee topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-physics-ncert-points-to-ponder-summary"
   },
-  openGraph: {
-    title: "JEE Main Physics NCERT Points to Ponder Summary: The Theoretical Treasure for Assertion & Reasoning | Mentskool",
-    description: "Don't lose easy marks on theoretical physics questions. Complete summary of high-yield conceptual points from NCERT Class 11 & 12 'Points to Ponder' boxes.",
-    url: "https://mentskool.com/jee-main-physics-ncert-points-to-ponder-summary",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main Physics NCERT Points to Ponder Summary",
+    "description": "Don't lose easy marks on theoretical physics questions. Complete summary of high-yield conceptual points from NCERT Class 11 & 12 'Points to Ponder' boxes.",
+    "url": "https://mentskool.com/jee-main-physics-ncert-points-to-ponder-summary",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Theoretical Treasure for Assertion & Reasoning",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main Physics NCERT Points to Ponder Summary: The Theoretical Treasure for Assertion & Reasoning"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-physics-ncert-points-to-ponder-summary",
   "breadcrumbLabel": "NCERT Points to Ponder for JEE Physics",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Physics NCERT Points to Ponder Summary: The Theoretical Treasure for Assertion & Reasoning | Mentskool",
+  "metaTitle": "JEE Main Physics NCERT Points to Ponder Summary",
   "metaDescription": "Don't lose easy marks on theoretical physics questions. Complete summary of high-yield conceptual points from NCERT Class 11 & 12 'Points to Ponder' boxes.",
   "keywords": [
     "jee main physics ncert points to ponder summary",
@@ -47,235 +54,138 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The Theoretical Treasure for Assertion & Reasoning",
   "heroDescription": "Don't lose easy marks on theoretical physics questions. Complete summary of high-yield conceptual points from NCERT Class 11 & 12 'Points to Ponder' boxes.",
   "serviceTitle": "1:1 NCERT Points to Ponder for JEE Physics Strategy & Guidance Call",
-  "serviceDescription": "Review your preparation and build a personalized 30-day comeback plan with an IITian Senior Mentor.",
+  "serviceDescription": "Don't lose easy marks on theoretical physics questions. Complete summary of high-yield conceptual points from NCERT Class 11 & 12 'Points to Ponder' boxes.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college cutoff"
+      "label": "A&R Yield",
+      "value": "3–5 Qs",
+      "hint": "Statement & theory questions per shift"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Source Book",
+      "value": "NCERT 11 & 12",
+      "hint": "Rationalized editions only"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Read Time",
+      "value": "4 Hours",
+      "hint": "Full sweep across both volumes"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Accuracy Edge",
+      "value": "+12–20",
+      "hint": "Easy marks skipped by formula-only peers"
     }
   ],
-  "overviewHeading": "Why Most Aspirants Struggle with NCERT Points to Ponder for JEE Physics",
-  "overviewIntro": "In coaching institutes across India, students preparing for ncert points to ponder for jee physics often get overwhelmed by massive formula booklets, confusing advice, and high-pressure test series. Top rankers crack crucial theoretical points in wave optics, modern physics, thermodynamics, and gravitation frequently tested in assertion-reasoning not by solving 500 random problems, but by following a step-by-step method: identifying the exact question patterns NTA repeats, fixing silly calculation slips, and managing time efficiently. The comparison below shows how personal 1-on-1 mentorship gives you the exact blueprint you need.",
+  "overviewHeading": "Why NCERT Concept Boxes Win Statement Traps",
+  "overviewIntro": "Coaching classes drill algebraic problem solving while skipping the gray 'Points to Ponder' boxes sitting quietly at the end of every NCERT Physics chapter. Yet NTA repeatedly pulls Assertion-Reason, Statement I/II, and subtle conceptual MCQ lines almost verbatim from those paragraphs—turning a four-hour reading pass into one of the highest marks-per-minute revisions before JEE Main 2027.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Random Lecture Watching",
-      "detail": "Watching more video lectures rarely fixes mistakes. An IITian Senior Mentor reviews your rough work to pinpoint whether slips in Class 11 & 12 NCERT Physics Textbooks come from formula confusion, calculation errors, or rushing."
+      "title": "Mechanics Subtle Nuances",
+      "detail": "Clarifies why pseudo-forces obey no Newton third-law pair, static friction does zero work on non-slipping rolling wheels, and conservation of momentum beats energy during inelastic hits."
     },
     {
-      "title": "Fixing the Real Obstacle",
-      "detail": "For most students, the hardest part is assuming jee physics is 100% numerical and losing 16 to 20 marks on direct theoretical single-liners. Your mentor breaks this down into simple daily tasks so you know exactly what to study every morning."
+      "title": "Thermodynamics & Fluid Realities",
+      "detail": "Highlights why pressure is a scalar, Bernoulli applies strictly along streamlines for steady incompressible non-viscous flow, and adiabatic curves stand steeper than isotherms."
     },
     {
-      "title": "Smart Problem Solving",
-      "detail": "Instead of passively copying teacher solutions, you practice solving problems out loud with your mentor, building real exam-hall speed and confidence."
+      "title": "Electromagnetism Edge Cases",
+      "detail": "Explains Gauss-law validity vs symmetry, why drift velocity is tiny while electric signals propagate near c, and how displacement current maintains continuity inside capacitors."
     },
     {
-      "title": "Weekly Tracking & Accountability",
-      "detail": "Without regular check-ins, study schedules quickly fall apart. Your mentor tracks your daily study hours, mock scores, and question logs every week to ensure steady improvement."
+      "title": "Skip Deleted Chapter Boxes",
+      "detail": "Bypass Communication Systems, potentiometer, transistor, and Davisson-Germer boxes completely during your pre-exam NCERT sweep."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor reviews your recent test papers, formula sheets, and study habits to find the exact gaps in Class 11 & 12 NCERT Physics Textbooks and Highlighter for Summary Sections.",
-      "deliverables": [
-        "Itemized diagnostic review of NCERT Points to Ponder for JEE Physics",
-        "Identification of top 3 recurring error patterns",
-        "Custom daily timetable built around your most productive hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & PYQ Mastery",
-      "description": "Targeted practice of the most frequent question types in Crucial theoretical points in Wave Optics, Modern Physics, Thermodynamics, and Gravitation frequently tested in assertion-reasoning using verified previous years' papers.",
-      "deliverables": [
-        "Mastery of high-frequency questions in Class 11 & 12 NCERT Physics Textbooks and Highlighter for Summary Sections",
-        "Setting up your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Full Exam Timing & Accuracy Surgery",
-      "description": "Practicing full-length exam papers under real NTA timing rules to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Cutting down silly calculation and reading mistakes",
-        "Hitting a smooth pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision & Exam-Day Strategy",
-      "description": "Locking down high-yield formulas, short notes, and calm exam-hall tactics to ensure you score at your maximum potential.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple calming techniques for handling tough question streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Shows only your total marks and rank without explaining why you lost marks.",
-      "mentskool1on1": "Reviews your rough paper line by line to identify why you slipped in Class 11 & 12 NCERT Physics Textbooks."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "Rigid coaching batch schedule that leaves you behind if you get sick or have school exams.",
-      "mentskool1on1": "A completely flexible daily timetable built around your strengths and target score."
-    },
-    {
-      "aspect": "Doubt Solving",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute answer.",
-      "mentskool1on1": "Private 1-on-1 video call where your mentor walks you through the concept step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "No one checks whether you completed your daily homework or stayed on track.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Reality of NCERT Points to Ponder for JEE Physics in Competitive Exams",
-      "subheading": "What Actually Works vs What Coaching Institutes Promise",
+      "heading": "Class 11 Points to Ponder: Mechanics, Properties of Matter & Heat",
+      "subheading": "Distinguish intuitive myths from exact textbook definitions tested in Statement MCQs.",
       "paragraphs": [
-        "Preparing for JEE Advanced & Main is not about solving every complex reference book available in the market. In ncert points to ponder for jee physics, thousands of sincere students study 10 hours a day yet see their marks stagnate because they focus on the wrong things. They get bogged down in obscure formulas while NTA examiners repeatedly ask questions based on core concepts and standard PYQ patterns.",
-        "The main problem is that assuming jee physics is 100% numerical and losing 16 to 20 marks on direct theoretical single-liners. When students get stuck on Class 11 & 12 NCERT Physics Textbooks, they often panic and jump from one YouTube lecture to another without practicing questions on paper. In a timed examination where every single question counts toward your dream college, passive video watching will not build problem-solving speed. You need hands-on problem practice under real exam conditions.",
-        "This is where talking directly with an IITian Senior Mentor makes an enormous difference. A mentor who recently cracked the exam with an AIR < 500 can look at your test paper, show you which questions you should have skipped, and help you lock in guaranteed marks with simple, repeatable rules."
+        "Class 11 boxes dismantle half-learned coaching shortcuts. In Laws of Motion, NCERT stresses that action and reaction act on two distinct bodies and never cancel, while friction opposes relative impending motion—meaning kinetic friction can accelerate a parcel sitting on a moving belt! In Rotational Motion, NCERT emphasizes that angular momentum depends on the chosen reference origin even for straight-line uniform motion, and rolling friction is fundamentally distinct from static friction.",
+        "Moving into Fluids, Gravitation, and Thermodynamics: remember that Pascal's law applies to pressure transmitted in an enclosed incompressible fluid at rest, Bernoulli's equation fails in turbulent wakes or compressible jets, and gravitational shielding does not exist unlike electrostatic shielding inside hollow conductors. In Heat & Thermodynamics, note that internal energy of an ideal gas depends strictly on temperature, free expansion involves Q = 0 and W = 0, and real heat engines never reach Carnot efficiency due to irreversible friction and finite temperature gradients."
       ],
       "keyTakeaways": [
         {
-          "title": "Focus on High-Frequency Question Models",
-          "detail": "Over 70% of NTA questions follow predictable patterns from past 5 years' papers."
+          "title": "Direction of Friction",
+          "detail": "Kinetic friction can point forward along velocity when speeding up an object riding another accelerating surface."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of video."
+          "title": "Scalar Pressure",
+          "detail": "Pressure acts isotropically at a point inside a fluid at rest, so assign it scalar status despite F/A notation."
+        },
+        {
+          "title": "Free Expansion Trap",
+          "detail": "Isothermal ideal-gas free expansion into vacuum does zero work because external resisting pressure is zero."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Scores",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Class 12 Points to Ponder: Fields, Waves, Optics & Quantum Ideas",
+      "subheading": "High-frequency Assertion-Reason wording from Electrostatics through Nuclei.",
       "paragraphs": [
-        "To master crucial theoretical points in wave optics, modern physics, thermodynamics, and gravitation frequently tested in assertion-reasoning, you need a simple 3-part routine: Concept Check, Timed Sprints, and Mistake Logs. First, do a rapid concept check on Class 11 & 12 NCERT Physics Textbooks. Write down the core formulas and boundary conditions on a single sheet without looking at your notes. If you can't write it from memory, you don't truly know it yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without looking at the answer key. If you cannot figure out the method within 60 seconds, circle the question, move on, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Class 12 Physics holds an even richer cache of exam statements. In Electrostatics, Gauss's law holds for every closed surface regardless of symmetry—symmetry simply makes solving the integral easy—and the electric field inside a cavity with no enclosed charge vanishes inside an equilibrium conductor even with external fields outside. In Magnetism, magnetic forces do zero mechanical work on free charges (though they still alter velocity direction), and diamagnetism appears universally inside all materials even when masked by stronger paramagnetism or ferromagnetism.",
+        "In Electromagnetic Induction, Wave Optics, and Dual Nature: Lenz's law directly reflects energy conservation, Eddy currents waste heat in transformer cores unless laminated, and total internal reflection requires light traveling from denser toward rarer medium strictly past the critical angle. Polaroids reveal the transverse nature of light, diffraction occurs across all wave types (sound bends around doors far more noticeably than light because wavelength matches door width!), and nuclear force is charge-independent, short-range, and saturating—explaining why binding energy per nucleon plateaus around mass number 56."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you don't know the setup within 60 seconds, skip immediately. Never let one tough question steal time from easy ones."
+          "title": "Gauss Law vs Utility",
+          "detail": "The law is universally true; charge outside contributes zero net flux yet still contributes to local E on the surface."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Universal Diamagnetism",
+          "detail": "All atoms exhibit weak diamagnetic response, though unpaired spins overwhelm it in paramagnetic/ferromagnetic substances."
+        },
+        {
+          "title": "Nuclear Force Saturation",
+          "detail": "Short-range saturation keeps interior nucleons bound primarily to immediate neighbors rather than the entire nucleus."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "How to Revise Every Active Box in One Focused Weekend Pass",
+      "subheading": "Convert passive highlighting into active Assertion-Reason testing.",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you don't have a clear strategy. When taking JEE Advanced & Main, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve the standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle the longer questions if time permits. This ensures you never miss out on easy marks.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Download the latest rationalized NCERT Class 11 and 12 Physics PDFs from https://ncert.nic.in/textbook.php and read solely the Summary and Points to Ponder sections across 12 to 14 active chapters per afternoon. Whenever you encounter a bold qualifier—'always', 'never', 'only for steady flow', 'independent of charge'—underline that sentence and turn it mentally into a false Statement II by flipping one word.",
+        "Record the 25 trickiest lines onto one sheet of paper titled 'NCERT Statement Traps' and review it for ten minutes every third morning before Session 1 (Jan 20–28, 2027). That compact index captures conceptual nuances that thick numerical problem books simply omit, adding effortless +12 to +20 accuracy cushion in tough theory-heavy shifts."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Word-Flip Drill",
+          "detail": "Test yourself by replacing words like 'closed surface' with 'Gaussian sphere' or 'constant' with 'zero' to spot NTA wording tricks."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking JEE Advanced & Main is about daily consistency, not pulling all-nighters. To master ncert points to ponder for jee physics while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your IITian Senior Mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
+          "title": "Read Summary Together",
+          "detail": "Pair Points to Ponder with the chapter Summary table to verify SI units, scalar/vector tags, and validity assumptions."
         },
         {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Skip Obsolete Editions",
+          "detail": "Verify you are reading the rationalized textbook PDFs so removed chapters never clutter your final week notes."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with NCERT Points to Ponder for JEE Physics?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in ncert points to ponder for jee physics, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Does NTA actually frame JEE Main questions directly from NCERT Points to Ponder?",
+      "answer": "Yes. Several Statement I/II and Assertion-Reason questions every season mirror phrasing directly from NCERT Physics Points to Ponder boxes—covering topics like Gauss-law charge contribution, universal diamagnetism, rolling friction, and ideal-gas free expansion."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Which chapters' Points to Ponder can I skip for JEE Main 2027?",
+      "answer": "Skip Communication Systems, transistor/amplifier sections inside Semiconductors, potentiometer discussions in Current Electricity, and the Davisson-Germer section in Dual Nature, as those remain deleted from the rationalized exam syllabus."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How close to the exam should I read these NCERT summary boxes?",
+      "answer": "Do one careful annotated pass 2 to 3 weeks before Session 1 (around late December to early January 2027), distill the counter-intuitive lines onto two pages, and re-read only those two pages twice in the final week."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Should I also read NCERT Blue Boxes and back-exercise Additional Exercises?",
+      "answer": "Skim conceptual blue boxes and Table notes for constants/exceptions, but skip tedious back-end Additional Exercises in the final month; JEE Main PYQs represent current question difficulty far more accurately."
     }
   ],
   "relatedLinks": [
@@ -290,6 +200,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Free 1:1 Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

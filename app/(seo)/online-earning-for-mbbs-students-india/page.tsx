@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Best Online Earning for MBBS Students in India (High Pay & Flexible) | Mentskool",
+  title: "Best Online Earning for MBBS Students in India (High Pay ",
   description:
     "Discover legitimate online earning for MBBS students in India. Earn ₹15,000–₹40,000/month mentoring NEET aspirants 1-on-1 from your medical hostel without hurting proff exams.",
-  keywords: [
-    "online earning for MBBS students India",
-    "part time jobs for medical students India",
-    "how MBBS students can earn money online",
-    "side income for AIIMS and MBBS undergrads",
-    "paid NEET mentorship for medical students",
-  ],
+  keywords: ["online earning for MBBS students India", "part time jobs for medical students India", "how MBBS students can earn money online", "side income for AIIMS and MBBS undergrads", "paid NEET mentorship for medical students"],
   alternates: {
     canonical: "https://mentskool.com/online-earning-for-mbbs-students-india",
   },

@@ -26,17 +26,10 @@ import { subjectAndFreeExtensions } from "@/lib/seo/extensions/subjectsAndFree";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "NEET Chemistry Mentor — Score 165+ in Chemistry with AIIMS Doctors",
+  title: "NEET Chemistry Mentor — Score 165+ in Chemistry with AIIMS",
   description:
     "Chemistry is your greatest scoring accelerator in NEET. Master line-by-line NCERT Inorganic tables, Organic reaction conversions, and Physical numerical templates with verified AIIMS doctors.",
-  keywords: [
-    "NEET chemistry mentor",
-    "score 165 in NEET chemistry",
-    "organic chemistry for NEET UG with doctor",
-    "inorganic chemistry NCERT memorization NEET",
-    "best chemistry mentor for NEET",
-    "physical chemistry formulas NEET",
-  ],
+  keywords: ["NEET chemistry mentor", "score 165 in NEET chemistry", "organic chemistry for NEET UG with doctor", "inorganic chemistry NCERT memorization NEET", "best chemistry mentor for NEET", "physical chemistry formulas NEET"],
   alternates: {
     canonical: "https://mentskool.com/neet-chemistry-mentor",
   },

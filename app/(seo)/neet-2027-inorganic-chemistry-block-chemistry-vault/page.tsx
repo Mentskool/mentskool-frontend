@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET 2027 Block Chemistry Vault (s & p-Block NCERT) | Mentskool",
-  description: "The complete NCERT Block Chemistry vault for NEET 2027. Master thermal stability, solubility trends, and chemical exceptions in s-block and p-block.",
-  keywords: ["neet 2027 block chemistry vault", "s block p block ncert notes neet", "thermal stability trends inorganic neet", "inorganic chemistry exceptions neet 2027", "how to memorize block chemistry", "score full marks in inorganic chemistry neet"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-inorganic-chemistry-block-chemistry-vault",
+  "title": "NEET 2027 Block Chemistry Vault (p, d & f-Block NCERT)",
+  "description": "Active NEET 2027 block chemistry vault: s-Block is deleted by NTA. Master p-Block (Groups 13–18), d & f-Block trends, KMnO4, K2Cr2O7, and exceptions.",
+  "keywords": [
+    "neet 2027 block chemistry vault",
+    "s block p block ncert notes neet",
+    "thermal stability trends inorganic neet",
+    "inorganic chemistry exceptions neet 2027",
+    "how to memorize block chemistry",
+    "score full marks in inorganic chemistry neet"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-inorganic-chemistry-block-chemistry-vault"
   },
-  openGraph: {
-    title: "NEET 2027 Block Chemistry Vault (s & p-Block NCERT) | Mentskool",
-    description: "The complete NCERT Block Chemistry vault for NEET 2027. Master thermal stability, solubility trends, and chemical exceptions in s-block and p-block.",
-    url: "https://mentskool.com/neet-2027-inorganic-chemistry-block-chemistry-vault",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET 2027 Block Chemistry Vault (p, d & f-Block NCERT)",
+    "description": "Active NEET 2027 block chemistry vault: s-Block is deleted by NTA. Master p-Block (Groups 13–18), d & f-Block trends, KMnO4, K2Cr2O7, and exceptions.",
+    "url": "https://mentskool.com/neet-2027-inorganic-chemistry-block-chemistry-vault",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Zero-Loss Retention Protocol for NCERT Inorganic",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET 2027 Block Chemistry Vault (p, d & f-Block): The Zero-Loss Retention Protocol for NCERT Inorganic"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-2027-inorganic-chemistry-block-chemistry-vault",
   "breadcrumbLabel": "Block Chemistry Vault NEET 2027",
   "examFocus": "NEET",
-  "metaTitle": "NEET 2027 Block Chemistry Vault (s & p-Block NCERT) | Mentskool",
-  "metaDescription": "The complete NCERT Block Chemistry vault for NEET 2027. Master thermal stability, solubility trends, and chemical exceptions in s-block and p-block.",
+  "metaTitle": "NEET 2027 Block Chemistry Vault (p, d & f-Block NCERT)",
+  "metaDescription": "Active NEET 2027 block chemistry vault: s-Block is deleted by NTA. Master p-Block (Groups 13–18), d & f-Block trends, KMnO4, K2Cr2O7, and exceptions.",
   "keywords": [
     "neet 2027 block chemistry vault",
     "s block p block ncert notes neet",
@@ -43,249 +50,120 @@ const config: BookCallPageConfig = {
     "score full marks in inorganic chemistry neet"
   ],
   "badgeText": "Inorganic Memory • Block Chemistry",
-  "h1Prefix": "NEET 2027 Block Chemistry Vault (s & p-Block):",
+  "h1Prefix": "NEET 2027 Block Chemistry Vault (p, d & f-Block):",
   "h1Highlight": "The Zero-Loss Retention Protocol for NCERT Inorganic",
-  "heroDescription": "Inorganic Chemistry in NEET is free marks—if you remember the exact trends and exceptions. Questions on thermal stability of carbonates, solubility of sulfates, and anomalous properties of Lithium and Beryllium appear year after year. Access the distilled Block Chemistry memory vault.",
+  "heroDescription": "Heads up on syllabus changes: s-Block (Groups 1 & 2) is deleted from the current NTA NEET syllabus. Redirect that memory budget straight into the active block-chemistry chapters—p-Block (Groups 13–18) periodic trends and anomalous first-element behavior plus d- & f-Block oxidation states, magnetic moments, and KMnO₄/K₂Cr₂O₇ reactions.",
   "serviceTitle": "1:1 Inorganic Block Chemistry Quizzing Session",
-  "serviceDescription": "Undergo an intense 45-minute live oral interrogation on s-block and p-block trends with an AIIMS doctor mentor to permanently cement memory gaps.",
+  "serviceDescription": "Undergo an active 45-minute live interrogation on p-Block (Groups 13–18) and d- & f-Block NCERT trends with an AIIMS mentor—strictly aligned to the current NTA NEET syllabus with deleted s-Block topics excluded.",
   "quickStats": [
     {
-      "label": "Questions in Exam",
-      "value": "7 - 9 Questions",
-      "hint": "28 to 36 easy marks"
+      "label": "s-Block Status",
+      "value": "DELETED",
+      "hint": "Removed in current NTA syllabus"
     },
     {
-      "label": "Anomalous Pairs",
-      "value": "Li-Mg & Be-Al",
-      "hint": "Diagonal relationships"
+      "label": "Active Focus",
+      "value": "p, d & f-Block",
+      "hint": "Plus Periodic Table & Bonding"
     },
     {
-      "label": "Solubility Rules",
-      "value": "Lattice vs Hydration",
-      "hint": "Predicts all sulfate trends"
+      "label": "Expected Weightage",
+      "value": "6–8 Qs",
+      "hint": "24–32 rapid Inorganic marks"
     },
     {
-      "label": "Time to Solve",
-      "value": "20 Seconds / Q",
-      "hint": "Instant memory recall"
+      "label": "Recall Method",
+      "value": "Exception Cards",
+      "hint": "Compare order + one-line reason"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Block Chemistry Vault NEET 2027",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with block chemistry vault neet 2027 are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that lattice energy vs hydration enthalpy balance, thermal stability decomposition pathways, and industrial compound uses requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Updated Syllabus Alert: Skip Deleted s-Block, Master Active p, d & f-Block",
+  "overviewIntro": "Many older notes and video playlists still drill Solvay process, Li/Be carbonate solubility tables, and Group 1/2 flame tests as high-yield chapters. Under NTA's current NEET syllabus, s-Block Elements, Hydrogen, Metallurgy, and Environmental Chemistry are ALL deleted. Verify the latest bulletin on neet.nta.nic.in and pour your inorganic retention strictly into active Periodic Trends, p-Block Groups 13–18 (general trends, oxidation states, unique first-element properties), and d- & f-Block.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Periodic trends in atomic radius stem from concept failure or calculation slips."
+      "title": "Inert Pair Effect (Groups 13–15)",
+      "detail": "Down the group, poorer shielding by d/f electrons locks ns² electrons, stabilizing Tl⁺ over Tl³⁺, Pb²⁺ over Pb⁴⁺, and Bi³⁺ over Bi⁵⁺."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is mixing up the solubility trend of alkaline earth metal sulfates (decreases down group) with hydroxides (increases down group). Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "p-Block Hydrides & Acid Strength",
+      "detail": "Thermal stability falls down Groups 15–17 (NH₃ > PH₃ > AsH₃ > SbH₃), while reducing power and acidity rise (HI > HBr > HCl > HF)."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "d-Block Magnetic & Colour Rules",
+      "detail": "Spin-only magnetic moment μ = √(n(n+2)) BM counts unpaired d-electrons; Sc³⁺, Ti⁴⁺, Zn²⁺, and Cu⁺ (d⁰/d¹⁰) are colourless & diamagnetic."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Lanthanoid Contraction Ripple",
+      "detail": "Poor 4f shielding shrinks radii from La to Lu, making 4d/5d pairs like Zr–Hf and Nb–Ta nearly identical in size and hard to separate."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Periodic trends in atomic radius and Electronegativity values.",
-      "deliverables": [
-        "Itemized diagnostic audit of Block Chemistry Vault NEET 2027",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Lattice energy vs hydration enthalpy balance, thermal stability decomposition pathways, and industrial compound uses.",
-      "deliverables": [
-        "Mastery of core concepts in Periodic trends in atomic radius and Electronegativity values",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Block Chemistry Vault NEET 2027",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Periodic trends in atomic radius and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Block Chemistry Vault NEET 2027: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Active p-Block (Groups 13–18): Exact Trends & Classic NCERT Exceptions",
+      "subheading": "Master every order comparison NTA loves without bloated industrial prep tables",
       "paragraphs": [
-        "When students and parents confront challenges around block chemistry vault neet 2027, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by mixing up the solubility trend of alkaline earth metal sulfates (decreases down group) with hydroxides (increases down group).",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Periodic trends in atomic radius, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Begin every p-Block revision with the four structural anomalies driven by small size, high electronegativity, and absent d-orbitals in Period 2 elements (B, C, N, O, F). First, Electron Gain Enthalpy (negative value): Cl > F > Br > I and S > Se > Te > Po > O—small 2p subshells suffer inter-electronic repulsion. Second, Ionisation Enthalpy: Group 13 shows B > Tl > Ga > Al > In (d-contraction pulls Ga inward above Al; f-contraction raises Tl!), and Period 2 breaks twice: Be > B and N > O (half-filled 2p³ stability). Third, Catenation drops sharply from C ≫ Si > Ge ≈ Sn, explaining why oxygen forms O=O while sulphur builds S₈ rings.",
+        "Fourth, lock in Lewis acidity, boiling points, and bond angles: BF₃ < BCl₃ < BBr₃ < BI₃ for Lewis acid strength because efficient 2pπ–2pπ back-bonding reduces boron's electron deficiency most in BF₃! Hydride boiling points jump abnormally for H₂O, HF, and NH₃ due to intermolecular hydrogen bonding—specifically H₂O > H₂Te > H₂Se > H₂S, HF > HI > HBr > HCl, and SbH₃ > NH₃ > AsH₃ > PH₃. Bond angles follow NH₃ (107°) > PH₃ (93.6°) > AsH₃ > SbH₃ (Drago's rule effect). For oxides, acidity rises left-to-right and with higher oxidation state: Cl₂O₇ > SO₃ > P₄O₁₀, while CO, NO, and N₂O are neutral."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Group 13 atomic radius quirk",
+          "detail": "Ga (135 pm) is smaller than Al (143 pm) due to poor 3d shielding—memorise B < Ga < Al < In < Tl."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve block chemistry vault neet 2027 until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Hydride boiling point surprise",
+          "detail": "SbH₃ actually boils HIGHER than NH₃ due to much larger molar mass van der Waals forces; only H₂O tops its entire group!"
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Oxidation state ceiling",
+          "detail": "Maximum covalency of Period 2 elements caps at 4 (e.g., [BF₄]⁻ works, [BF₆]³⁻ does not exist), unlike AlF₆³⁻."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "d- & f-Block Essentials: Permanganate, Dichromate & Contraction Consequences",
+      "subheading": "The most reliably repeated inorganic questions in the entire NEET paper",
       "paragraphs": [
-        "Achieving a decisive turnaround in block chemistry vault neet 2027 requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of lattice energy vs hydration enthalpy balance, thermal stability decomposition pathways, and industrial compound uses into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Electronegativity values, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "First-row transition metals (Sc–Zn) test four pillars repeatedly. Pillar 1: Electronic configurations—memorise Cr ([Ar] 3d⁵ 4s¹) and Cu ([Ar] 3d¹⁰ 4s¹) plus why Zn, Cd, Hg are NOT considered true transition elements (filled d¹⁰ in both ground state and common +2 state). Pillar 2: Spin-only magnetic moment μ = √(n(n+2)) BM—quick integer trick: n unpaired electrons always gives μ ≈ n.73 to n.92 (1→1.73, 2→2.83, 3→3.87, 4→4.90, 5→5.92 BM), so read the integer part straight off! Pillar 3: Melting point peaks at Group 6 (Cr/Mo/W) due to maximum unpaired d-electrons for metallic bonding, except Mn/Tc dip sharply due to stable half-filled 3d⁵ weak metallic sharing.",
+        "Pillar 4: K₂Cr₂O₇ and KMnO₄ redox conversions. Orange dichromate (Cr₂O₇²⁻) converts reversibly to yellow chromate (CrO₄²⁻) in base (pH > 7) and flips back in acid (Cr₂O₇²⁻ n-factor = 6, giving Cr³⁺ green in acid). Purple KMnO₄ reduces to colourless Mn²⁺ in acidic medium (n = 5; oxidises Fe²⁺→Fe³⁺, C₂O₄²⁻→CO₂, I⁻→I₂), to brown MnO₂ in neutral/faintly alkaline medium (n = 3; oxidises I⁻→IO₃⁻!), and to green MnO₄²⁻ in strongly alkaline medium (n = 1). In f-Block, know the common +3 oxidation state, Ce⁴⁺ as a strong oxidising agent, Eu²⁺/Yb²⁺ as reducing agents, and actinoid higher oxidation-state range (up to +7 in Np/Pu) because 5f, 6d, and 7s energies lie closer together."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Iodide oxidation trap",
+          "detail": "KMnO₄ turns I⁻ into I₂ in ACIDIC medium, but into IO₃⁻ in NEUTRAL/faintly alkaline medium—classic MCQ distinction."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Magnetic moment integer hack",
+          "detail": "The digit before the decimal equals unpaired electrons n: μ = 3.87 BM means n = 3 (like Cr³⁺ or Co²⁺)."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
-        }
-      ]
-    },
-    {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
-      "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in block chemistry vault neet 2027, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Periodic trends in atomic radius,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
-        },
-        {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "High-O.S. fluorine vs oxygen",
+          "detail": "Oxygen stabilises higher transition-metal oxidation states better than fluorine (Mn₂O₇ exists, MnF₇ does not) due to pπ-dπ multiple bonding."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding block chemistry vault neet 2027 for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Block Chemistry Vault NEET 2027?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Why did older block-chemistry notes include s-Block and should I skip it completely for NEET 2027?",
+      "answer": "Pre-2024 NEET syllabi tested s-Block heavily, so legacy PDFs still carry it. NTA deleted s-Block (alongside Hydrogen and Metallurgy) from the current NEET syllabus. Skip Solvay process and compound-specific drills—only retain general Group 1/2 atomic radius and IE patterns covered inside Periodic Classification."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Are p-Block compounds like borax, diborane, and interhalogen preparations still required?",
+      "answer": "The rationalised syllabus emphasises electronic configuration, general trends in physical and chemical properties, inert pair effect, and unique behavior of first elements in Groups 13–18. Cross-check the exact paragraph list in the latest neet.nta.nic.in syllabus PDF before memorising industrial manufacture equations."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Why is TlCl stable while TlCl₃ acts as a strong oxidising agent?",
+      "answer": "Due to the inert pair effect, Tl⁺ (+1) is far more stable than Tl³⁺ (+3). Tl³⁺ therefore pulls two electrons from another species to drop into Tl⁺, making it a strong oxidising agent."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What is the best daily routine to lock Inorganic exceptions without forgetting them after two weeks?",
+      "answer": "Keep a single 'Order & Color' sheet covering 30 trend reversals plus KMnO₄/K₂Cr₂O₇/Coordination colors. Read it aloud for 10 minutes three nights a week using active blank-paper recall—never passively highlight textbooks."
     }
   ],
   "relatedLinks": [
@@ -304,6 +182,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

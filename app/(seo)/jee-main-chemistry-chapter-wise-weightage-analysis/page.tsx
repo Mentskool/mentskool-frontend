@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-chemistry-chapter-wise-weightage-analysis",
   "breadcrumbLabel": "JEE Main Chemistry Chapter Weightage",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Chemistry Chapter-Wise Weightage Analysis (2025–2027): 80+ Marks Strategy",
+  "metaTitle": "JEE Main Chemistry Chapter-Wise Weightage Analysis (2025–2027)",
   "metaDescription": "Comprehensive chapter-wise weightage analysis for JEE Main Chemistry: Physical, Organic, and Inorganic distribution, NCERT-direct question trends, and 35-minute scoring guide.",
   "keywords": [
     "JEE Main chemistry chapter wise weightage",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "how to score 80 in chemistry JEE"
   ],
   "h1": "JEE Main Chemistry Weightage: Chapter-Wise Analysis & 80+ Scoring Strategy (2025–2027)",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "Chemistry is the ultimate rank-accelerator in JEE Main, offering the highest marks-to-time ratio in the entire examination. Based on exhaustive analysis of 60+ recent NTA test shifts, discover the exact question split across Physical, Organic, and Inorganic Chemistry, NCERT-direct line trends, and an actionable roadmap to secure 80+ marks in 35 minutes.",
   "sections": [
     {
@@ -83,48 +83,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for JEE Main Chemistry Chapter Weightage",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Month 1",
-            "Inorganic Foundation & NCERT Memorization",
-            "Master Chemical Bonding, Periodic Properties, and Coordination Compounds. Memorize crystal field splitting, isomerism, and oxidation states.",
-            "Complete line-by-line NCERT Inorganic reading; Master VSEPR & MOT hybridization tables; Solve 200+ Coordination Compound pyqs; Score 30+ on weekly chemistry tests"
-          ],
-          [
-            "Month 2",
-            "Physical Chemistry Numerical Mastery",
-            "Conquer Solutions (colligative properties), Electrochemistry (Nernst equation), Chemical Kinetics (integrated rate laws), and Thermodynamics.",
-            "Derive all standard colligative formulas; Master standard reduction potential tables; Solve 250+ numerical-value pyqs; Score 55+ on cumulative mocks"
-          ],
-          [
-            "Month 3",
-            "Organic Reaction Mechanisms & Reagents",
-            "Master GOC (stability of carbocations/carbanions), Hydrocarbons, Haloalkanes, Alcohols, Carbonyl Compounds (Aldehydes & Ketones), and Amines.",
-            "Create master named reaction chart; Memorize all standard reducing/oxidizing agents; Solve 300+ organic synthesis pyqs; Score 72+ on full syllabus tests"
-          ],
-          [
-            "Month 4 (Final 30 Days)",
-            "Biomolecules, Speed Drills & Error Minimization",
-            "Consolidate Biomolecules (amino acids, carbohydrates, peptide bonds) and engage in timed 35-minute full chemistry sprints.",
-            "Complete 20 timed 35-minute test sprints; Zero sign errors in thermochemistry equations; Memorize all essential amino acid structures; Consistent 85+ mock score"
-          ]
-        ]
       }
     },
     {
@@ -252,7 +210,7 @@ const config: EditorialGuideConfig = {
       ]
     },
     {
-      "heading": "Physical Chemistry: Exploiting Section B Numerical Optionality",
+      "heading": "Physical Chemistry: Mastering Compulsory Section B Numericals",
       "paragraphs": [
         "How to secure 20 out of 20 marks in Section B using standard formula calculations.",
         "Physical Chemistry in JEE Main is characterized by standard, predictable mathematical formulas. Over the past three years, NTA has concentrated the vast majority of Physical Chemistry questions into Section B (the 10 numerical-value questions).",
@@ -370,7 +328,7 @@ const config: EditorialGuideConfig = {
     },
     {
       "question": "How many numerical questions in Section B come from Physical Chemistry?",
-      "answer": "Over 70% of numerical-value questions in Section B (typically 7 to 8 out of 10 questions) are from Physical Chemistry chapters like Solutions, Electrochemistry, Kinetics, and Thermodynamics."
+      "answer": "Over 70% of numerical-value questions in Section B (now all 5 compulsory numericals per subject since NTA removed optional choice) are from Physical Chemistry chapters like Solutions, Electrochemistry, Kinetics, and Thermodynamics."
     },
     {
       "question": "Can I skip P-Block and still score 75+ in Chemistry?",

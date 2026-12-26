@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET OMR Bubbling Strategy: Why Subject-Wise Bubbling Saves 20 Minutes & Eliminates Offset Errors | Mentskool",
-  description: "Bubbling all 180 answers at the very end is an exam catastrophe. Learn the 3-phase section-wise bubbling method that keeps you calm and eliminates alignmen",
-  keywords: ["neet omr bubbling strategy subject by subject", "neet omr bubbling strategy subject by subject 2027", "neet omr bubbling strategy subject by subject", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-omr-bubbling-strategy-subject-by-subject",
+  "title": "NEET OMR Bubbling Strategy",
+  "description": "Stop bubbling all 180 NEET answers at minute 170. Use subject-wise block bubbling to eliminate off-by-one OMR errors, steady nerves, and protect pacing.",
+  "keywords": [
+    "neet omr bubbling strategy subject by subject",
+    "neet omr bubbling strategy subject by subject 2027",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-omr-bubbling-strategy-subject-by-subject"
   },
-  openGraph: {
-    title: "NEET OMR Bubbling Strategy: Why Subject-Wise Bubbling Saves 20 Minutes & Eliminates Offset Errors | Mentskool",
-    description: "Bubbling all 180 answers at the very end is an exam catastrophe. Learn the 3-phase section-wise bubbling method that keeps you calm and eliminates alignmen",
-    url: "https://mentskool.com/neet-omr-bubbling-strategy-subject-by-subject",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET OMR Bubbling Strategy",
+    "description": "Stop bubbling all 180 NEET answers at minute 170. Use subject-wise block bubbling to eliminate off-by-one OMR errors, steady nerves, and protect pacing.",
+    "url": "https://mentskool.com/neet-omr-bubbling-strategy-subject-by-subject",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET OMR Bubbling Strategy",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET OMR Bubbling Strategy: Why Subject-Wise Bubbling Saves 20 Minutes & Eliminates Offset Errors"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-omr-bubbling-strategy-subject-by-subject",
   "breadcrumbLabel": "NEET OMR Bubbling Strategy",
   "examFocus": "NEET",
-  "metaTitle": "NEET OMR Bubbling Strategy: Why Subject-Wise Bubbling Saves 20 Minutes & Eliminates Offset Errors | Mentskool",
-  "metaDescription": "Bubbling all 180 answers at the very end is an exam catastrophe. Learn the 3-phase section-wise bubbling method that keeps you calm and eliminates alignmen",
+  "metaTitle": "NEET OMR Bubbling Strategy",
+  "metaDescription": "Stop bubbling all 180 NEET answers at minute 170. Use subject-wise block bubbling to eliminate off-by-one OMR errors, steady nerves, and protect pacing.",
   "keywords": [
     "neet omr bubbling strategy subject by subject",
     "neet omr bubbling strategy subject by subject 2027",
-    "neet omr bubbling strategy subject by subject",
     "1 on 1 neet mentorship call",
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "Zero Alignment Errors \u2022 20 Mins Saved",
+  "badgeText": "Zero Alignment Errors • 20 Mins Saved",
   "h1Prefix": "NEET OMR Bubbling Strategy:",
   "h1Highlight": "Why Subject-Wise Bubbling Saves 20 Minutes & Eliminates Offset Errors",
   "heroDescription": "Bubbling all 180 answers at the very end is an exam catastrophe. Learn the 3-phase section-wise bubbling method that keeps you calm and eliminates alignment slip-ups.",
   "serviceTitle": "1:1 Exam Hall Execution & OMR Protocol Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Bubbling all 180 answers at the very end is an exam catastrophe. Learn the 3-phase section-wise bubbling method that keeps you calm and eliminates alignment slip-ups.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Total Bubbles",
+      "value": "180 Compulsory",
+      "hint": "Zero Section B skips in 2027"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Fatal Risk",
+      "value": "Offset Shift",
+      "hint": "1 skipped row spoils 20+ marks"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Optimal Chunks",
+      "value": "By Subject",
+      "hint": "Bio -> Chem -> Phys blocks"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Time Cost",
+      "value": "~15 Min Total",
+      "hint": "Built calmly into 180 min"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET OMR Bubbling Strategy",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet omr bubbling strategy are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet omr bubbling strategy requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Leaving 180 OMR Circles to the Final Twenty Minutes Causes Disasters",
+  "overviewIntro": "Saving every bubble until the end feels fast during quiet home practice, yet inside a noisy exam hall one invigilator announcement, trembling fingers, or a single skipped question number shifts twenty subsequent marks straight off alignment—with zero eraser permitted to rescue them.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET OMR Bubbling Strategy."
+      "title": "Bubble Right After Each Subject",
+      "detail": "Transfer completed Biology, Chemistry, and Physics ticks immediately after finishing that section's calm pass—not at minute 175."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET OMR Bubbling Strategy is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Split Huge Blocks Into Micro-Sets",
+      "detail": "Call out five-question clusters silently ('41=2, 42=4, 43=1, 44=3, 45=2') rather than darting eyes back and forth 180 times."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Protect Question-Number Anchors",
+      "detail": "Verify every tenth bubble number matches your booklet margin exactly—a two-second check that halts chain disasters immediately."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Gain Micro-Mental Resets",
+      "detail": "Pausing four minutes to bubble Biology clears working memory cleanly before switching gears into Chemistry equations."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET OMR Bubbling Strategy.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET OMR Bubbling Strategy",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET OMR Bubbling Strategy without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Exam Day Protocol",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET OMR Bubbling Strategy."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET OMR Bubbling Strategy: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "The Three-Phase Subject-Wise Bubbling Blueprint",
+      "subheading": "Zero end-of-exam adrenaline, smooth steady pacing across 180 minutes",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet omr bubbling strategy, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Phase 1 (Biology): Sweep all 90 compulsory Biology questions neatly inside your test booklet in roughly 35–38 minutes, marking a small dot beside uncertain items. Immediately take 6–7 calm minutes to bubble every locked Biology answer in micro-groups of five—leaving blank any dotted uncertain items while lightly circling their booklet numbers so you spot them cleanly later.",
+        "Phase 2 (Chemistry): Clear Chemistry inside 38–42 minutes, then take ~3–4 minutes to transfer locked Chemistry rows. Phase 3 (Physics): Work cleanly through Physics; bubble solved rows in mini-blocks of ten questions (or right after finishing the section) so even if the final bell rings unexpectedly mid-problem, 95% of your hard-earned answers already sit safely in ink on the optical sheet."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Use Remaining 10–15 Minutes Wisely",
+          "detail": "Final minutes handle dotted tough questions and double-check that every intentional skip remains crisp white."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet omr bubbling strategy until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Never Forget Left-Blank Slots",
+          "detail": "Whenever skipping Q112 temporarily, physically say '112 blank' aloud silently before touching Q113."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Why Single-Question Bubbling Also Costs Too Much Time",
+      "subheading": "Balancing speed against zero-alignment-error safety",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet omr bubbling strategy requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Wait—why not bubble every single question the instant you solve it? Eye-saccade switching wastes surprising seconds: looking booklet -> OMR -> matching row -> rotating wrist -> returning to booklet 180 separate times breaks deep analytical flow (especially inside multi-step Physics problems) and adds noticeable wrist fatigue.",
+        "Subject-wise bubbling in five-item transfers captures the best of both worlds: uninterrupted concentration during problem-solving PLUS protected incremental locking so no last-minute panic or ringing bell ever leaves solved Physics ticks stranded on your paper booklet."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Do One Edge-Check Per Block",
+          "detail": "Hold the edge of your booklet next to the matching OMR column if printed spacing allows, keeping eyes strictly horizontal."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Keep Marks Out of Scan Zones",
+          "detail": "Never draw dots, tiny ticks, or stray ink marks beside unused options—scanners occasionally register stray dots as double-bubbled invalid answers."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Rehearsing Your Exact Bubbling Rhythm on Printed OMR Sheets",
+      "subheading": "Turning neat filling into pure muscle memory before May",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet omr bubbling strategy, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Order or print a pack of twenty blank 180-question NEET OMR sheets (matching current compulsory numbering with NO Section B rows) and pair every full mock with your real black ballpoint pen provided/prescribed by NTA guidelines (checking NEET 2027 admit card rules on neet.nta.nic.in). Time strictly how long filling 90 circles cleanly takes.",
+        "Notice the ideal grip motion: trace the inner rim of the circle first, then close the center smoothly in one spiral without pressing through the back paper. Practice calm posture whenever filling—rushed scribbling creates faint hollow rings that optical machines struggle to score consistently."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Practice Roll-Number Fields Too",
+          "detail": "Always verify your Roll Number, Test Booklet Code, and signature columns slowly before starting Q1."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Skip Whitener Completely",
+          "detail": "Correction fluid, blades, or erasing risk invalidation; once a bubble is inked cleanly, stay calm and move forward."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET OMR Bubbling Strategy."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET OMR Bubbling Strategy?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET OMR Bubbling Strategy, and builds a personalized daily timetable."
+      "question": "Does bubbling subject-by-subject actually save time compared to bubbling at the end?",
+      "answer": "It takes roughly the same ~14–16 minutes total of hand motion, yet prevents panic-driven double-checking and saves the huge mental cost of rushing 180 circles while the invigilator counts down the final five minutes."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "What if I want to change an already-bubbled answer later during revision?",
+      "answer": "That is precisely why you leave genuinely doubtful questions unbubbled during your first sweep and ink only confident selections. Once inked, changing a bubble invalidates that item because scanners read double marks as wrong/disqualified."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Do I still get a separate ballpoint pen at the NEET exam hall?",
+      "answer": "Historically NTA supplies approved ballpoint pens inside the examination room and bans personal stationery. Always double-check the latest official admit card instructions on neet.nta.nic.in before exam day."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "What if I accidentally miss one question while bubbling and catch it three rows later?",
+      "answer": "Pause immediately, breathe calmly, verify your anchor row, and stop shifting further rows! Never waste twenty minutes agonizing over two spoiled circles—protect every remaining question cleanly from the next verified number onward."
     }
   ],
   "relatedLinks": [
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

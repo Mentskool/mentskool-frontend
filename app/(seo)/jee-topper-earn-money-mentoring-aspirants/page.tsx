@@ -6,21 +6,15 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Toppers: Earn Money Mentoring Aspirants 1-on-1 Online | Mentskool",
+  title: "JEE Toppers: Earn Money Mentoring Aspirants 1-on-1 Online",
   description:
     "Scored 98+ percentile in JEE Main or cracked JEE Advanced? Learn how JEE toppers turn their rank into recurring ₹15,000–₹50,000/month mentorship income on Mentskool.",
-  keywords: [
-    "JEE topper earn money",
-    "monetize JEE rank online",
-    "earn money after cracking JEE",
-    "JEE ranker mentorship income",
-    "how JEE toppers earn in college",
-  ],
+  keywords: ["JEE topper earn money", "monetize JEE rank online", "earn money after cracking JEE", "JEE ranker mentorship income", "how JEE toppers earn in college"],
   alternates: {
     canonical: "https://mentskool.com/jee-topper-earn-money-mentoring-aspirants",
   },
   openGraph: {
-    title: "Monetize Your JEE Rank: Paid 1:1 Mentorship for Toppers | Mentskool",
+    title: "Monetize Your JEE Rank: Paid 1:1 Mentorship for Toppers",
     description:
       "Turn your Physics, Chemistry, and Mathematics exam strategy into high-ROI monthly payouts while studying in college.",
     url: "https://mentskool.com/jee-topper-earn-money-mentoring-aspirants",

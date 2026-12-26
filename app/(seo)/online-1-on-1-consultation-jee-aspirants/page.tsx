@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Online 1-on-1 Video Consultation for JEE Aspirants | Mentskool",
-  description: "Get comprehensive 1-on-1 virtual guidance for JEE 2027/2028. Audit coaching institutes, study materials, and daily routines with verified IITian rankers.",
-  keywords: ["online 1 on 1 consultation jee aspirants", "jee video consultation with rankers", "virtual 1 to 1 meeting jee mentors", "iit jee online counseling session", "private jee prep consultation"],
-  alternates: {
-    canonical: "https://mentskool.com/online-1-on-1-consultation-jee-aspirants",
+  "title": "Online 1-on-1 Video Consultation for JEE Aspirants",
+  "description": "Get comprehensive 1-on-1 virtual guidance for JEE 2027/2028. Audit coaching institutes, study materials, and daily routines with verified IITian rankers.",
+  "keywords": [
+    "online 1 on 1 consultation jee aspirants",
+    "jee video consultation with rankers",
+    "virtual 1 to 1 meeting jee mentors",
+    "iit jee online counseling session",
+    "private jee prep consultation"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/online-1-on-1-consultation-jee-aspirants"
   },
-  openGraph: {
-    title: "Online 1-on-1 Video Consultation for JEE Aspirants | Mentskool",
-    description: "Get comprehensive 1-on-1 virtual guidance for JEE 2027/2028. Audit coaching institutes, study materials, and daily routines with verified IITian rankers.",
-    url: "https://mentskool.com/online-1-on-1-consultation-jee-aspirants",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Online 1-on-1 Video Consultation for JEE Aspirants",
+    "description": "Get comprehensive 1-on-1 virtual guidance for JEE 2027/2028. Audit coaching institutes, study materials, and daily routines with verified IITian rankers.",
+    "url": "https://mentskool.com/online-1-on-1-consultation-jee-aspirants",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Online 1-on-1 Comprehensive JEE Preparation Consultation",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Online 1-on-1 Video Consultation for JEE 2027 & 2028 Aspirants"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "online-1-on-1-consultation-jee-aspirants",
   "breadcrumbLabel": "Online 1:1 Consultation for JEE",
   "examFocus": "JEE",
-  "metaTitle": "Online 1-on-1 Video Consultation for JEE Aspirants | Mentskool",
+  "metaTitle": "Online 1-on-1 Video Consultation for JEE Aspirants",
   "metaDescription": "Get comprehensive 1-on-1 virtual guidance for JEE 2027/2028. Audit coaching institutes, study materials, and daily routines with verified IITian rankers.",
   "keywords": [
     "online 1 on 1 consultation jee aspirants",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Aspirant Diagnostic & Goals",
       "description": "Review current grade, school system, coaching setup, and target engineering colleges/branches.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Resource & Coaching Optimization",
       "description": "Audit current coaching notes, test series, and reference books; eliminate clutter and redundant materials.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Daily Routine & Timetable Engineering",
       "description": "Construct an hour-by-hour weekly timetable balancing school attendance, coaching, and active self-study.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Long-Term Roadmap & Parent Q&A",
       "description": "Synthesize a 6-month milestone roadmap and address parental questions regarding competition and well-being.",
       "deliverables": [
@@ -187,7 +193,7 @@ const config: BookCallPageConfig = {
       "heading": "Building the 2-Year Milestone Roadmap",
       "subheading": "How Top Rankers Pace Syllabus Coverage from Class 11 to Advanced",
       "paragraphs": [
-        "A common mistake among early JEE aspirants is sprinting in May of Class 11\u2014studying 14 hours a day for 4 weeks\u2014only to completely burn out by September when Mechanics and Ionic Equilibrium arrive. JEE is an endurance ultramarathon, not a 100-meter sprint.",
+        "A common mistake among early JEE aspirants is sprinting in May of Class 11—studying 14 hours a day for 4 weeks—only to completely burn out by September when Mechanics and Ionic Equilibrium arrive. JEE is an endurance ultramarathon, not a 100-meter sprint.",
         "Your mentor designs a sustainable 24-month roadmap: Class 11 syllabus completed by January; Class 11 revision completed by March; Class 12 syllabus completed by October; leaving 3 uninterrupted months for JEE Main Phase-1 test series and full-length syllabus consolidation. Having this long-term perspective prevents mid-year panic."
       ],
       "keyTakeaways": [

@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Coordinate Geometry Problem Triage for JEE Main & Advanced: The Visual Protocol | Mentskool",
-  description: "Stop getting lost in algebraic conic equations. Master diagram-first coordinate geometry triage, parametric coordinates, and standard normal properties for IIT JEE.",
-  keywords: ["coordinate geometry problem triage jee", "conic sections shortcuts jee main advanced", "parametric coordinates circle parabola ellipse hyperbola", "how to solve coordinate geometry fast jee", "tangent normal properties conics cheat sheet", "straight line and circle tricks jee"],
-  alternates: {
-    canonical: "https://mentskool.com/coordinate-geometry-problem-triage-jee",
+  "title": "Coordinate Geometry Problem Triage for JEE Main & Advanced",
+  "description": "Stop getting lost in algebraic conic equations. Master diagram-first coordinate geometry triage, parametric coordinates, and standard normal properties for IIT JEE.",
+  "keywords": [
+    "coordinate geometry problem triage jee",
+    "conic sections shortcuts jee main advanced",
+    "parametric coordinates circle parabola ellipse hyperbola",
+    "how to solve coordinate geometry fast jee",
+    "tangent normal properties conics cheat sheet",
+    "straight line and circle tricks jee"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/coordinate-geometry-problem-triage-jee"
   },
-  openGraph: {
-    title: "Coordinate Geometry Problem Triage for JEE Main & Advanced: The Visual Protocol | Mentskool",
-    description: "Stop getting lost in algebraic conic equations. Master diagram-first coordinate geometry triage, parametric coordinates, and standard normal properties for IIT JEE.",
-    url: "https://mentskool.com/coordinate-geometry-problem-triage-jee",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Coordinate Geometry Problem Triage for JEE Main & Advanced",
+    "description": "Stop getting lost in algebraic conic equations. Master diagram-first coordinate geometry triage, parametric coordinates, and standard normal properties for IIT JEE.",
+    "url": "https://mentskool.com/coordinate-geometry-problem-triage-jee",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Visual Problem Triage",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Coordinate Geometry: The Visual Problem Triage"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "coordinate-geometry-problem-triage-jee",
   "breadcrumbLabel": "Coordinate Geometry Triage",
   "examFocus": "JEE",
-  "metaTitle": "Coordinate Geometry Problem Triage for JEE Main & Advanced: The Visual Protocol | Mentskool",
+  "metaTitle": "Coordinate Geometry Problem Triage for JEE Main & Advanced",
   "metaDescription": "Stop getting lost in algebraic conic equations. Master diagram-first coordinate geometry triage, parametric coordinates, and standard normal properties for IIT JEE.",
   "keywords": [
     "coordinate geometry problem triage jee",

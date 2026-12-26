@@ -26,23 +26,15 @@ import { batchB2Extensions } from "@/lib/seo/extensions/batchB2";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "1:1 IIT JEE Mentorship by Verified IITians — JEE Main & Advanced (2027/2028)",
+  title: "1:1 IIT JEE Mentorship by Verified IITians",
   description:
     "Master JEE Main & Advanced with personal 1-on-1 mentorship from top rankers at IIT Bombay, Delhi & Madras. Daily problem accountability, mock test error post-mortems, and verified 94% efficiency scoring.",
-  keywords: [
-    "1 on 1 JEE mentorship",
-    "IIT JEE personal mentor",
-    "JEE Advanced mentorship by IITians",
-    "best mentorship for JEE",
-    "JEE dropper mentor",
-    "IIT Bombay ranker mentorship",
-    "JEE Main preparation mentor",
-  ],
+  keywords: ["1 on 1 JEE mentorship", "IIT JEE personal mentor", "JEE Advanced mentorship by IITians", "best mentorship for JEE", "JEE dropper mentor", "IIT Bombay ranker mentorship", "JEE Main preparation mentor"],
   alternates: {
     canonical: "https://mentskool.com/jee-mentorship",
   },
   openGraph: {
-    title: "1:1 IIT JEE Mentorship by Verified IITians | Mentskool",
+    title: "1:1 IIT JEE Mentorship by Verified IITians",
     description:
       "Weekly roadmaps, 1:1 strategy calls, and test mistake audits by top IIT rankers. Max 30 students per cohort.",
     url: "https://mentskool.com/jee-mentorship",

@@ -26,17 +26,10 @@ import { batchB1Extensions } from "@/lib/seo/extensions/batchB1";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "Personalized JEE Mentorship — Custom 1:1 Study Pacing with IITians",
+  title: "Personalized JEE Mentorship",
   description:
     "Looking for truly personalized JEE mentorship? Get custom daily timetables, diagnostic strengths mapping, individual rough-sheet audits, and 1:1 Google Meet strategy calls with verified IIT Bombay & Delhi rankers.",
-  keywords: [
-    "personalized JEE mentorship",
-    "customized IIT JEE guidance",
-    "personal JEE mentor online",
-    "personalized JEE study plan",
-    "1 on 1 JEE coaching",
-    "best personalized mentor for JEE Advanced",
-  ],
+  keywords: ["personalized JEE mentorship", "customized IIT JEE guidance", "personal JEE mentor online", "personalized JEE study plan", "1 on 1 JEE coaching", "best personalized mentor for JEE Advanced"],
   alternates: {
     canonical: "https://mentskool.com/personalized-jee-mentorship",
   },

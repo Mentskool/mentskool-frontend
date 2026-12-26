@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "mathematics-and-computing-iit-cutoff-all-campuses",
   "breadcrumbLabel": "MnC Cutoff Across All IITs",
   "examFocus": "JEE",
-  "metaTitle": "Mathematics and Computing (MnC) IIT Cutoff (2027): All Campuses, Placements & AI Career Scope",
+  "metaTitle": "Mathematics and Computing (MnC) IIT Cutoff (2027)",
   "metaDescription": "Campus-wise Mathematics and Computing (MnC) cutoffs at all IITs: IIT Delhi, Bombay, KGP, BHU, Guwahati, and Hyderabad. Closing ranks, quant finance packages, and AI/ML careers.",
   "keywords": [
     "mathematics and computing IIT cutoff",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "IIT KGP maths and computing placement"
   ],
   "h1": "Mathematics & Computing at IITs: All Campuses Cutoffs & Quant Placement Data (2027)",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "Mathematics and Computing (MnC) has emerged as the most prestigious and lucrative alternative to Computer Science across the Indian Institutes of Technology. Driven by the explosion of artificial intelligence, machine learning, and algorithmic quantitative finance, MnC cutoffs closely shadow or surpass CSE in top campuses.",
   "sections": [
     {
@@ -83,48 +83,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for MnC Cutoff Across All IITs",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Year 1 (Sem 1-2)",
-            "Foundational Pure Math & Algorithmic Programming",
-            "Conquer multivariable calculus, linear algebra, discrete mathematical structures, and data structures while securing an 8.5+ CPI baseline.",
-            "Master formal mathematical proofs; Complete Object-Oriented Programming in C++; Explore competitive programming platforms; Establish 8.5+ first-year CPI"
-          ],
-          [
-            "Year 2 (Sem 3-4)",
-            "Real Analysis, Probability & Operating Systems",
-            "Tackle rigorous real analysis, metric spaces, probability theory, computer organization, and design of algorithms.",
-            "Complete 300+ advanced algorithm challenges; Implement custom operating system kernels; Study stochastic processes and measure theory; Secure summer financial/tech internship"
-          ],
-          [
-            "Year 3 (Sem 5-6)",
-            "Stochastic Calculus, Deep Learning & Campus Internship",
-            "Master numerical analysis, financial mathematics, modern cryptology, and compete in August-October campus intern drives for HFT/SDE roles.",
-            "High-frequency trading internship offer; Deploy deep learning models on GPU clusters; Participate in international algorithmic contests; PPO conversion target"
-          ],
-          [
-            "Year 4 (Sem 7-8)",
-            "Capstone Thesis & Day 1 High-Yield Placements",
-            "Finalize specialized electives in algorithmic game theory, quantum computing, or mathematical modeling, and convert Day 1 placement offers.",
-            "Day 1 placement offer acceptance; Submit B.Tech/BS research thesis; Alumni network induction; Career launch roadmap"
-          ]
-        ]
       }
     },
     {
@@ -390,6 +348,23 @@ const config: EditorialGuideConfig = {
       "label": "IIT Branch Change Policy",
       "href": "/iit-branch-change-policy-cgpa-cutoff-all-iits-2027",
       "tag": "Rules Guide"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JEE Advanced Official Portal (Brochure & Past Papers)",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official information brochure, syllabus PDF, and archive papers."
+    },
+    {
+      "label": "JoSAA Official Counseling & Cutoff Ranks",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening and closing ranks for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round schedules and seat vacancy data."
     }
   ]
 };

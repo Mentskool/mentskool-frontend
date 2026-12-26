@@ -25,18 +25,10 @@ import { batchB3Extensions } from "@/lib/seo/extensions/batchB3";
 import { NeetMarksVsRankCalculatorWidget } from "@/components/seo/tools/NeetMarksVsRankCalculatorWidget";
 
 export const metadata: Metadata = {
-  title: "NEET Marks vs Rank Calculator: Predict AIR & GMC Seat Probability",
+  title: "NEET Marks vs Rank Calculator",
   description:
     "Interactive NEET Marks vs Rank Predictor. Enter your expected score (0-720) and category (General, OBC, EWS, SC, ST) to predict your All India Rank (AIR) and Government Medical College admission chances.",
-  keywords: [
-    "neet marks vs rank calculator",
-    "neet rank predictor",
-    "predict neet rank 2027",
-    "neet college predictor tool",
-    "safe score for mbbs calculator",
-    "neet rank vs marks 2026",
-    "calculate neet air from marks",
-  ],
+  keywords: ["neet marks vs rank calculator", "neet rank predictor", "predict neet rank 2027", "neet college predictor tool", "safe score for mbbs calculator", "neet rank vs marks 2026", "calculate neet air from marks"],
   alternates: {
     canonical: "https://mentskool.com/tools/neet-marks-vs-rank-calculator",
   },

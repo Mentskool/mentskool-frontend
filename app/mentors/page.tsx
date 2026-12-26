@@ -4,7 +4,7 @@ import MentorsPageClient from "./MentorsPageClient";
 import { MentorListResponse } from "@/lib/types";
 
 export const metadata: Metadata = {
-  title: "Find Your 1:1 JEE & NEET Mentor | Top IIT & AIIMS Rankers | Mentskool",
+  title: "Find Your 1:1 JEE & NEET Mentor | Top IIT & AIIMS Rankers",
   description:
     "Connect 1-on-1 with verified rankers from IIT Bombay, IIT Delhi, AIIMS New Delhi and more. Personalized task tracking, weekly strategy calls, and mock exam analysis.",
   alternates: {

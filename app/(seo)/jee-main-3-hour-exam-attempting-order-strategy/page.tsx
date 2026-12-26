@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main 3-Hour Exam Attempting Order & Strategy: The 3-Round Clockwork Execution Model | Mentskool",
-  description: "Attempting questions in random order burns precious minutes and fuels anxiety. Discover the battle-tested Chemistry (40m) ➔ Physics (50m) ➔ Maths (70m) ➔ R",
-  keywords: ["jee main 3 hour exam attempting order strategy", "jee main 3-hour attempting order", "jee main exam strategy", "jee 2027 preparation guide", "jee 1 on 1 mentorship call", "jee topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-3-hour-exam-attempting-order-strategy",
+  "title": "JEE Main 3-Hour Exam Attempting Order & Strategy",
+  "description": "Execute JEE Main's 75 compulsory questions in 180 minutes cleanly. Compare Chemistry-Physics-Maths vs Physics-first orders and the 3-round clock.",
+  "keywords": [
+    "jee main 3 hour exam attempting order strategy",
+    "jee main 3-hour attempting order",
+    "jee main exam strategy",
+    "jee 2027 preparation guide",
+    "jee 1 on 1 mentorship call",
+    "jee topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-3-hour-exam-attempting-order-strategy"
   },
-  openGraph: {
-    title: "JEE Main 3-Hour Exam Attempting Order & Strategy: The 3-Round Clockwork Execution Model | Mentskool",
-    description: "Attempting questions in random order burns precious minutes and fuels anxiety. Discover the battle-tested Chemistry (40m) ➔ Physics (50m) ➔ Maths (70m) ➔ R",
-    url: "https://mentskool.com/jee-main-3-hour-exam-attempting-order-strategy",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main 3-Hour Exam Attempting Order & Strategy",
+    "description": "Execute JEE Main's 75 compulsory questions in 180 minutes cleanly. Compare Chemistry-Physics-Maths vs Physics-first orders and the 3-round clock.",
+    "url": "https://mentskool.com/jee-main-3-hour-exam-attempting-order-strategy",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 3-Round Clockwork Execution Model",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main 3-Hour Exam Attempting Order & Strategy: The 3-Round Clockwork Execution Model"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-3-hour-exam-attempting-order-strategy",
   "breadcrumbLabel": "JEE Main 3-Hour Attempting Order",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main 3-Hour Exam Attempting Order & Strategy: The 3-Round Clockwork Execution Model | Mentskool",
-  "metaDescription": "Attempting questions in random order burns precious minutes and fuels anxiety. Discover the battle-tested Chemistry (40m) ➔ Physics (50m) ➔ Maths (70m) ➔ R",
+  "metaTitle": "JEE Main 3-Hour Exam Attempting Order & Strategy",
+  "metaDescription": "Execute JEE Main's 75 compulsory questions in 180 minutes cleanly. Compare Chemistry-Physics-Maths vs Physics-first orders and the 3-round clock.",
   "keywords": [
     "jee main 3 hour exam attempting order strategy",
     "jee main 3-hour attempting order",
@@ -47,245 +54,138 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The 3-Round Clockwork Execution Model",
   "heroDescription": "Attempting questions in random order burns precious minutes and fuels anxiety. Discover the battle-tested Chemistry (40m) ➔ Physics (50m) ➔ Maths (70m) ➔ Review (20m) framework used by AIR < 500 IITians.",
   "serviceTitle": "1:1 JEE Main 3-Hour Attempting Order Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an IITian Senior Mentor.",
+  "serviceDescription": "Attempting questions in random order burns precious minutes and fuels anxiety. Discover the battle-tested Chemistry (40m) ➔ Physics (50m) ➔ Maths (70m) ➔ Review (20m) framework used by AIR < 500 IITians.",
   "quickStats": [
     {
-      "label": "Target Score Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college threshold"
+      "label": "Total Paper Format",
+      "value": "75 Qs",
+      "hint": "20 MCQ + 5 comp. num per subj."
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Total Duration",
+      "value": "180 Min",
+      "hint": "300 marks, +4 / -1 scheme"
     },
     {
-      "label": "Mentor Credential",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS"
+      "label": "Standard Split",
+      "value": "40/55/65",
+      "hint": "Chem / Phys / Maths + 20m rev."
     },
     {
-      "label": "First Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "Diagnostic audit"
+      "label": "Bailout Trigger",
+      "value": "90 Sec",
+      "hint": "Mark & move if path stays foggy"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Main 3-Hour Attempting Order",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with jee main 3-hour attempting order are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that 3-round attempting algorithm: round 1 (direct formula/fact), round 2 (2-step calculations), round 3 (lengthy calculations), and ruthless 90-second skipping threshold requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Attempt Sequence Shapes Final Score as Heavily as Syllabus Strength",
+  "overviewIntro": "Attempting seventy-five compulsory questions strictly front-to-back lets the paper's toughest math trap decide your stress hormones. Assigning disciplined minute ceilings across Chemistry, Physics, and Mathematics turns a chaotic three-hour rush into predictable clockwork—preserving calm precision inside the final high-value twenty minutes.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Clock discipline in mock tests stem from concept failure or calculation slips."
+      "title": "Chemistry Buys Headroom",
+      "detail": "Closing Inorganic, Organic, and brisk Physical items in 35–42 minutes builds an early psychological cushion for lengthier calculations."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is getting trapped in a 15-minute complex maths question in the first hour and running out of time for 10 easy chemistry questions. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Zero Optional Cushion Left",
+      "detail": "All 5 numericals per subject are now compulsory—budget rounding verification rather than hunting 'easier' skips."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Respect Personal Strengths",
+      "detail": "Students who freeze on tricky Chemistry statements occasionally perform calmer starting with Physics—test both across mocks before choosing."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Final 15-Minute Bank",
+      "detail": "Protecting deliberate review time catches dropped signs, misread 'NOT' qualifiers, and decimal typos worth 12–16 marks."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Clock discipline in mock tests and Familiarity with NTA CBT palette colors.",
-      "deliverables": [
-        "Itemized diagnostic audit of JEE Main 3-Hour Attempting Order",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in 3-round attempting algorithm.",
-      "deliverables": [
-        "Mastery of core concepts in Clock discipline in mock tests and Familiarity with NTA CBT palette colors",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to JEE Main 3-Hour Attempting Order",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Clock discipline in mock tests and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Main 3-Hour Attempting Order: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "The Classic Chemistry (40m) -> Physics (55m) -> Maths (65m) -> Review (20m)",
+      "subheading": "Why this baseline split works reliably for the majority of test-takers",
       "paragraphs": [
-        "When students and parents confront challenges around jee main 3-hour attempting order, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by getting trapped in a 15-minute complex maths question in the first hour and running out of time for 10 easy chemistry questions.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Clock discipline in mock tests, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Minutes 0–40 (Chemistry): Move briskly through NCERT-rooted Inorganic trends, Biomolecules, qualitative tests, and clean Organic mechanisms. Tag heavy multi-step Physical thermodynamics/equilibrium calculations for a quick return pass if decimals look ugly—never burn seven minutes chasing one stubborn stoichiometry numeral while easy recall marks sit untouched.",
+        "Minutes 40–95 (Physics): Harvest formula-clear Modern Physics, Electrostatics, Current Electricity, Gravitation, and Ray Optics items smoothly on Pass 1, holding tricky rotational or multi-loop circuits for Pass 2. Minutes 95–160 (Mathematics): With 95+ solid marks potentially secured already, hunt friendliest targets first—Vectors & 3D, Matrices, Sequences, Quadratic, Statistics, or crisp Definite Integration—before wading into sprawling algebra. Minutes 160–180: Revisit clean orange-flagged items, verify numerical rounding, and check clicked options."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Hard Section Switch",
+          "detail": "Even if two Chemistry questions stay half-done at Minute 42, pivot straight to Physics—return later."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve jee main 3-hour attempting order until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Hunt Maths Pickings",
+          "detail": "Never read Maths strictly Q1–Q25 blindly; skim rapidly in ninety seconds to lock easiest five targets first."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Protect Zero Panic",
+          "detail": "Leaving sixty-five clean minutes for Maths stops rushing blunders on straightforward 3D/Matrix questions."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "When Physics-First Beats Chemistry-First (And How to Test Safely)",
+      "subheading": "Personalize sequence strictly via mock data—never last-minute advice",
       "paragraphs": [
-        "Achieving a decisive turnaround in jee main 3-hour attempting order requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of 3-round attempting algorithm: round 1 (direct formula/fact), round 2 (2-step calculations), round 3 (lengthy calculations), and ruthless 90-second skipping threshold into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Familiarity with NTA CBT palette colors, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Not every brain mirrors the textbook template. Some candidates feel deeply refreshed tackling crisp, visual Physics derivations while morning focus peaks, preferring Chemistry mid-paper when calculation fatigue creeps in. If your Physics accuracy averages over 90 percent and Chemistry occasionally trips you into overthinking, run two full mocks opening Physics (50m) → Chemistry (40m) → Maths (70m) → Review (20m).",
+        "Judge solely on cold mock data across two consecutive tests: compare net score, silly-error count, and end-of-paper calm. Never test a brand-new order on actual exam day—January 20–28 or April 2–7, 2027—when autopilot muscle memory safeguards accuracy under adrenaline."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "A/B Test 4 Weeks Out",
+          "detail": "Lock your final attempting sequence at least three full mocks before exam day."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Track Residual Energy",
+          "detail": "Notice which subject suffers most when shifted to Hour 3—never park your weakest concentration unit at Minute 150."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Keep Numerical Discipline",
+          "detail": "Attempt all clean compulsory numericals inside each subject block rather than saving all fifteen for Minute 170."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Managing the CBT Interface, Skips, and Clock Traps Cleanly",
+      "subheading": "Micro-habits inside official NTA software preventing silent errors",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in jee main 3-hour attempting order, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Clock discipline in mock tests,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Remember the on-screen virtual keypad for the 5 compulsory numericals per subject feels slower than typing on a laptop keyboard—practice clicking gently and reading your final entered value aloud silently before hitting Save & Next. Note also that questions marked 'Answered & Marked for Review' count for evaluation in NTA software, yet clearing intentional doubt flags keeps the palette clean.",
+        "Establish a firm mental bailout bell: any time a single item hits ninety seconds with no clear path to the final step—or four minutes with sprawling messy fractions—save your clean quadrant rough work, tag Mark for Review, and advance. Five minutes rescued from one monster puzzle routinely pay for two easy +4 catches later."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Palette Check Habit",
+          "detail": "Scan the right-hand colored panel at Minute 95 and Minute 160 to catch accidentally skipped green items."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Clean Bailout Ego",
+          "detail": "Skipping a trap isn't defeat—it is active mark maximization across a fixed 180-minute clock."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Reset Breath Between Subjects",
+          "detail": "Take ten quiet seconds rotating shoulders and exhaling deeply at each subject transition to clear prior frustration."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding jee main 3-hour attempting order for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in JEE Main 3-Hour Attempting Order?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Can I switch freely between Physics, Chemistry, and Maths anytime inside JEE Main CBT?",
+      "answer": "Yes. Unlike certain exams with locked sectional timers, JEE Main lets you navigate seamlessly between all three sections and jump directly to any question number throughout the entire 180 minutes."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should I do all 20 MCQs across all subjects before touching any compulsory numerical questions?",
+      "answer": "Either works—many strong scorers complete MCQs plus straightforward numericals together inside each subject pass, skipping only messy decimal numericals to Round 2. Test both styles across mocks to see which keeps flow smoother."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "What if Chemistry feels unusually tough and eats 55 minutes in my actual shift?",
+      "answer": "Notice the clock hard stop immediately! Move straight into Physics by Minute 45 regardless—unusually tough Chemistry often shifts Physics or Maths slightly friendlier, and protecting balance maximizes relative normalized percentile."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Do compulsory numerical questions carry negative marking in JEE Main 2027?",
+      "answer": "Yes. Under current NTA rules, all 75 compulsory questions—both 20 MCQs and 5 numericals per subject—follow +4 for correct and -1 for incorrect responses, so verify arithmetic precision carefully before saving."
     }
   ],
   "relatedLinks": [

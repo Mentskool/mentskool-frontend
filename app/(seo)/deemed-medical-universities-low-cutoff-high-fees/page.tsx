@@ -6,35 +6,47 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Deemed Medical Universities with Low Cutoff: Fees & MCC Counseling | Mentskool",
-  description: "Straightforward evaluation of deemed medical colleges (KMC, Symbiosis, DY Patil, Amrita)—cutoff trends from 250 to 550 marks, tuition reality, and patient footfall.",
-  keywords: ["deemed medical universities low cutoff", "deemed university mbbs fees", "mcc deemed counseling cutoff", "kmc manipal neet cutoff", "private medical college hidden charges"],
-  alternates: {
-    canonical: "https://mentskool.com/deemed-medical-universities-low-cutoff-high-fees",
+  "title": "Deemed Medical Universities with Low Cutoff",
+  "description": "Straightforward evaluation of deemed medical colleges (KMC, Symbiosis, DY Patil, Amrita)—cutoff trends from 250 to 550 marks, tuition reality, and patient footfall.",
+  "keywords": [
+    "deemed medical universities low cutoff",
+    "deemed university mbbs fees",
+    "mcc deemed counseling cutoff",
+    "kmc manipal neet cutoff",
+    "private medical college hidden charges"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/deemed-medical-universities-low-cutoff-high-fees"
   },
-  openGraph: {
-    title: "Deemed Medical Universities with Low Cutoff: Fees & MCC Counseling | Mentskool",
-    description: "Straightforward evaluation of deemed medical colleges (KMC, Symbiosis, DY Patil, Amrita)—cutoff trends from 250 to 550 marks, tuition reality, and patient footfall.",
-    url: "https://mentskool.com/deemed-medical-universities-low-cutoff-high-fees",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Deemed Medical Universities with Low Cutoff",
+    "description": "Straightforward evaluation of deemed medical colleges (KMC, Symbiosis, DY Patil, Amrita)—cutoff trends from 250 to 550 marks, tuition reality, and patient footfall.",
+    "url": "https://mentskool.com/deemed-medical-universities-low-cutoff-high-fees",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Real Fee Structure, Hidden Charges & AIQ MCC Process",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Deemed Medical Universities with Low Cutoff: Real Fee Structure, Hidden Charges & AIQ MCC Process"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "deemed-medical-universities-low-cutoff-high-fees",
   "breadcrumbLabel": "Deemed Medical Universities Guide",
   "examFocus": "NEET",
-  "metaTitle": "Deemed Medical Universities with Low Cutoff: Fees & MCC Counseling | Mentskool",
+  "metaTitle": "Deemed Medical Universities with Low Cutoff",
   "metaDescription": "Straightforward evaluation of deemed medical colleges (KMC, Symbiosis, DY Patil, Amrita)—cutoff trends from 250 to 550 marks, tuition reality, and patient footfall.",
-  "keywords": ["deemed medical universities low cutoff", "deemed university mbbs fees", "mcc deemed counseling cutoff", "kmc manipal neet cutoff", "private medical college hidden charges"],
+  "keywords": [
+    "deemed medical universities low cutoff",
+    "deemed university mbbs fees",
+    "mcc deemed counseling cutoff",
+    "kmc manipal neet cutoff",
+    "private medical college hidden charges"
+  ],
   "badgeText": "Private Medical Colleges • Budget vs Cutoff",
   "h1Prefix": "Deemed Medical Universities with Low Cutoff:",
   "h1Highlight": "Real Fee Structure, Hidden Charges & AIQ MCC Process",
@@ -43,248 +55,146 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Filter top deemed medical colleges by clinical patient load, true 5-year budget, and MCC choice order with a doctor.",
   "quickStats": [
     {
-      "label": "Target Score / Rank",
-      "value": "Top 1%ile / Top Med",
-      "hint": "Proven roadmap"
+      "label": "Counseling Body",
+      "value": "MCC AIQ",
+      "hint": "100% seats via mcc.nic.in"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Total MBBS Pool",
+      "value": "1,36,939",
+      "hint": "823 colleges (NMC 2026)"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Private/Mgmt",
+      "value": "~73,643",
+      "hint": "NMC 2026 indicative share"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "MCC Deposit",
+      "value": "₹2 Lakh",
+      "hint": "Deemed security (recent norm)"
     }
   ],
-  "overviewHeading": "Why Most Students Struggle with Deemed Medical Universities Guide",
-  "overviewIntro": "In coaching institutes across India, students dealing with Deemed medical universities admission through MCC, fee realities, and hospital clinical exposure frequently get lost in generalized advice, massive problem sheets, and confusing peer discussions. Top rankers approach Deemed medical universities admission through MCC, fee realities, and hospital clinical exposure not by brute-force memorization, but through a structured, repeatable methodology: recognizing recurring problem patterns, managing time with surgical precision, and eliminating silly mistakes. The comparison below illustrates why personal 1-on-1 mentorship with someone who has actually cracked the exam produces immediate, measurable score gains.",
+  "overviewHeading": "Evaluating Deemed Medical Seats Like a Financial Audit",
+  "overviewIntro": "Roughly 73,643 of India's 1,36,939 MBBS seats sit in private/management pools (NMC 2026). Deemed universities—allotted via mcc.nic.in—draw scores far below GMC bars (e.g., KGMU ~1,349–1,600+ UR AIQ) mainly because steep multi-year tuition narrows demand. Audit hospital footfall, escalations, and deposit clauses before locking.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Passive Lecture Watching",
-      "detail": "Watching another 3-hour marathon lecture will not fix your test-hall slips. A senior mentor inspects your rough work sheets line-by-line to diagnose whether mistakes in MCC Deemed University Seat Information & Fee Disclosures stem from conceptual gaps, calculation errors, or time panic."
+      "title": "Central Merit Only",
+      "detail": "Deemed MBBS admissions carry zero state domicile barrier; every seat across India is allocated transparently through MCC rounds."
     },
     {
-      "title": "Overcoming the Primary Obstacle",
-      "detail": "The most common issue students face is ignoring hidden annual hostel, exam, and equipment fees that push a ₹75 lakh budget beyond ₹1.1 crore. Your mentor deconstructs this challenge into clear, actionable daily drills so you know exactly what to execute every morning."
+      "title": "All-In Budget Check",
+      "detail": "Base tuition rarely tells the full story—hostel, mess, university registration, caution deposits, and annual fee hikes raise 4.5-year totals substantially."
     },
     {
-      "title": "Systematic Problem-Solving Speed",
-      "detail": "Rather than copying teacher solutions passively, you practice active problem deconstruction out loud with your mentor, mastering verifying total 5.5-year package costs upfront and prioritizing deemed institutions with high hospital bed occupancy under timed exam conditions."
+      "title": "Patient Footfall Test",
+      "detail": "Reputed deemed hospitals (such as KMC Manipal/Mangalore or established Pune/South campuses) maintain brisk OPDs; newer high-fee campuses vary drastically."
     },
     {
-      "title": "Weekly Accountability & Score Tracking",
-      "detail": "Without weekly check-ins, study plans collapse into backlogs. Your mentor audits your daily question logs, mock percentiles, and revision notebooks every 7 days to keep you on track."
+      "title": "High-Stakes Security",
+      "detail": "Recent MCC bulletins set the Deemed refundable security deposit at ₹2,00,000—making casual choice filling expensive."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Diagnostic Paper Audit & Gap Identification",
-      "description": "Your mentor analyzes your recent mock papers, study routine, and rough notes to map out the exact deficiencies in MCC Deemed University Seat Information & Fee Disclosures.",
-      "deliverables": [
-        "Itemized diagnostic review of Deemed Medical Universities Guide",
-        "Pinpointing your top 3 recurring mistake patterns",
-        "Personalized daily timetable tailored to your peak focus hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & Pattern Mastery",
-      "description": "Focused problem-solving sprints targeting recurring questions using verified previous years' papers and exam frameworks.",
-      "deliverables": [
-        "Mastering high-yield concepts and recurring formats in MCC Deemed University Seat Information & Fee Disclosures",
-        "Setting up and organizing your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Speed Optimization & Negative Marking Control",
-      "description": "Simulating full-length test papers under strict exam conditions to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Eliminating silly calculation, reading, and unit conversion slips",
-        "Hitting a consistent solving pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision Vault & Exam-Day Strategy",
-      "description": "Consolidating core formulas, short revision notes, and exam-hall calming techniques to ensure peak performance on exam day.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple breathing and refocusing techniques for handling tough streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Gives you a total score and batch rank without diagnosing why you lost marks.",
-      "mentskool1on1": "Examines your rough sheets line by line to identify exactly why you slipped in MCC Deemed University Seat Information & Fee Disclosures."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "One rigid schedule for 150 students that leaves you behind if you miss a topic.",
-      "mentskool1on1": "A custom daily timetable built around your personal strengths, weaknesses, and target score."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video call where your mentor walks you through core concepts step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "Zero follow-up on whether you completed homework or retained previous chapters.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Practical Reality of Deemed Medical Universities Guide",
-      "subheading": "What Actually Drives High Ranks vs Common Coaching Myths",
+      "heading": "Why Deemed Cutoffs Span Hundreds of Marks",
+      "subheading": "Reputation, fee tier, and clinical reputation shape demand",
       "paragraphs": [
-        "Preparing for national entrance exams like JEE and NEET is fundamentally an exercise in precision and consistency, not endless book collecting. When dealing with Deemed medical universities admission through MCC, fee realities, and hospital clinical exposure, thousands of sincere students study 10 to 12 hours every day yet see their test scores stagnate. They spend weeks reading heavy reference volumes while examiners repeatedly test core fundamentals, standard question templates, and clean conceptual execution.",
-        "The primary bottleneck that holds students back is ignoring hidden annual hostel, exam, and equipment fees that push a ₹75 lakh budget beyond ₹1.1 crore. When faced with difficult questions or complex mock scores, many students panic and cycle between random YouTube lectures, Telegram channels, and new books without solving problems on paper. In a timed competitive examination where every mark determines college allotment, passive video watching will never build exam-hall speed. You need active, timed problem practice under realistic exam conditions.",
-        "Connecting directly with an IITian Senior Mentor or AIIMS Doctor transforms your entire preparation trajectory. A verified mentor who recently scored in the top 1% can inspect your test papers, show you which questions to attempt first and which to skip, and help you lock in consistent marks through simple, proven protocols."
+        "Not every deemed university operates in the same bracket. Top-reputation institutions with multi-specialty teaching hospitals—such as KMC Manipal, KMC Mangalore, Symbiosis (women's campus), or long-standing Tamil Nadu and Maharashtra campuses—attract 500+ to 600+ mark applicants even at significant annual tuition because clinical training, alumni networks, and USMLE/PG cultures rival strong government colleges.",
+        "Conversely, ultra-expensive campuses charging much steeper annual slabs often slide deeply toward qualifying-adjacent ranges during Round 3 and Stray Vacancy rounds. Exact closing ranks move wildly every cycle based on tuition revisions, court directives, and NMC seat approvals (nmc.org.in), so verify fresh fees rather than relying on older blog cutoff ranges."
       ],
       "keyTakeaways": [
         {
-          "title": "Master Predictable Question Formats",
-          "detail": "Over 70% of exam questions follow recognizable patterns from past 5 years' papers."
+          "title": "Separate Quality From Price",
+          "detail": "Higher tuition never automatically equals better clinical exposure—always audit daily OPD and bed occupancy independently."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of lectures."
+          "title": "Check NMC Recognition",
+          "detail": "Confirm permitted versus recognized seat status on nmc.org.in before paying any college fee."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Performance",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Uncovering Hidden Charges Beyond Advertised Tuition",
+      "subheading": "Reading the official college fee schedule line by line",
       "paragraphs": [
-        "To truly conquer Deemed medical universities admission through MCC, fee realities, and hospital clinical exposure, you need a simple 3-part routine: Concept Verification, Timed Sprints, and Mistake Audits. First, verify your foundational concepts from MCC Deemed University Seat Information & Fee Disclosures. Write down key equations, boundary conditions, and definitions on a single blank sheet without consulting your books. If you cannot write them from memory, you do not truly own them yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without peeking at the solutions. If you cannot identify the solving pathway within 60 seconds, circle the question, move to the next one immediately, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time on exam day.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Advertised annual tuition frequently quotes only the 4.5-year academic component—leaving families surprised by mandatory AC hostels, mess charges, development or library levies, exam fees, lab/scrub deposits, and embedded 5–10% annual escalations. Calculate the complete cash flow across 5.5 years including internship living expenses, especially if funding requires education loans.",
+        "Also verify NRI/management fee differences and bond/service requirements where applicable. Never rely on unverified middlemen promising 'direct discounts' or 'backdoor seats'—all legitimate deemed allocations route strictly through mcc.nic.in merit lists."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you do not see the method within 60 seconds, skip immediately. Never let one difficult problem steal time from three easy ones."
+          "title": "Request Written Schedule",
+          "detail": "Pull the official university fee matrix directly from mcc.nic.in's participating-institute links before locking preferences."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Loan Reality Check",
+          "detail": "Compare EMI interest during internship/junior residency against realistic early-career resident stipends."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Navigating MCC Registration and Forfeiture Safely",
+      "subheading": "Avoiding ₹2 Lakh losses during choice locking",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you do not have a battle-tested strategy. When taking high-stakes papers, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle longer numericals or complex problems if time permits. This ensures you never leave easy marks unattempted.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Deemed applicants pay a separate higher registration and refundable security deposit on mcc.nic.in compared with government-AIQ-only applicants. Round 1 still permits Free Exit without losing the deposit, yet refusing to join an allotted Round 2 or later seat puts that ₹2 Lakh security directly at risk of forfeiture—and Stray Vacancy non-joining triggers debarment clauses.",
+        "Create a strict financial cap approved by your parents before touching the choice-filling screen. Put only campuses whose total multi-year outflow fits comfortably within household resources, and never add a pricier university 'just to test what you might get'."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Family Sign-Off First",
+          "detail": "Audit every single selected campus against your written household ceiling before hitting Lock."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking national competitive exams is about daily consistency, not pulling all-nighters. To master Deemed medical universities admission through MCC, fee realities, and hospital clinical exposure while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Compare State Private Options",
+          "detail": "Open-state private MBBS colleges in Karnataka, Kerala, or UP can sometimes deliver lower tuition than top deemed tiers."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian and AIIMS Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with Deemed Medical Universities Guide?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in Deemed medical universities admission through MCC, fee realities, and hospital clinical exposure, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Can any agent promise a deemed MBBS seat outside MCC?",
+      "answer": "No. Legitimate deemed university MBBS admissions occur strictly through centralized counseling on https://mcc.nic.in/ based on NEET UG merit rank. Avoid intermediaries claiming offline quotas."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Why are some deemed universities closing near 600 marks while others drop far lower?",
+      "answer": "Clinical reputation, established multi-specialty hospitals, PG track records, and moderate fee tiers concentrate top scorers in select campuses, while steeper fees widen cutoffs sharply elsewhere."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Is the ₹2 Lakh deemed security deposit adjusted into tuition?",
+      "answer": "Usually it is refunded to the original payment account after counseling finishes (or adjusted as specified in the annual MCC bulletin), provided you follow joining and exit timelines cleanly."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Should a family take a massive loan for a deemed seat instead of repeating NEET?",
+      "answer": "That depends on household savings, the student's willingness to execute a disciplined repeat, and realistic post-MBBS earnings timelines. Avoid unserviceable debt that forces rushed career choices later."
     }
   ],
   "relatedLinks": [
     {
-        "label": "Semi-Govt MBBS Cutoffs & Bonds",
-        "href": "/semi-government-mbbs-cutoff-and-bonds-by-state"
+      "label": "Semi-Govt MBBS Cutoffs & Bonds",
+      "href": "/semi-government-mbbs-cutoff-and-bonds-by-state"
     },
     {
-        "label": "MCC NEET Counseling AIQ vs State",
-        "href": "/mcc-neet-ug-counseling-rounds-explained-aiq-vs-state"
+      "label": "MCC NEET Counseling AIQ vs State",
+      "href": "/mcc-neet-ug-counseling-rounds-explained-aiq-vs-state"
     },
     {
-        "label": "Free 1:1 Strategy Session",
-        "href": "/free-mentorship-session"
+      "label": "Free 1:1 Strategy Session",
+      "href": "/free-mentorship-session"
     }
-]
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "All India Quota (15%), AIIMS, JIPMER, BHU, AMU, and Deemed University counseling notices."
+    }
+  ]
 };
 
 export default function Page() {

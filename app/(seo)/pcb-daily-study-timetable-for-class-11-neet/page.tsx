@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "PCB Daily Study Timetable for Class 11 NEET (3:2:2 Ratio) | Mentskool",
-  description: "The ultimate daily study timetable for Class 11 NEET aspirants. Master the 3:2:2 daily ratio between Biology, Physics, and Chemistry for balanced high scores.",
-  keywords: ["pcb daily study timetable class 11", "how to balance physics chemistry biology neet", "daily routine for neet class 11", "neet study hours distribution", "class 11 neet timetable droppers school", "effective study schedule for medical aspirants"],
-  alternates: {
-    canonical: "https://mentskool.com/pcb-daily-study-timetable-for-class-11-neet",
+  "title": "PCB Daily Study Timetable for Class 11 NEET (3:2:2 Ratio)",
+  "description": "Balanced Class 11 NEET daily timetable using the 3:2:2 Bio-Chem-Phys ratio so Biology comfort never crowds out Physics and Chemistry marks.",
+  "keywords": [
+    "pcb daily study timetable class 11",
+    "how to balance physics chemistry biology neet",
+    "daily routine for neet class 11",
+    "neet study hours distribution",
+    "class 11 neet timetable droppers school",
+    "effective study schedule for medical aspirants"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/pcb-daily-study-timetable-for-class-11-neet"
   },
-  openGraph: {
-    title: "PCB Daily Study Timetable for Class 11 NEET (3:2:2 Ratio) | Mentskool",
-    description: "The ultimate daily study timetable for Class 11 NEET aspirants. Master the 3:2:2 daily ratio between Biology, Physics, and Chemistry for balanced high scores.",
-    url: "https://mentskool.com/pcb-daily-study-timetable-for-class-11-neet",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "PCB Daily Study Timetable for Class 11 NEET (3:2:2 Ratio)",
+    "description": "Balanced Class 11 NEET daily timetable using the 3:2:2 Bio-Chem-Phys ratio so Biology comfort never crowds out Physics and Chemistry marks.",
+    "url": "https://mentskool.com/pcb-daily-study-timetable-for-class-11-neet",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 3:2:2 Daily Balance for Medical Aspirants",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "PCB Daily Study Timetable for Class 11 NEET: The 3:2:2 Daily Balance for Medical Aspirants"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "pcb-daily-study-timetable-for-class-11-neet",
   "breadcrumbLabel": "PCB Daily Timetable Class 11",
   "examFocus": "NEET",
-  "metaTitle": "PCB Daily Study Timetable for Class 11 NEET (3:2:2 Ratio) | Mentskool",
-  "metaDescription": "The ultimate daily study timetable for Class 11 NEET aspirants. Master the 3:2:2 daily ratio between Biology, Physics, and Chemistry for balanced high scores.",
+  "metaTitle": "PCB Daily Study Timetable for Class 11 NEET (3:2:2 Ratio)",
+  "metaDescription": "Balanced Class 11 NEET daily timetable using the 3:2:2 Bio-Chem-Phys ratio so Biology comfort never crowds out Physics and Chemistry marks.",
   "keywords": [
     "pcb daily study timetable class 11",
     "how to balance physics chemistry biology neet",
@@ -50,242 +57,123 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Have an MBBS doctor mentor design a personalized daily timetable tailored to your school hours, coaching schedule, and natural circadian energy levels.",
   "quickStats": [
     {
-      "label": "Daily Study Hours",
-      "value": "7 - 8.5 Hours",
-      "hint": "Deep focused self-study"
+      "label": "Daily Split Ratio",
+      "value": "3 : 2 : 2",
+      "hint": "Bio / Chem / Phys self-study"
     },
     {
-      "label": "Physics Slot",
-      "value": "3 Hours (Morning)",
-      "hint": "Tackle when mental energy peaks"
+      "label": "Exam Weightage",
+      "value": "360 / 180 / 180",
+      "hint": "50% sits outside Biology"
     },
     {
-      "label": "Chemistry Slot",
-      "value": "2.5 Hours",
-      "hint": "Mechanisms & calculations"
+      "label": "Class 11 Focus",
+      "value": "6–7 Net Hrs",
+      "hint": "Outside school/coaching lectures"
     },
     {
-      "label": "Biology Slot",
-      "value": "2 Hours (Night)",
-      "hint": "NCERT active recall"
+      "label": "Weekly Buffer",
+      "value": "Sunday Backlog",
+      "hint": "Keeps weekday plan realistic"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in PCB Daily Timetable Class 11",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with pcb daily timetable class 11 are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that optimal daily subject scheduling, energy-level matching, and preventing the chronic neglect of physics in favor of biology requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Most Class 11 Medical Aspirants Fall Behind in Physics",
+  "overviewIntro": "Nearly every enthusiastic Class 11 NEET beginner naturally gravitates toward Biology—reading colorful diagrams for five hours because it feels immediately rewarding—while postponing vectors, kinematics, and mole concept calculations. Yet inside the 720-mark paper (180 compulsory MCQs in 180 minutes), Physics and Chemistry carry 360 marks combined. The 3:2:2 ratio guarantees balanced growth before Class 12 multiplies syllabus load.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in School and coaching fixed time log stem from concept failure or calculation slips."
+      "title": "Protects High-Leverage Physics Early",
+      "detail": "Giving Physics two non-negotiable daily slots eliminates the classic Class 12 panic of trying to learn Laws of Motion and Rotational concepts from scratch."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is spending all evening reading zoology because it is enjoyable, then feeling exhausted when opening physics at 11 pm. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Matches Biological Energy Cycles",
+      "detail": "Place calculation-heavy Physics when your mind is crispest and diagram/NCERT Biology recall during slightly lower-energy afternoon or evening windows."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Scaled for Regular & Dummy Routines",
+      "detail": "Whether you get 7 hours (dummy) or 3.5 hours (regular school), preserving the 3:2:2 proportion keeps all three subjects moving synchronously."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Leaves Breathing Room for Doubt Clearing",
+      "detail": "Every schedule includes a small daily recap plus a protected Sunday spillover slot so one busy weekday never collapses the entire week."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in School and coaching fixed time log and Subject confidence score (1-10).",
-      "deliverables": [
-        "Itemized diagnostic audit of PCB Daily Timetable Class 11",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Optimal daily subject scheduling, energy-level matching, and preventing the chronic neglect of Physics in favor of Biology.",
-      "deliverables": [
-        "Mastery of core concepts in School and coaching fixed time log and Subject confidence score (1-10)",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to PCB Daily Timetable Class 11",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in School and coaching fixed time log and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing PCB Daily Timetable Class 11: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Sample Full-Day Schedule (Dummy School / Coaching Days)",
+      "subheading": "Seven crisp self-study hours around a 4-hour morning class",
       "paragraphs": [
-        "When students and parents confront challenges around pcb daily timetable class 11, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by spending all evening reading zoology because it is enjoyable, then feeling exhausted when opening physics at 11 pm.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in School and coaching fixed time log, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Assuming lectures finish by 1:00 PM, eat lunch and rest completely until 2:15 PM (a brief 25-minute power nap works wonders). Launch Block 1 from 2:30–4:30 PM on Physics: 45 minutes reviewing class notes and derivations, followed immediately by 75 minutes solving 25–30 graded numericals without peeking at solutions.",
+        "Take a 20-minute outdoor walk, then run Block 2 (4:50–6:50 PM) on Chemistry—alternating Physical calculations with NCERT-based Inorganic/GOC revision. After dinner and break, spend Block 3 (8:00–10:30 PM with a 10-min pause) on Biology: active NCERT line-by-line reading, self-drawn flowcharts, and 40 fast MCQs. Finish with 30 minutes (10:30–11:00 PM) reviewing today's wrong questions, then sleep by 11:15 PM."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Scale Down Proportionally on School Days",
+          "detail": "If school leaves only 3.5 hours, run 90 min Biology + 60 min Chemistry + 60 min Physics rather than skipping Physics completely."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve pcb daily timetable class 11 until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Convert Coaching Notes Same Day",
+          "detail": "Reviewing fresh Physics derivations within 12 hours cuts weekend re-learning time nearly in half."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "What Goes Inside Each Subject Block (Avoiding Passive Reading)",
+      "subheading": "Turning hours logged into actual exam-day score",
       "paragraphs": [
-        "Achieving a decisive turnaround in pcb daily timetable class 11 requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of optimal daily subject scheduling, energy-level matching, and preventing the chronic neglect of physics in favor of biology into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Subject confidence score (1-10), you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Inside Biology, highlighting half the NCERT page in neon yellow creates an illusion of mastery. Instead, read two pages, shut the book, and scribble every enzyme, phylum trait, or cycle step onto rough paper—then verify gaps in red ink. Follow straight away with topic-wise MCQs aligned to current rationalized NCERT chapters (skipping deleted units such as Digestion & Absorption, Transport in Plants, or Mineral Nutrition).",
+        "Inside Chemistry, treat Organic General Chemistry (GOC) and Chemical Bonding as lifelong pillars—revisit them monthly so Class 12 reactions become effortless later. In Physics, limit yourself to one crisp coaching module plus NCERT back exercises and standard PYQs; chasing tough JEE Advanced puzzles wastes precious speed needed for accurate NEET numericals."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Use a 3-Color Error Tag",
+          "detail": "Mark skipped or wrong Physics items as C (Concept), U (Unit/Math slip), or T (Time-skipped) for Sunday re-tries."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Keep One Neat Formula Notebook",
+          "detail": "Summarize kinematics, thermodynamics, and equilibrium formulas weekly—never wait until February of Class 12."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Weekly Maintenance and Burnout-Proof Adjustments",
+      "subheading": "Keeping consistency across 10 months instead of crashing in 3 weeks",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in pcb daily timetable class 11, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in School and coaching fixed time log,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Rigid minute-by-minute timetables crumble the moment a relative visits or school assigns a sudden practical. Anchor your routine around subject ratios and non-negotiable sleep (7+ hours) rather than obsessing over exact clock chimes. Keep Saturday evening light and assign Sunday morning to weekly test practice or a 3-hour backlog-clearing catch-up sweep.",
+        "Every four weeks, inspect your subject test percentages. If Biology holds steady above 80% while Physics lags under 50%, temporarily tilt the ratio to 2.5:2:2.5 for three weeks until Physics foundations feel secure again."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "One Miss Never Justifies Zero",
+          "detail": "If an unexpected task kills 2 hours, finish a crisp 45-minute scaled session instead of abandoning the evening."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Measure Output, Not Chair Time",
+          "detail": "Track MCQs solved cleanly and NCERT pages recalled closed-book rather than stopwatch hours alone."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding pcb daily timetable class 11 for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in PCB Daily Timetable Class 11?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Should I wake up at 4:30 AM or study late until 1:00 AM for Class 11 NEET?",
+      "answer": "Whichever keeps you consistently hitting 7+ hours of sleep and alert during coaching lectures works best. Most students retain sharp numerical logic better on a steady 6:30 AM to 11:15 PM rhythm."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Is 3 hours of Biology daily really enough when Bio carries 50% of marks?",
+      "answer": "Yes—because Biology retains fastest per hour when studied through active recall and NCERT repetition. Going beyond 3 hours daily starves Chemistry and Physics, where 360 marks separate average scores from government seats."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How do I balance regular CBSE school exams with this 3:2:2 plan?",
+      "answer": "Shift focus gently 7 days before unit tests to subjective diagrams and English/optional subjects, then snap straight back to the ratio once school tests wrap up."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Which reference books should Class 11 beginners prioritize alongside NCERT?",
+      "answer": "Stick tightly to rationalized NCERT PDFs (ncert.nic.in/textbook.php), your coaching module or one standard MCQ book per subject, and chapter-wise NEET PYQs—resist buying five competing volumes."
     }
   ],
   "relatedLinks": [

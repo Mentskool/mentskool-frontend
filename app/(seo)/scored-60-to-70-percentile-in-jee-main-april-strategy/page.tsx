@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Scored 60 to 70 Percentile in JEE Main? How to Fix Silly Mistakes and Reach 95+ Percentile in Session 2 | Mentskool",
-  description: "You already have basic concepts\u2014your rank leak is poor question selection and slow numerical execution. An IITian mentor analyzes your January scorecard an",
-  keywords: ["scored 60 to 70 percentile in jee main april plan", "scored 60 to 70 percentile in jee main april plan 2027", "scored 60 to 70 percentile in jee main april strategy", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/scored-60-to-70-percentile-in-jee-main-april-strategy",
-  },
-  openGraph: {
-    title: "Scored 60 to 70 Percentile in JEE Main? How to Fix Silly Mistakes and Reach 95+ Percentile in Session 2 | Mentskool",
-    description: "You already have basic concepts\u2014your rank leak is poor question selection and slow numerical execution. An IITian mentor analyzes your January scorecard an",
-    url: "https://mentskool.com/scored-60-to-70-percentile-in-jee-main-april-strategy",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "60-70 Percentile JEE Main Recovery",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "scored-60-to-70-percentile-in-jee-main-april-strategy",
-  "breadcrumbLabel": "Scored 60-70 Percentile in JEE",
-  "examFocus": "JEE",
-  "metaTitle": "Scored 60 to 70 Percentile in JEE Main? How to Fix Silly Mistakes and Reach 95+ Percentile in Session 2 | Mentskool",
-  "metaDescription": "You already have basic concepts\u2014your rank leak is poor question selection and slow numerical execution. An IITian mentor analyzes your January scorecard an",
+  "title": "Scored 60–70 Percentile in JEE Main? Session 2 Strategy",
+  "description": "Turn a 60–70 percentile into 93–95+ in JEE Main Session 2 by fixing careless errors, speeding up numerical execution, and tightening chapter selection.",
   "keywords": [
     "scored 60 to 70 percentile in jee main april plan",
     "scored 60 to 70 percentile in jee main april plan 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Session 1 Diagnostic \u2022 95%ile Target",
+  "alternates": {
+    "canonical": "https://mentskool.com/scored-60-to-70-percentile-in-jee-main-april-strategy"
+  },
+  "openGraph": {
+    "title": "Scored 60–70 Percentile in JEE Main? Session 2 Strategy",
+    "description": "Turn a 60–70 percentile into 93–95+ in JEE Main Session 2 by fixing careless errors, speeding up numerical execution, and tightening chapter selection.",
+    "url": "https://mentskool.com/scored-60-to-70-percentile-in-jee-main-april-strategy",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Scored 60 to 70 Percentile in JEE Main? How to Fix Silly Mistakes and Reach 95+ Percentile in Session 2"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "scored-60-to-70-percentile-in-jee-main-april-strategy",
+  "breadcrumbLabel": "Scored 60-70 Percentile in JEE",
+  "examFocus": "JEE",
+  "metaTitle": "Scored 60–70 Percentile in JEE Main? Session 2 Strategy",
+  "metaDescription": "Turn a 60–70 percentile into 93–95+ in JEE Main Session 2 by fixing careless errors, speeding up numerical execution, and tightening chapter selection.",
+  "keywords": [
+    "scored 60 to 70 percentile in jee main april plan",
+    "scored 60 to 70 percentile in jee main april plan 2027",
+    "scored 60 to 70 percentile in jee main april strategy",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "Session 1 Diagnostic • 95%ile Target",
   "h1Prefix": "Scored 60 to 70 Percentile in JEE Main?",
   "h1Highlight": "How to Fix Silly Mistakes and Reach 95+ Percentile in Session 2",
-  "heroDescription": "You already have basic concepts\u2014your rank leak is poor question selection and slow numerical execution. An IITian mentor analyzes your January scorecard and recalibrates your test routine.",
+  "heroDescription": "You already have basic concepts—your rank leak is poor question selection and slow numerical execution. An IITian mentor analyzes your January scorecard and recalibrates your test routine.",
   "serviceTitle": "1:1 60-70 Percentile JEE April Strategy Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "You already have basic concepts—your rank leak is poor question selection and slow numerical execution. An IITian mentor analyzes your January scorecard and recalibrates your test routine.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Current Raw Zone",
+      "value": "~48–60 / 300",
+      "hint": "Moderate shift equivalent for 60–70%ile"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "April Target Zone",
+      "value": "93–95%ile",
+      "hint": "~108–135 raw marks (moderate shift)"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Typical Hidden Leak",
+      "value": "20–30 Marks",
+      "hint": "Silly slips + slow question selection"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Session 2 Window",
+      "value": "Apr 2–7, 2027",
+      "hint": "Focused 8-week sprint window"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in 60-70 Percentile JEE Main Recovery",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting 60-70 percentile jee main recovery are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering 60-70 percentile jee main recovery requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Diagnosing Your January Response Sheet Before Studying One New Chapter",
+  "overviewIntro": "A 60 to 70 percentile scorecard (~48–60/300 on a moderate shift) means you ALREADY recognise basic Physics and Chemistry ideas—yet weak question selection, rushed sign mistakes, and leaving easy Q60–Q75 items unread cut your score in half. Before opening any lecture playlist for Session 2 (Apr 2–7, 2027), audit your official January response sheet item by item: plugging 20–25 leaked marks while adding 10 fresh high-ROI chapters pushes you cleanly into the 93–95 percentile band.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in 60-70 Percentile JEE Main Recovery."
+      "title": "Four-Bucket Scorecard Audit",
+      "detail": "Label every missed question: Careless Arithmetic, Misread Question, Partial-Concept Slip, or Unstudied Chapter—fix buckets 1–3 first."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in 60-70 Percentile JEE Main Recovery is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Stop Stalling on Ego Questions",
+      "detail": "Spending 6 minutes battling one hard Rotation or Integral problem starves 3 easy Modern Physics or Inorganic items waiting later."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Lock 60–65 Chemistry Floor",
+      "detail": "Inorganic trends + NCERT Organic reagents + direct Physical formulas give the fastest low-error point boost inside 8 weeks."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Compulsory Numerical Hygiene",
+      "detail": "With 5 mandatory numericals per subject (no optional picks, +4/−1), re-verify units (cm/m, kJ/J, °C/K) before submitting values."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in 60-70 Percentile JEE Main Recovery.",
-      "deliverables": [
-        "Itemized diagnostic report for 60-70 Percentile JEE Main Recovery",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in 60-70 Percentile JEE Main Recovery without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Score Recovery",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in 60-70 Percentile JEE Main Recovery."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing 60-70 Percentile JEE Main Recovery: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "How to Stop Losing 25 Marks to Silly Mistakes & Bad Attempt Order",
+      "subheading": "Four concrete exam-hall fixes that pay off on the very next mock",
       "paragraphs": [
-        "When students and parents face challenges surrounding 60-70 percentile jee main recovery, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "First, fix your subject order and time ceiling: open with Chemistry (35–40 minutes strict cap) to harvest fast memory points and build calm rhythm; move to Physics (55–60 minutes) sweeping easy Modern/Optics/Current formulas first; save Mathematics (80–85 minutes) strictly for your 6–8 strongest question models! Students stuck at 65%ile routinely spend 75 minutes wrestling Physics or Maths early, then rush Chemistry carelessly at minute 160.",
+        "Second, adopt the 'Two-Check Commit' rule to squash −1 silly mistakes: (a) circle the exact target quantity asked in the final line—'ratio of B to A' vs 'A to B', 'maximum' vs 'minimum', 'NOT correct' vs 'correct'; and (b) double-check SI unit conversions and sign directions (+ vs − work, concave vs convex focal length) before clicking Save & Next. Maintain a 'Silly-Error Repeat List' of your top 10 personal traps and read it for 5 minutes outside the exam gate right before entering!"
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "90-second bailout trigger",
+          "detail": "If no clear solving path appears within 90 seconds, mark for review and jump—every question pays identical +4 marks."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix 60-70 percentile jee main recovery until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Rough-sheet grid habit",
+          "detail": "Fold scratch paper into numbered boxes (Q1, Q2...) so re-checking a marked problem takes 10 seconds instead of deciphering chaotic scribbles."
         },
         {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Target accuracy ratio",
+          "detail": "Aiming 35–38 attempts at 85% accuracy yields ~118–128 marks—crushing sloppy 55-question attempts at 60% accuracy!"
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "The 8-Week Upgrade Plan: From Partial Familiarity to Timed Mastery",
+      "subheading": "Adding 55–70 net marks through targeted drills instead of random rereading",
       "paragraphs": [
-        "Achieving a decisive breakthrough in 60-70 percentile jee main recovery requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Weeks 1–3 (Leak Plugging + Tier-1 Physics/Chem): Take the 12 chapters where you missed January questions by ONE small step—usually Chemical Bonding, Coordination, Thermodynamics, Electrochemistry, Solutions, Current Electricity, Electrostatics, Optics, Modern Physics, KTG, and Vectors/3D. Do NOT watch 6-hour beginner videos on them! Instead, list missing sub-formulas, solve 40 timed PYQs from 2022–2026 per chapter, and rewrite every wrong step in an active error notebook.",
+        "Weeks 4–6 (Speed & Selective Maths Addition): Add 4–5 reliable Maths templates (Matrices/Determinants, Differential Equations linear IF, Sequences telescoping, Statistics, Binomial remainders) aiming for 20–28 steady Maths marks. Run three 1-hour subject drills weekly so numerical speed sharpens under clock tension. Weeks 7–8 (Mock Calibration): Complete 8 full 3-hour papers strictly on 2024–2026 actual shifts, spending 2 full hours dissecting each mock afterward—if a silly mistake repeats twice, force yourself to redo 10 similar calculation drills that exact evening."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Solve, don't re-watch",
+          "detail": "65%ile scorers rarely lack videos; they lack independent pen-on-paper execution under countdown pressure."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
+          "title": "2024–2026 PYQ priority",
+          "detail": "Modern NTA papers mirror 2024–2026 phrasing and compulsory-numerical difficulty far closer than pre-2020 JEE archives."
         },
         {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
-        }
-      ]
-    },
-    {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
-      "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to 60-70 percentile jee main recovery, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Realistic target check",
+          "detail": "95%ile on moderate shifts sits near ~115–135 marks—just 30–34 clean solves out of 75 questions!"
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in 60-70 Percentile JEE Main Recovery."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with 60-70 Percentile JEE Main Recovery?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in 60-70 Percentile JEE Main Recovery, and builds a personalized daily timetable."
+      "question": "How much score jump is needed to go from 65 percentile to 95 percentile?",
+      "answer": "On a moderate shift, 65 percentile sits around ~52–56 marks while 95 percentile sits near ~115–135 marks. That means adding ~65–75 marks—roughly 16–18 extra net correct solves across 75 compulsory questions over 8 weeks."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Why did I score way lower in the actual January exam than in my home mocks?",
+      "answer": "Usually a mix of exam-hall adrenaline, unfamiliar CBT screen pacing, and testing yourself on lenient coaching mocks without full 3-hour silence. Switching to actual 2024–2026 shift papers at exact exam times closes that gap rapidly."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Should I redo my entire Class 11 syllabus from scratch before April?",
+      "answer": "No—that wastes weeks you don't have. Cherry-pick high-ROI Class 11 anchors (Mole, Bonding, Thermo, Equilibrium, Kinematics, Work-Energy, KTG, Gravitation, Sequences, Binomial) and pair them with strong Class 12 chapters."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Is getting 30–35% accuracy in Maths a disaster when targeting 95 percentile?",
+      "answer": "Actually, even 24–28/100 in Maths (6–7 clean solves, zero blind guesses!) paired with 55–60 in Chemistry and 50–55 in Physics lands ~129–143 marks—comfortably around or above 95 percentile on moderate shifts!"
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Response Sheet & Session 2)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Download your Session 1 response sheet and official answer key to audit every lost mark."
+    },
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Close Inorganic and Organic NCERT statement gaps ahead of Session 2 (Apr 2–7, 2027)."
     }
   ]
 };

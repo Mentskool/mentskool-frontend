@@ -26,17 +26,10 @@ import { batchB2Extensions } from "@/lib/seo/extensions/batchB2";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "NEET Mentorship Fees & Pricing Guide (2027/2028) — Affordable AIIMS Guidance",
+  title: "NEET Mentorship Fees & Pricing Guide (2027/2028)",
   description:
     "How much does 1-on-1 NEET mentorship cost? Compare Mentskool's transparent monthly subscriptions vs ₹3 Lakh offline coaching hubs and ₹1 Crore private medical college fees. 100% verified AIIMS doctors, zero lock-ins.",
-  keywords: [
-    "NEET mentorship fees",
-    "cost of NEET mentorship",
-    "AIIMS doctor personal mentor pricing",
-    "is NEET mentorship worth it",
-    "compare NEET coaching fees vs mentorship",
-    "affordable NEET mentorship online",
-  ],
+  keywords: ["NEET mentorship fees", "cost of NEET mentorship", "AIIMS doctor personal mentor pricing", "is NEET mentorship worth it", "compare NEET coaching fees vs mentorship", "affordable NEET mentorship online"],
   alternates: {
     canonical: "https://mentskool.com/neet-mentorship-fees",
   },

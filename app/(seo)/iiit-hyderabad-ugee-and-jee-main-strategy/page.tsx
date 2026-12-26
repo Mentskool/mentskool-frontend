@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "IIIT Hyderabad Admission: JEE Main vs UGEE Dual Preparation Strategy | Mentskool",
-  description: "How to get into IIIT Hyderabad: 99.9 percentile in JEE Main vs the UGEE exam (SUPR + REAP). Complete dual-track preparation blueprint and interview guide.",
-  keywords: ["iiit hyderabad ugee and jee main strategy", "how to get into iiit hyderabad cse", "iiit hyderabad ugee syllabus supr reap", "jee main cutoff for iiit hyderabad", "is iiit hyderabad better than iit", "ugee interview preparation iiit hyderabad"],
-  alternates: {
-    canonical: "https://mentskool.com/iiit-hyderabad-ugee-and-jee-main-strategy",
+  "title": "IIIT Hyderabad Admission",
+  "description": "How to get into IIIT Hyderabad: 99.9 percentile in JEE Main vs the UGEE exam (SUPR + REAP). Complete dual-track preparation blueprint and interview guide.",
+  "keywords": [
+    "iiit hyderabad ugee and jee main strategy",
+    "how to get into iiit hyderabad cse",
+    "iiit hyderabad ugee syllabus supr reap",
+    "jee main cutoff for iiit hyderabad",
+    "is iiit hyderabad better than iit",
+    "ugee interview preparation iiit hyderabad"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/iiit-hyderabad-ugee-and-jee-main-strategy"
   },
-  openGraph: {
-    title: "IIIT Hyderabad Admission: JEE Main vs UGEE Dual Preparation Strategy | Mentskool",
-    description: "How to get into IIIT Hyderabad: 99.9 percentile in JEE Main vs the UGEE exam (SUPR + REAP). Complete dual-track preparation blueprint and interview guide.",
-    url: "https://mentskool.com/iiit-hyderabad-ugee-and-jee-main-strategy",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "IIIT Hyderabad Admission",
+    "description": "How to get into IIIT Hyderabad: 99.9 percentile in JEE Main vs the UGEE exam (SUPR + REAP). Complete dual-track preparation blueprint and interview guide.",
+    "url": "https://mentskool.com/iiit-hyderabad-ugee-and-jee-main-strategy",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "JEE Main vs UGEE Blueprint",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "IIIT Hyderabad Admissions: JEE Main vs UGEE Blueprint"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "iiit-hyderabad-ugee-and-jee-main-strategy",
   "breadcrumbLabel": "IIIT Hyderabad UGEE & JEE Main",
   "examFocus": "JEE",
-  "metaTitle": "IIIT Hyderabad Admission: JEE Main vs UGEE Dual Preparation Strategy | Mentskool",
+  "metaTitle": "IIIT Hyderabad Admission",
   "metaDescription": "How to get into IIIT Hyderabad: 99.9 percentile in JEE Main vs the UGEE exam (SUPR + REAP). Complete dual-track preparation blueprint and interview guide.",
   "keywords": [
     "iiit hyderabad ugee and jee main strategy",

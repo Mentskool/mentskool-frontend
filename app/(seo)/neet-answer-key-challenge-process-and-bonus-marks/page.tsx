@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NTA NEET Answer Key Challenge & Bonus Marks Guide: How to Challenge Ambiguous Questions, Pay Processing Fees & Claim Marks | Mentskool",
-  description: "Every mark counts when cutoffs move by single-digit numbers. Understand how NTA handles ambiguous NCERT statements, previous edition contradictions, and bo",
-  keywords: ["neet answer key challenge process bonus marks", "neet answer key challenge process bonus marks 2027", "neet answer key challenge process and bonus marks", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-answer-key-challenge-process-and-bonus-marks",
-  },
-  openGraph: {
-    title: "NTA NEET Answer Key Challenge & Bonus Marks Guide: How to Challenge Ambiguous Questions, Pay Processing Fees & Claim Marks | Mentskool",
-    description: "Every mark counts when cutoffs move by single-digit numbers. Understand how NTA handles ambiguous NCERT statements, previous edition contradictions, and bo",
-    url: "https://mentskool.com/neet-answer-key-challenge-process-and-bonus-marks",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET Answer Key Challenge & Bonus Marks",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-answer-key-challenge-process-and-bonus-marks",
-  "breadcrumbLabel": "NEET Answer Key Challenge & Bonus",
-  "examFocus": "NEET",
-  "metaTitle": "NTA NEET Answer Key Challenge & Bonus Marks Guide: How to Challenge Ambiguous Questions, Pay Processing Fees & Claim Marks | Mentskool",
-  "metaDescription": "Every mark counts when cutoffs move by single-digit numbers. Understand how NTA handles ambiguous NCERT statements, previous edition contradictions, and bo",
+  "title": "NTA NEET Answer Key Challenge & Bonus Marks Guide",
+  "description": "Step-by-step NTA NEET answer key challenge guide: check your OMR response sheet, submit NCERT proof, pay per-question fees, and understand bonus mark rules.",
   "keywords": [
     "neet answer key challenge process bonus marks",
     "neet answer key challenge process bonus marks 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "NTA Grievance Portal \u2022 Fee & Rules",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-answer-key-challenge-process-and-bonus-marks"
+  },
+  "openGraph": {
+    "title": "NTA NEET Answer Key Challenge & Bonus Marks Guide",
+    "description": "Step-by-step NTA NEET answer key challenge guide: check your OMR response sheet, submit NCERT proof, pay per-question fees, and understand bonus mark rules.",
+    "url": "https://mentskool.com/neet-answer-key-challenge-process-and-bonus-marks",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NTA NEET Answer Key Challenge & Bonus Marks Guide: How to Challenge Ambiguous Questions, Pay Processing Fees & Claim Marks"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-answer-key-challenge-process-and-bonus-marks",
+  "breadcrumbLabel": "NEET Answer Key Challenge & Bonus",
+  "examFocus": "NEET",
+  "metaTitle": "NTA NEET Answer Key Challenge & Bonus Marks Guide",
+  "metaDescription": "Step-by-step NTA NEET answer key challenge guide: check your OMR response sheet, submit NCERT proof, pay per-question fees, and understand bonus mark rules.",
+  "keywords": [
+    "neet answer key challenge process bonus marks",
+    "neet answer key challenge process bonus marks 2027",
+    "neet answer key challenge process and bonus marks",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "NTA Grievance Portal • Fee & Rules",
   "h1Prefix": "NTA NEET Answer Key Challenge & Bonus Marks Guide:",
   "h1Highlight": "How to Challenge Ambiguous Questions, Pay Processing Fees & Claim Marks",
   "heroDescription": "Every mark counts when cutoffs move by single-digit numbers. Understand how NTA handles ambiguous NCERT statements, previous edition contradictions, and bonus mark awarding rules.",
   "serviceTitle": "1:1 NEET Answer Key & Score Audit Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Every mark counts when cutoffs move by single-digit numbers. Understand how NTA handles ambiguous NCERT statements, previous edition contradictions, and bonus mark awarding rules.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Challenge Window",
+      "value": "2–3 Days",
+      "hint": "Strict NTA portal deadline"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Official Portal",
+      "value": "neet.nta.nic.in",
+      "hint": "Only valid submission channel"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Typical Fee",
+      "value": "₹200 / Q",
+      "hint": "Check current bulletin; non-refundable"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Marking Impact",
+      "value": "+4 or +5",
+      "hint": "Swings rank by thousands"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET Answer Key Challenge & Bonus Marks",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet answer key challenge & bonus marks are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet answer key challenge & bonus marks requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "How NTA Provisional Keys, OMR Disputes, and Final Revisions Work",
+  "overviewIntro": "Between exam Sunday and final result day, NTA releases your scanned OMR response sheet alongside the provisional answer key. Auditing every single bubble carefully during that short window ensures clerical mismatches or flawed keys never silently steal your rightful rank.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET Answer Key Challenge & Bonus Marks."
+      "title": "Compare Three Things Side by Side",
+      "detail": "Match your physical booklet test code, the scanned OMR sheet uploaded by NTA, and the exact question-ID key—not someone else's set."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET Answer Key Challenge & Bonus Marks is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Pay Only for Evidence-Backed Items",
+      "detail": "Subject expert panels review challenges against official NCERT editions and standard scientific consensus, not coaching answer keys."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Understand Benefit to Everyone",
+      "detail": "If NTA revises an answer key or drops an invalid question, marks update across all eligible candidates—even those who did not file a paid challenge."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Save Payment Receipts Immediately",
+      "detail": "Download the PDF confirmation slip after paying the processing fee online before closing the browser session."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET Answer Key Challenge & Bonus Marks.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET Answer Key Challenge & Bonus Marks",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET Answer Key Challenge & Bonus Marks without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Exam Analytics",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET Answer Key Challenge & Bonus Marks."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET Answer Key Challenge & Bonus Marks: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Step-by-Step Procedure to File a Valid Challenge",
+      "subheading": "Navigating the portal calmly inside the short notice window",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet answer key challenge & bonus marks, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "First, log into neet.nta.nic.in using your application number and date of birth or password. Download both the scanned copy of your OMR sheet and the provisional answer key matching your exact test booklet code. Tally all 180 responses line by line on paper using your ruler so you separate genuine NTA errors from your own bubbling slips.",
+        "Next, click 'Apply for Answer Key Challenge,' select the disputed Question ID, tick the option you consider scientifically correct, and upload a crisp single-file PDF carrying highlighted NCERT textbook scans (plus cover page/edition year) or standard textbook citations. Complete the online fee payment—historically ₹200 per question, subject to the current NEET 2027 information bulletin—and confirm payment status reads successful."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Check Booklet Code Twice",
+          "detail": "Cross-checking Set Q1 against Set R2 creates false alarms and wastes non-refundable challenge fees."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet answer key challenge & bonus marks until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Combine Clear Proof",
+          "detail": "Annotate exact page numbers and underlined sentences from rationalized NCERT PDFs downloaded via ncert.nic.in."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "When NTA Awards Bonus Marks vs Dual Correct Answers",
+      "subheading": "Knowing which outcomes apply to attempted and unattempted items",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet answer key challenge & bonus marks requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Historically, NTA's expert committee handles flawed questions through three routes as specified inside the official information bulletin. If a question is completely dropped due to ambiguity or printing failure, all candidates receive +4 marks regardless of attempt status—protecting fairness across versions. Check the exact NEET 2027 bulletin language once published, as NTA updates tie-break and drop clauses occasionally.",
+        "If two options turn out scientifically valid (often from older versus newer NCERT phrasing), NTA awards +4 to candidates who marked either approved option while penalizing wrong choices or leaving unattempted items at zero. Note that if a candidate challenges an OMR read mismatch (darkened bubble missed by scanner), a separate 'Challenge Recorded Response' tab handles that issue."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Old vs New NCERT Friction",
+          "detail": "Always verify current rationalized NCERT text first; expert panels lean heavily on the latest edition unless wording is contradictory."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "No Individual Correspondence",
+          "detail": "NTA does not email personal verdicts per challenge—the final answer key reflects accepted revisions collectively."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Avoiding Panic During the 48-Hour Post-Key Window",
+      "subheading": "Smart verification without draining your wallet or composure",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet answer key challenge & bonus marks, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Right after provisional keys drop, YouTube thumbnails explode with '15 Bonus Marks Confirmed!' claims. Wait at least twelve hours before filing anything so calm biology and physics educators inspect the exact wording across booklets and flag genuinely ambiguous items.",
+        "Compute both your conservative floor score (accepting NTA's provisional key) and realistic upper score (assuming credible corrections). Use the conservative score when shortlisting realistic colleges on mcc.nic.in and state counseling portals so emotional expectations stay grounded."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Keep Scanned OMR Safe",
+          "detail": "Archive your OMR PDF, question paper scan, and final scorecard in cloud storage for future counseling or records."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Ignore Unverified Petitions",
+          "detail": "Only challenges submitted through neet.nta.nic.in before the timestamp cutoff enter official expert review."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET Answer Key Challenge & Bonus Marks."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET Answer Key Challenge & Bonus Marks?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET Answer Key Challenge & Bonus Marks, and builds a personalized daily timetable."
+      "question": "If my friend challenges a wrong question and wins, do I get the marks too?",
+      "answer": "Yes. Whenever NTA accepts a challenge and edits the final answer key or drops a question, every candidate who meets the revised rubric automatically receives the updated score."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Is the answer key challenge fee refunded if my objection is accepted?",
+      "answer": "Traditionally NTA states the NEET processing fee is non-refundable regardless of outcome. Always verify the exact fee and refund rule in the official NEET 2027 bulletin before paying."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What is the difference between challenging the Answer Key and challenging Recorded OMR Response?",
+      "answer": "Challenging the Answer Key disputes the correctness of the exam's solution. Challenging the Recorded Response disputes whether the optical scanner accurately captured the circle you actually darkened."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Can I challenge a question after the final answer key and results are declared?",
+      "answer": "No. Once NTA evaluates objections and publishes the final answer key alongside the scorecard, no further re-checking or re-evaluation window is opened."
     }
   ],
   "relatedLinks": [
@@ -301,8 +194,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA NEET-UG Official Portal (Bulletin & Admit Card)",
+      "url": "https://neet.nta.nic.in/",
+      "note": "Official NEET-UG information bulletin, application portal, and scorecards."
+    },
+    {
+      "label": "National Medical Commission (NMC) Official Website",
+      "url": "https://www.nmc.org.in/",
+      "note": "Official NEET-UG syllabus notifications and medical college rules."
     }
   ]
 };

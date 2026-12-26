@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Crash Course vs 1:1 Mentorship: Which Increases Percentile Faster? | Mentskool",
-  description: "Comparing mass JEE crash courses with 1-on-1 IITian mentorship. Discover why passive 8-hour lectures fail droppers and how personalized mock audits create 40-70 mark score leaps.",
-  keywords: ["jee crash course vs 1 on 1 mentorship", "is jee crash course worth it", "best crash course for jee main 2026", "personalized mentorship vs coaching", "how to increase jee percentile fast", "iit jee score improvement blueprint"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-crash-course-vs-1-on-1-mentorship",
+  "title": "JEE Crash Course vs 1:1 Mentorship",
+  "description": "Comparing mass JEE crash courses with 1-on-1 IITian mentorship. Discover why passive 8-hour lectures fail droppers and how personalized mock audits create 40-70 mark score leaps.",
+  "keywords": [
+    "jee crash course vs 1 on 1 mentorship",
+    "is jee crash course worth it",
+    "best crash course for jee main 2026",
+    "personalized mentorship vs coaching",
+    "how to increase jee percentile fast",
+    "iit jee score improvement blueprint"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-crash-course-vs-1-on-1-mentorship"
   },
-  openGraph: {
-    title: "JEE Crash Course vs 1:1 Mentorship: Which Increases Percentile Faster? | Mentskool",
-    description: "Comparing mass JEE crash courses with 1-on-1 IITian mentorship. Discover why passive 8-hour lectures fail droppers and how personalized mock audits create 40-70 mark score leaps.",
-    url: "https://mentskool.com/jee-crash-course-vs-1-on-1-mentorship",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Crash Course vs 1:1 Mentorship",
+    "description": "Comparing mass JEE crash courses with 1-on-1 IITian mentorship. Discover why passive 8-hour lectures fail droppers and how personalized mock audits create 40-70 mark score leaps.",
+    "url": "https://mentskool.com/jee-crash-course-vs-1-on-1-mentorship",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Which Produces Real Rank Leaps?",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Crash Course vs 1-on-1 Mentorship: Which Produces Real Rank Leaps?"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-crash-course-vs-1-on-1-mentorship",
   "breadcrumbLabel": "Crash Course vs 1:1 Mentorship",
   "examFocus": "JEE",
-  "metaTitle": "JEE Crash Course vs 1:1 Mentorship: Which Increases Percentile Faster? | Mentskool",
+  "metaTitle": "JEE Crash Course vs 1:1 Mentorship",
   "metaDescription": "Comparing mass JEE crash courses with 1-on-1 IITian mentorship. Discover why passive 8-hour lectures fail droppers and how personalized mock audits create 40-70 mark score leaps.",
   "keywords": [
     "jee crash course vs 1 on 1 mentorship",

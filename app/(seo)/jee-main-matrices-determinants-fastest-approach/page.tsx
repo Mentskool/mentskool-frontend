@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-matrices-determinants-fastest-approach",
   "breadcrumbLabel": "Matrices & Determinants Shortcuts",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Matrices & Determinants: Fastest Approach, Cayley-Hamilton & Cramer's Rule",
+  "metaTitle": "JEE Main Matrices & Determinants",
   "metaDescription": "Solve JEE Main Matrices and Determinants questions in under 60 seconds. Master adjoint properties, Cayley-Hamilton powers, system of equations, and trace shortcuts.",
   "keywords": [
     "JEE Main matrices determinants fastest approach",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "matrices shortcuts JEE Maths"
   ],
   "h1": "Matrices & Determinants: Fastest 60-Second Shortcuts & Property Rules",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "Matrices and Determinants is widely regarded as the most reliable scoring pillar in JEE Main Algebra, consistently delivering 2 questions (8 marks) per shift. While traditional 3x3 expansion eats up 4 minutes and invites sign errors, mastering adjoint identities, Cayley-Hamilton reductions, and rank-based equation checks lets you solve them in under 60 seconds.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Matrices & Determinants Shortcuts",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Days 1-2 (Determinant Laws)",
-            "Properties, Row Ops & System of Equations",
-            "Master determinant row/column operations, Vandermonde patterns, and complete Δ, Δ1, Δ2, Δ3 consistency analysis for 3-variable systems.",
-            "Memorize 8 core determinant properties; Master homogeneous vs non-homogeneous rules; Verify plane-parallel edge cases (Δ=Δ1=Δ2=Δ3=0); Solve 30 Cramer's Rule JEE PYQs"
-          ],
-          [
-            "Days 3-4 (Adjoint & Inverse)",
-            "Adjoint Algebra & Identity Drills",
-            "Internalize all powers of |A| in nested adjoints, transposes, and scalar factors |kA| = k^n |A|.",
-            "Drill 25 nested adjoint expressions; Avoid the k^n scalar determinant trap; Master (AB)⁻¹ = B⁻¹A⁻¹ reversal law; Complete 35 inverse/adjoint PYQs"
-          ],
-          [
-            "Days 5-6 (Matrix Powers)",
-            "Cayley-Hamilton & Pattern Induction",
-            "Master characteristic equations for 2x2 and 3x3 matrices, idempotent/nilpotent/involutory classifications, and A^n induction.",
-            "Compute A⁻¹, A³, A⁴ via Cayley-Hamilton; Memorize Trace(A+B) and Trace(AB)=Trace(BA); Solve 20 A^2027 / A^100 pattern problems; Verify orthogonal matrix properties (AA^T=I)"
-          ],
-          [
-            "Day 7 (Timed Drills)",
-            "60-Second Speed Audits",
-            "Solve mixed Matrices & Determinants sets under a strict 60-second timer per question to force property usage over expansion.",
-            "Complete 20 mixed PYQs in 20 minutes; Zero sign errors in cofactors; Master 2x2 special-case elimination; Review final cheat-sheet with mentor"
-          ]
-        ]
       }
     },
     {

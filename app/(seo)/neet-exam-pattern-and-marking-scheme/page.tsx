@@ -24,26 +24,17 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "NEET Exam Pattern & Marking Scheme: 200 Questions, 720 Marks & Section B Protocol",
+  title: "NEET Exam Pattern & Marking Scheme",
   description:
-    "Comprehensive guide to the NEET UG examination pattern and marking rules. 720 marks, 200 minutes duration, Physics/Chemistry/Botany/Zoology Section A & B rules, first-10 question evaluation, and time allocation tactics.",
-  keywords: [
-    "neet exam pattern",
-    "neet marking scheme",
-    "neet section b rules",
-    "neet total questions 200",
-    "neet total marks 720",
-    "neet 200 minutes duration",
-    "neet first 10 questions evaluation rule",
-    "negative marking in neet",
-  ],
+    "Comprehensive guide to the NEET UG examination pattern and marking rules. 720 marks, 180 minutes duration, 180 compulsory questions (Physics, Chemistry & Biology) rules, first-10 question evaluation, and time allocation tactics.",
+  keywords: ["neet exam pattern", "neet marking scheme", "neet section b rules", "neet total questions 200", "neet total marks 720", "neet 200 minutes duration", "neet first 10 questions evaluation rule", "negative marking in neet"],
   alternates: {
     canonical: "https://mentskool.com/neet-exam-pattern-and-marking-scheme",
   },
   openGraph: {
     title: "NEET Exam Pattern & Marking Scheme Explained (720 Marks)",
     description:
-      "Master the NEET UG pattern: 180 questions to attempt from 200, Section B optional rules, +4 / -1 marking scheme, and time management strategies for 680+ scorers.",
+      "Master the NEET UG pattern: 180 compulsory questions in 180 minutes (no Section B optional choice), +4 / -1 marking scheme, and time management strategies for 680+ scorers.",
     url: "https://mentskool.com/neet-exam-pattern-and-marking-scheme",
     siteName: "Mentskool",
     images: [
@@ -76,7 +67,7 @@ const faqs: FaqItem[] = [
   {
     question: "What is the official duration of the NEET UG examination?",
     answer:
-      "The duration of NEET UG is exactly 200 minutes (3 hours and 20 minutes), typically scheduled from 2:00 PM to 5:20 PM IST in a single pen-and-paper OMR shift. Candidates must report to the examination center by 1:30 PM.",
+      "The duration of NEET UG is 180 minutes (3 hours, 180 compulsory questions — no optional Section B), typically held from 2:00 PM to 5:20 PM IST in a single pen-and-paper OMR shift. Candidates must report to the examination center by 1:30 PM.",
   },
   {
     question: "Is there any negative marking for unattempted questions in NEET?",
@@ -174,7 +165,7 @@ export default function NeetExamPatternAndMarkingSchemePage() {
                   NEET Pattern at a Glance: 200 Questions, 180 to Attempt, 720 Marks
                 </h2>
                 <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                  NEET UG is a single pen-and-paper OMR exam lasting <strong className="text-white">200 minutes</strong> (2:00 PM – 5:20 PM). The paper contains <strong className="text-white">200 questions</strong> across Physics, Chemistry, Botany, and Zoology. Candidates must attempt exactly <strong className="text-emerald-300">180 questions</strong> (35 compulsory in Section A + 10 out of 15 in Section B per subject). Correct answers yield <strong className="text-emerald-400">+4</strong>, incorrect answers incur <strong className="text-red-400">-1</strong>, and unattempted questions receive <strong className="text-white">0</strong>.
+                  NEET UG is a single pen-and-paper OMR exam lasting <strong className="text-white">180 minutes</strong> (2:00 PM – 5:00 PM). The paper contains <strong className="text-white">200 questions</strong> across Physics, Chemistry, Botany, and Zoology. Candidates must attempt exactly <strong className="text-emerald-300">180 questions</strong> (35 compulsory in Section A + 10 out of 15 in Section B per subject). Correct answers yield <strong className="text-emerald-400">+4</strong>, incorrect answers incur <strong className="text-red-400">-1</strong>, and unattempted questions receive <strong className="text-white">0</strong>.
                 </p>
               </div>
             </div>
@@ -261,11 +252,11 @@ export default function NeetExamPatternAndMarkingSchemePage() {
             </div>
           </section>
 
-          {/* Section 3: Time Management Blueprint (200 Minutes for 180 Questions) */}
+          {/* Section 3: Time Management Blueprint (180 Minutes for 180 Compulsory Questions) */}
           <section className="mb-16 space-y-6">
             <h2 className="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
               <Clock className="w-7 h-7 text-emerald-400" />
-              The Ranker 3-Round Strategy: 200 Minutes Breakdown
+              The Ranker 3-Round Strategy: 180 Minutes Breakdown
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 my-6">
               <div className="p-6 rounded-2xl border border-slate-800 bg-slate-900/50 space-y-3">
@@ -332,7 +323,7 @@ export default function NeetExamPatternAndMarkingSchemePage() {
                 Frequently Asked Questions: NEET Exam Pattern
               </h2>
               <p className="text-slate-400 text-sm sm:text-base mt-2">
-                Detailed answers to common questions about timing, Section B choices, and OMR mechanics.
+                Detailed answers to common questions about timing, the 180-compulsory-question format, and OMR mechanics.
               </p>
             </div>
             <SeoFaqAccordion items={faqs} />

@@ -6,14 +6,14 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Hostel-Based JEE Mentoring Jobs for IITians: Earn ₹20,000–₹50,000/Mo | Mentskool",
+  title: "Hostel-Based JEE Mentoring Jobs for IITians",
   description: "How IIT Bombay, Delhi, Kanpur, and Kharagpur students earn ₹20k to ₹50k per month mentoring JEE aspirants from their hostel rooms with just 4-6 hours a week.",
   keywords: ["hostel based jee mentoring jobs for iitians", "online jobs for iit students from hostel", "earn money while studying in iit", "paid jee mentorship platform for iitians", "part time jobs for iit bombay delhi students", "mentskool iitian mentor signup"],
   alternates: {
     canonical: "https://mentskool.com/hostel-based-jee-mentoring-jobs-for-iitians",
   },
   openGraph: {
-    title: "Hostel-Based JEE Mentoring Jobs for IITians: Earn ₹20,000–₹50,000/Mo | Mentskool",
+    title: "Hostel-Based JEE Mentoring Jobs for IITians: Earn ₹20,000–₹50,000/Mo",
     description: "How IIT Bombay, Delhi, Kanpur, and Kharagpur students earn ₹20k to ₹50k per month mentoring JEE aspirants from their hostel rooms with just 4-6 hours a week.",
     url: "https://mentskool.com/hostel-based-jee-mentoring-jobs-for-iitians",
     siteName: "Mentskool",
@@ -32,7 +32,7 @@ const config: MentorGuidePageConfig = {
   "slug": "hostel-based-jee-mentoring-jobs-for-iitians",
   "breadcrumbLabel": "Hostel-Based JEE Mentoring Jobs",
   "audience": "IIT",
-  "metaTitle": "Hostel-Based JEE Mentoring Jobs for IITians: Earn ₹20,000–₹50,000/Mo | Mentskool",
+  "metaTitle": "Hostel-Based JEE Mentoring Jobs for IITians: Earn ₹20,000–₹50,000/Mo",
   "metaDescription": "How IIT Bombay, Delhi, Kanpur, and Kharagpur students earn ₹20k to ₹50k per month mentoring JEE aspirants from their hostel rooms with just 4-6 hours a week.",
   "keywords": [
     "hostel based jee mentoring jobs for iitians",

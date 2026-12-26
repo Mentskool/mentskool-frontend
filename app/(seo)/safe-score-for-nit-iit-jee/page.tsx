@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC1Extensions } from "@/lib/seo/extensions/batchC1";
 
 export const metadata: Metadata = {
-  title: "Safe Score for Top NITs & IITs: Chapter Target Framework & Branch Cutoffs",
+  title: "Safe Score for Top NITs & IITs",
   description:
     "Authoritative guide to safe marks and percentiles for top NITs (Trichy, Surathkal, Warangal) and IITs (Bombay, Delhi, Madras). Comprehensive breakdown for CSE, Electrical, and Core engineering branches.",
-  keywords: [
-    "safe score for nit trichy",
-    "marks required for top nits",
-    "jee main safe score for cse",
-    "jee advanced marks required for top iits",
-    "marks for nit surathkal cse",
-    "percentile required for nit cse",
-    "safe marks for iit bombay",
-  ],
+  keywords: ["safe score for nit trichy", "marks required for top nits", "jee main safe score for cse", "jee advanced marks required for top iits", "marks for nit surathkal cse", "percentile required for nit cse", "safe marks for iit bombay"],
   alternates: {
     canonical: "https://mentskool.com/safe-score-for-nit-iit-jee",
   },

@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book a 1:1 Video Call with an AIIMS Doctor for NEET | Mentskool",
-  description: "Talk directly to verified AIIMS New Delhi and top GMC MBBS students. Book a 1:1 video strategy call to master NCERT Biology, fix Physics, and score 680+ in NEET.",
-  keywords: ["book call with aiims doctor", "talk to aiims student for neet", "neet video call consultation mbbs", "aiims ranker advice for neet", "neet medical mentor call", "mbbs topper guidance online"],
-  alternates: {
-    canonical: "https://mentskool.com/book-call-with-aiims-doctor-for-neet",
+  "title": "Book a 1:1 Video Call with an AIIMS Doctor for NEET",
+  "description": "Talk directly to verified AIIMS New Delhi and top GMC MBBS students. Book a 1:1 video strategy call to master NCERT Biology, fix Physics, and score 680+ in NEET.",
+  "keywords": [
+    "book call with aiims doctor",
+    "talk to aiims student for neet",
+    "neet video call consultation mbbs",
+    "aiims ranker advice for neet",
+    "neet medical mentor call",
+    "mbbs topper guidance online"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/book-call-with-aiims-doctor-for-neet"
   },
-  openGraph: {
-    title: "Book a 1:1 Video Call with an AIIMS Doctor for NEET | Mentskool",
-    description: "Talk directly to verified AIIMS New Delhi and top GMC MBBS students. Book a 1:1 video strategy call to master NCERT Biology, fix Physics, and score 680+ in NEET.",
-    url: "https://mentskool.com/book-call-with-aiims-doctor-for-neet",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book a 1:1 Video Call with an AIIMS Doctor for NEET",
+    "description": "Talk directly to verified AIIMS New Delhi and top GMC MBBS students. Book a 1:1 video strategy call to master NCERT Biology, fix Physics, and score 680+ in NEET.",
+    "url": "https://mentskool.com/book-call-with-aiims-doctor-for-neet",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 Strategy Consultation with AIIMS MBBS Doctor",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 Video Consultation with an AIIMS Doctor for NEET UG"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "book-call-with-aiims-doctor-for-neet",
   "breadcrumbLabel": "Book Call with AIIMS Doctor",
   "examFocus": "NEET",
-  "metaTitle": "Book a 1:1 Video Call with an AIIMS Doctor for NEET | Mentskool",
+  "metaTitle": "Book a 1:1 Video Call with an AIIMS Doctor for NEET",
   "metaDescription": "Talk directly to verified AIIMS New Delhi and top GMC MBBS students. Book a 1:1 video strategy call to master NCERT Biology, fix Physics, and score 680+ in NEET.",
   "keywords": [
     "book call with aiims doctor",
@@ -56,7 +63,7 @@ const config: BookCallPageConfig = {
     },
     {
       "label": "NEET Scores",
-      "value": "680 \u2013 715/720",
+      "value": "680 – 715/720",
       "hint": "Top 0.1 Percentile"
     },
     {
@@ -71,7 +78,7 @@ const config: BookCallPageConfig = {
     }
   ],
   "overviewHeading": "Why Speaking to a Recent AIIMS Ranker Unlocks Your Medical Career",
-  "overviewIntro": "Cracking NEET UG requires an entirely different mindset from JEE. In JEE, solving 60% of the paper gets you into an IIT. In NEET, missing just 8 questions can disqualify you from an AIIMS or top government college. An AIIMS mentor understands the ruthless precision needed for 180 questions in 200 minutes and shows you how to eliminate careless blunders.",
+  "overviewIntro": "Cracking NEET UG requires an entirely different mindset from JEE. In JEE, solving 60% of the paper gets you into an IIT. In NEET, missing just 8 questions can disqualify you from an AIIMS or top government college. An AIIMS mentor understands the ruthless precision needed for 180 compulsory questions in 180 minutes and shows you how to eliminate careless blunders.",
   "overviewPoints": [
     {
       "title": "NCERT Margin Annotations",
@@ -92,7 +99,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "NEET Score & Sub-Section Triage",
       "description": "The doctor reviews your current mock scores (Botany, Zoology, Physical, Organic, Inorganic, Physics) and test series error patterns.",
       "deliverables": [
@@ -102,7 +109,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Biology Retention & Chemistry Audit",
       "description": "Audit how you review NCERT diagrams, scientist bios, and reaction mechanisms to guarantee 340+ in Bio and 160+ in Chem.",
       "deliverables": [
@@ -112,7 +119,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Physics Numerical De-Risking Strategy",
       "description": "Pinpoint which 12-15 physics chapters you must master to guarantee 140+ marks without getting bogged down in complex calculus.",
       "deliverables": [
@@ -122,7 +129,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Score Surge Action Plan & Q&A",
       "description": "Draft a personalized 30-day revision and mock attempt schedule, followed by dedicated time for parent questions.",
       "deliverables": [
@@ -166,7 +173,7 @@ const config: BookCallPageConfig = {
       "heading": "The 350/360 Biology Protocol: How AIIMS Toppers Avoid Silly Mistakes",
       "subheading": "Transitioning from Surface Reading to Microscopic NCERT Comprehension",
       "paragraphs": [
-        "Most students read NCERT Biology like a novel\u2014highlighting yellow lines and re-reading the same pages 10 times. In the exam hall, however, when faced with options differing by a single word (e.g. 'partially' vs. 'completely', or 'proximal' vs. 'distal'), their memory blurs, resulting in a negative mark.",
+        "Most students read NCERT Biology like a novel—highlighting yellow lines and re-reading the same pages 10 times. In the exam hall, however, when faced with options differing by a single word (e.g. 'partially' vs. 'completely', or 'proximal' vs. 'distal'), their memory blurs, resulting in a negative mark.",
         "During your 1:1 call, an AIIMS doctor demonstrates the 'Micro-Annotation Method.' You will learn how to turn every diagram label, table footnote, and chapter summary into an active flashcard. By cross-referencing Ecology, Genetics, and Biotechnology across multiple units, you build bulletproof recall that stays crisp even under intense exam adrenaline."
       ],
       "keyTakeaways": [
@@ -207,10 +214,10 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "heading": "Conquering the 200-Minute Pacing Clock: Time Allocation Strategy",
+      "heading": "Conquering the 180-Minute Pacing Clock: Time Allocation Strategy",
       "subheading": "How to Never Run Out of Time on NEET Exam Day",
       "paragraphs": [
-        "Since NTA expanded the exam duration to 200 minutes for 200 questions (180 to be attempted), time management has become the primary separator between government seat winners and losers. Students who spend 80 minutes on Biology find themselves with only 40 minutes for Physics, causing rushed calculations and panic.",
+        "With NTA restoring NEET UG to 180 compulsory questions in 180 minutes (no optional Section B), time management has become the primary separator between government seat winners and losers. Students who spend 80 minutes on Biology find themselves with only 40 minutes for Physics, causing rushed calculations and panic.",
         "Your mentor walks you through the proven AIIMS time-budgeting blueprint: 45 minutes for Biology (90 questions), 45 minutes for Chemistry (45 questions), 70 minutes for Physics (45 questions), and 40 minutes for OMR bubbling, cross-checking, and tackling flagged problems. Adopting this rhythm during your mock tests ensures you remain composed and methodical from start to finish."
       ],
       "keyTakeaways": [
@@ -219,7 +226,7 @@ const config: BookCallPageConfig = {
           "detail": "Strictly adhere to the 45m Bio, 45m Chem, 70m Phy split to ensure adequate numerical calculation bandwidth."
         },
         {
-          "title": "Section B Triage",
+          "title": "Two-Pass Question Triage",
           "detail": "Spend 2 minutes quickly reading all 15 questions in Section B to pick the 10 easiest, highest-confidence problems."
         },
         {

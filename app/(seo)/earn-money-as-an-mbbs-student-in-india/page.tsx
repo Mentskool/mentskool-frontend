@@ -6,14 +6,14 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Earn Money as an MBBS Student in India: Online Mentoring Guide | Mentskool",
+  title: "How to Earn Money as an MBBS Student in India",
   description: "How medical students at AIIMS, MAMC, KGMU, and top GMCs earn ₹20,000–₹50,000 per month mentoring NEET aspirants online with just 4-6 hours a week.",
   keywords: ["earn money as an mbbs student in india", "part time jobs for medical students india", "online earning for mbbs students", "neet mentorship jobs for medical students", "side income for mbbs students hostel", "mentskool mbbs mentor signup"],
   alternates: {
     canonical: "https://mentskool.com/earn-money-as-an-mbbs-student-in-india",
   },
   openGraph: {
-    title: "How to Earn Money as an MBBS Student in India: Online Mentoring Guide | Mentskool",
+    title: "How to Earn Money as an MBBS Student in India: Online Mentoring Guide",
     description: "How medical students at AIIMS, MAMC, KGMU, and top GMCs earn ₹20,000–₹50,000 per month mentoring NEET aspirants online with just 4-6 hours a week.",
     url: "https://mentskool.com/earn-money-as-an-mbbs-student-in-india",
     siteName: "Mentskool",
@@ -32,7 +32,7 @@ const config: MentorGuidePageConfig = {
   "slug": "earn-money-as-an-mbbs-student-in-india",
   "breadcrumbLabel": "Earn Money as an MBBS Student",
   "audience": "NEET",
-  "metaTitle": "How to Earn Money as an MBBS Student in India: Online Mentoring Guide | Mentskool",
+  "metaTitle": "How to Earn Money as an MBBS Student in India: Online Mentoring Guide",
   "metaDescription": "How medical students at AIIMS, MAMC, KGMU, and top GMCs earn ₹20,000–₹50,000 per month mentoring NEET aspirants online with just 4-6 hours a week.",
   "keywords": [
     "earn money as an mbbs student in india",

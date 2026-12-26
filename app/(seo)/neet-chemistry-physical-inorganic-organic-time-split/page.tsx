@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Chemistry Physical, Inorganic & Organic Time Split: The Balanced Weekly Pacing Model | Mentskool",
-  description: "Neglecting one branch of chemistry destroys your NEET score. Master the weekly rotation schedule that balances Organic reaction mechanisms, Inorganic NCERT",
-  keywords: ["neet chemistry physical inorganic organic time split", "neet chemistry 3-way time split", "neet exam strategy guide", "neet 2027 high score blueprint", "neet 1 on 1 personal mentor", "neet topper error reduction"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-chemistry-physical-inorganic-organic-time-split",
+  "title": "NEET Chemistry Physical, Inorganic & Organic Time Split",
+  "description": "Weekly time split for NEET Physical, Inorganic, and Organic Chemistry. Balance daily numerical drills, NCERT memory cycles, and mechanism revision smoothly.",
+  "keywords": [
+    "neet chemistry physical inorganic organic time split",
+    "neet chemistry 3-way time split",
+    "neet exam strategy guide",
+    "neet 2027 high score blueprint",
+    "neet 1 on 1 personal mentor",
+    "neet topper error reduction"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-chemistry-physical-inorganic-organic-time-split"
   },
-  openGraph: {
-    title: "NEET Chemistry Physical, Inorganic & Organic Time Split: The Balanced Weekly Pacing Model | Mentskool",
-    description: "Neglecting one branch of chemistry destroys your NEET score. Master the weekly rotation schedule that balances Organic reaction mechanisms, Inorganic NCERT",
-    url: "https://mentskool.com/neet-chemistry-physical-inorganic-organic-time-split",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Chemistry Physical, Inorganic & Organic Time Split",
+    "description": "Weekly time split for NEET Physical, Inorganic, and Organic Chemistry. Balance daily numerical drills, NCERT memory cycles, and mechanism revision smoothly.",
+    "url": "https://mentskool.com/neet-chemistry-physical-inorganic-organic-time-split",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Balanced Weekly Pacing Model",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Chemistry Physical, Inorganic & Organic Time Split: The Balanced Weekly Pacing Model"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-chemistry-physical-inorganic-organic-time-split",
   "breadcrumbLabel": "NEET Chemistry 3-Way Time Split",
   "examFocus": "NEET",
-  "metaTitle": "NEET Chemistry Physical, Inorganic & Organic Time Split: The Balanced Weekly Pacing Model | Mentskool",
-  "metaDescription": "Neglecting one branch of chemistry destroys your NEET score. Master the weekly rotation schedule that balances Organic reaction mechanisms, Inorganic NCERT",
+  "metaTitle": "NEET Chemistry Physical, Inorganic & Organic Time Split",
+  "metaDescription": "Weekly time split for NEET Physical, Inorganic, and Organic Chemistry. Balance daily numerical drills, NCERT memory cycles, and mechanism revision smoothly.",
   "keywords": [
     "neet chemistry physical inorganic organic time split",
     "neet chemistry 3-way time split",
@@ -47,235 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The Balanced Weekly Pacing Model",
   "heroDescription": "Neglecting one branch of chemistry destroys your NEET score. Master the weekly rotation schedule that balances Organic reaction mechanisms, Inorganic NCERT memory, and Physical calculation speed.",
   "serviceTitle": "1:1 NEET Chemistry 3-Way Time Split Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Neglecting one branch of chemistry destroys your NEET score. Master the weekly rotation schedule that balances Organic reaction mechanisms, Inorganic NCERT memory, and Physical calculation speed.",
   "quickStats": [
     {
-      "label": "Target Score Milestone",
-      "value": "650+ / 99%ile",
-      "hint": "Top college cutoff"
+      "label": "Weekly Chem Budget",
+      "value": "14–16 Hrs",
+      "hint": "Inside balanced PCB prep week"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Suggested Split",
+      "value": "35 / 30 / 35%",
+      "hint": "Phys / Inorg / Org baseline"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS Doctors"
+      "label": "Inorganic Dose",
+      "value": "25 Min Daily",
+      "hint": "Short spacing beats Sunday blocks"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Session Order",
+      "value": "Fresh Morning",
+      "hint": "Math/mechanisms first, recall later"
     }
   ],
-  "overviewHeading": "Why Traditional Methods Fail in NEET Chemistry 3-Way Time Split",
-  "overviewIntro": "In conventional coaching classrooms across India, students dealing with neet chemistry 3-way time split are subjected to passive lectures, mass test rankings, and public anxiety. Empirical examination of top rankers reveals that tri-branch chemistry pacing: 35% organic flowcharts, 35% inorganic active recall, 30% physical formula calculations requires personalized diagnostic analysis, rapid error correction, and step-by-step problem solving. The table below illustrates why 1-on-1 mentorship consistently yields superior outcomes.",
+  "overviewHeading": "Stop Rotating Whole Weeks—Run All Three Branches Every Single Week",
+  "overviewIntro": "Studying solely Organic for three straight weeks causes Physical formulas to rust and Inorganic colors to vanish by mock day. A structured weekly split keeps all three chemistry gears warm simultaneously while letting you tilt extra hours toward your weakest branch.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Mass Lectures",
-      "detail": "Mass batches assume all 120 students have identical learning bottlenecks. A dedicated AIIMS Doctor Mentor audits your exact rough work to verify whether errors in Class 11 & 12 NCERT Chemistry Textbooks arise from conceptual gaps or time-pressure slips."
+      "title": "Eliminate Multi-Week Blind Spots",
+      "detail": "Every branch should get touched at least twice per week so long-term recall stays fresh without full restarts."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central barrier is studying organic chemistry for two weeks while forgetting inorganic exceptions and getting rusty at physical numericals. Rather than superficial motivational cliches, 1-on-1 mentorship breaks this obstacle into clear daily micro-milestones."
+      "title": "Match Energy Peaks to Task Type",
+      "detail": "Place numerical Physical drills and multi-step Organic mechanisms when alert, shifting Inorganic tables to lower-energy slots."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship requires you to articulate your reasoning live, cementing long-term active memory."
+      "title": "Adjust Ratio by Score Leaks",
+      "detail": "A student leaking twenty marks in Equilibrium shifts to 45/25/30% temporarily instead of blindly copying a static schedule."
     },
     {
-      "title": "Continuous Accountability & Weekly Audits",
-      "detail": "Without external accountability, self-study schedules collapse into procrastination. Your mentor conducts weekly reviews of your error notebooks, study hours, and mock test post-mortems."
+      "title": "Reserve Sunday for Mixed Testing",
+      "detail": "Randomizing fifteen Physical, fifteen Inorganic, and fifteen Organic questions mimics the mental switching demanded in NEET."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily routine to uncover hidden vulnerabilities in Class 11 & 12 NCERT Chemistry Textbooks and Formula and Exception Notebook.",
-      "deliverables": [
-        "Itemized diagnostic audit of NEET Chemistry 3-Way Time Split",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with peak energy hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Core Reconstruction & Speed Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Tri-branch chemistry pacing.",
-      "deliverables": [
-        "Mastery of core concepts in Class 11 & 12 NCERT Chemistry Textbooks and Formula and Exception Notebook",
-        "Creation of a physical Error Vault / Mistake Notebook",
-        "Timed 45-minute problem-solving sprints without solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Advanced Application & Mock Calibration",
-      "description": "Transition from single-concept practice to mixed multi-chapter questions and full-length exam simulations under strict NTA conditions.",
-      "deliverables": [
-        "Full-length timed mock tests with itemized mistake classification",
-        "Elimination of recurring calculation and reading slips",
-        "Pacing calibration: under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Peak Performance & Exam Hall Strategy",
-      "description": "Consolidation of high-frequency formulas, memorized reaction maps, and mental resilience drills to guarantee peak performance on test day.",
-      "deliverables": [
-        "Final 1-page formula summaries and NCERT exception sheets",
-        "Psychological de-escalation protocols for handling difficult question streaks",
-        "Final strategy calibration with your personal mentor"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Precision",
-      "genericCoaching": "Generic percentage scores without granular classification of conceptual, calculation, or reading errors.",
-      "mentskool1on1": "Line-by-line inspection of your rough work to pinpoint the exact failure point in Class 11 & 12 NCERT Chemistry Textbooks."
-    },
-    {
-      "aspect": "Pacing & Customization",
-      "genericCoaching": "Strict syllabus schedule dictated by top batch pace, leaving behind students who fall sick or struggle.",
-      "mentskool1on1": "100% personalized pacing designed around your exact strengths, target score, and available daily hours."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Waiting in 30-student queues at coaching doubt counters for brief 2-minute formula explanations.",
-      "mentskool1on1": "Private screen-sharing video sessions where your mentor breaks down multi-step logic from first principles."
-    },
-    {
-      "aspect": "Behavioral Accountability",
-      "genericCoaching": "Zero tracking of daily study hours, phone screentime, or emotional burnout between tests.",
-      "mentskool1on1": "Weekly check-ins, study habit tracking, and direct parental alignment to maintain unshakeable focus."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Understanding the Anatomy of NEET Chemistry 3-Way Time Split",
-      "subheading": "Deconstructing Common Misconceptions and Exam Realities",
+      "heading": "The Baseline 35–30–35 Weekly Pacing Blueprint",
+      "subheading": "How fifteen Chemistry hours slot neatly around school and coaching",
       "paragraphs": [
-        "In the high-stakes environment of NEET-UG, many students spend months working relentlessly without realizing that their core methodology is fundamentally flawed. When tackling neet chemistry 3-way time split, traditional advice often emphasizes brute-force memorization and passive video watching. However, top percentile rankers view this topic through an analytical lens: breaking down complex concepts into verifiable rules and systematic problem-solving heuristics.",
-        "The central bottleneck is that studying organic chemistry for two weeks while forgetting inorganic exceptions and getting rusty at physical numericals. When students encounter friction in Class 11 & 12 NCERT Chemistry Textbooks, their natural instinct is either to avoid the chapter entirely or to copy solutions passively. In a competitive examination where single-mark differences alter college allotments by thousands of ranks, this passive approach is fatal. What is required instead is hands-on problem practice: testing assumptions, sketching flowcharts, and applying concepts under strict time limits.",
-        "Personalized 1-on-1 mentorship replaces guesswork with scientific structure. By auditing your specific problem attempts in real time, a dedicated AIIMS Doctor Mentor identifies whether your errors stem from foundational knowledge deficits, misreading of question constraints, or algebraic execution errors. This precision intervention saves dozens of hours of futile study and directly accelerates score improvement."
+        "Assuming roughly fifteen self-study Chemistry hours weekly (around two-plus hours a day), allocate five to five-and-a-half hours to Physical Chemistry, four to four-and-a-half hours to Inorganic, and five to five-and-a-half hours to Organic. Rather than splitting every single day into tiny stressful slices, assign deep blocks to Monday–Saturday evenings plus brief daily morning Inorganic recall.",
+        "Concretely: run Physical Chemistry problem sets on Monday and Thursday evenings (ninety minutes each plus thirty minutes of formula review); run Organic mechanism practice on Tuesday and Friday evenings; keep a steady twenty-five-minute daily Inorganic NCERT line/card drill Monday through Saturday; and use Wednesday evening strictly for catching up unfinished doubts or chapter PYQs."
       ],
       "keyTakeaways": [
         {
-          "title": "Active Reconstruction Over Passive Consumption",
-          "detail": "Watching lectures creates an false sense of confidence; only unassisted timed problem solving creates true neural pathways."
+          "title": "Sunday Mixed Mini-Mock",
+          "detail": "Attempt 45 mixed active-syllabus Chemistry MCQs in 40 minutes every Sunday to train rapid mental gear-shifts."
         },
         {
-          "title": "Root Cause Diagnosis",
-          "detail": "Every mistake in Class 11 & 12 NCERT Chemistry Textbooks has an identifiable trigger that can be permanently corrected with targeted drills."
+          "title": "Log Hours Honestly",
+          "detail": "Count active solving and closed-book recall—never passive video playback at 2x speed—inside your weekly budget."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Strategic Framework for Mastery",
-      "subheading": "Building a Robust, Repeatable System for High-Pressure Exams",
+      "heading": "Tilting the Ratio When One Branch Lags Behind",
+      "subheading": "Three targeted rebalancing profiles for mid-year scores",
       "paragraphs": [
-        "Achieving mastery in tri-branch chemistry pacing requires a structured 3-stage protocol: Conceptual Stabilization, Timed Execution, and Error Surgery. During Conceptual Stabilization, you must verify that all definitions, core formulas, and boundary assumptions in Class 11 & 12 NCERT Chemistry Textbooks are thoroughly understood. Rather than highlighting textbooks passively, summarize the core theorems on a single blank sheet from memory.",
-        "Once concepts are stabilized, transition immediately to Timed Execution. In NEET-UG, having 10 minutes to solve a problem is meaningless if the actual exam permits only 90 to 120 seconds. Practice with 25-question problem sprints, strictly enforcing zero-peeking at solution manuals. If you cannot make meaningful progress on a problem within 60 seconds, mark it, skip it, and return during your review cycle.",
-        "The final and most crucial pillar is Error Surgery. Every evening, spend 30 minutes transcribing incorrect and skipped questions into your Error Vault. Categorize each error: Was it a Conceptual Deficit, a Calculation Slip, a Question Misinterpretation, or Panic-Induced Guessing? By reviewing this ledger twice a week with your mentor, you systematically eliminate the exact traps that cost you marks."
+        "If Physical Chemistry drags your mock down due to slow math or blank formulas, move to a 45% Physical / 25% Inorganic / 30% Organic split for four weeks. Dedicate half of each Physical slot strictly to untimed conceptual understanding and half to stopwatch numerical sets. Once accuracy hits ~80%, revert to baseline.",
+        "If Organic feels like a tangled maze of forgotten reagents, tilt temporarily to 30% Physical / 25% Inorganic / 45% Organic—spending week one rebuilding GOC acidity/basicity foundations before jumping back into carbonyl reactions. If Inorganic bleeds careless memory marks, keep blocks short (35 minutes morning + night) instead of adding boring three-hour marathons."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Rule",
-          "detail": "If you cannot identify the governing theorem and setup within 60 seconds, skip the question immediately to preserve momentum."
+          "title": "Never Drop Any Branch to 0%",
+          "detail": "Even during heavy rescue sprints, keep a maintenance dose of 20–25% so strong branches do not decay silently."
         },
         {
-          "title": "The Error Ledger Habit",
-          "detail": "Documenting error triggers in an Error Vault reduces recurring mistakes by up to 80% within three weeks."
+          "title": "Re-Audit Every 28 Days",
+          "detail": "Recalculate branch percentages after two full mocks rather than changing schedules emotionally after one paper."
         }
       ]
     },
     {
-      "heading": "Exam-Day Psychology and Pacing Optimization",
-      "subheading": "Preventing Cognitive Fatigue and Pressure-Induced Blankouts",
+      "heading": "Late-Stage Shift: Last 60 Days Before May",
+      "subheading": "Compressing weekly splits into rapid exam-readiness passes",
       "paragraphs": [
-        "Test temperament is often the invisible differentiator between students who score at their potential and those who underperform by 40 to 60 marks. When facing NEET-UG, many test-takers experience sudden adrenaline surges, panic and tunnel vision, and racing thoughts—particularly when confronted with an unfamiliar question in neet chemistry 3-way time split.",
-        "To maintain peak cognitive state throughout the multi-hour test, adopt the 3-Round Clockwork Strategy. In Round 1, sweep through the paper solving only the direct, single-step questions you can crack with 100% certainty in under 45 seconds. In Round 2, tackle questions requiring standard 2-step calculations. Reserve Round 3 for lengthier numerical challenges. This structure ensures that easy marks are banked early, establishing calm confidence.",
-        "If you notice cognitive fatigue or panic setting in, execute the physiological sigh: two rapid nasal inhales followed by a prolonged, patient mouth exhale. This immediately reduces sympathetic nervous system arousal, restores prefrontal cortex activity, and clears mental fog within 15 seconds."
+        "In March and April, shift from learning new derivations toward speed and exactness: nudge Inorganic slightly upward to ~35–40% for razor-sharp NCERT table recall, keep Organic at ~35% via daily named-reaction conversion quizzes, and keep Physical lean at ~25–30% focused strictly on high-frequency PYQ templates.",
+        "Double-check that zero minutes drift into deleted chapters (States of Matter, Surface Chemistry, Hydrogen, s-Block, Metallurgy, Polymers, Environmental Chemistry, Chemistry in Everyday Life). Every recovered hour converts cleanly into extra full-paper mock review."
       ],
       "keyTakeaways": [
         {
-          "title": "3-Round Attempting Discipline",
-          "detail": "Bank high-confidence easy marks in Round 1 before investing energy into multi-step problems."
+          "title": "Shrink Notes to Six Pages",
+          "detail": "By April, target one front-back A4 sheet per branch holding solely your personal top traps and numbers."
         },
         {
-          "title": "Physiological Reset",
-          "detail": "Two quick nasal inhales followed by a long exhale resets your heart rate and restores analytical focus during exam hall anxiety."
-        }
-      ]
-    },
-    {
-      "heading": "Long-Term Retention and Weekly Habit Architecture",
-      "subheading": "Maintaining High Energy and Consistent Output Across the Preparation Journey",
-      "paragraphs": [
-        "Competitive exam preparation is a marathon where consistency consistently defeats sporadic 14-hour study sprints. To sustain elite focus without burning out while managing neet chemistry 3-way time split, organize your study day into 90-minute focused study blocks separated by 15-minute active recovery breaks.",
-        "During focus blocks, your smartphone must be physically placed in another room with all notifications silenced. Deep problem solving in Formula and Exception Notebook demands undivided working memory. When you divide attention between social media notifications and physics calculations, cognitive switching penalties degrade problem-solving speed by over 30%.",
-        "Your weekly schedule must also incorporate mandatory active recall sessions. Instead of re-reading chapters, utilize flashcards or blank-sheet retrieval drills. Schedule a weekly 1-on-1 video session with your AIIMS Doctor Mentor to review completed DPPs, audit mock score trajectories, and recalibrate goals for the upcoming week."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work in 90-minute distraction-free blocks with physical phone isolation to achieve deep cognitive engagement."
-        },
-        {
-          "title": "External Accountability",
-          "detail": "Weekly audits with a verified ranker provide the behavioral guardrails necessary to maintain relentless consistency."
+          "title": "Check Official Syllabus PDF",
+          "detail": "Verify active Chemistry units on nmc.org.in and download latest rationalized editions via ncert.nic.in."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from premier institutes who mastered your exact target exam and match your academic learning style."
-    },
-    {
-      "step": "02",
-      "title": "Choose an Open Slot",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits seamlessly around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Upload Diagnostic Materials",
-      "description": "Share your recent mock test scorecards, rough work samples, and top 3 academic pain points for your mentor to pre-analyze."
-    },
-    {
-      "step": "04",
-      "title": "Execute Your Strategy Plan",
-      "description": "Join the private 1-on-1 video session, receive your customized 30-day comeback blueprint, and begin your score transformation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me improve in NEET Chemistry 3-Way Time Split?",
-      "answer": "Most students experience immediate relief and clarity during the very first 45-minute diagnostic session, as their mentor identifies hidden error triggers and establishes an exact daily study blueprint. Within 14 to 21 days of disciplined execution, students consistently report measurable score increases and reduced test anxiety."
+      "question": "Is it better to study all three Chemistry branches every single day?",
+      "answer": "Not in full blocks—juggling three heavy chapters nightly fragments focus. Instead, do one main ninety-minute block (Physical or Organic) paired with one crisp twenty-five-minute Inorganic recall sprint."
     },
     {
-      "question": "Is this strategy session helpful if I am already enrolled in an offline coaching institute?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students attend offline coaching institutes (Allen, Aakash, FIITJEE). Your mentor will audit which coaching materials and lectures are truly benefiting you and which are causing unproductive fatigue, helping you optimize your self-study hours."
+      "question": "How many Chemistry questions should I solve weekly to stay sharp?",
+      "answer": "During active syllabus months, roughly 180–240 quality questions across the three branches (including PYQs and NCERT back-exercises) with thorough error analysis beats 600 rushed blind MCQs."
     },
     {
-      "question": "Will I speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool never uses sales counselors or junior coordinators for academic sessions. Every 1-on-1 consultation is conducted personally by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the competitive exam."
+      "question": "When should I switch from chapter-wise practice to mixed 45-question papers?",
+      "answer": "Start bi-weekly mixed Chemistry sets once roughly seventy percent of the syllabus is complete, transitioning to weekly mixed sets three months before NEET."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy call?",
-      "answer": "Yes, parents are warmly invited to participate, especially in the opening 10 minutes and concluding 15 minutes of the session. Your mentor will share objective insights on realistic cutoffs, marks trends, and how to create a supportive home study environment."
-    },
-    {
-      "question": "What documents or materials should I prepare before attending the session?",
-      "answer": "To get the highest value from your session, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "My school pre-boards prioritize subjective derivations—how do I balance that?",
+      "answer": "Keep your MCQ weekly pacing intact while dedicating two weekend afternoons in December–January to writing clean board definitions, Electrochemistry derivations, and organic name-reaction equations by hand."
     }
   ],
   "relatedLinks": [
@@ -294,6 +192,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

@@ -26,17 +26,10 @@ import { subjectAndFreeExtensions } from "@/lib/seo/extensions/subjectsAndFree";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "NEET Physics Mentor — Overcome Numerical Fear & Score 150+ with Doctors",
+  title: "NEET Physics Mentor — Overcome Numerical Fear & Score 150+",
   description:
     "Terrified of NEET Physics numericals? Work 1-on-1 with an AIIMS doctor who personally scored 165+ in Physics. Master template problem solving, mental arithmetic approximations, and the 14 high-yield chapters.",
-  keywords: [
-    "NEET physics mentor",
-    "score 150 in NEET physics",
-    "overcome physics fear NEET",
-    "AIIMS doctor physics guidance",
-    "best physics mentor for NEET",
-    "physics numericals shortcut NEET",
-  ],
+  keywords: ["NEET physics mentor", "score 150 in NEET physics", "overcome physics fear NEET", "AIIMS doctor physics guidance", "best physics mentor for NEET", "physics numericals shortcut NEET"],
   alternates: {
     canonical: "https://mentskool.com/neet-physics-mentor",
   },

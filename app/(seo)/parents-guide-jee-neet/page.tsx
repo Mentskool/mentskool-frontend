@@ -29,14 +29,7 @@ export const metadata: Metadata = {
   title: "Parent's Guide to JEE & NEET Preparation & Mentorship — Support Without Pressure",
   description:
     "A guide for parents: How to support your child preparing for JEE or NEET without creating toxic exam stress. Understand percentiles vs marks, identify burnout early, and partner with IIT/AIIMS mentors who provide transparent monthly progress reports.",
-  keywords: [
-    "parents guide to JEE preparation",
-    "parents guide to NEET UG",
-    "how parents can support JEE NEET aspirants",
-    "reduce exam stress for children JEE",
-    "JEE mentorship for parents",
-    "understanding percentile vs marks for parents",
-  ],
+  keywords: ["parents guide to JEE preparation", "parents guide to NEET UG", "how parents can support JEE NEET aspirants", "reduce exam stress for children JEE", "JEE mentorship for parents", "understanding percentile vs marks for parents"],
   alternates: {
     canonical: "https://mentskool.com/parents-guide-jee-neet",
   },

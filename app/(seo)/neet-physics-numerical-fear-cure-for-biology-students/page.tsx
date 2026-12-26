@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Physics Numerical Fear Cure: Basic Mathematical Tools, Dimensional Analysis & 120+ Marks Roadmap | Mentskool",
-  description: "You don't need advanced mathematics to score 120\u2013140 in NEET Physics. Master direct formula application, unit dimension tricks, and option elimination taug",
-  keywords: ["neet physics numerical fear cure biology students", "neet physics numerical fear cure biology students 2027", "neet physics numerical fear cure for biology students", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-physics-numerical-fear-cure-for-biology-students",
-  },
-  openGraph: {
-    title: "NEET Physics Numerical Fear Cure: Basic Mathematical Tools, Dimensional Analysis & 120+ Marks Roadmap | Mentskool",
-    description: "You don't need advanced mathematics to score 120\u2013140 in NEET Physics. Master direct formula application, unit dimension tricks, and option elimination taug",
-    url: "https://mentskool.com/neet-physics-numerical-fear-cure-for-biology-students",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET Physics Numerical Fear Cure",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-physics-numerical-fear-cure-for-biology-students",
-  "breadcrumbLabel": "NEET Physics Numerical Fear Cure",
-  "examFocus": "NEET",
-  "metaTitle": "NEET Physics Numerical Fear Cure: Basic Mathematical Tools, Dimensional Analysis & 120+ Marks Roadmap | Mentskool",
-  "metaDescription": "You don't need advanced mathematics to score 120\u2013140 in NEET Physics. Master direct formula application, unit dimension tricks, and option elimination taug",
+  "title": "NEET Physics Numerical Fear Cure",
+  "description": "You don't need advanced mathematics to score 120–140 in NEET Physics. Master direct formula application, unit dimension tricks, and option elimination.",
   "keywords": [
     "neet physics numerical fear cure biology students",
     "neet physics numerical fear cure biology students 2027",
@@ -42,245 +16,154 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "Zero Calculus Panic \u2022 120+ Marks",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-physics-numerical-fear-cure-for-biology-students"
+  },
+  "openGraph": {
+    "title": "NEET Physics Numerical Fear Cure",
+    "description": "You don't need advanced mathematics to score 120–140 in NEET Physics. Master direct formula application, unit dimension tricks, and option elimination.",
+    "url": "https://mentskool.com/neet-physics-numerical-fear-cure-for-biology-students",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Physics Numerical Fear Cure: Basic Mathematical Tools, Dimensional Analysis & 120+ Marks Roadmap"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-physics-numerical-fear-cure-for-biology-students",
+  "breadcrumbLabel": "NEET Physics Numerical Fear Cure",
+  "examFocus": "NEET",
+  "metaTitle": "NEET Physics Numerical Fear Cure",
+  "metaDescription": "You don't need advanced mathematics to score 120–140 in NEET Physics. Master direct formula application, unit dimension tricks, and option elimination.",
+  "keywords": [
+    "neet physics numerical fear cure biology students",
+    "neet physics numerical fear cure biology students 2027",
+    "neet physics numerical fear cure for biology students",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "Zero Calculus Panic • 120+ Marks",
   "h1Prefix": "NEET Physics Numerical Fear Cure:",
   "h1Highlight": "Basic Mathematical Tools, Dimensional Analysis & 120+ Marks Roadmap",
-  "heroDescription": "You don't need advanced mathematics to score 120\u2013140 in NEET Physics. Master direct formula application, unit dimension tricks, and option elimination taught by top medical mentors.",
+  "heroDescription": "You don't need advanced mathematics to score 120–140 in NEET Physics. Master direct formula application, unit dimension tricks, and option elimination taught by top medical mentors.",
   "serviceTitle": "1:1 NEET Physics Numerical Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "You don't need advanced mathematics to score 120–140 in NEET Physics. Master direct formula application, unit dimension tricks, and option elimination taught by top medical mentors.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "No-Math Solve Share",
+      "value": "12–16 Qs / 45",
+      "hint": "Theory, units, ratios & graphs"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Dimension Checks",
+      "value": "Instant Elimination",
+      "hint": "Crosses out 2–3 fake options"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Exam Time Reserve",
+      "value": "60 min Minimum",
+      "hint": "Do Bio + Chem first cleanly"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Calm Score Target",
+      "value": "125–145 / 180",
+      "hint": "Consistent 32–36 accurate solves"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET Physics Numerical Fear Cure",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet physics numerical fear cure are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet physics numerical fear cure requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Solving Physics Like a Diagnostician: Dimensions, Ratios & Option Elimination",
+  "overviewIntro": "Biology students often treat Physics numericals as all-or-nothing algebra battles: either grind 12 lines of decimals or leave the question blank in panic. Top medical scorers use a calmer diagnostic toolkit before lifting a pen—checking dimensional homogeneity, cancelling shared constants through proportional ratios, reading graph slopes visually, and eliminating impossible magnitudes. Inside NEET's 180-minute compulsory paper, those heuristics routinely crack 15 to 20 questions with almost no scratchpad arithmetic.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET Physics Numerical Fear Cure."
+      "title": "Dimensional Option Filtering",
+      "detail": "Even if you forget the 2π or ½ prefactor, checking [M L T] eliminates formula options carrying impossible dimensions inside 10 seconds."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET Physics Numerical Fear Cure is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Proportional Ratio Cancellation",
+      "detail": "Whenever two scenarios are compared ('wire stretched to 2L', 'planet of 2M and 2R'), write A₂/A₁—constants like G, π, ε₀, and h vanish automatically."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Limiting-Case Sanity Testing",
+      "detail": "Plug extreme values (θ = 0°, m₁ ≫ m₂, R → ∞) into algebraic answer options to watch wrong expressions collapse to absurd outputs."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Two-Wave Exam-Hall Mindset",
+      "detail": "Sweep all 45 Physics questions quickly for theory/graph/ratio wins FIRST (Pass 1) before opening calculation-heavy prompts (Pass 2)."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET Physics Numerical Fear Cure.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET Physics Numerical Fear Cure",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET Physics Numerical Fear Cure without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Subject Strategy",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET Physics Numerical Fear Cure."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET Physics Numerical Fear Cure: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Three Zero-Arithmetic Shortcuts That Eliminate Wrong Options Immediately",
+      "subheading": "Using Dimensional Analysis, Limiting Cases & Ratio Algebra Before Calculating",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet physics numerical fear cure, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Shortcut 1 — Dimensional Checking: You cannot add or subtract quantities carrying different dimensions, and every argument inside sin(), cos(), log(), or e^x must be strictly dimensionless! In RC/LR circuits, (t/RC) and (Rt/L) carry zero dimension—so RC and L/R BOTH measure time (seconds)! Memorising five bridge pairs—[1/√(LC)] = frequency, [E/B] = velocity, [μ₀ε₀]^(−1/2) = speed of light, [GM/R] = v², and [h/p] = length—lets you verify or eliminate symbolic formulas instantly without deriving a line.",
+        "Shortcut 2 — Ratio Mode (Never Compute Twice): Suppose a copper wire of resistance R stretches uniformly to double its length. Keep volume constant (AL = const → A halves when L doubles), so R ∝ L² gives R_new = 4R—zero need for ρ! Same logic runs across nuclear radius (R ∝ A^(1/3)), satellite orbital speed (v ∝ √(M/R)), de Broglie wavelength (λ ∝ 1/√(m q V)), and blackbody peak wavelength (λ_m ∝ 1/T). Shortcut 3 — Boundary Plug-in: on inclined-plane friction or pulley tension formulas containing θ, plug θ = 0° (flat table!) or θ = 90° (vertical free fall!). Any option predicting acceleration ≠ g at θ = 90° gets crossed off on the spot."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Stretched wire volume rule",
+          "detail": "Stretched to n× length → R becomes n²R. Cut into n equal pieces → each piece is R/n (parallel bundle = R/n²)."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet physics numerical fear cure until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Dimensionless exponent trap",
+          "detail": "Inside e^(−αt) or sin(kx − ωt), immediately equate α = [T⁻¹], k = [L⁻¹], ω = [T⁻¹] to crack unknown-constant questions."
         },
         {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Mass-ratio boundary test",
+          "detail": "Set m₁ = m₂ or m₂ → ∞ in collision/pulley formulas; true equations MUST reproduce stationary-wall bounce or velocity swap."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Graph Literacy & Breaking the Minute-120 Exam-Hall Freeze",
+      "subheading": "Preventing anxiety from hiding easy marks buried in Q30 to Q45",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet physics numerical fear cure requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Visual learners—especially strong Biology students—excel once they treat Physics graphs like ECG or enzyme curves. Memorise three instant readings: y = kx (straight line through origin, e.g., I–V ohmic wire, K_max vs ν slope = h), y = k/x (rectangular hyperbola, e.g., Boyle P–V isotherm, λ vs p), and y = kx² (upward parabola, e.g., x–t uniform acceleration, K vs v). Remember the steeper isotherm or adiabatic slope rule: adiabatic P–V drops steeper than isothermal by a factor of γ (= Cp/Cv > 1), visually answering thermodynamics comparisons in 3 seconds.",
+        "Finally, fix the psychological freeze that strikes PCB students around minute 120 when Physics starts. If you open Question 1 and immediately hit a multi-pulley friction paragraph, DO NOT linger. Run Wave 1 (20 minutes): scan all 45 questions strictly to collect theoretical statements, Modern Physics plugs, logic gates, graphs, and dimensional checks—banking ~18 to 22 easy marks immediately! Once the scoreboard feels safe, Wave 2 (35–40 minutes) calmly solves medium two-step numericals while Wave 3 verifies bubbles and units. Panic dissolves the second you already hold 80+ locked points on paper."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Adiabatic steeper rule",
+          "detail": "On a P–V graph starting from the same point, the steeper curve is ALWAYS adiabatic (slope = −γ P/V vs −P/V for isothermal)."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
+          "title": "100% paper scan guarantee",
+          "detail": "Never get trapped at Q1–Q10; some of the easiest Modern Physics & Semiconductor questions routinely sit between Q35 and Q45."
         },
         {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
-        }
-      ]
-    },
-    {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
-      "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet physics numerical fear cure, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Order-of-magnitude guard",
+          "detail": "Compare powers of 10 before long division—often only one option sits in the correct kW vs W or mm vs cm range."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET Physics Numerical Fear Cure."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET Physics Numerical Fear Cure?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET Physics Numerical Fear Cure, and builds a personalized daily timetable."
+      "question": "Can option elimination alone really pass a hard NEET Physics section?",
+      "answer": "No—elimination complements core formula knowledge, it does not replace it. Knowing basic equations PLUS dimensional checks, ratios, and boundary tests turns 50/50 hesitations into confident solves and rescues 16–24 marks per mock."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "How long should I spend reading Biology and Chemistry so Physics never feels rushed?",
+      "answer": "Aim for 45 min Biology (including OMR) and 45–50 min Chemistry (including OMR), guaranteeing at least 60–65 unhurried minutes purely for Physics plus 15–20 minutes of final review/bubble buffer inside the 180-minute clock."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Why do I understand formulas during lectures yet freeze on fresh mock questions?",
+      "answer": "Lectures show the trigger already selected. Practise mixing 5 different chapters inside one 25-question drill so your brain learns to identify WHICH formula family applies—not just plug numbers after someone names the chapter."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Is leaving a hard Physics question completely blank smarter than guessing after eliminating one option?",
+      "answer": "With 3 remaining options, random guessing averages (+4 − 2)/3 = +0.67 EV in theory ONLY if truly uniform—often exam distractors target your exact misconception! Leave blank unless you have genuinely narrowed to 2 well-reasoned candidates."
     }
   ],
   "relatedLinks": [
@@ -301,8 +184,15 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

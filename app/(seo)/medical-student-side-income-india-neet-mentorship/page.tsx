@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Medical Student Side Income India: Cover Hostel & Book Fees via NEET Mentorship | Mentskool",
+  title: "Medical Student Side Income India",
   description:
     "How 1st, 2nd & 3rd year MBBS students cover hostel mess, textbooks, iPads, and PG subscriptions by mentoring NEET aspirants 1-on-1 flexibly on Mentskool.",
-  keywords: [
-    "medical student side income India",
-    "how MBBS students pay hostel fees",
-    "pocket money for MBBS students",
-    "side hustle for medical college students",
-    "NEET mentorship income for MBBS",
-  ],
+  keywords: ["medical student side income India", "how MBBS students pay hostel fees", "pocket money for MBBS students", "side hustle for medical college students", "NEET mentorship income for MBBS"],
   alternates: {
     canonical: "https://mentskool.com/medical-student-side-income-india-neet-mentorship",
   },

@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 NEET Physics Numerical & Formula Strategy Call | Mentskool",
-  description: "Turn NEET Physics from your biggest fear into your highest scoring asset. Book a 1-on-1 video session with an AIIMS doctor to score 150+ in Physics.",
-  keywords: ["neet physics 1 on 1 doubt call", "neet physics numerical strategy session", "score 140 in neet physics consultation", "how to solve neet physics numericals", "aiims mentor physics guidance"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-physics-1-on-1-doubt-call",
+  "title": "Book 1:1 NEET Physics Numerical & Formula Strategy Call",
+  "description": "Turn NEET Physics from your biggest fear into your highest scoring asset. Book a 1-on-1 video session with an AIIMS doctor to score 150+ in Physics.",
+  "keywords": [
+    "neet physics 1 on 1 doubt call",
+    "neet physics numerical strategy session",
+    "score 140 in neet physics consultation",
+    "how to solve neet physics numericals",
+    "aiims mentor physics guidance"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-physics-1-on-1-doubt-call"
   },
-  openGraph: {
-    title: "Book 1:1 NEET Physics Numerical & Formula Strategy Call | Mentskool",
-    description: "Turn NEET Physics from your biggest fear into your highest scoring asset. Book a 1-on-1 video session with an AIIMS doctor to score 150+ in Physics.",
-    url: "https://mentskool.com/neet-physics-1-on-1-doubt-call",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 NEET Physics Numerical & Formula Strategy Call",
+    "description": "Turn NEET Physics from your biggest fear into your highest scoring asset. Book a 1-on-1 video session with an AIIMS doctor to score 150+ in Physics.",
+    "url": "https://mentskool.com/neet-physics-1-on-1-doubt-call",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 NEET Physics Numerical Strategy & Mastery Consultation",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 NEET Physics Numerical & Strategy Call with an AIIMS Doctor"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-physics-1-on-1-doubt-call",
   "breadcrumbLabel": "NEET Physics 1:1 Doubt Call",
   "examFocus": "NEET",
-  "metaTitle": "Book 1:1 NEET Physics Numerical & Formula Strategy Call | Mentskool",
+  "metaTitle": "Book 1:1 NEET Physics Numerical & Formula Strategy Call",
   "metaDescription": "Turn NEET Physics from your biggest fear into your highest scoring asset. Book a 1-on-1 video session with an AIIMS doctor to score 150+ in Physics.",
   "keywords": [
     "neet physics 1 on 1 doubt call",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Physics Diagnostic & Fear Audit",
       "description": "Review current Physics mock test scores, unattempted question ratio, and specific chapter fear triggers.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Live Numerical Deconstruction",
       "description": "Screen-share 3 difficult numericals; observe how the AIIMS doctor extracts given data, identifies the formula, and simplifies calculations.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Formula Ledger & Elimination Hacks",
       "description": "Review the mentor's personal formula organization system and learn dimensional elimination tricks.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "30-Day Physics Comeback Plan",
       "description": "Deliver a daily 45-minute numerical quota (30 problems/day) and review test attempt rules, followed by Q&A.",
       "deliverables": [
@@ -296,6 +302,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Free Mentorship Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

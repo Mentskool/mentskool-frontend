@@ -6,35 +6,47 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Physics Graph-Based Questions: Slope & Area Under Curve Shortcuts | Mentskool",
-  description: "Master kinematics, thermodynamics, electromagnetism, and modern physics graph questions by decoding slopes, intercepts, and integrals in seconds.",
-  keywords: ["neet physics graph questions", "physics slope and area shortcuts", "neet physics graphs cheat sheet", "kinematics graph questions neet", "score 150 in neet physics"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-physics-graph-based-questions-and-slopes",
+  "title": "NEET Physics Graph-Based Questions",
+  "description": "Decode NEET Physics graph-based questions in seconds. Master slope (dy/dx), area under curve (∫y dx), straight-line intercepts, and key exam curve families.",
+  "keywords": [
+    "neet physics graph questions",
+    "physics slope and area shortcuts",
+    "neet physics graphs cheat sheet",
+    "kinematics graph questions neet",
+    "score 150 in neet physics"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-physics-graph-based-questions-and-slopes"
   },
-  openGraph: {
-    title: "NEET Physics Graph-Based Questions: Slope & Area Under Curve Shortcuts | Mentskool",
-    description: "Master kinematics, thermodynamics, electromagnetism, and modern physics graph questions by decoding slopes, intercepts, and integrals in seconds.",
-    url: "https://mentskool.com/neet-physics-graph-based-questions-and-slopes",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Physics Graph-Based Questions",
+    "description": "Decode NEET Physics graph-based questions in seconds. Master slope (dy/dx), area under curve (∫y dx), straight-line intercepts, and key exam curve families.",
+    "url": "https://mentskool.com/neet-physics-graph-based-questions-and-slopes",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Slope & Area Under Curve Shortcuts for 150+ Marks",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Physics Graph-Based Questions: Slope & Area Under Curve Shortcuts for 150+ Marks"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-physics-graph-based-questions-and-slopes",
   "breadcrumbLabel": "NEET Physics Graph Questions & Slopes",
   "examFocus": "NEET",
-  "metaTitle": "NEET Physics Graph-Based Questions: Slope & Area Under Curve Shortcuts | Mentskool",
-  "metaDescription": "Master kinematics, thermodynamics, electromagnetism, and modern physics graph questions by decoding slopes, intercepts, and integrals in seconds.",
-  "keywords": ["neet physics graph questions", "physics slope and area shortcuts", "neet physics graphs cheat sheet", "kinematics graph questions neet", "score 150 in neet physics"],
+  "metaTitle": "NEET Physics Graph-Based Questions",
+  "metaDescription": "Decode NEET Physics graph-based questions in seconds. Master slope (dy/dx), area under curve (∫y dx), straight-line intercepts, and key exam curve families.",
+  "keywords": [
+    "neet physics graph questions",
+    "physics slope and area shortcuts",
+    "neet physics graphs cheat sheet",
+    "kinematics graph questions neet",
+    "score 150 in neet physics"
+  ],
   "badgeText": "NEET Physics • High-Yield Graphs",
   "h1Prefix": "NEET Physics Graph-Based Questions:",
   "h1Highlight": "Slope & Area Under Curve Shortcuts for 150+ Marks",
@@ -43,248 +55,146 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Work through 50 must-know NEET physics graphs with an AIIMS mentor and secure an effortless 20+ marks.",
   "quickStats": [
     {
-      "label": "Target Score / Rank",
-      "value": "Top 1%ile / Top Med",
-      "hint": "Proven roadmap"
+      "label": "Graph Weight",
+      "value": "4–6 Qs / Paper",
+      "hint": "Fast visual Physics marks"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Core Rule",
+      "value": "Slope & Area",
+      "hint": "Always verify axis quantities first"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Top Trap",
+      "value": "Inverted Axes",
+      "hint": "e.g., t vs x or P vs 1/V"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Time Target",
+      "value": "25–40 Seconds",
+      "hint": "Minimal algebra required"
     }
   ],
-  "overviewHeading": "Why Most Students Struggle with NEET Physics Graph Questions & Slopes",
-  "overviewIntro": "In coaching institutes across India, students dealing with graph-based questions and slope analysis in NEET Physics frequently get lost in generalized advice, massive problem sheets, and confusing peer discussions. Top rankers approach graph-based questions and slope analysis in NEET Physics not by brute-force memorization, but through a structured, repeatable methodology: recognizing recurring problem patterns, managing time with surgical precision, and eliminating silly mistakes. The comparison below illustrates why personal 1-on-1 mentorship with someone who has actually cracked the exam produces immediate, measurable score gains.",
+  "overviewHeading": "Why Graph Questions Offer Some of the Cleanest Marks in NEET Physics",
+  "overviewIntro": "Students scared of calculus often groan whenever a curve appears in Physics—ironically, graphs let you read exact rates and totals visually without integrating anything. Checking axis labels, sign of slope, and concavity strips away trick distractors in seconds.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Passive Lecture Watching",
-      "detail": "Watching another 3-hour marathon lecture will not fix your test-hall slips. A senior mentor inspects your rough work sheets line-by-line to diagnose whether mistakes in NCERT Physics Graph Compendium & Past 10 Years NEET Papers stem from conceptual gaps, calculation errors, or time panic."
+      "title": "Read Both Axis Titles & Units First",
+      "detail": "Verify whether the curve plots v-t, a-x, P-V, or 1/v vs 1/u—never assume textbook orientation without looking."
     },
     {
-      "title": "Overcoming the Primary Obstacle",
-      "detail": "The most common issue students face is confusing differential slopes (dy/dx) with area under curve integrals (integral y dx) in P-V diagrams and kinematic curves. Your mentor deconstructs this challenge into clear, actionable daily drills so you know exactly what to execute every morning."
+      "title": "Convert Shape Directly Into y = mx + c",
+      "detail": "Matching a physical equation against straight-line slope m and y-intercept c cracks photoelectric and Arrhenius/resistance graphs instantly."
     },
     {
-      "title": "Systematic Problem-Solving Speed",
-      "detail": "Rather than copying teacher solutions passively, you practice active problem deconstruction out loud with your mentor, mastering a visual 2-step identification framework that solves any graph problem in under 35 seconds under timed exam conditions."
+      "title": "Check Origin & Endpoint Limits",
+      "detail": "Plug x = 0 and x → ∞ into the governing formula to eliminate plots crossing the wrong axis or blowing up wrongly."
     },
     {
-      "title": "Weekly Accountability & Score Tracking",
-      "detail": "Without weekly check-ins, study plans collapse into backlogs. Your mentor audits your daily question logs, mock percentiles, and revision notebooks every 7 days to keep you on track."
+      "title": "Separate Distance vs Displacement Areas",
+      "detail": "Signed area (plus above, minus below) yields displacement; absolute sum yields total distance traveled."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Diagnostic Paper Audit & Gap Identification",
-      "description": "Your mentor analyzes your recent mock papers, study routine, and rough notes to map out the exact deficiencies in NCERT Physics Graph Compendium & Past 10 Years NEET Papers.",
-      "deliverables": [
-        "Itemized diagnostic review of NEET Physics Graph Questions & Slopes",
-        "Pinpointing your top 3 recurring mistake patterns",
-        "Personalized daily timetable tailored to your peak focus hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & Pattern Mastery",
-      "description": "Focused problem-solving sprints targeting recurring questions using verified previous years' papers and exam frameworks.",
-      "deliverables": [
-        "Mastering high-yield concepts and recurring formats in NCERT Physics Graph Compendium & Past 10 Years NEET Papers",
-        "Setting up and organizing your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Speed Optimization & Negative Marking Control",
-      "description": "Simulating full-length test papers under strict exam conditions to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Eliminating silly calculation, reading, and unit conversion slips",
-        "Hitting a consistent solving pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision Vault & Exam-Day Strategy",
-      "description": "Consolidating core formulas, short revision notes, and exam-hall calming techniques to ensure peak performance on exam day.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple breathing and refocusing techniques for handling tough streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Gives you a total score and batch rank without diagnosing why you lost marks.",
-      "mentskool1on1": "Examines your rough sheets line by line to identify exactly why you slipped in NCERT Physics Graph Compendium & Past 10 Years NEET Papers."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "One rigid schedule for 150 students that leaves you behind if you miss a topic.",
-      "mentskool1on1": "A custom daily timetable built around your personal strengths, weaknesses, and target score."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video call where your mentor walks you through core concepts step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "Zero follow-up on whether you completed homework or retained previous chapters.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Practical Reality of NEET Physics Graph Questions & Slopes",
-      "subheading": "What Actually Drives High Ranks vs Common Coaching Myths",
+      "heading": "The Two Universal Tools: Slope (dy/dx) & Area (∫y dx)",
+      "subheading": "Instant translation guide from Kinematics through Electromagnetism",
       "paragraphs": [
-        "Preparing for national entrance exams like JEE and NEET is fundamentally an exercise in precision and consistency, not endless book collecting. When dealing with graph-based questions and slope analysis in NEET Physics, thousands of sincere students study 10 to 12 hours every day yet see their test scores stagnate. They spend weeks reading heavy reference volumes while examiners repeatedly test core fundamentals, standard question templates, and clean conceptual execution.",
-        "The primary bottleneck that holds students back is confusing differential slopes (dy/dx) with area under curve integrals (integral y dx) in P-V diagrams and kinematic curves. When faced with difficult questions or complex mock scores, many students panic and cycle between random YouTube lectures, Telegram channels, and new books without solving problems on paper. In a timed competitive examination where every mark determines college allotment, passive video watching will never build exam-hall speed. You need active, timed problem practice under realistic exam conditions.",
-        "Connecting directly with an IITian Senior Mentor or AIIMS Doctor transforms your entire preparation trajectory. A verified mentor who recently scored in the top 1% can inspect your test papers, show you which questions to attempt first and which to skip, and help you lock in consistent marks through simple, proven protocols."
+        "Whenever a graph shows axes y and x, ask two instant questions: does y/x carry a meaningful formula, and does y·x carry one? In Kinematics, v-t slope gives acceleration while area gives displacement; a-t area gives change in velocity Δv; v-x slope times v gives acceleration (v·dv/dx); F-x area gives Work done; P-V area gives thermodynamic Work (clockwise cycle = positive work by gas); I-t area gives Charge q; B-A flux curve area or Φ-t slope gives induced emf magnitude.",
+        "Also read curvature fast: curving upward steeply like a smiling parabola signals increasing positive slope (accelerating / growing derivative); bending flat like a frowning curve signals decreasing slope (slowing growth / approaching asymptote). Checking tan θ angles works purely via geometric rise/run—remember units printed in (cm, ms, kPa) on the ticks!"
       ],
       "keyTakeaways": [
         {
-          "title": "Master Predictable Question Formats",
-          "detail": "Over 70% of exam questions follow recognizable patterns from past 5 years' papers."
+          "title": "Watch Axis Inversion Traps",
+          "detail": "If NTA swaps standard V-I into I-V graph, slope flips from Resistance R to Conductance 1/R immediately!"
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of lectures."
+          "title": "Negative Slope Speed Check",
+          "detail": "On a v-t graph, a line dipping BELOW the time axis still accelerates faster in reverse if speed |v| grows further from zero."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Performance",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Matching Standard Curves to Governing Physics Equations",
+      "subheading": "Four visual families examiners repeat across NEET papers",
       "paragraphs": [
-        "To truly conquer graph-based questions and slope analysis in NEET Physics, you need a simple 3-part routine: Concept Verification, Timed Sprints, and Mistake Audits. First, verify your foundational concepts from NCERT Physics Graph Compendium & Past 10 Years NEET Papers. Write down key equations, boundary conditions, and definitions on a single blank sheet without consulting your books. If you cannot write them from memory, you do not truly own them yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without peeking at the solutions. If you cannot identify the solving pathway within 60 seconds, circle the question, move to the next one immediately, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time on exam day.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Linear (y = mx + c): Photoelectric stopping potential Vs vs frequency ν (slope = h/e, independent of intensity, x-intercept = threshold ν₀), Lens equation 1/v vs 1/u, and EMF terminal voltage V = E − Ir (negative slope −r, y-intercept E). Rectangular Hyperbola (xy = const): Isothermal P-V expansion, de Broglie λ vs p, and intensity inverse plots (remember P vs 1/V turns linear!).",
+        "Special Curves: Potential/Field of hollow vs solid conducting/non-conducting spheres vs distance r (zero inside hollow, discontinuous E jump at surface R, linear E growth inside solid dielectric); AC RLC impedance Z vs ω (U-shape minimum at resonance ω₀); Binding Energy per nucleon vs mass number A; and Diode forward-reverse I-V knee curve (skipping transistor input/output characteristic curves, which are deleted from NMC syllabus)."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you do not see the method within 60 seconds, skip immediately. Never let one difficult problem steal time from three easy ones."
+          "title": "Isothermal vs Adiabatic Slope",
+          "detail": "At the same P-V point, Adiabatic expansion curve drops STEEPER than Isothermal by factor γ = Cp/Cv."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Check Discontinuities at r = R",
+          "detail": "Sharp kinks or sudden drops at radius R cleanly separate electric field graphs from continuous electric potential graphs."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "How to Convert Any Equation Into Its Correct Plot Fast",
+      "subheading": "Four-step visual filter when four similar curves look confusing",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you do not have a battle-tested strategy. When taking high-stakes papers, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle longer numericals or complex problems if time permits. This ensures you never leave easy marks unattempted.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Step 1: Isolate the vertical-axis variable strictly on the left side. Step 2: Plug x = 0 (or minimum allowed physical value) to pinpoint the exact starting height and eliminate curves beginning in the wrong quadrant. Step 3: Check symmetry (even powers like x² mirror left-right) and large-x behavior (does it flatten to an asymptote or climb steeply?).",
+        "Step 4: Compute the sign of dy/dx once in your head—positive rising, negative falling. Running this calm 20-second visual checklist solves even unfamiliar multi-concept curves drawn purely to intimidate students during Pass 1."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Build a One-Page Graph Gallery",
+          "detail": "Sketch the 25 classic active-syllabus Physics curves onto one clean landscape sheet and trace each curve with a finger before mocks."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking national competitive exams is about daily consistency, not pulling all-nighters. To master graph-based questions and slope analysis in NEET Physics while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Use Official Textbook Curves",
+          "detail": "Cross-check NCERT Class 11 & 12 Physics figure shapes via ncert.nic.in—NTA borrows textbook curves frequently."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian and AIIMS Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with NEET Physics Graph Questions & Slopes?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in graph-based questions and slope analysis in NEET Physics, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Do I need advanced graph sketching calculus to solve NEET Physics plots?",
+      "answer": "No. Checking y-intercepts, asymptotic behavior, slope sign (dy/dx), linearity (y = mx + c), and simple triangle/trapezium areas handles practically every NEET Physics graph question cleanly."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "What is the single most common careless mistake on graph questions?",
+      "answer": "Forgetting to check axis multipliers (like 10⁻³ s, cm, or kPa) or assuming standard axis ordering without noticing that V and I (or x and t) were intentionally swapped."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Are transistor characteristic graphs still required for NEET 2027?",
+      "answer": "No—transistors, amplifiers, and Davisson-Germer topics are excluded from the rationalized syllabus. Keep p-n junction diode forward/reverse bias and Zener/rectifier waveform basics (as aligned with current NMC notice on nmc.org.in)."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "How do you distinguish an isothermal curve from an adiabatic curve on a single P-V graph?",
+      "answer": "From the same starting volume and pressure during expansion, the adiabatic curve sits lower (falls steeper) because internal energy drops alongside cooling, whereas isothermal stays flatter (slope magnitude γ times smaller)."
     }
   ],
   "relatedLinks": [
     {
-        "label": "Score 120+ in NEET Physics in 30 Days",
-        "href": "/neet-physics-120-plus-marks-in-30-days"
+      "label": "Score 120+ in NEET Physics in 30 Days",
+      "href": "/neet-physics-120-plus-marks-in-30-days"
     },
     {
-        "label": "Physics Formula Derivation Questions",
-        "href": "/neet-physics-formula-derivation-direct-questions"
+      "label": "Physics Formula Derivation Questions",
+      "href": "/neet-physics-formula-derivation-direct-questions"
     },
     {
-        "label": "Free 1:1 Strategy Session",
-        "href": "/free-mentorship-session"
+      "label": "Free 1:1 Strategy Session",
+      "href": "/free-mentorship-session"
     }
-]
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
+    }
+  ]
 };
 
 export default function Page() {

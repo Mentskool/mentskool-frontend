@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "GOC & Hydrocarbons for Class 12 Organic Chemistry | Mentskool",
-  description: "Why GOC and Hydrocarbons are essential for Class 12 Organic Chemistry. Learn the electron-displacement rules and reaction mechanisms needed to master JEE Organic.",
-  keywords: ["goc for class 12 organic chemistry", "is goc necessary for class 12", "hydrocarbons mechanisms jee", "how to study goc for jee advanced", "organic chemistry prerequisites class 12", "curly arrow notation organic"],
-  alternates: {
-    canonical: "https://mentskool.com/goc-and-hydrocarbons-retention-for-class-12-organic",
+  "title": "GOC & Hydrocarbons for Class 12 Organic Chemistry",
+  "description": "Why GOC and Hydrocarbons anchor Class 12 Organic Chemistry. Master electron displacement, intermediate stability, and reaction logic for JEE 2027.",
+  "keywords": [
+    "goc for class 12 organic chemistry",
+    "is goc necessary for class 12",
+    "hydrocarbons mechanisms jee",
+    "how to study goc for jee advanced",
+    "organic chemistry prerequisites class 12",
+    "curly arrow notation organic"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/goc-and-hydrocarbons-retention-for-class-12-organic"
   },
-  openGraph: {
-    title: "GOC & Hydrocarbons for Class 12 Organic Chemistry | Mentskool",
-    description: "Why GOC and Hydrocarbons are essential for Class 12 Organic Chemistry. Learn the electron-displacement rules and reaction mechanisms needed to master JEE Organic.",
-    url: "https://mentskool.com/goc-and-hydrocarbons-retention-for-class-12-organic",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "GOC & Hydrocarbons for Class 12 Organic Chemistry",
+    "description": "Why GOC and Hydrocarbons anchor Class 12 Organic Chemistry. Master electron displacement, intermediate stability, and reaction logic for JEE 2027.",
+    "url": "https://mentskool.com/goc-and-hydrocarbons-retention-for-class-12-organic",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Backbone of Class 12 Organic Chemistry",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "GOC & Hydrocarbons Mastery: The Backbone of Class 12 Organic Chemistry"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "goc-and-hydrocarbons-retention-for-class-12-organic",
   "breadcrumbLabel": "GOC & Hydrocarbons for Class 12",
   "examFocus": "JEE",
-  "metaTitle": "GOC & Hydrocarbons for Class 12 Organic Chemistry | Mentskool",
-  "metaDescription": "Why GOC and Hydrocarbons are essential for Class 12 Organic Chemistry. Learn the electron-displacement rules and reaction mechanisms needed to master JEE Organic.",
+  "metaTitle": "GOC & Hydrocarbons for Class 12 Organic Chemistry",
+  "metaDescription": "Why GOC and Hydrocarbons anchor Class 12 Organic Chemistry. Master electron displacement, intermediate stability, and reaction logic for JEE 2027.",
   "keywords": [
     "goc for class 12 organic chemistry",
     "is goc necessary for class 12",
@@ -51,241 +58,122 @@ const config: BookCallPageConfig = {
   "quickStats": [
     {
       "label": "Class 12 Dependency",
-      "value": "90%",
-      "hint": "All mechanisms rely on GOC"
+      "value": "80%+",
+      "hint": "Chapters built on GOC logic"
     },
     {
-      "label": "Core Effects",
-      "value": "4 Pillars",
-      "hint": "Inductive, Res, Hyper, Arom"
+      "label": "Core Pillars",
+      "value": "4 Effects",
+      "hint": "I, M/R, H, and Aromaticity"
     },
     {
-      "label": "Stability Hierarchies",
-      "value": "C+, C-, Free Rad",
-      "hint": "Dictates all reaction paths"
+      "label": "JEE Main Format",
+      "value": "75 Qs",
+      "hint": "Compulsory MCQs + numericals"
     },
     {
-      "label": "Mechanism Types",
-      "value": "SN1, SN2, E1, E2",
-      "hint": "Fundamental reaction logic"
+      "label": "Daily Drill Time",
+      "value": "35 Min",
+      "hint": "Mechanism redrawing without notes"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in GOC & Hydrocarbons for Class 12",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with goc & hydrocarbons for class 12 are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that shifting from memorizing 100+ random organic reactions to understanding electron richness, carbocation shifts, and resonance stability requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Organic Chemistry Breaks Without Strong GOC",
+  "overviewIntro": "Students who try to start Class 12 Haloalkanes, Alcohols, or Carbonyl compounds with weak General Organic Chemistry end up memorizing dozens of disconnected reagent arrows. Organic reactions obey predictable electrostatic rules. Once you track where electrons sit and where positive charge prefers to live, unfamiliar reagents stop looking like magic tricks.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Chemical Bonding hybridization stem from concept failure or calculation slips."
+      "title": "Charge Distribution First",
+      "detail": "Inductive pull, resonance delocalization, and hyperconjugation dictate acidity, basicity, and site of attack across every functional group."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is trying to memorize class 12 named reactions without knowing why a nucleophile attacks a specific carbonyl carbon. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Intermediate Hierarchy",
+      "detail": "Carbocation rearrangements, carbanion stabilization, and free-radical selectivity explain surprising product mixtures in Class 12 papers."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Hydrocarbon Templates",
+      "detail": "Alkene additions, alkyne acidity, and benzene electrophilic substitution repeat inside Aldehydes, Phenols, and Amines."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Retained Curly Arrows",
+      "detail": "Sketching electron flow from source to sink turns 60 separate named reactions into five reusable mechanistic families."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Chemical Bonding hybridization and Lewis octet and formal charge.",
-      "deliverables": [
-        "Itemized diagnostic audit of GOC & Hydrocarbons for Class 12",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Shifting from memorizing 100+ random organic reactions to understanding electron richness, carbocation shifts, and resonance stability.",
-      "deliverables": [
-        "Mastery of core concepts in Chemical Bonding hybridization and Lewis octet and formal charge",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to GOC & Hydrocarbons for Class 12",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Chemical Bonding hybridization and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing GOC & Hydrocarbons for Class 12: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Connecting Electronic Effects Directly to Class 12 Reactivity",
+      "subheading": "Stop studying resonance and acidity in isolation",
       "paragraphs": [
-        "When students and parents confront challenges around goc & hydrocarbons for class 12, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by trying to memorize class 12 named reactions without knowing why a nucleophile attacks a specific carbonyl carbon.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Chemical Bonding hybridization, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Treat GOC not as a historical Class 11 chapter but as the grammar manual for the entire second year. When comparing hydrolysis speeds of alkyl halides, you immediately lean on carbocation stability and steric crowding. When predicting why phenol reacts faster than benzene during nitration, you are simply applying positive mesomeric donation from the oxygen lone pair.",
+        "A powerful habit is drawing two-column bridge cards: place a GOC principle on the left—such as ortho-para activation or conjugate-base stability—and list three Class 12 reactions on the right that obey it. Revisit those cards twice weekly during the semester so the mental link becomes instant under JEE Main 2027 time pressure."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Track Lone Pairs Always",
+          "detail": "Draw lone pairs explicitly on oxygen, nitrogen, and halogens before deciding resonance direction."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve goc & hydrocarbons for class 12 until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Separate Acid vs Base Strength",
+          "detail": "Test conjugate base stability for acids and lone-pair availability (plus solvation) for amines."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Mastering Hydrocarbon Reaction Archetypes",
+      "subheading": "Three patterns that cover most JEE Main and Advanced mechanisms",
       "paragraphs": [
-        "Achieving a decisive turnaround in goc & hydrocarbons for class 12 requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of shifting from memorizing 100+ random organic reactions to understanding electron richness, carbocation shifts, and resonance stability into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Lewis octet and formal charge, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Hydrocarbons act as your training ground before heteroatoms complicate stereochemistry. Focus tightly on electrophilic addition across alkenes—especially Markovnikov orientation, hydride or methyl shifts, and anti versus syn stereochemical outcomes. Next, nail terminal alkyne acidity and partial reductions (Lindlar versus Birch conditions), because synthesis chains love swapping between triple, double, and single bonds.",
+        "For aromatic rings, understand the sigma-complex intermediate rather than memorizing a list of exceptions. Once you verify which ring positions place positive charge next to electron-donating groups, regioselectivity across aniline, anisole, nitrobenzene, and chlorobenzene becomes completely logical."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Check Rearrangement Every Time",
+          "detail": "Whenever a carbocation forms, pause and scan adjacent carbons for a stability jump."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Watch Stereochemical Labels",
+          "detail": "Mark cis/trans and syn/anti outcomes on your rough sheet instead of guessing visually."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "A 14-Day Repair Loop Before Entering Carbonyl Chemistry",
+      "subheading": "Rebuild retention without pausing your current Class 12 batch",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in goc & hydrocarbons for class 12, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Chemical Bonding hybridization,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Do not halt Class 12 lectures to reread thick Class 11 textbooks from page one. Carve out 35 minutes every morning solely for GOC and Hydrocarbon reconstruction: days 1–4 cover resonance structures, aromaticity, and acid-base rankings; days 5–8 cover carbocations, radicals, and isomer count rules; days 9–14 drill alkene, alkyne, and benzene transformations using past JEE Main and Advanced questions.",
+        "Close your notes before practicing each reagent set. Draw arrow-pushing pathways on blank paper, compare them with verified mechanisms from NCERT and standard texts, and keep a tiny pocket sheet strictly for exceptions like solvent effects on basicity or abnormal hydration steps."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Blank-Page Recall Beats Highlighting",
+          "detail": "Writing one mechanism from memory cements more than reading ten solved examples."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Stick to Current Syllabus",
+          "detail": "Skip deleted chemistry units like Polymers or Environmental Chemistry and spend those hours on reaction logic."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding goc & hydrocarbons for class 12 for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in GOC & Hydrocarbons for Class 12?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Can I score well in Class 12 Organic if I skip GOC and memorize named reactions?",
+      "answer": "Pure memorization collapses on multi-step roadmaps and comparative ranking questions, which dominate both JEE Main (75 compulsory questions) and JEE Advanced. Two weeks of focused GOC repair usually rescues far more marks than cramming isolated reagents."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Which isomerism topics from Class 11 matter most for Class 12?",
+      "answer": "Focus strongly on geometrical (E/Z) isomerism, optical activity, R/S configuration, enantiomers versus diastereomers, and meso structures, since SN1, SN2, E2, and alkene additions routinely test stereochemical product counts."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Is NCERT enough for Hydrocarbons and GOC in JEE Main 2027?",
+      "answer": "NCERT gives essential baseline reactions, reagent conditions, and nomenclature accuracy. For JEE Main and especially JEE Advanced May 23, 2027, pair NCERT with systematic PYQ solving to sharpen rearrangement and stereochemistry judgment."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How often should I revise GOC rules once Class 12 picks up pace?",
+      "answer": "Run a 20-minute Sunday drill ranking five acids, five bases, and five carbocations, plus redrawing three hydrocarbon conversions from memory. That tiny habit prevents slow decay across the year."
     }
   ],
   "relatedLinks": [
@@ -304,6 +192,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

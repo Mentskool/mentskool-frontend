@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Parent Guide: How to Reduce JEE & NEET Preparation Stress: Supportive Communication, Mock Score Empathy & Burnout Prevention | Mentskool",
-  description: "An actionable guide for parents of engineering and medical aspirants. Learn how to foster discipline and emotional resilience without transferring exam anx",
-  keywords: ["parents role in reducing jee neet stress guide", "parents role in reducing jee neet stress guide 2027", "parents role in reducing jee neet stress guide", "1 on 1 both mentorship call", "best both guidance platform", "both topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/parents-role-in-reducing-jee-neet-stress-guide",
+  "title": "Parent Guide: How to Reduce JEE & NEET Preparation Stress",
+  "description": "Practical parenting guide for JEE & NEET households: daily communication habits, calm responses to low mock scores, and spotting burnout early.",
+  "keywords": [
+    "parents role in reducing jee neet stress guide",
+    "parents role in reducing jee neet stress guide 2027",
+    "1 on 1 both mentorship call",
+    "best both guidance platform",
+    "both topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/parents-role-in-reducing-jee-neet-stress-guide"
   },
-  openGraph: {
-    title: "Parent Guide: How to Reduce JEE & NEET Preparation Stress: Supportive Communication, Mock Score Empathy & Burnout Prevention | Mentskool",
-    description: "An actionable guide for parents of engineering and medical aspirants. Learn how to foster discipline and emotional resilience without transferring exam anx",
-    url: "https://mentskool.com/parents-role-in-reducing-jee-neet-stress-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Parent Guide: How to Reduce JEE & NEET Preparation Stress",
+    "description": "Practical parenting guide for JEE & NEET households: daily communication habits, calm responses to low mock scores, and spotting burnout early.",
+    "url": "https://mentskool.com/parents-role-in-reducing-jee-neet-stress-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Parent Guide to Reducing JEE & NEET Stress",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Parent Guide: How to Reduce JEE & NEET Preparation Stress: Supportive Communication, Mock Score Empathy & Burnout Prevention"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "parents-role-in-reducing-jee-neet-stress-guide",
   "breadcrumbLabel": "Parent Guide to JEE & NEET Stress",
   "examFocus": "BOTH",
-  "metaTitle": "Parent Guide: How to Reduce JEE & NEET Preparation Stress: Supportive Communication, Mock Score Empathy & Burnout Prevention | Mentskool",
-  "metaDescription": "An actionable guide for parents of engineering and medical aspirants. Learn how to foster discipline and emotional resilience without transferring exam anx",
+  "metaTitle": "Parent Guide: How to Reduce JEE & NEET Preparation Stress",
+  "metaDescription": "Practical parenting guide for JEE & NEET households: daily communication habits, calm responses to low mock scores, and spotting burnout early.",
   "keywords": [
     "parents role in reducing jee neet stress guide",
     "parents role in reducing jee neet stress guide 2027",
-    "parents role in reducing jee neet stress guide",
     "1 on 1 both mentorship call",
     "best both guidance platform",
     "both topper study strategy"
   ],
-  "badgeText": "Empathetic Parenting \u2022 Healthy Home Environment",
+  "badgeText": "Empathetic Parenting • Healthy Home Environment",
   "h1Prefix": "Parent Guide: How to Reduce JEE & NEET Preparation Stress:",
   "h1Highlight": "Supportive Communication, Mock Score Empathy & Burnout Prevention",
   "heroDescription": "An actionable guide for parents of engineering and medical aspirants. Learn how to foster discipline and emotional resilience without transferring exam anxiety onto your child.",
   "serviceTitle": "1:1 Parent & Aspirant Joint Guidance Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified Verified IIT & AIIMS Rankers mentor.",
+  "serviceDescription": "An actionable guide for parents of engineering and medical aspirants. Learn how to foster discipline and emotional resilience without transferring exam anxiety onto your child.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "Top 1% Percentile / GMC Seat",
-      "hint": "Top college admission bar"
+      "label": "Prep Marathon Span",
+      "value": "18–24 Months",
+      "hint": "Tone at home sets stamina"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "High-Risk Triggers",
+      "value": "Comparisons & Sighs",
+      "hint": "Fuel silent shame spirals"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "Verified IIT & AIIMS Rankers",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Sleep Protection",
+      "value": "7–8 Hours",
+      "hint": "Protects mood and recall"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Weekly Check-In",
+      "value": "15 Min Calm Walk",
+      "hint": "Non-scorecard conversation"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Parent Guide to Reducing JEE & NEET Stress",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting parent guide to reducing jee & neet stress are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering parent guide to reducing jee & neet stress requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Home Atmosphere Often Moves Ranks More Than Extra Tuition",
+  "overviewIntro": "During a two-year JEE or NEET run, teenagers absorb far more anxiety from subtle household cues—heavy sighs at mock scores, whispered phone calls about neighbors' ranks, constant 'are you studying?' checks—than from difficult Physics chapters. Calm, steady parenting does not lower ambition; it removes the cortisol noise that blocks genuine memory and problem-solving inside the exam hall.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated Verified IIT & AIIMS Rankers mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Parent Guide to Reducing JEE & NEET Stress."
+      "title": "Replace Interrogation With Curiosity",
+      "detail": "Swapping 'How many hours did you sit?' for 'Which topic felt tricky today?' turns defensive shutdowns into honest conversations where real gaps get surfaced early."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Parent Guide to Reducing JEE & NEET Stress is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Keep Relatives Out of the Score Loop",
+      "detail": "Buffer intrusive phone calls politely so your teenager never feels like family prestige rests on Sunday's coaching test PDF."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Normalize Mock-Score Swings",
+      "detail": "Even eventual IIT and AIIMS toppers dip 40 to 60 marks on tough coaching papers; reacting with alarm trains kids to hide poor scorecards instead of fixing mistakes."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Model Calm Stress Habits",
+      "detail": "Children mirror adult nervous systems. When parents eat regularly, manage anger, and sleep on time, teenagers unconsciously copy steadier routines."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Parent Guide to Reducing JEE & NEET Stress.",
-      "deliverables": [
-        "Itemized diagnostic report for Parent Guide to Reducing JEE & NEET Stress",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Parent Guide to Reducing JEE & NEET Stress without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE & NEET National Entrances.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified Verified IIT & AIIMS Rankers mentor."
-    },
-    {
-      "aspect": "Approach to Self Study Guide",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Parent Guide to Reducing JEE & NEET Stress."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Parent Guide to Reducing JEE & NEET Stress: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Language Shifts That Immediately Lower Dining-Table Tension",
+      "subheading": "Phrases that build accountability without fear",
       "paragraphs": [
-        "When students and parents face challenges surrounding parent guide to reducing jee & neet stress, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE & NEET National Entrances, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of time-management traps, syllabus backlogs, and mock score plateaus."
+        "Well-meaning statements like 'We sacrificed so much for your coaching', 'Sharma ji's son is already finishing Class 12', or 'Just push harder, it's only one year' unintentionally link parental approval to exam outcomes. Instead of energizing a stuck teenager, guilt spikes avoidance—driving hidden phone scrolling and late-night insomnia.",
+        "Try anchoring praise in controllable habits: 'I noticed you stuck with that Organic notebook even after a frustrating morning,' or 'Let's talk through your mock on Tuesday once you've rested.' Separating the child's character from test fluctuations builds the emotional resilience needed to bounce back after a bad January shift or tough Biology section."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Ban Fee Reminders During Arguments",
+          "detail": "Financial stress shuts down frontal-lobe focus immediately; discuss budgets calmly during planning meetings, never mid-scold."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix parent guide to reducing jee & neet stress until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Avoid Post-Mock Autopsies at Dinner",
+          "detail": "Keep meal tables phone-free and exam-free so food and family conversation become predictable decompression zones."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE & NEET National Entrances",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Building Physical Guardrails Without Becoming a Warden",
+      "subheading": "Supporting sleep, nutrition, sunlight, and gentle boundaries",
       "paragraphs": [
-        "Achieving a decisive breakthrough in parent guide to reducing jee & neet stress requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in PCM & PCB Core Disciplines, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Rather than patrolling bedroom doors every hour, co-design simple house defaults everyone follows: devices charge outside bedrooms after 11:00 PM, balanced protein-rich meals arrive on predictable times, and one brief evening walk happens together without mentioning syllabus backlogs. Teenagers accept structure willingly when rules feel supportive rather than controlling.",
+        "Watch quietly for sudden behavioral pivots—skipping meals, sleeping past noon after tossing all night, locking doors for entire days, extreme irritability over minor jokes, or flat hopelessness ('nothing will ever work'). Those signals call for warm presence and, when persistent, consulting a pediatrician or licensed adolescent counselor."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Notice Small Sleep Debt Shifts",
+          "detail": "Dropping below 6.5 hours across several nights rapidly amplifies mock panic and petty arguments at home."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Schedule Light Shared Rituals",
+          "detail": "Ten minutes of evening tea, humor, or a short cricket catch resets perspective faster than motivational lectures."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Knowing When to Step Back vs When to Offer Structure",
+      "subheading": "Balancing autonomy for 16-to-18-year-old aspirants",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to parent guide to reducing jee & neet stress, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "High-schoolers sit awkwardly between wanting independence and needing guardrails. Micromanaging every half-hour timetable breeds resentment, yet disappearing completely leaves teenagers drowning silently in unmanageable backlogs. Aim for a light 15-minute Sunday check-in: ask if they need help arranging a mentor session, healthier snacks, quieter morning hours, or a day off after an exhausting test week.",
+        "Most importantly, communicate plainly—more than once—that solid alternate careers exist beyond one college logo. Paradoxically, students who know their family stands behind them regardless of rank take calmer risks, attempt mocks more honestly, and perform noticeably closer to their real potential."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Offer Tools, Not Lectures",
+          "detail": "A quiet fan, supportive chair, mock analysis sheet, or neutral mentor often solves blocks words cannot."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Affirm Unconditional Safety Early",
+          "detail": "Wait until exam pressure ends and it is too late—state clearly in calm months that one exam never defines their worth."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered JEE & NEET National Entrances and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Parent Guide to Reducing JEE & NEET Stress."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Parent Guide to Reducing JEE & NEET Stress?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Parent Guide to Reducing JEE & NEET Stress, and builds a personalized daily timetable."
+      "question": "My child refuses to share coaching mock marks—how should I respond?",
+      "answer": "Avoid demanding the PDF aggressively. Say calmly that you won't scold over low numbers and simply want to help spot resources or rest if they feel stuck. Trust rebuilds once past reactions soften."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should parents ban smartphones completely during JEE/NEET prep?",
+      "answer": "Forced confiscation often drives sneaky midnight usage and conflict. Co-agreeing on clear daytime study-zone rules—like keeping phones in the living room during focus blocks—works far more reliably."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including Verified IIT & AIIMS Rankers. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Is taking a full day off every two weeks spoiling discipline?",
+      "answer": "Not at all. Planned recovery prevents chronic burnout, protects memory consolidation, and usually raises weekly productive hours compared to exhausting seven-day grinds."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "How can working parents support prep with limited weekday hours?",
+      "answer": "Quality beats quantity. A calm 10-minute morning send-off, reliable evening meals, protecting quiet sleep hours, and one unhurried Sunday walk deliver tremendous emotional stability."
     }
   ],
   "relatedLinks": [
@@ -289,7 +180,7 @@ const config: BookCallPageConfig = {
       "href": "/tools/jee-neet-backlog-clearance-calculator"
     },
     {
-      "label": "Free Strategy Call (\u20b90)",
+      "label": "Free Strategy Call (₹0)",
       "href": "/free-mentorship-session"
     },
     {
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

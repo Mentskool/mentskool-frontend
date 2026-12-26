@@ -6,21 +6,15 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Part-Time Mentorship Jobs for NIT & IIIT Students (JEE Rankers) | Mentskool",
+  title: "Part-Time Mentorship Jobs for NIT & IIIT Students (JEE",
   description:
     "NIT, IIIT & BITS students who scored 97+ percentile in JEE Main: become verified 1:1 JEE mentors on Mentskool and earn ₹12,000–₹35,000/month flexibly from your hostel.",
-  keywords: [
-    "part time jobs for NIT students",
-    "earn money as NIT student",
-    "IIIT student part time online job",
-    "JEE Main ranker mentorship job",
-    "mentorship work for engineering college students",
-  ],
+  keywords: ["part time jobs for NIT students", "earn money as NIT student", "IIIT student part time online job", "JEE Main ranker mentorship job", "mentorship work for engineering college students"],
   alternates: {
     canonical: "https://mentskool.com/part-time-mentorship-job-for-nit-students",
   },
   openGraph: {
-    title: "Part-Time Mentorship Jobs for NIT & IIIT Students | Mentskool",
+    title: "Part-Time Mentorship Jobs for NIT & IIIT Students",
     description:
       "Your 97–99.9 percentile JEE Main mastery is exactly what lakhs of aspirants need. Earn flexible monthly income on Mentskool.",
     url: "https://mentskool.com/part-time-mentorship-job-for-nit-students",

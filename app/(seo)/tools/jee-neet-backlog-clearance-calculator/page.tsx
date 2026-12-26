@@ -22,23 +22,15 @@ import { HeroGridBackground } from "@/components/HeroGridBackground";
 import { BacklogClearanceCalculatorWidget } from "@/components/seo/tools/BacklogClearanceCalculatorWidget";
 
 export const metadata: Metadata = {
-  title: "JEE & NEET Backlog Clearance Calculator: Study Hours & Feasibility",
+  title: "JEE & NEET Backlog Clearance Calculator",
   description:
     "Free interactive JEE & NEET Backlog Clearance Calculator. Calculate total hours needed per chapter, detect schedule deficits, and generate a realistic chapter triage roadmap with verified rankers.",
-  keywords: [
-    "backlog clearance calculator",
-    "jee backlog calculator",
-    "neet backlog calculator",
-    "how to clear jee backlog in 2 months",
-    "how to clear class 11 wasted backlog",
-    "neet backlog recovery plan",
-    "jee backlog hours required",
-  ],
+  keywords: ["backlog clearance calculator", "jee backlog calculator", "neet backlog calculator", "how to clear jee backlog in 2 months", "how to clear class 11 wasted backlog", "neet backlog recovery plan", "jee backlog hours required"],
   alternates: {
     canonical: "https://mentskool.com/tools/jee-neet-backlog-clearance-calculator",
   },
   openGraph: {
-    title: "JEE & NEET Backlog Clearance Calculator | Mentskool",
+    title: "JEE & NEET Backlog Clearance Calculator",
     description:
       "Find out if your backlog is realistically clearable before exams. Enter your pending chapters across Physics, Chemistry, and Math/Bio to get an instant feasibility verdict.",
     url: "https://mentskool.com/tools/jee-neet-backlog-clearance-calculator",

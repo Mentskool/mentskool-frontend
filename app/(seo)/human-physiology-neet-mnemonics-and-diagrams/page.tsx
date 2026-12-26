@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Human Physiology for NEET: Mnemonics, Diagrams & High-Yield Guide | Mentskool",
-  description: "Master all 7 Human Physiology chapters for NEET Biology with doctor-curated mnemonics, ECG wave interpretations, nephron transport, and hormone axes.",
-  keywords: ["human physiology neet mnemonics and diagrams", "neet biology human physiology notes", "ecg graph interpretation neet questions", "countercurrent mechanism nephron tricks", "endocrine hormones mnemonics neet", "sliding filament theory muscle contraction neet"],
-  alternates: {
-    canonical: "https://mentskool.com/human-physiology-neet-mnemonics-and-diagrams",
+  "title": "Human Physiology for NEET",
+  "description": "Master all 7 Human Physiology chapters for NEET Biology with doctor-curated mnemonics, ECG wave interpretations, nephron transport, and hormone axes.",
+  "keywords": [
+    "human physiology neet mnemonics and diagrams",
+    "neet biology human physiology notes",
+    "ecg graph interpretation neet questions",
+    "countercurrent mechanism nephron tricks",
+    "endocrine hormones mnemonics neet",
+    "sliding filament theory muscle contraction neet"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/human-physiology-neet-mnemonics-and-diagrams"
   },
-  openGraph: {
-    title: "Human Physiology for NEET: Mnemonics, Diagrams & High-Yield Guide | Mentskool",
-    description: "Master all 7 Human Physiology chapters for NEET Biology with doctor-curated mnemonics, ECG wave interpretations, nephron transport, and hormone axes.",
-    url: "https://mentskool.com/human-physiology-neet-mnemonics-and-diagrams",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Human Physiology for NEET",
+    "description": "Master all 7 Human Physiology chapters for NEET Biology with doctor-curated mnemonics, ECG wave interpretations, nephron transport, and hormone axes.",
+    "url": "https://mentskool.com/human-physiology-neet-mnemonics-and-diagrams",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Mnemonics & Diagram Protocol",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Human Physiology: The Mnemonics & Diagram Protocol"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "human-physiology-neet-mnemonics-and-diagrams",
   "breadcrumbLabel": "Human Physiology Mnemonics & Diagrams",
   "examFocus": "NEET",
-  "metaTitle": "Human Physiology for NEET: Mnemonics, Diagrams & High-Yield Guide | Mentskool",
+  "metaTitle": "Human Physiology for NEET",
   "metaDescription": "Master all 7 Human Physiology chapters for NEET Biology with doctor-curated mnemonics, ECG wave interpretations, nephron transport, and hormone axes.",
   "keywords": [
     "human physiology neet mnemonics and diagrams",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 NEET Mentorship Call",
       "href": "/book-1-on-1-neet-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

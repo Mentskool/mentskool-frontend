@@ -6,14 +6,14 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Mentor Earnings, Payouts & Seat Pricing in India | Mentskool",
+  title: "NEET Mentor Earnings, Payouts & Seat Pricing in India",
   description: "Complete financial guide to hourly rates, monthly retainer packages, and automated bank payouts for AIIMS and GMC doctor mentors in India. Earn ₹45k+/month.",
   keywords: ["neet mentor earnings payouts and seat pricing", "how much do neet mentors earn in india", "hourly rate for online neet mentorship", "medical student mentorship salary per hour", "mentskool neet doctor payout structure", "earn money as medical student online"],
   alternates: {
     canonical: "https://mentskool.com/neet-mentor-earnings-payouts-and-seat-pricing",
   },
   openGraph: {
-    title: "NEET Mentor Earnings, Payouts & Seat Pricing in India | Mentskool",
+    title: "NEET Mentor Earnings, Payouts & Seat Pricing in India",
     description: "Complete financial guide to hourly rates, monthly retainer packages, and automated bank payouts for AIIMS and GMC doctor mentors in India. Earn ₹45k+/month.",
     url: "https://mentskool.com/neet-mentor-earnings-payouts-and-seat-pricing",
     siteName: "Mentskool",
@@ -32,7 +32,7 @@ const config: MentorGuidePageConfig = {
   "slug": "neet-mentor-earnings-payouts-and-seat-pricing",
   "breadcrumbLabel": "NEET Mentor Earnings & Seat Pricing",
   "audience": "NEET",
-  "metaTitle": "NEET Mentor Earnings, Payouts & Seat Pricing in India | Mentskool",
+  "metaTitle": "NEET Mentor Earnings, Payouts & Seat Pricing in India",
   "metaDescription": "Complete financial guide to hourly rates, monthly retainer packages, and automated bank payouts for AIIMS and GMC doctor mentors in India. Earn ₹45k+/month.",
   "keywords": [
     "neet mentor earnings payouts and seat pricing",

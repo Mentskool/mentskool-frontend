@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "BDS vs BAMS vs BHMS vs Private MBBS: Fees, Clinical Practice Scope, Govt Job Opportunities & Repeat Decisions | Mentskool",
-  description: "If your score is between 400 and 550, what is the right career choice? An objective comparison of dentistry, ayurveda, homeopathy, and private medical coll",
-  keywords: ["bds vs bams vs bhms vs private mbbs reality", "bds vs bams vs bhms vs private mbbs reality 2027", "neet bds vs bams vs bhms vs private mbbs reality", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-bds-vs-bams-vs-bhms-vs-private-mbbs-reality",
-  },
-  openGraph: {
-    title: "BDS vs BAMS vs BHMS vs Private MBBS: Fees, Clinical Practice Scope, Govt Job Opportunities & Repeat Decisions | Mentskool",
-    description: "If your score is between 400 and 550, what is the right career choice? An objective comparison of dentistry, ayurveda, homeopathy, and private medical coll",
-    url: "https://mentskool.com/neet-bds-vs-bams-vs-bhms-vs-private-mbbs-reality",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "BDS vs BAMS vs BHMS vs Private MBBS",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-bds-vs-bams-vs-bhms-vs-private-mbbs-reality",
-  "breadcrumbLabel": "BDS vs BAMS vs BHMS vs Private MBBS",
-  "examFocus": "NEET",
-  "metaTitle": "BDS vs BAMS vs BHMS vs Private MBBS: Fees, Clinical Practice Scope, Govt Job Opportunities & Repeat Decisions | Mentskool",
-  "metaDescription": "If your score is between 400 and 550, what is the right career choice? An objective comparison of dentistry, ayurveda, homeopathy, and private medical coll",
+  "title": "BDS vs BAMS vs BHMS vs Private MBBS",
+  "description": "If your score is between 400 and 550, what is the right career choice? An objective comparison of dentistry, ayurveda, homeopathy, and private medical.",
   "keywords": [
     "bds vs bams vs bhms vs private mbbs reality",
     "bds vs bams vs bhms vs private mbbs reality 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "Career Reality Check \u2022 Honest Breakdown",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-bds-vs-bams-vs-bhms-vs-private-mbbs-reality"
+  },
+  "openGraph": {
+    "title": "BDS vs BAMS vs BHMS vs Private MBBS",
+    "description": "If your score is between 400 and 550, what is the right career choice? An objective comparison of dentistry, ayurveda, homeopathy, and private medical.",
+    "url": "https://mentskool.com/neet-bds-vs-bams-vs-bhms-vs-private-mbbs-reality",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "BDS vs BAMS vs BHMS vs Private MBBS: Fees, Clinical Practice Scope, Govt Job Opportunities & Repeat Decisions"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-bds-vs-bams-vs-bhms-vs-private-mbbs-reality",
+  "breadcrumbLabel": "BDS vs BAMS vs BHMS vs Private MBBS",
+  "examFocus": "NEET",
+  "metaTitle": "BDS vs BAMS vs BHMS vs Private MBBS",
+  "metaDescription": "If your score is between 400 and 550, what is the right career choice? An objective comparison of dentistry, ayurveda, homeopathy, and private medical.",
+  "keywords": [
+    "bds vs bams vs bhms vs private mbbs reality",
+    "bds vs bams vs bhms vs private mbbs reality 2027",
+    "neet bds vs bams vs bhms vs private mbbs reality",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "Career Reality Check • Honest Breakdown",
   "h1Prefix": "BDS vs BAMS vs BHMS vs Private MBBS:",
   "h1Highlight": "Fees, Clinical Practice Scope, Govt Job Opportunities & Repeat Decisions",
   "heroDescription": "If your score is between 400 and 550, what is the right career choice? An objective comparison of dentistry, ayurveda, homeopathy, and private medical college ROI.",
   "serviceTitle": "1:1 Medical Career Counseling & Alternate Route Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "If your score is between 400 and 550, what is the right career choice? An objective comparison of dentistry, ayurveda, homeopathy, and private medical college ROI.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "GMC Bar (Example)",
+      "value": "~650+",
+      "hint": "KGMU 2026 ~1,349–1,600+ AIQ"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Private/Mgmt Pool",
+      "value": "~73,643",
+      "hint": "Out of 1,36,939 MBBS (NMC)"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Govt MBBS Pool",
+      "value": "~63,296",
+      "hint": "823 total colleges (2026)"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Decision Factors",
+      "value": "3 Axes",
+      "hint": "Debt, passion & repeat stamina"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in BDS vs BAMS vs BHMS vs Private MBBS",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting bds vs bams vs bhms vs private mbbs are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering bds vs bams vs bhms vs private mbbs requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "The 400–550 Mark Crossroads: Career Debt vs Second Attempt",
+  "overviewIntro": "Scoring 400–550 presents three realistic options: private/deemed MBBS (~73,643 seats vs ~63,296 govt per NMC 2026), low-debt BDS/BAMS/BHMS, or a disciplined repeat aimed at GMC cutoffs (KGMU ~1,349–1,600+ UR AIQ in 2026; state quotas vary yearly). Match the decision to household debt tolerance and personal grit.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in BDS vs BAMS vs BHMS vs Private MBBS."
+      "title": "Private MBBS Reality",
+      "detail": "Carries full MBBS licensing and PG eligibility, yet total costs span wildly—from modest state-fixed slabs to ₹1 Crore+ at high-end deemed campuses."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in BDS vs BAMS vs BHMS vs Private MBBS is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "BDS / BAMS / BHMS ROI",
+      "detail": "Government seats cost minimally and launch early clinical careers without crushing family loans, though PG slots are tighter."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Honest Repeat Audit",
+      "detail": "Jumping from 430 to 630+ is realistic when prior score stemmed from unfinished chapters or test anxiety—not passive hope."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Alternative Health Tracks",
+      "detail": "Allied science, pharmacy, veterinary (BVSc), nursing, and public-health paths also reward strong Biology minds with low debt."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in BDS vs BAMS vs BHMS vs Private MBBS.",
-      "deliverables": [
-        "Itemized diagnostic report for BDS vs BAMS vs BHMS vs Private MBBS",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in BDS vs BAMS vs BHMS vs Private MBBS without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to College Comparison",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in BDS vs BAMS vs BHMS vs Private MBBS."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing BDS vs BAMS vs BHMS vs Private MBBS: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Evaluating Private MBBS Without Emotional Loan Traps",
+      "subheading": "When spending ₹50–90 Lakh makes sense—and when it hurts",
       "paragraphs": [
-        "When students and parents face challenges surrounding bds vs bams vs bhms vs private mbbs, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "When families fund tuition comfortably without liquidating retirement savings or heavy loans, private MBBS at busy hospitals confers the exact same NMC degree as government colleges. Verify OPD loads, fee caps, and stipends via nmc.org.in and mcc.nic.in.",
+        "Stretching into harsh EMIs purely to avoid stigma backfires—early resident pay rarely covers steep debt comfortably. Build a sober ten-year cashflow check before signing bank papers."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Cap Total Exposure",
+          "detail": "Include hostels, books, PG prep, and annual escalations—never compare Year 1 base tuition alone."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix bds vs bams vs bhms vs private mbbs until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "State Open-Quota Check",
+          "detail": "Private colleges in states like Karnataka or UP often carry lower fee caps than high-tier deemed universities."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "BDS vs BAMS vs BHMS: Clinical Daily Life & Govt Jobs",
+      "subheading": "Comparing real career ceilings over ten working years",
       "paragraphs": [
-        "Achieving a decisive breakthrough in bds vs bams vs bhms vs private mbbs requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Dentistry offers tactile surgical craftsmanship, quick visible outcomes, and thriving cosmetic/endodontic clinics—though saturated urban markets reward specialists (MDS) and strong business skills. Ayurveda benefits from steady rural/semi-urban government Medical Officer postings and rising integrative-wellness centers, requiring comfort with classical texts alongside modern diagnostics.",
+        "Homeopathy demands gentle patient communication and long-term repeat-case building, launching with the lowest clinic setup outlay of the three. Whichever alternative stream appeals, pick it because you can picture enjoying that exact patient workflow at age 35—never merely as a consolation label."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Compare PG Competition",
+          "detail": "Confirm government postgraduate seat ratios in your target stream so early specialization planning starts in Year 2."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Stay Open to Adjacent Careers",
+          "detail": "MPH, hospital administration, clinical research, and pharmacovigilance employ graduates across all medical systems."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Should You Repeat One More Year Instead?",
+      "subheading": "A brutally honest test before delaying admission",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to bds vs bams vs bhms vs private mbbs, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Ask three clear questions: Did you complete NCERT Biology word-for-word at least three times? Did you take 25+ full 180-question, 180-minute mocks honestly? And can you pinpoint 100+ genuinely fixable marks on last year's OMR? If yes—and this was attempt one or two with healthy emotional energy—a focused repeat frequently unlocks a low-fee GMC seat.",
+        "If you already invested three exhausting full attempts with stalled mocks despite steady discipline, repeating rarely breaks the ceiling magically. Pivoting confidently into affordable BDS/BAMS/BHMS, BVSc, or well-vetted private MBBS protects your twenties and restores momentum."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Measure Delta, Not Pride",
+          "detail": "Past repeaters who climb 150+ marks change their daily error system, not just their coaching building."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Check Attempt Burnout",
+          "detail": "Mental freshness matters as much as textbooks during a drop year—never force an unwilling repeat."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in BDS vs BAMS vs BHMS vs Private MBBS."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with BDS vs BAMS vs BHMS vs Private MBBS?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in BDS vs BAMS vs BHMS vs Private MBBS, and builds a personalized daily timetable."
+      "question": "Is a private MBBS degree legally equal to a government MBBS degree?",
+      "answer": "Yes, provided the college is NMC-recognized (verify on https://www.nmc.org.in/). Both graduates earn identical medical registration and compete equally in NEET PG and INI-CET."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "At 480 marks, is repeating wiser than joining BAMS or BDS?",
+      "answer": "Only if your 480 stemmed from clear, fixable syllabus gaps or poor mock practice—and you feel mentally eager for one structured year. Otherwise, entering a respected allied degree builds career progress sooner."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Which medical-adjacent option offers strong government job stability?",
+      "answer": "State health departments periodically recruit BAMS, BHMS, and BDS Medical Officers (availability varies widely by state), alongside veterinary (BVSc) and nursing officer cadres."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "What score range typically opens government MBBS seats across India?",
+      "answer": "It shifts dramatically by state and category every year—premier AIQ campuses like KGMU closed around 650+ (~1,349–1,600+ rank) in 2026, while peripheral state quota seats sit noticeably wider. Verify exact cutoffs on https://mcc.nic.in/ and your state portal."
     }
   ],
   "relatedLinks": [
@@ -301,7 +194,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

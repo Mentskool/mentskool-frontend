@@ -25,20 +25,10 @@ import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "JEE 2027 Mentorship Program — 100-Day Sprint to Session 1 & Complete Preparation Guide",
+  title: "JEE 2027 Mentorship Program",
   description:
     "Preparing for JEE Main & Advanced 2027? Get dedicated 1-on-1 mentorship from verified IIT Bombay & Delhi rankers. Detailed 100-day countdown, chapter-wise weightage tables, daily time-blocking schedules, and mock test post-mortem guides.",
-  keywords: [
-    "JEE 2027 mentorship",
-    "JEE 2027 study plan with mentor",
-    "JEE Main 2027 100 day roadmap",
-    "JEE 2027 high weightage chapters",
-    "JEE 2027 dropper mentorship",
-    "1 on 1 JEE 2027 preparation",
-    "best mentor for JEE 2027",
-    "JEE 2027 timetable for droppers",
-    "JEE 2027 syllabus completion strategy",
-  ],
+  keywords: ["JEE 2027 mentorship", "JEE 2027 study plan with mentor", "JEE Main 2027 100 day roadmap", "JEE 2027 high weightage chapters", "JEE 2027 dropper mentorship", "1 on 1 JEE 2027 preparation", "best mentor for JEE 2027", "JEE 2027 timetable for droppers", "JEE 2027 syllabus completion strategy"],
   alternates: {
     canonical: "https://mentskool.com/jee-mentorship-2027",
   },

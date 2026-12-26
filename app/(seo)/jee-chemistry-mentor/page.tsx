@@ -28,14 +28,7 @@ export const metadata: Metadata = {
   title: "JEE Chemistry Mentor — Score 85+ in Chemistry with IITians",
   description:
     "Chemistry is the fastest scoring subject in JEE. Master NCERT line recall in Inorganic, named mechanisms in Organic, and rapid numericals in Physical Chemistry with verified IIT Bombay & Delhi rankers.",
-  keywords: [
-    "JEE chemistry mentor",
-    "IIT JEE chemistry tutor 1 on 1",
-    "how to score 85 in JEE chemistry",
-    "organic chemistry mechanisms JEE",
-    "inorganic chemistry NCERT memorization",
-    "best chemistry mentor for JEE Advanced",
-  ],
+  keywords: ["JEE chemistry mentor", "IIT JEE chemistry tutor 1 on 1", "how to score 85 in JEE chemistry", "organic chemistry mechanisms JEE", "inorganic chemistry NCERT memorization", "best chemistry mentor for JEE Advanced"],
   alternates: {
     canonical: "https://mentskool.com/jee-chemistry-mentor",
   },

@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How IIT Rankers Solve Irodov & HC Verma: The Physics Problem Triage Protocol | Mentskool",
-  description: "Learn how top 100 IIT rankers extract maximum physics intuition from Concepts of Physics by HC Verma and IE Irodov without getting bogged down in endless math.",
-  keywords: ["how iit rankers solve irodov and hc verma", "which problems to solve in irodov for jee advanced", "is hc verma enough for jee main and advanced", "best way to solve physics problems jee", "selected questions in irodov for iit jee", "physics problem solving framework toppers"],
-  alternates: {
-    canonical: "https://mentskool.com/how-iit-rankers-solve-irodov-and-hc-verma",
+  "title": "How IIT Rankers Solve Irodov & HC Verma",
+  "description": "Learn how top 100 IIT rankers extract maximum physics intuition from Concepts of Physics by HC Verma and IE Irodov without getting bogged down in endless math.",
+  "keywords": [
+    "how iit rankers solve irodov and hc verma",
+    "which problems to solve in irodov for jee advanced",
+    "is hc verma enough for jee main and advanced",
+    "best way to solve physics problems jee",
+    "selected questions in irodov for iit jee",
+    "physics problem solving framework toppers"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-iit-rankers-solve-irodov-and-hc-verma"
   },
-  openGraph: {
-    title: "How IIT Rankers Solve Irodov & HC Verma: The Physics Problem Triage Protocol | Mentskool",
-    description: "Learn how top 100 IIT rankers extract maximum physics intuition from Concepts of Physics by HC Verma and IE Irodov without getting bogged down in endless math.",
-    url: "https://mentskool.com/how-iit-rankers-solve-irodov-and-hc-verma",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How IIT Rankers Solve Irodov & HC Verma",
+    "description": "Learn how top 100 IIT rankers extract maximum physics intuition from Concepts of Physics by HC Verma and IE Irodov without getting bogged down in endless math.",
+    "url": "https://mentskool.com/how-iit-rankers-solve-irodov-and-hc-verma",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Irodov & HC Verma",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How IIT Rankers Solve Irodov & HC Verma"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-iit-rankers-solve-irodov-and-hc-verma",
   "breadcrumbLabel": "Solve Irodov & HC Verma Like Rankers",
   "examFocus": "JEE",
-  "metaTitle": "How IIT Rankers Solve Irodov & HC Verma: The Physics Problem Triage Protocol | Mentskool",
+  "metaTitle": "How IIT Rankers Solve Irodov & HC Verma",
   "metaDescription": "Learn how top 100 IIT rankers extract maximum physics intuition from Concepts of Physics by HC Verma and IE Irodov without getting bogged down in endless math.",
   "keywords": [
     "how iit rankers solve irodov and hc verma",

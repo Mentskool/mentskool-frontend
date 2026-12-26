@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "AIIMS Delhi vs MAMC vs VMMC Cutoff Guide (NEET 2027) | Mentskool",
-  description: "The definitive cutoff guide for AIIMS Delhi, MAMC, and VMMC. Analyze marks, All India Ranks, Delhi state quotas, and category requirements for NEET 2027.",
-  keywords: ["aiims delhi vs mamc vs vmmc cutoff neet 2027", "marks needed for aiims new delhi", "mamc delhi cutoff marks neet", "vmmc safdarjung hospital neet cutoff", "delhi state quota vs aiq medical", "safe score for top 3 medical colleges"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-aiims-delhi-vs-mamc-vs-vmmc-cutoff-guide",
+  "title": "AIIMS Delhi vs MAMC vs VMMC Cutoff Guide (NEET 2027)",
+  "description": "The definitive cutoff guide for AIIMS Delhi, MAMC, and VMMC. Analyze marks, All India Ranks, Delhi state quotas, and category requirements for NEET 2027.",
+  "keywords": [
+    "aiims delhi vs mamc vs vmmc cutoff neet 2027",
+    "marks needed for aiims new delhi",
+    "mamc delhi cutoff marks neet",
+    "vmmc safdarjung hospital neet cutoff",
+    "delhi state quota vs aiq medical",
+    "safe score for top 3 medical colleges"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-aiims-delhi-vs-mamc-vs-vmmc-cutoff-guide"
   },
-  openGraph: {
-    title: "AIIMS Delhi vs MAMC vs VMMC Cutoff Guide (NEET 2027) | Mentskool",
-    description: "The definitive cutoff guide for AIIMS Delhi, MAMC, and VMMC. Analyze marks, All India Ranks, Delhi state quotas, and category requirements for NEET 2027.",
-    url: "https://mentskool.com/neet-2027-aiims-delhi-vs-mamc-vs-vmmc-cutoff-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "AIIMS Delhi vs MAMC vs VMMC Cutoff Guide (NEET 2027)",
+    "description": "The definitive cutoff guide for AIIMS Delhi, MAMC, and VMMC. Analyze marks, All India Ranks, Delhi state quotas, and category requirements for NEET 2027.",
+    "url": "https://mentskool.com/neet-2027-aiims-delhi-vs-mamc-vs-vmmc-cutoff-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Exact Marks, Ranks & Quota Requirements",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "AIIMS Delhi vs MAMC vs VMMC Cutoff Guide for NEET 2027: The Exact Marks, Ranks & Quota Requirements"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-2027-aiims-delhi-vs-mamc-vs-vmmc-cutoff-guide",
   "breadcrumbLabel": "AIIMS vs MAMC vs VMMC Cutoff Guide",
   "examFocus": "NEET",
-  "metaTitle": "AIIMS Delhi vs MAMC vs VMMC Cutoff Guide (NEET 2027) | Mentskool",
+  "metaTitle": "AIIMS Delhi vs MAMC vs VMMC Cutoff Guide (NEET 2027)",
   "metaDescription": "The definitive cutoff guide for AIIMS Delhi, MAMC, and VMMC. Analyze marks, All India Ranks, Delhi state quotas, and category requirements for NEET 2027.",
   "keywords": [
     "aiims delhi vs mamc vs vmmc cutoff neet 2027",
@@ -50,242 +57,123 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Connect with an MBBS doctor from AIIMS or MAMC to evaluate your target marks, state domicile quotas, and build a targeted preparation trajectory.",
   "quickStats": [
     {
-      "label": "AIIMS Delhi AIQ",
-      "value": "710+ Marks / AIR < 55",
-      "hint": "General category benchmark"
+      "label": "AIIMS Delhi 2026",
+      "value": "AIR 52",
+      "hint": "~695 marks (MCC Final UR)"
     },
     {
-      "label": "MAMC Delhi AIQ",
-      "value": "700+ Marks / AIR < 100",
-      "hint": "Premier medical institution"
+      "label": "VMMC 2026 AIQ",
+      "value": "AIR 124",
+      "hint": "~690 marks (MCC Final UR)"
     },
     {
-      "label": "VMMC AIQ",
-      "value": "695+ Marks / AIR < 200",
-      "hint": "Safdarjung clinical exposure"
+      "label": "MAMC 2026 AIQ",
+      "value": "AIR 129",
+      "hint": "~690 marks (MCC Final UR)"
     },
     {
-      "label": "Delhi Quota Delta",
-      "value": "15 - 25 Marks Lower",
-      "hint": "If Class 11-12 in Delhi"
+      "label": "NEET 2027 Date",
+      "value": "May 2",
+      "hint": "Tentative (180 Q / 180 min)"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in AIIMS vs MAMC vs VMMC Cutoff Guide",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with aiims vs mamc vs vmmc cutoff guide are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that comprehensive analysis of medical admission statistics, seat matrices, reservation quotas, and establishing concrete numerical targets requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Comparing India's Top Three Medical Campuses Side by Side",
+  "overviewIntro": "Score-to-rank shifts dramatically with exam toughness: during 2026 MCC counseling, AIIMS New Delhi finished at rank 52 (~695), VMMC & Safdarjung at 124 (~690), and MAMC Delhi at 129 (~690)—below inflated 2024 peaks. Follow national percentiles ahead of tentative May 2, 2027 NEET; cutoffs adjust annually.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in State domicile eligibility documentation stem from concept failure or calculation slips."
+      "title": "AIIMS New Delhi",
+      "detail": "100% central seats on mcc.nic.in with zero state quota, massive research funding, and unmatched national brand prestige."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is having vague dreams of 'getting into a good college' without knowing the precise marks and rank thresholds required. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "MAMC Delhi",
+      "detail": "Attached to Lok Nayak Hospital with intense clinical exposure; splits seats between 15% AIQ and 85% DU state quota for Delhi Class 11–12 students."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "VMMC & Safdarjung",
+      "detail": "Affiliated with GGSIPU and directly connected to high-volume Safdarjung Hospital; offers strong Delhi state-quota relief and prized PG internal seats."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "PG Quota Tiebreaker",
+      "detail": "Many top-150 rankers deliberately debate DU (MAMC) vs IPU (VMMC) internal postgraduate reservation before picking over non-Delhi options."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in State domicile eligibility documentation and Current mock test mark range.",
-      "deliverables": [
-        "Itemized diagnostic audit of AIIMS vs MAMC vs VMMC Cutoff Guide",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Comprehensive analysis of medical admission statistics, seat matrices, reservation quotas, and establishing concrete numerical targets.",
-      "deliverables": [
-        "Mastery of core concepts in State domicile eligibility documentation and Current mock test mark range",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to AIIMS vs MAMC vs VMMC Cutoff Guide",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in State domicile eligibility documentation and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing AIIMS vs MAMC vs VMMC Cutoff Guide: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Why VMMC Slightly Edged MAMC in 2026 AIQ Rankings",
+      "subheading": "Internal postgraduate reservation reshapes top-ranker preferences",
       "paragraphs": [
-        "When students and parents confront challenges around aiims vs mamc vs vmmc cutoff guide, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by having vague dreams of 'getting into a good college' without knowing the precise marks and rank thresholds required.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in State domicile eligibility documentation, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Maulana Azad long trailed only AIIMS New Delhi, yet 2026 AIQ closings put VMMC at 124 vs MAMC at 129 (~690 marks each). Strategic PG math explains why: GGSIPU (VMMC) and DU (MAMC) both provide 50% internal PG quotas, and VMMC pairs Safdarjung's patient volume with smaller internal clinical-branch rivalry.",
+        "AIIMS New Delhi feeds INI-CET without DU/IPU's huge state internal buffer—making top-200 candidates weigh UG brand against five-year PG probability."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Think Ahead to PG",
+          "detail": "Compare INI-CET vs DU vs IPU institutional seat pools—not merely undergraduate cutoff glamour."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve aiims vs mamc vs vmmc cutoff guide until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "No Bad Choice in Top 3",
+          "detail": "Clinical volume across AIIMS, Lok Nayak, and Safdarjung gives strong hands-on exposure far exceeding average campuses."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "AIQ vs Delhi State Quota: How the Delta Actually Works",
+      "subheading": "What passing Class 11 & 12 from Delhi schools unlocks",
       "paragraphs": [
-        "Achieving a decisive turnaround in aiims vs mamc vs vmmc cutoff guide requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of comprehensive analysis of medical admission statistics, seat matrices, reservation quotas, and establishing concrete numerical targets into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Current mock test mark range, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Candidates who complete Classes 11 and 12 from a recognized school located inside Delhi NCT gain access to Delhi's 85% state quota pools at MAMC, VMMC, UCMS, and LHMC—widening closing ranks considerably relative to the razor-thin 15% AIQ ranks (~124–129 UR in 2026). Check official DU (fmsc.ac.in) and GGSIPU eligibility definitions carefully, because open-schooling or border NCR addresses trigger subtle exclusions.",
+        "AIIMS New Delhi remains completely untouched by domicile rules: every single seat across India competes identically on mcc.nic.in. Students outside Delhi eyeing a top-three campus must therefore prepare specifically for inside-130 All India Rank accuracy (and inside-55 for AIIMS Delhi)."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Verify School Location",
+          "detail": "Noida, Gurugram, and Ghaziabad fall outside Delhi NCT quota—only schools inside Delhi territory qualify."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Paper Toughness Check",
+          "detail": "Re-calibrate raw-mark mock targets against percentile rather than chasing a fixed 2024-era 715 number."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Execution Discipline Under the 180-Minute NEET 2027 Format",
+      "subheading": "Protecting five tiny marks inside the top-150 zone",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in aiims vs mamc vs vmmc cutoff guide, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in State domicile eligibility documentation,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Just ~5 marks separated AIR 52 (AIIMS Delhi) and AIR 129 (MAMC) in 2026—a single misread qualifier flips all three choices. Rehearse strictly on 180 compulsory questions in 180 minutes (no optional Section B skipping or extended-time cushion) before May 2, 2027 (tentative).",
+        "Compare hostels, research mentoring, and wards calmly—all three excel inside central/south Delhi. Follow neet.nta.nic.in and nmc.org.in for official updates."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Zero Silly Negatives",
+          "detail": "At the ~690+ plateau, eliminating two avoidable wrong bubbles matters more than learning ten obscure extras."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Compare Hostel & Campus",
+          "detail": "AIIMS Delhi boasts tighter residential infrastructure; MAMC and VMMC shine in bustling metropolitan hospital wards."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding aiims vs mamc vs vmmc cutoff guide for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in AIIMS vs MAMC vs VMMC Cutoff Guide?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Why does the page mention 710+ in older guides vs ~695 for AIIMS Delhi in 2026?",
+      "answer": "Raw marks swing heavily with paper difficulty. In high-inflation 2024 exams, AIR 50 sat near 710+, whereas in tougher 2026 papers, AIR 52 closed around 695 marks. Always track national rank first."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Does Delhi domicile apply to AIIMS New Delhi?",
+      "answer": "No. AIIMS seats carry zero state domicile reservation nationwide; only MAMC, VMMC, UCMS, LHMC, and BSA apply Delhi's 85% state quota."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Why do some rankers under AIR 120 pick VMMC over MAMC?",
+      "answer": "Both offer phenomenal Delhi clinical training (~124 vs ~129 UR AIQ in 2026). Choice often hinges on IPU vs DU internal postgraduate quota math, commute, and campus preference."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Where are exact category-wise final ranks for these three colleges published?",
+      "answer": "Download the round-wise official allotment PDFs on https://mcc.nic.in/ after counseling concludes each cycle."
     }
   ],
   "relatedLinks": [
@@ -304,6 +192,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "All India Quota (15%), AIIMS, JIPMER, BHU, AMU, and Deemed University counseling notices."
     }
   ]
 };

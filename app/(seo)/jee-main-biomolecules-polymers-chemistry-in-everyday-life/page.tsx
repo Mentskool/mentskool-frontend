@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-biomolecules-polymers-chemistry-in-everyday-life",
   "breadcrumbLabel": "Biomolecules & Polymers Guide",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Biomolecules & Polymers Scoring Guide: Amino Acids, Sugars & NCERT Syllabus Check",
+  "metaTitle": "JEE Main Biomolecules & Polymers Scoring Guide",
   "metaDescription": "Lock guaranteed marks in JEE Main Biomolecules (plus Polymers & Everyday Life syllabus status). Master α-amino acid pI values, reducing vs non-reducing sugars, DNA bases, and vitamins.",
   "keywords": [
     "JEE Main biomolecules scoring guide",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "vitamins deficiency diseases JEE"
   ],
   "h1": "Biomolecules & Related Chapters: Guaranteed Marks & NTA Syllabus Reality Check",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "Biomolecules is one of the easiest +4 to +8 mark chapters in JEE Main Organic Chemistry, requiring zero complex reaction mechanisms—just clean NCERT retention of carbohydrates, amino acids, enzymes, nucleic acids, and vitamins. Alongside this, understand the exact NTA 2027 syllabus status of Polymers and Chemistry in Everyday Life so you never waste hours studying deleted topics while still mastering any overlapping JEE Advanced content.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Biomolecules & Polymers Guide",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Hour 1-2 (Carbohydrates)",
-            "Glucose Reactions, Anomers & Disaccharides",
-            "Master all 6 reactions of Glucose (HI, Br₂ water, HNO₃, NH₂OH, HCN, acetic anhydride) and glycosidic linkages of Sucrose, Maltose, Lactose, Starch & Cellulose.",
-            "Memorize Br₂ vs HNO₃ oxidation products; Master α/β anomer vs epimer (C2/C4) definitions; Lock Sucrose = α-D-Glu(C1) + β-D-Fru(C2); Distinguish Amylose (soluble) vs Amylopectin"
-          ],
-          [
-            "Hour 3-4 (Amino Acids & Proteins)",
-            "Zwitterions, Isoelectric pI & Peptide Structure",
-            "Master the 20 amino acids table (essential vs non-essential, acidic/basic/neutral), pI calculation, and 1°/2°/3°/4° protein structures.",
-            "Memorize 10 essential amino acids mnemonic; Calculate pI for Aspartic Acid & Lysine; Identify optically inactive Glycine; Distinguish α-helix vs β-pleated sheet H-bonds"
-          ],
-          [
-            "Hour 5 (Nucleic Acids & Vitamins)",
-            "DNA/RNA Linkages & Vitamin Deficiencies",
-            "Master Nucleoside vs Nucleotide, Chargaff's base pairing (A=T 2 H-bonds, G≡C 3 H-bonds), and the complete NCERT Vitamin deficiency table.",
-            "Memorize Purines (A, G) vs Pyrimidines (C, T, U); Distinguish Nucleoside (B+S) vs Nucleotide (B+S+P); Lock Vitamin B₁, B₂, B₆, B₁₂, C, D, E, K diseases; Solve 20 recent JEE Main Biomolecules PYQs"
-          ],
-          [
-            "Hour 6 (Advanced/BITSAT Buffer)",
-            "Polymer Monomers & Everyday Drugs (Optional)",
-            "If appearing for BITSAT, MHT-CET, or JEE Advanced, quickly review Nylon-6,6, Dacron, Bakelite, Neoprene, and Aspirin/Paracetamol structures.",
-            "Check target exam syllabus alignment; Memorize Nylon-6 vs Nylon-6,6 monomers; Review biodegradable PHBV & Nylon-2-nylon-6; Final NCERT flashcard review with mentor"
-          ]
-        ]
       }
     },
     {

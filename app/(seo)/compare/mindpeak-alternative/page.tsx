@@ -12,19 +12,10 @@ import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "Mindpeak Alternative & Review (2027/2028) — Transparent 1:1 JEE & NEET Mentorship | Mentskool",
+  title: "Mindpeak Alternative & Review (2027/2028)",
   description:
     "Comparing Mindpeak with Mentskool? Discover why JEE & NEET aspirants choose Mentskool for monthly flexibility, verified IIT/AIIMS ranker mentorship, real-time efficiency dashboards, and zero long-term lock-ins.",
-  keywords: [
-    "Mindpeak alternative",
-    "Mindpeak review",
-    "Mindpeak mentorship fees",
-    "Mindpeak vs Mentskool",
-    "best JEE mentorship by IITians",
-    "best NEET mentorship AIIMS",
-    "affordable personal mentorship for jee neet",
-    "mindpeak complaints and alternatives"
-  ],
+  keywords: ["Mindpeak alternative", "Mindpeak review", "Mindpeak mentorship fees", "Mindpeak vs Mentskool", "best JEE mentorship by IITians", "best NEET mentorship AIIMS", "affordable personal mentorship for jee neet", "mindpeak complaints and alternatives"],
   alternates: {
     canonical: "https://mentskool.com/compare/mindpeak-alternative",
   },

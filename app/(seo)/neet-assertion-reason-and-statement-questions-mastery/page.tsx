@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Master Assertion-Reason & Statement Questions in NEET: The 'Because' Test & Linguistic Traps in Botany and Zoology | Mentskool",
-  description: "NTA increasingly uses Statement-I/Statement-II and Assertion-Reason questions to eliminate rote learners. Master the logical framework to solve these witho",
-  keywords: ["how to solve assertion reason questions in neet", "how to solve assertion reason questions in neet 2027", "neet assertion reason and statement questions mastery", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-assertion-reason-and-statement-questions-mastery",
-  },
-  openGraph: {
-    title: "How to Master Assertion-Reason & Statement Questions in NEET: The 'Because' Test & Linguistic Traps in Botany and Zoology | Mentskool",
-    description: "NTA increasingly uses Statement-I/Statement-II and Assertion-Reason questions to eliminate rote learners. Master the logical framework to solve these witho",
-    url: "https://mentskool.com/neet-assertion-reason-and-statement-questions-mastery",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Master Assertion-Reason in NEET",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-assertion-reason-and-statement-questions-mastery",
-  "breadcrumbLabel": "Master Assertion-Reason in NEET",
-  "examFocus": "NEET",
-  "metaTitle": "How to Master Assertion-Reason & Statement Questions in NEET: The 'Because' Test & Linguistic Traps in Botany and Zoology | Mentskool",
-  "metaDescription": "NTA increasingly uses Statement-I/Statement-II and Assertion-Reason questions to eliminate rote learners. Master the logical framework to solve these witho",
+  "title": "How to Master Assertion-Reason & Statement Questions in NEET",
+  "description": "Master NEET Assertion-Reason and Statement-I/II questions using the independent truth check, the 'Because' causal bridge, and NCERT qualifier traps.",
   "keywords": [
     "how to solve assertion reason questions in neet",
     "how to solve assertion reason questions in neet 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "New NTA Pattern \u2022 Logic & Concept",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-assertion-reason-and-statement-questions-mastery"
+  },
+  "openGraph": {
+    "title": "How to Master Assertion-Reason & Statement Questions in NEET",
+    "description": "Master NEET Assertion-Reason and Statement-I/II questions using the independent truth check, the 'Because' causal bridge, and NCERT qualifier traps.",
+    "url": "https://mentskool.com/neet-assertion-reason-and-statement-questions-mastery",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Master Assertion-Reason & Statement Questions in NEET: The 'Because' Test & Linguistic Traps in Botany and Zoology"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-assertion-reason-and-statement-questions-mastery",
+  "breadcrumbLabel": "Master Assertion-Reason in NEET",
+  "examFocus": "NEET",
+  "metaTitle": "How to Master Assertion-Reason & Statement Questions in NEET",
+  "metaDescription": "Master NEET Assertion-Reason and Statement-I/II questions using the independent truth check, the 'Because' causal bridge, and NCERT qualifier traps.",
+  "keywords": [
+    "how to solve assertion reason questions in neet",
+    "how to solve assertion reason questions in neet 2027",
+    "neet assertion reason and statement questions mastery",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "New NTA Pattern • Logic & Concept",
   "h1Prefix": "How to Master Assertion-Reason & Statement Questions in NEET:",
   "h1Highlight": "The 'Because' Test & Linguistic Traps in Botany and Zoology",
   "heroDescription": "NTA increasingly uses Statement-I/Statement-II and Assertion-Reason questions to eliminate rote learners. Master the logical framework to solve these without second-guessing.",
   "serviceTitle": "1:1 New Pattern NEET Question Triage Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "NTA increasingly uses Statement-I/Statement-II and Assertion-Reason questions to eliminate rote learners. Master the logical framework to solve these without second-guessing.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Bio Paper Share",
+      "value": "15–22 Qs",
+      "hint": "Statement, AR & multi-correct combos"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Core Penalty",
+      "value": "-1 / +4",
+      "hint": "5-mark swing per misread qualifier"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Decision Method",
+      "value": "3-Step Filter",
+      "hint": "Separate Truth vs Causal Link"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Primary Source",
+      "value": "Exact NCERT",
+      "hint": "Word-level fidelity beats memory"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Master Assertion-Reason in NEET",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting master assertion-reason in neet are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering master assertion-reason in neet requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Strong Students Lose Easy Marks on Assertion-Reason Items",
+  "overviewIntro": "Assertion-Reason (A-R) and Statement-I/Statement-II questions rarely test obscure facts. Instead, they weaponize slight wording twists—swapping 'always' for 'usually,' dropping a biological exception, or pairing two true sentences that share zero cause-and-effect link.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Master Assertion-Reason in NEET."
+      "title": "Decouple Truth From Causality",
+      "detail": "Verify Sentence A alone, cover A and verify Sentence R alone, and only if both stand true test the causal link between them."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Master Assertion-Reason in NEET is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Hunt Extreme Qualifier Words",
+      "detail": "Circle terms like 'only,' 'never,' 'all,' 'solely,' 'exclusively,' and 'always' in pencil—one textbook exception instantly turns a statement false."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Read in Reverse With 'Therefore'",
+      "detail": "Saying 'R, therefore A' catches sneaky pairs where two true syllabus lines merely come from the same paragraph."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Respect Passive Reading Danger",
+      "detail": "Skimming NCERT chapters familiarizes nouns; checking exact cause-and-effect connectors builds real A-R accuracy."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Master Assertion-Reason in NEET.",
-      "deliverables": [
-        "Itemized diagnostic report for Master Assertion-Reason in NEET",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Master Assertion-Reason in NEET without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Subject Strategy",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Master Assertion-Reason in NEET."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Master Assertion-Reason in NEET: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "The Two-Pass 'Because' and 'Therefore' Test",
+      "subheading": "Distinguishing Option A (correct explanation) from Option B",
       "paragraphs": [
-        "When students and parents face challenges surrounding master assertion-reason in neet, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Whenever both Assertion and Reason evaluate as independently true, half of exam-hall anxiety concentrates on choosing between 'correct explanation' and 'not the correct explanation.' Run the test in both directions: first ask 'A holds true specifically because R happens?' Next flip it: 'If R is true, does A inevitably follow as a biological or physical consequence?'",
+        "Suppose A notes that arteries resist high systolic blood pressure without collapsing, and R notes that arteries carry thick elastic muscular walls. That causal link holds tightly in both directions. Conversely, suppose A notes that arteries carry oxygenated blood generally, and R states that the pulmonary vein transports oxygenated blood. Both facts are true, yet R never explains A—so Option B wins immediately."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Watch Parallel Sentences",
+          "detail": "Two true facts lifted from adjacent NCERT lines often lack mechanistic causality—check if R actually gives the mechanism."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix master assertion-reason in neet until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Never Assume Explanation",
+          "detail": "Require an explicit physiological, chemical, or physical mechanism connecting R into A before choosing Option A."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Classic Linguistic Traps Across Botany, Zoology & Chemistry",
+      "subheading": "Subtle single-word flips NTA examiners borrow from NCERT",
       "paragraphs": [
-        "Achieving a decisive breakthrough in master assertion-reason in neet requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Examiners love altering directionality and scope: replacing 'increases' with 'decreases,' switching 'smooth' with 'skeletal,' replacing 'diploid' with 'haploid,' or writing 'all chordates are vertebrates' instead of 'all vertebrates are chordates.' In Plant Physiology (remembering Transport in Plants and Mineral Nutrition are deleted from rationalized NCERT), watch light reaction versus dark reaction locations carefully.",
+        "In Chemistry A-R items, watch conditional limits such as temperature, aqueous versus gaseous phases, or inert-pair exceptions inside p-Block and Coordination Compounds. Underline the subject noun and the limiting condition together before deciding whether a sentence passes true."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Verify Numbers and Prefixes",
+          "detail": "Check prefixes like 'exo-/endo-,' 'hypo-/hyper-,' 'primary/secondary,' and ATP/NADPH stoichiometry digit by digit."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Test With One Exception",
+          "detail": "If you recall even one counterexample—like mammals without nuclei in mature RBCs—reject any universal 'all' claim."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Turning NCERT Reading Into Daily Statement Drills",
+      "subheading": "Practice method that removes guessing inside 180 minutes",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to master assertion-reason in neet, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "During evening Biology revision, stop reading passively from left to right. Every time you hit words like 'because,' 'hence,' 'therefore,' 'however,' 'except,' or 'since,' draw a thin rectangular box around that connector. Those exact sentences supply a huge share of NTA's A-R prompts.",
+        "Once weekly, pull thirty mixed A-R and Statement-I/II past questions from recent exams, solve them under a twenty-minute timer, and write beside every error which trap fooled you: missed qualifier, false causality, or shaky fact. Within four weeks, reading speed and composure both rise noticeably."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Box Causal Connectors",
+          "detail": "A single boxed page takes ten minutes during review and surfaces every testable reason automatically."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Protect Exam Time",
+          "detail": "Flag twisted A-R questions after forty seconds and return calmly during your second Biology pass."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Master Assertion-Reason in NEET."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Master Assertion-Reason in NEET?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Master Assertion-Reason in NEET, and builds a personalized daily timetable."
+      "question": "If one statement is blatantly false in Assertion-Reason, should I still read the other?",
+      "answer": "Always read both carefully. A quick double-check confirms whether it is a 'True-False' pairing or a 'Both False' pairing, preventing careless five-mark slips."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Are Statement-I and Statement-II questions easier than classic Assertion-Reason?",
+      "answer": "Usually yes, because you only verify the individual truth of each sentence without debating whether one explains the other. Still, extreme qualifier words apply equally to both formats."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What if I recall an exception from a coaching module that NCERT ignores?",
+      "answer": "Prioritize exact rationalized NCERT wording for NEET UG. Outside coaching trivia occasionally contradicts simplified NCERT statements and causes students to falsely reject correct options."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "How much time should twenty Assertion-Reason items take in Biology?",
+      "answer": "Budget roughly twelve to fifteen minutes—slightly slower than one-line factual MCQs—because reading qualifiers carefully pays back far more marks than rushing."
     }
   ],
   "relatedLinks": [
@@ -301,7 +194,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

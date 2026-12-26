@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Coaching Batch Demotion Recovery Guide: How to Recover from Demotion Depression & Self-Study to Top Rank | Mentskool",
-  description: "Getting shifted from the Star batch to a regular batch hurts. Discover how dozens of IITians used batch demotion as fuel to self-study with personal mentor",
-  keywords: ["coaching batch demotion recovery guide allen pw aakash", "coaching batch demotion recovery guide allen pw aakash 2027", "allen aakash pw batch demotion recovery guide", "1 on 1 both mentorship call", "best both guidance platform", "both topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/allen-aakash-pw-batch-demotion-recovery-guide",
-  },
-  openGraph: {
-    title: "Coaching Batch Demotion Recovery Guide: How to Recover from Demotion Depression & Self-Study to Top Rank | Mentskool",
-    description: "Getting shifted from the Star batch to a regular batch hurts. Discover how dozens of IITians used batch demotion as fuel to self-study with personal mentor",
-    url: "https://mentskool.com/allen-aakash-pw-batch-demotion-recovery-guide",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Coaching Batch Demotion Recovery Guide",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "allen-aakash-pw-batch-demotion-recovery-guide",
-  "breadcrumbLabel": "Batch Demotion Recovery Guide",
-  "examFocus": "BOTH",
-  "metaTitle": "Coaching Batch Demotion Recovery Guide: How to Recover from Demotion Depression & Self-Study to Top Rank | Mentskool",
-  "metaDescription": "Getting shifted from the Star batch to a regular batch hurts. Discover how dozens of IITians used batch demotion as fuel to self-study with personal mentor",
+  "title": "Coaching Batch Demotion Recovery Guide",
+  "description": "Shifted out of a Star batch at Allen, Aakash, or PW? A calm six-week reset to rebuild confidence, master core syllabus, and bounce back strong.",
   "keywords": [
     "coaching batch demotion recovery guide allen pw aakash",
     "coaching batch demotion recovery guide allen pw aakash 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best both guidance platform",
     "both topper study strategy"
   ],
-  "badgeText": "Coaching Psychology \u2022 Rank Comeback",
+  "alternates": {
+    "canonical": "https://mentskool.com/allen-aakash-pw-batch-demotion-recovery-guide"
+  },
+  "openGraph": {
+    "title": "Coaching Batch Demotion Recovery Guide",
+    "description": "Shifted out of a Star batch at Allen, Aakash, or PW? A calm six-week reset to rebuild confidence, master core syllabus, and bounce back strong.",
+    "url": "https://mentskool.com/allen-aakash-pw-batch-demotion-recovery-guide",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Coaching Batch Demotion Recovery Guide: How to Recover from Demotion Depression & Self-Study to Top Rank"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "allen-aakash-pw-batch-demotion-recovery-guide",
+  "breadcrumbLabel": "Batch Demotion Recovery Guide",
+  "examFocus": "BOTH",
+  "metaTitle": "Coaching Batch Demotion Recovery Guide",
+  "metaDescription": "Shifted out of a Star batch at Allen, Aakash, or PW? A calm six-week reset to rebuild confidence, master core syllabus, and bounce back strong.",
+  "keywords": [
+    "coaching batch demotion recovery guide allen pw aakash",
+    "coaching batch demotion recovery guide allen pw aakash 2027",
+    "allen aakash pw batch demotion recovery guide",
+    "1 on 1 both mentorship call",
+    "best both guidance platform",
+    "both topper study strategy"
+  ],
+  "badgeText": "Coaching Psychology • Rank Comeback",
   "h1Prefix": "Coaching Batch Demotion Recovery Guide:",
   "h1Highlight": "How to Recover from Demotion Depression & Self-Study to Top Rank",
   "heroDescription": "Getting shifted from the Star batch to a regular batch hurts. Discover how dozens of IITians used batch demotion as fuel to self-study with personal mentorship and outrank the topper batch.",
   "serviceTitle": "1:1 Batch Demotion & Motivation Recovery Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified Verified IIT & AIIMS Rankers mentor.",
+  "serviceDescription": "Getting shifted from the Star batch to a regular batch hurts. Discover how dozens of IITians used batch demotion as fuel to self-study with personal mentorship and outrank the topper batch.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "Top 1% Percentile / GMC Seat",
-      "hint": "Top college admission bar"
+      "label": "Emotional Cooling Window",
+      "value": "72 hrs",
+      "hint": "Reset pride before drafting the comeback plan"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Weekly Audit Metric",
+      "value": "Accuracy %",
+      "hint": "Better signal than fluctuating batch tags"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "Verified IIT & AIIMS Rankers",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Top-Tier Reset Cycle",
+      "value": "6 weeks",
+      "hint": "Timeframe to stabilize test scores calmly"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Self-Study Share",
+      "value": "55–65%",
+      "hint": "Majority of progress happens outside lectures"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Coaching Batch Demotion Recovery Guide",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting coaching batch demotion recovery guide are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering coaching batch demotion recovery guide requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why a Batch Label Does Not Predict Your Final Rank",
+  "overviewIntro": "Moving from an accelerated batch to a regular room feels humiliating in front of friends and relatives. Yet official entrance exams—whether JEE Main's 75 compulsory questions or NEET's 180 compulsory MCQs—never ask which classroom tier printed your admit card.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated Verified IIT & AIIMS Rankers mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Coaching Batch Demotion Recovery Guide."
+      "title": "Roster Moves Reflect One Narrow Window",
+      "detail": "Reshuffling exams reward whoever happened to peak during a two-week sprint, not who understands fundamentals deepest."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Coaching Batch Demotion Recovery Guide is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Regular Batches Often Slow Down Helpfully",
+      "detail": "Accelerated rooms skip intermediate steps assuming prior familiarity; a calmer pace lets you cement weak prerequisites."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Shame Triggers Avoidance Loops",
+      "detail": "Hiding test papers or faking study hours worsens gaps far faster than the demotion itself ever could."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Independent Execution Beats Batch Prestige",
+      "detail": "Every cycle, students from mid-tier rooms surpass burnt-out top-batch peers simply by completing fewer resources thoroughly."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Coaching Batch Demotion Recovery Guide.",
-      "deliverables": [
-        "Itemized diagnostic report for Coaching Batch Demotion Recovery Guide",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Coaching Batch Demotion Recovery Guide without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE & NEET National Entrances.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified Verified IIT & AIIMS Rankers mentor."
-    },
-    {
-      "aspect": "Approach to Score Recovery",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Coaching Batch Demotion Recovery Guide."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Coaching Batch Demotion Recovery Guide: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Survive the First 72 Hours Without Quitting",
+      "subheading": "Separate bruised ego from academic reality",
       "paragraphs": [
-        "When students and parents face challenges surrounding coaching batch demotion recovery guide, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE & NEET National Entrances, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of time-management traps, syllabus backlogs, and mock score plateaus."
+        "The sharpest danger after a batch shift happens in the first three days, when disappointment convinces students to abandon routines, demand a sudden institute transfer, or hide behind marathon motivational videos. Give yourself one evening to feel frustrated, step away from test scorecards, and sleep properly.",
+        "On day two, pull out the reshuffling paper and inspect it like an engineer. Mark how many marks disappeared simply because you rushed unfamiliar questions or carried unrevised basics from two months earlier. Almost never is a demotion caused by an inability to learn; it almost always exposes an overstuffed timetable with no weekly consolidation day."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Ban Sudden Transfers",
+          "detail": "Switching coaching mid-cycle out of embarrassment usually doubles unfinished chapters and resets your support network."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix coaching batch demotion recovery guide until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Own the Paper Autopsy",
+          "detail": "Write one honest sentence per lost mark explaining whether it was timing, recall, or concept."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE & NEET National Entrances",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Turn Your New Regular Batch Into an Advantage",
+      "subheading": "Reclaim hours previously swallowed by hyper-competitive pace",
       "paragraphs": [
-        "Achieving a decisive breakthrough in coaching batch demotion recovery guide requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in PCM & PCB Core Disciplines, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Top batches frequently layer olympiad-grade sheets, extra evening quizzes, and rapid-fire doubt drills on top of standard coursework. In a regular batch, class assignments stay cleaner and closer to actual exam difficulty. Treat that breathing room as reclaimed gold rather than a demotion penalty.",
+        "Use the lighter homework load to eliminate pending backlogs chapter by chapter. Finish every standard level-1 exercise and NCERT exemplar problem completely before chasing rare multi-concept puzzles. Students who achieve 85% completion of core material routinely beat stressed peers who touch 30% of advanced handouts."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "One Core Source First",
+          "detail": "Finish primary class illustrations and PYQs cleanly before touching bonus challenge sheets."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Sunday Consolidation Slot",
+          "detail": "Protect three hours every Sunday to re-solve the twenty trickiest errors from the past fortnight."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Execute a Quiet Six-Week Performance Climb",
+      "subheading": "Track personal metrics nobody can take away",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to coaching batch demotion recovery guide, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Replace obsession over climbing back into the Star batch immediately with three controllable weekly numbers: hours of phone-free desk focus, percentage of assigned homework genuinely attempted without peeking at solutions, and negative marks cut per mock test.",
+        "By week three, ask one approachable faculty member—or an independent IIT/AIIMS mentor—to inspect your updated error notebook. By week six, test stability usually returns naturally, whether or not the institute announces another shuffle. Even if you stay in the regular room all year, strong independent habits put you squarely in charge of your actual exam morning."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Measure Negative Marks",
+          "detail": "Cutting ten careless -1 errors swings a JEE Main scorecard by 50 effective marks and shifts NEET ranks dramatically."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Quiet Consistency Over Drama",
+          "detail": "Tell fewer peers about comeback plans; let the next three consecutive mock graphs speak."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered JEE & NEET National Entrances and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Coaching Batch Demotion Recovery Guide."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Coaching Batch Demotion Recovery Guide?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Coaching Batch Demotion Recovery Guide, and builds a personalized daily timetable."
+      "question": "Do regular-batch teachers care less than Star-batch faculty?",
+      "answer": "Teaching styles vary across individual branches and educators rather than strictly by room label. Even when a regular teacher spends less time on extreme problems, standard exam concepts and doubt desks remain accessible—and you can always supplement tough chapters selectively with targeted mentor reviews."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I tell relatives or classmates about my batch shift?",
+      "answer": "Keep it simple and matter-of-fact with parents while ignoring gossip from peers. Energy spent justifying your classroom number to outsiders is energy stolen from sleep, problem solving, and honest revision."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including Verified IIT & AIIMS Rankers. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Can someone from a PW, Allen, or Aakash regular batch crack top ranks?",
+      "answer": "Yes—entrance exams blind-grade every paper without listing batch names. Regular-batch students who finish NCERT, standard modules, and past-year questions consistently outperform anxious top-batch peers carrying massive backlogs."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "When is it actually worth asking for a re-evaluation or re-test?",
+      "answer": "Wait until you have completed two clean mock cycles demonstrating steady accuracy improvements and zero pending core homework. Requesting a jump before fixing underlying habits only recreates the same overwhelm two weeks later."
     }
   ],
   "relatedLinks": [
@@ -289,7 +182,7 @@ const config: BookCallPageConfig = {
       "href": "/tools/jee-neet-backlog-clearance-calculator"
     },
     {
-      "label": "Free Strategy Call (\u20b90)",
+      "label": "Free Strategy Call (₹0)",
       "href": "/free-mentorship-session"
     },
     {
@@ -301,7 +194,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Score Stuck at 550 in NEET Mocks? The 100-Mark Breakthrough Blueprint to Reach 650+ for Government MBBS | Mentskool",
-  description: "550 is the most frustrating score plateau: you know 90% of syllabus, but silly errors and time panic keep you away from a government medical college seat. ",
-  keywords: ["score stuck at 550 in neet mocks gmc breakthrough", "score stuck at 550 in neet mocks gmc breakthrough 2027", "score stuck at 550 in neet mocks gmc breakthrough", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/score-stuck-at-550-in-neet-mocks-gmc-breakthrough",
+  "title": "Score Stuck at 550 in NEET Mocks? The 100-Mark Breakthrough",
+  "description": "550 is the most frustrating score plateau: you know 90% of syllabus, but silly errors and time panic keep you away from a government medical college seat.",
+  "keywords": [
+    "score stuck at 550 in neet mocks gmc breakthrough",
+    "score stuck at 550 in neet mocks gmc breakthrough 2027",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/score-stuck-at-550-in-neet-mocks-gmc-breakthrough"
   },
-  openGraph: {
-    title: "Score Stuck at 550 in NEET Mocks? The 100-Mark Breakthrough Blueprint to Reach 650+ for Government MBBS | Mentskool",
-    description: "550 is the most frustrating score plateau: you know 90% of syllabus, but silly errors and time panic keep you away from a government medical college seat. ",
-    url: "https://mentskool.com/score-stuck-at-550-in-neet-mocks-gmc-breakthrough",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Score Stuck at 550 in NEET Mocks? The 100-Mark Breakthrough",
+    "description": "550 is the most frustrating score plateau: you know 90% of syllabus, but silly errors and time panic keep you away from a government medical college seat.",
+    "url": "https://mentskool.com/score-stuck-at-550-in-neet-mocks-gmc-breakthrough",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Score Stuck at 550 in NEET Mocks",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Score Stuck at 550 in NEET Mocks? The 100-Mark Breakthrough Blueprint to Reach 650+ for Government MBBS"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "score-stuck-at-550-in-neet-mocks-gmc-breakthrough",
   "breadcrumbLabel": "Score Stuck at 550 in NEET",
   "examFocus": "NEET",
-  "metaTitle": "Score Stuck at 550 in NEET Mocks? The 100-Mark Breakthrough Blueprint to Reach 650+ for Government MBBS | Mentskool",
-  "metaDescription": "550 is the most frustrating score plateau: you know 90% of syllabus, but silly errors and time panic keep you away from a government medical college seat. ",
+  "metaTitle": "Score Stuck at 550 in NEET Mocks? The 100-Mark Breakthrough",
+  "metaDescription": "550 is the most frustrating score plateau: you know 90% of syllabus, but silly errors and time panic keep you away from a government medical college seat.",
   "keywords": [
     "score stuck at 550 in neet mocks gmc breakthrough",
     "score stuck at 550 in neet mocks gmc breakthrough 2027",
-    "score stuck at 550 in neet mocks gmc breakthrough",
     "1 on 1 neet mentorship call",
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "GMC Threshold \u2022 100-Mark Surge",
+  "badgeText": "GMC Threshold • 100-Mark Surge",
   "h1Prefix": "Score Stuck at 550 in NEET Mocks?",
   "h1Highlight": "The 100-Mark Breakthrough Blueprint to Reach 650+ for Government MBBS",
   "heroDescription": "550 is the most frustrating score plateau: you know 90% of syllabus, but silly errors and time panic keep you away from a government medical college seat. Learn how to plug the 100-mark leak.",
   "serviceTitle": "1:1 550 to 650+ Government MBBS Breakthrough Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "550 is the most frustrating score plateau: you know 90% of syllabus, but silly errors and time panic keep you away from a government medical college seat. Learn how to plug the 100-mark leak.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Target Zone",
+      "value": "650+",
+      "hint": "KGMU 2026 ~1,349–1,600+ AIQ"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Missing Gap",
+      "value": "~100 Marks",
+      "hint": "Often 20 fixable errors"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Mock Clock",
+      "value": "180 min",
+      "hint": "180 compulsory questions"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Biology Target",
+      "value": "340–355",
+      "hint": "Fast NCERT anchor"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Score Stuck at 550 in NEET Mocks",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting score stuck at 550 in neet mocks are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering score stuck at 550 in neet mocks requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Turning the Most Frustrating Score Plateau Into a +100 Mark Climb",
+  "overviewIntro": "Repeatedly hitting 550 hurts because you already cover most chapters—just leaking ~100 marks via NCERT wording traps, slow Physics pacing, and OMR slips. Pushing toward 650+ (KGMU closed ~1,349–1,600+ UR AIQ in 2026; state GMCs vary) means dissecting those 20–25 lost questions strictly on a 180-minute clock.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Score Stuck at 550 in NEET Mocks."
+      "title": "Do the −5 Mark Math",
+      "detail": "Every single wrong guess turned right recovers +5 marks—meaning just 20 flipped errors transform 550 straight into 650."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Score Stuck at 550 in NEET Mocks is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Stop Adding New Books",
+      "detail": "At 550, spreading across extra guides slows recall; deep revision of NCERT plus your error notebook wins far faster."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Respect 180 Minutes",
+      "detail": "Extended-clock habits fail today. Rehearse crisp 180-question compulsory pacing with zero bonus buffer."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Fix Sequencing First",
+      "detail": "Burning 65 minutes on Biology leaves Physics rushed—tightening Bio to 42–48 minutes immediately calms late-paper panics."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Score Stuck at 550 in NEET Mocks.",
-      "deliverables": [
-        "Itemized diagnostic report for Score Stuck at 550 in NEET Mocks",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Score Stuck at 550 in NEET Mocks without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Score Improvement",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Score Stuck at 550 in NEET Mocks."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Score Stuck at 550 in NEET Mocks: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Running a Forensic Audit on Your Last Three 550 Mocks",
+      "subheading": "Sorting every lost mark into four fixable buckets",
       "paragraphs": [
-        "When students and parents face challenges surrounding score stuck at 550 in neet mocks, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Spread your last three test papers across a desk and tally every blank and negative item into four honest columns: (A) True concept blank, (B) Misread modifier/diagram/unit, (C) Arithmetic or OMR slip, and (D) Wild 50-50 guess. Nearly every 550-scoring aspirant discovers 45 to 65 marks vanished inside buckets B, C, and D—errors requiring zero new chapters, purely disciplined habit repair.",
+        "Track those exact errors inside a dated mistake notebook sorted by trigger phrase ('forgot EXCEPT', 'left cm instead of m', 'mixed up pKa vs Kb'). Reading that thin 15-page notebook the evening before every mock rewires your attention faster than re-reading 800 textbook pages."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Ban Blind Guesses",
+          "detail": "Guess only when two options are cleanly eliminated on logic—cutting eight reckless −1 penalties protects momentum."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix score stuck at 550 in neet mocks until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Circle Question Traps",
+          "detail": "Physically box words like 'INCORRECT', 'NOT', and 'DECREASING' with your pencil before reading options."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Rescuing Biology & Chemistry Before Touching Hard Physics",
+      "subheading": "Where the quickest 60 reliable marks actually hide",
       "paragraphs": [
-        "Achieving a decisive breakthrough in score stuck at 550 in neet mocks requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "At 550, Biology frequently stalls around 285–305 instead of 340+. That missing 45 marks almost always lives in forgotten NCERT tables, plant/animal example lists, biotechnology enzymes, and tricky assertion-reason lines. Close your textbook after each paragraph and test active recall aloud instead of skimming familiar yellow highlights.",
+        "In Chemistry, lock Inorganic periodic trends, coordination naming, and Organic named-reagent conditions cleanly before obsessing over rare Physical Chemistry integrals. Banking rock-solid Bio + Chem by minute 100 frees a calm, unhurried 70+ minutes for Physics plus a clean 10-minute final bubble check."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "100-Minute Split",
+          "detail": "Aim to finish Biology (~45 min) and Chemistry (~45–50 min) smoothly before launching into Physics."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Physics High-Yield First",
+          "detail": "Secure Modern Physics, Semiconductors, Optics, Current Electricity, and Kinematics before wrestling dense rotational derivations."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Six-Week Breakthrough Sprint Ahead of Exam Day",
+      "subheading": "Rebuilding confidence steadily toward May 2, 2027 (tentative)",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to score stuck at 550 in neet mocks, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Run two realistic 180-minute full mocks weekly timed identically to official afternoon NEET hours (check schedule notices on neet.nta.nic.in). Spend the following morning exclusively dissecting errors, re-solving missed Physics numericals completely fresh, and reviewing underlined NCERT margins tied to every Biology miss.",
+        "Resist changing study plans wildly after a single bad test—track a three-mock rolling average instead. Consistent +15 to +20 mark jumps per fortnight compound quietly into GMC territory without last-minute panic."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Bubble in Blocks",
+          "detail": "Fill OMR bubbles cleanly after each subject (or every 15 questions) to eliminate last-minute line shifts."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Trust Rolling Trends",
+          "detail": "Judge progress across three consecutive mocks rather than spiraling over one unusually tough paper."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Score Stuck at 550 in NEET Mocks."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Score Stuck at 550 in NEET Mocks?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Score Stuck at 550 in NEET Mocks, and builds a personalized daily timetable."
+      "question": "Should I skip Physics completely when stuck at 550?",
+      "answer": "Never—even with 350 in Biology and 160 in Chemistry, skipping Physics traps you far short of GMC cutoffs. Target 120–140+ in clean, formula-anchored high-yield Physics chapters first."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Why does my coaching test score drop sharply on unfamiliar assertion-reason questions?",
+      "answer": "Because passive highlighting rewards word recognition rather than logical cause-effect verification. Practice writing out 'does statement 2 actually explain statement 1?' explicitly on every missed item."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Does 650+ promise a government MBBS seat in every state?",
+      "answer": "Cutoffs shift annually by state, seat expansion (NMC tracks ~1,36,939 total seats), and paper difficulty—in 2026 KGMU Lucknow AIQ closed near ~1,349–1,600+ (~650+), while many peripheral state GMCs opened noticeably lower."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "How many full mocks should I take during the final two months?",
+      "answer": "Quality analysis beats raw volume: two properly dissected 180-minute mocks per week (roughly 14–16 carefully analyzed tests) outperform taking daily mocks without fixing recurring mistakes."
     }
   ],
   "relatedLinks": [
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

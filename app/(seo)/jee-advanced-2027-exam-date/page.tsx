@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC3Extensions } from "@/lib/seo/extensions/batchC3";
 
 export const metadata: Metadata = {
-  title: "JEE Advanced 2027 Exam Date, Eligibility Criteria & Organizing IIT Schedule",
+  title: "JEE Advanced 2027 Exam Date, Eligibility Criteria ",
   description:
     "Complete schedule and eligibility guide for JEE Advanced 2027. Expected exam date (May 2027), Paper 1 & 2 timings, 75% board rule, 2-attempt limit, and 2-year preparation roadmap for IIT aspirants.",
-  keywords: [
-    "jee advanced 2027 exam date",
-    "jee advanced 2027 eligibility criteria",
-    "who will conduct jee advanced 2027",
-    "jee advanced 2027 age limit and attempts",
-    "75 percent criteria jee advanced 2027",
-    "jee advanced 2027 syllabus and pattern",
-    "jee advanced 2027 preparation plan",
-  ],
+  keywords: ["jee advanced 2027 exam date", "jee advanced 2027 eligibility criteria", "who will conduct jee advanced 2027", "jee advanced 2027 age limit and attempts", "75 percent criteria jee advanced 2027", "jee advanced 2027 syllabus and pattern", "jee advanced 2027 preparation plan"],
   alternates: {
     canonical: "https://mentskool.com/jee-advanced-2027-exam-date",
   },

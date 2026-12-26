@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Stop Overthinking & Negative Rumination in JEE/NEET: Overcome 'What If I Don't Clear?' Loops and Reclaim Focus | Mentskool",
-  description: "Overthinking consumes 30% of an aspirant's mental energy. Learn cognitive defusion drills, daily worry journaling, and practical mindfulness to maintain ca",
-  keywords: ["how to stop overthinking exam anxiety jee neet", "how to stop overthinking exam anxiety jee neet 2027", "how to stop overthinking and exam anxiety jee neet", "1 on 1 both mentorship call", "best both guidance platform", "both topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-stop-overthinking-and-exam-anxiety-jee-neet",
-  },
-  openGraph: {
-    title: "How to Stop Overthinking & Negative Rumination in JEE/NEET: Overcome 'What If I Don't Clear?' Loops and Reclaim Focus | Mentskool",
-    description: "Overthinking consumes 30% of an aspirant's mental energy. Learn cognitive defusion drills, daily worry journaling, and practical mindfulness to maintain ca",
-    url: "https://mentskool.com/how-to-stop-overthinking-and-exam-anxiety-jee-neet",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Stop Overthinking & Exam Anxiety",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "how-to-stop-overthinking-and-exam-anxiety-jee-neet",
-  "breadcrumbLabel": "Stop Overthinking & Exam Anxiety",
-  "examFocus": "BOTH",
-  "metaTitle": "How to Stop Overthinking & Negative Rumination in JEE/NEET: Overcome 'What If I Don't Clear?' Loops and Reclaim Focus | Mentskool",
-  "metaDescription": "Overthinking consumes 30% of an aspirant's mental energy. Learn cognitive defusion drills, daily worry journaling, and practical mindfulness to maintain ca",
+  "title": "How to Stop Overthinking & Negative Rumination in JEE/NEET",
+  "description": "Quiet 'what if I fail?' overthinking loops during JEE & NEET prep using scheduled worry-journaling, grounding resets, and cognitive defusion drills.",
   "keywords": [
     "how to stop overthinking exam anxiety jee neet",
     "how to stop overthinking exam anxiety jee neet 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best both guidance platform",
     "both topper study strategy"
   ],
-  "badgeText": "Mental Calm \u2022 Cognitive Defusion",
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-stop-overthinking-and-exam-anxiety-jee-neet"
+  },
+  "openGraph": {
+    "title": "How to Stop Overthinking & Negative Rumination in JEE/NEET",
+    "description": "Quiet 'what if I fail?' overthinking loops during JEE & NEET prep using scheduled worry-journaling, grounding resets, and cognitive defusion drills.",
+    "url": "https://mentskool.com/how-to-stop-overthinking-and-exam-anxiety-jee-neet",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Stop Overthinking & Negative Rumination in JEE/NEET: Overcome 'What If I Don't Clear?' Loops and Reclaim Focus"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "how-to-stop-overthinking-and-exam-anxiety-jee-neet",
+  "breadcrumbLabel": "Stop Overthinking & Exam Anxiety",
+  "examFocus": "BOTH",
+  "metaTitle": "How to Stop Overthinking & Negative Rumination in JEE/NEET",
+  "metaDescription": "Quiet 'what if I fail?' overthinking loops during JEE & NEET prep using scheduled worry-journaling, grounding resets, and cognitive defusion drills.",
+  "keywords": [
+    "how to stop overthinking exam anxiety jee neet",
+    "how to stop overthinking exam anxiety jee neet 2027",
+    "how to stop overthinking and exam anxiety jee neet",
+    "1 on 1 both mentorship call",
+    "best both guidance platform",
+    "both topper study strategy"
+  ],
+  "badgeText": "Mental Calm • Cognitive Defusion",
   "h1Prefix": "How to Stop Overthinking & Negative Rumination in JEE/NEET:",
   "h1Highlight": "Overcome 'What If I Don't Clear?' Loops and Reclaim Focus",
   "heroDescription": "Overthinking consumes 30% of an aspirant's mental energy. Learn cognitive defusion drills, daily worry journaling, and practical mindfulness to maintain calm under pressure.",
   "serviceTitle": "1:1 Mindset & Anxiety Elimination Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified Verified IIT & AIIMS Rankers mentor.",
+  "serviceDescription": "Overthinking consumes 30% of an aspirant's mental energy. Learn cognitive defusion drills, daily worry journaling, and practical mindfulness to maintain calm under pressure.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "Top 1% Percentile / GMC Seat",
-      "hint": "Top college admission bar"
+      "label": "Worry Slot",
+      "value": "15 Min/Day",
+      "hint": "Contain spiraling thoughts cleanly"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Grounding Reset",
+      "value": "5-4-3-2-1",
+      "hint": "Fast sensory interrupt in 90 sec"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "Verified IIT & AIIMS Rankers",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Energy Reclaimed",
+      "value": "1–2 Hrs/Day",
+      "hint": "Saved from silent rumination loops"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Support Principle",
+      "value": "Talk Early",
+      "hint": "Trusted adult, parent, or counselor"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Stop Overthinking & Exam Anxiety",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting stop overthinking & exam anxiety are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering stop overthinking & exam anxiety requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Breaking 'What If I Don't Clear?' Loops Without Fighting Your Mind",
+  "overviewIntro": "Staring at a blank Physics page while your head rehearses awkward results-day conversations steals hours of quiet energy every week. Telling yourself 'stop worrying right now' usually backfires and makes the thought shout louder. Practical cognitive habits—writing worries down on a timer, labeling thoughts as noise, and shrinking attention back to the next concrete action—lower exam anxiety steadier than forced positivity.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated Verified IIT & AIIMS Rankers mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Stop Overthinking & Exam Anxiety."
+      "title": "Label Thoughts, Do Not Debate Them",
+      "detail": "Say softly 'My mind is running a fear story' instead of arguing mentally for 40 minutes about worst-case cutoffs."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Stop Overthinking & Exam Anxiety is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Contain Worry to One Window",
+      "detail": "Park future-outcome fears onto a notepad for a fixed 15-minute evening slot rather than letting them leak into every study block."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Anchor Through Physical Action",
+      "detail": "An anxious brain hates idle blank stares; switching to one small written task or a brisk 5-minute walk breaks paralysis fast."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Reach Out When Loops Persist",
+      "detail": "If anxiety disrupts sleep, breathing, or daily calm repeatedly, speaking with a trusted adult, parent, counselor, or healthcare professional helps greatly."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Stop Overthinking & Exam Anxiety.",
-      "deliverables": [
-        "Itemized diagnostic report for Stop Overthinking & Exam Anxiety",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Stop Overthinking & Exam Anxiety without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE & NEET National Entrances.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified Verified IIT & AIIMS Rankers mentor."
-    },
-    {
-      "aspect": "Approach to Self Study Guide",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Stop Overthinking & Exam Anxiety."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Stop Overthinking & Exam Anxiety: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Why Rumination Feels Like 'Problem Solving'—Even When It Drains You",
+      "subheading": "Spot the difference between planning and spinning in circles",
       "paragraphs": [
-        "When students and parents face challenges surrounding stop overthinking & exam anxiety, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE & NEET National Entrances, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of time-management traps, syllabus backlogs, and mock score plateaus."
+        "Genuine planning ends with a tiny concrete step you can execute in the next hour ('Revise Equilibrium formulas and solve 12 PYQs'). Overthinking feels strangely urgent yet never ends—looping endlessly between 'What if the paper is tough?' and 'What if I let my parents down?' for hours without opening a notebook.",
+        "A gentle test cuts through instantly: ask yourself, 'Will thinking about this for ten more minutes produce a new physical action I haven't written down yet?' If the answer is no, close the loop kindly and redirect hands to the desk, water glass, or balcony air."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Action vs Loop Test",
+          "detail": "If a thought gives zero concrete next step inside 60 seconds, label it rumination."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix stop overthinking & exam anxiety until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Skip Cutoff Calculators Late at Night",
+          "detail": "Late-evening rank doomscrolling reliably spikes cortisol and ruins memory sleep."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE & NEET National Entrances",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Three Practical Interrupts You Can Use Right at Your Desk",
+      "subheading": "Simple, zero-jargon resets that take under three minutes",
       "paragraphs": [
-        "Achieving a decisive breakthrough in stop overthinking & exam anxiety requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in PCM & PCB Core Disciplines, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "First — Scheduled Worry Dump: keep a thin scrap pad beside your register. Whenever a scary 'what if' barges in mid-equation, jot four words on the pad ('Result fear — 7 PM') and return calmly to the line you were solving. Most parked worries look surprisingly flat by 7 PM.",
+        "Second — 5-4-3-2-1 Sensory Anchor: name five objects you see around the room, four textures touching your skin, three faint sounds outside, two scents, and one calm slow exhale. Third — Box Writing: write the next tiny micro-goal ('Read Q14 and draw its free-body diagram') so your attention grabs concrete ink instead of vague futures."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Defuse Catastrophic Words",
+          "detail": "Swap 'I am ruined if I miss May' with 'It would disappoint me, and I still have real options.'"
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Cut Excess Stimulants",
+          "detail": "Stacking extra cups of coffee or energy drinks mimics racing panic inside the body."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Building Calm Sleep and Knowing When to Ask for Real Help",
+      "subheading": "A rested nervous system handles exam pressure far more gently",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to stop overthinking & exam anxiety, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Overthinking always hits hardest in the dark between 11 PM and 1 AM. Build a quiet 20-minute wind-down: screens off, warm face wash, write tomorrow's top three simple tasks on a sticky note so your brain stops guarding them overnight, and keep lights low. Regular daylight walks also drain jittery restlessness naturally.",
+        "Remember that occasional exam nerves are completely human. Yet if racing dread, persistent insomnia, panic-like tightness, or overwhelming sadness lingers across weeks or makes studying feel unbearable, please speak openly with a parent, trusted adult, school counselor, or qualified healthcare professional. Asking for caring professional support protects your health and future far better than struggling silently alone."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Offload Tomorrow's List",
+          "detail": "Brain-dumping three tasks before bed keeps racing checklists out of your pillow."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Never Fight Heavy Anxiety Alone",
+          "detail": "Honest help from a trusted adult or professional is a practical, healthy step."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered JEE & NEET National Entrances and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Stop Overthinking & Exam Anxiety."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Stop Overthinking & Exam Anxiety?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Stop Overthinking & Exam Anxiety, and builds a personalized daily timetable."
+      "question": "Why does my mind suddenly blank out or overthink during timed mock tests?",
+      "answer": "Performance stakes hijack working memory temporarily. Dropping your shoulders, placing your pencil down for 15 seconds, taking three slow long exhales, and tackling the single easiest familiar question restores calm access immediately."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Does meditation really help competitive exam aspirants, or does it waste time?",
+      "answer": "You don't need an hour-long retreat—just 5 to 8 quiet minutes tracking ordinary breathing before your morning block sharpens attention control noticeably over three weeks."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including Verified IIT & AIIMS Rankers. Every mentor's scorecard and college identity are verified by our team."
+      "question": "How do I stop worrying about what relatives will say on result day?",
+      "answer": "Notice you cannot script relatives' reactions anyway. Gently remind yourself you are preparing for your own curiosity and career—not to satisfy casual neighborhood commentary."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "When is exam anxiety serious enough to talk to a counselor or doctor?",
+      "answer": "Whenever worry feels overwhelming, triggers frequent physical distress, wrecks sleep or appetite repeatedly, or keeps you stuck day after day. Speaking with a trusted adult, counselor, or healthcare professional is strongly worthwhile."
     }
   ],
   "relatedLinks": [
@@ -289,7 +182,7 @@ const config: BookCallPageConfig = {
       "href": "/tools/jee-neet-backlog-clearance-calculator"
     },
     {
-      "label": "Free Strategy Call (\u20b90)",
+      "label": "Free Strategy Call (₹0)",
       "href": "/free-mentorship-session"
     },
     {
@@ -301,7 +194,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

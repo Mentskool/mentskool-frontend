@@ -26,17 +26,10 @@ import { batchB1Extensions } from "@/lib/seo/extensions/batchB1";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "JEE Accountability Mentor — Stop Procrastination & Build Daily Study Discipline",
+  title: "JEE Accountability Mentor",
   description:
     "Struggling with phone addiction, inconsistency, and procrastination in JEE prep? Partner with an IITian accountability mentor. Daily problem quotas, 94% verified efficiency dashboard, and weekly 1:1 strategy check-ins.",
-  keywords: [
-    "JEE accountability mentor",
-    "study accountability partner for JEE",
-    "stop procrastination in JEE prep",
-    "daily study discipline for IIT JEE",
-    "JEE habit tracking mentor",
-    "best accountability coach for JEE Advanced",
-  ],
+  keywords: ["JEE accountability mentor", "study accountability partner for JEE", "stop procrastination in JEE prep", "daily study discipline for IIT JEE", "JEE habit tracking mentor", "best accountability coach for JEE Advanced"],
   alternates: {
     canonical: "https://mentskool.com/jee-accountability-mentor",
   },

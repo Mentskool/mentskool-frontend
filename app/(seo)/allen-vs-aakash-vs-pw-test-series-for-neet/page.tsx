@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Allen vs Aakash vs PW Test Series for NEET: The Honest Audit | Mentskool",
-  description: "Detailed comparison of Allen Leader/Major, Aakash AIATS, and PhysicsWallah test series for NEET. NCERT alignment, peer percentile reliability, and error analysis.",
-  keywords: ["allen vs aakash vs pw test series for neet", "best test series for neet 2026", "is aakash aiats harder than real neet", "allen leader test series review neet", "physics wallah test series vs allen", "which mock test to buy for neet preparation"],
-  alternates: {
-    canonical: "https://mentskool.com/allen-vs-aakash-vs-pw-test-series-for-neet",
+  "title": "Allen vs Aakash vs PW Test Series for NEET: The Honest Audit",
+  "description": "Detailed comparison of Allen Leader/Major, Aakash AIATS, and PhysicsWallah test series for NEET. NCERT alignment, peer percentile reliability, and error analysis.",
+  "keywords": [
+    "allen vs aakash vs pw test series for neet",
+    "best test series for neet 2026",
+    "is aakash aiats harder than real neet",
+    "allen leader test series review neet",
+    "physics wallah test series vs allen",
+    "which mock test to buy for neet preparation"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/allen-vs-aakash-vs-pw-test-series-for-neet"
   },
-  openGraph: {
-    title: "Allen vs Aakash vs PW Test Series for NEET: The Honest Audit | Mentskool",
-    description: "Detailed comparison of Allen Leader/Major, Aakash AIATS, and PhysicsWallah test series for NEET. NCERT alignment, peer percentile reliability, and error analysis.",
-    url: "https://mentskool.com/allen-vs-aakash-vs-pw-test-series-for-neet",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Allen vs Aakash vs PW Test Series for NEET: The Honest Audit",
+    "description": "Detailed comparison of Allen Leader/Major, Aakash AIATS, and PhysicsWallah test series for NEET. NCERT alignment, peer percentile reliability, and error analysis.",
+    "url": "https://mentskool.com/allen-vs-aakash-vs-pw-test-series-for-neet",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Honest NEET Test Series Audit",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Allen vs Aakash vs PW: The Honest NEET Test Series Audit"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "allen-vs-aakash-vs-pw-test-series-for-neet",
   "breadcrumbLabel": "NEET Test Series Comparison",
   "examFocus": "NEET",
-  "metaTitle": "Allen vs Aakash vs PW Test Series for NEET: The Honest Audit | Mentskool",
+  "metaTitle": "Allen vs Aakash vs PW Test Series for NEET: The Honest Audit",
   "metaDescription": "Detailed comparison of Allen Leader/Major, Aakash AIATS, and PhysicsWallah test series for NEET. NCERT alignment, peer percentile reliability, and error analysis.",
   "keywords": [
     "allen vs aakash vs pw test series for neet",
@@ -211,7 +218,7 @@ const config: BookCallPageConfig = {
       "subheading": "How to extract 100% of the learning value from every completed test paper",
       "paragraphs": [
         "A student who writes 40 mock tests without analyzing them will achieve the exact same score in test 40 as in test 1. Writing a test merely identifies where your weaknesses lie; the actual learning occurs during the post-mortem.",
-        "For every 3-hour-20-minute test you write, allocate a mandatory 2.5 to 3 hours for analysis. Categorize every wrong answer into: (A) Conceptual Gap (did not know the concept), (B) Calculation / Read Slip (knew the concept, made a careless mistake), or (C) Selection Error (picked a high-risk trap question). Solve all unattempted and incorrect questions on paper without looking at the solutions. This turns every lost mark into a permanent defensive shield."
+        "For every 3-hour (180-minute) test you write, allocate a mandatory 2.5 to 3 hours for analysis. Categorize every wrong answer into: (A) Conceptual Gap (did not know the concept), (B) Calculation / Read Slip (knew the concept, made a careless mistake), or (C) Selection Error (picked a high-risk trap question). Solve all unattempted and incorrect questions on paper without looking at the solutions. This turns every lost mark into a permanent defensive shield."
       ],
       "keyTakeaways": [
         {

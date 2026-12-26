@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-electrochemistry-numerical-shortcuts",
   "breadcrumbLabel": "Electrochemistry Numerical Shortcuts",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Electrochemistry Numerical Shortcuts: Nernst, Conductance & Faraday Laws",
+  "metaTitle": "JEE Main Electrochemistry Numerical Shortcuts",
   "metaDescription": "Solve JEE Main Electrochemistry numericals in half the time. Master 0.0591/n Nernst shortcuts, Latimer E° reduction addition, Kohlrausch law, and Faraday equivalent weights.",
   "keywords": [
     "JEE Main electrochemistry numerical shortcuts",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "Faraday electrolysis numericals"
   ],
   "h1": "Electrochemistry Numericals: Nernst, Latimer & Conductance Shortcuts",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "Electrochemistry is one of the highest-yielding Physical Chemistry chapters in JEE Main, frequently appearing in the Numerical Value section where decimal precision determines whether you score +4 or 0. Master the 0.0591 ≈ 0.06 approximation traps, ΔG° additive Latimer potentials, Kohlrausch's ion-mobility equations, and 1-line Faraday equivalents.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Electrochemistry Numerical Shortcuts",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Day 1 (Galvanic & Latimer)",
-            "Cell Notation, E°_cell & ΔG° Addition",
-            "Master anode-cathode IUPAC notation, E°_cell = E°_red(cathode) - E°_red(anode), and Latimer half-cell combinations.",
-            "Memorize E° = E°_cathode - E°_anode; Solve 15 Latimer n₃E₃° = n₁E₁° + n₂E₂° Qs; Master ΔG° = -nFE°_cell = -RT ln K; Verify spontaneity (E_cell > 0)"
-          ],
-          [
-            "Day 2 (Nernst & pH)",
-            "Nernst Equation, K_sp & Concentration Cells",
-            "Master log Q reaction quotients (ignoring pure solids/liquids), pH-coupled electrodes, and solubility product (K_sp) cells.",
-            "Solve 20 Nernst numerical PYQs; Master E_H+/H2 = -0.0591 pH shortcut; Compute K_sp from Ag|AgCl|Cl⁻ electrodes; Practice log 2, 3, 5, 7 mental arithmetic"
-          ],
-          [
-            "Day 3 (Conductance)",
-            "κ, Λ_m, Cell Constant & Kohlrausch Law",
-            "Master unit conversions between S cm⁻¹ and S m⁻¹ (1000/M vs 1/(1000M) trap!), Debye-Huckel plots, and weak acid K_a.",
-            "Lock Λ_m = κ × 1000 / M (in S cm² mol⁻¹); Master cell constant G* = R × κ; Solve 15 Kohlrausch K_a numericals; Analyze dilution curves (strong vs weak)"
-          ],
-          [
-            "Day 4 (Faraday & Batteries)",
-            "Electrolysis Products, Faraday & Fuel Cells",
-            "Master preferential discharge (aqueous vs molten NaCl, CuSO₄), H₂-O₂ fuel cell efficiency, and 2020–2026 PYQs.",
-            "Predict electrolysis products (Pt vs Cu); Solve 15 series-cell Faraday numericals; Review Lead Storage & Fuel Cell reactions; Complete timed 20-PYQ sprint"
-          ]
-        ]
       }
     },
     {

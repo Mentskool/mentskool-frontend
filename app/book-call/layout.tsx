@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 Video Mentorship Call | IIT & AIIMS Rankers | Mentskool",
+  title: "Book 1:1 Video Mentorship Call | IIT & AIIMS Rankers",
   description:
     "Schedule a direct 1-on-1 video call on Google Meet with top rankers from IIT Bombay, Delhi, AIIMS New Delhi. Get personalized exam strategy and mock test reviews.",
   alternates: {

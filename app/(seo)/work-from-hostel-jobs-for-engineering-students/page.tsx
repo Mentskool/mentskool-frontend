@@ -6,21 +6,15 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Work-From-Hostel Jobs for Engineering Students (High Pay, Flexible) | Mentskool",
+  title: "Work-From-Hostel Jobs for Engineering Students (High Pay",
   description:
     "Best work-from-hostel online jobs for B.Tech students at IITs, NITs, IIITs & top engineering colleges. Earn ₹12,000–₹40,000/month mentoring JEE aspirants in spare hours.",
-  keywords: [
-    "work from hostel jobs for engineering students",
-    "work from college online jobs India",
-    "hostel side income for BTech students",
-    "online jobs for engineering rankers",
-    "remote mentoring jobs from hostel",
-  ],
+  keywords: ["work from hostel jobs for engineering students", "work from college online jobs India", "hostel side income for BTech students", "online jobs for engineering rankers", "remote mentoring jobs from hostel"],
   alternates: {
     canonical: "https://mentskool.com/work-from-hostel-jobs-for-engineering-students",
   },
   openGraph: {
-    title: "Work-From-Hostel Jobs for Engineering Students | Mentskool",
+    title: "Work-From-Hostel Jobs for Engineering Students",
     description:
       "All you need is a laptop, hostel Wi-Fi, and your verified JEE rank to build steady monthly income from your room.",
     url: "https://mentskool.com/work-from-hostel-jobs-for-engineering-students",

@@ -6,281 +6,176 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Mock Test Mentorship Program: Rough-Sheet Inspections, Question Triage & Speed Optimization | Mentskool",
-  description: "Mentors review your actual scratch paper to see why your integration stalled or where unit conversions caused -1 marks. Master the 3-round question selecti",
-  keywords: ["jee mock test mentorship program", "jee mock test mentorship program 2027", "jee mock test mentorship program", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-mock-test-mentorship-program",
+  "title": "JEE Mock Test Mentorship Program",
+  "description": "Mentors review your actual scratch paper to see why your integration stalled or where unit conversions caused -1 marks.",
+  "keywords": [
+    "jee mock test mentorship program",
+    "jee mock test mentorship program 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-mock-test-mentorship-program"
   },
-  openGraph: {
-    title: "JEE Mock Test Mentorship Program: Rough-Sheet Inspections, Question Triage & Speed Optimization | Mentskool",
-    description: "Mentors review your actual scratch paper to see why your integration stalled or where unit conversions caused -1 marks. Master the 3-round question selecti",
-    url: "https://mentskool.com/jee-mock-test-mentorship-program",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Mock Test Mentorship Program",
+    "description": "Mentors review your actual scratch paper to see why your integration stalled or where unit conversions caused -1 marks.",
+    "url": "https://mentskool.com/jee-mock-test-mentorship-program",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "JEE Mock Test Mentorship Program",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Mock Test Mentorship Program: Rough-Sheet Inspections, Question Triage & Speed Optimization"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-mock-test-mentorship-program",
   "breadcrumbLabel": "JEE Mock Test Mentorship",
   "examFocus": "JEE",
-  "metaTitle": "JEE Mock Test Mentorship Program: Rough-Sheet Inspections, Question Triage & Speed Optimization | Mentskool",
-  "metaDescription": "Mentors review your actual scratch paper to see why your integration stalled or where unit conversions caused -1 marks. Master the 3-round question selecti",
+  "metaTitle": "JEE Mock Test Mentorship Program",
+  "metaDescription": "Mentors review your actual scratch paper to see why your integration stalled or where unit conversions caused -1 marks.",
   "keywords": [
     "jee mock test mentorship program",
     "jee mock test mentorship program 2027",
-    "jee mock test mentorship program",
     "1 on 1 jee mentorship call",
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Exam Hall Pacing \u2022 3-Hour Simulation",
+  "badgeText": "Exam Hall Pacing • 3-Hour Simulation",
   "h1Prefix": "JEE Mock Test Mentorship Program:",
   "h1Highlight": "Rough-Sheet Inspections, Question Triage & Speed Optimization",
   "heroDescription": "Mentors review your actual scratch paper to see why your integration stalled or where unit conversions caused -1 marks. Master the 3-round question selection strategy for 99 percentile.",
   "serviceTitle": "1:1 JEE Mock Test Strategy & Error Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Mentors review your actual scratch paper to see why your integration stalled or where unit conversions caused -1 marks. Master the 3-round question selection strategy for 99 percentile.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Core Artifact",
+      "value": "Rough Sheet",
+      "hint": "Actual scribble-pad inspection"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Triage Method",
+      "value": "3 Rounds",
+      "hint": "Easy -> Standard -> Tough"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Paper Length",
+      "value": "180 min",
+      "hint": "75 compulsory Qs, 300 marks"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Abandon Timer",
+      "value": "2 Min",
+      "hint": "Cuts stubborn ego traps"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Mock Test Mentorship Program",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting jee mock test mentorship program are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering jee mock test mentorship program requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Turning Raw CBT Scores Into Forensic Rough-Sheet Diagnostics",
+  "overviewIntro": "A raw 148/300 score hides exactly how to gain forty marks. Real leaks sit on your scribble pad: dropped minus signs, messy algebra detours, nine-minute ego stalls, and untouched easy items waiting at Question 23.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in JEE Mock Test Mentorship Program."
+      "title": "Line-by-Line Scratch Reviews",
+      "detail": "Share clear phone photos of your exam rough sheets so mentors spot exact hesitation points and algebra detours."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in JEE Mock Test Mentorship Program is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Strict 3-Round Sequencing",
+      "detail": "Lock predictable Chemistry and formula Physics points first before committing heavy minutes to multi-step Maths."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Quantified Escape Rule",
+      "detail": "Use a calm 120-second stall trigger to flag bulky calculations and preserve time for tail-end sitters."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Free CSV Tracking Ready",
+      "detail": "Log every wrong question directly inside our downloadable error and mock-analysis spreadsheet templates."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in JEE Mock Test Mentorship Program.",
-      "deliverables": [
-        "Itemized diagnostic report for JEE Mock Test Mentorship Program",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in JEE Mock Test Mentorship Program without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Mock Test Strategy",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in JEE Mock Test Mentorship Program."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Mock Test Mentorship Program: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Why Photographing Your Rough Sheet Exposes Hidden Mark Leaks",
+      "subheading": "What percentile dashboards and coaching bar charts completely miss",
       "paragraphs": [
-        "When students and parents face challenges surrounding jee mock test mentorship program, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Portal pie charts say 'slow in Calculus' without naming the trigger. Reading your physical scribble sheet catches cramped exponents flipping signs, double-computed molar masses, and brute-force determinants instead of boundary checks.",
+        "Mentors mandate folded scratch grids—one numbered box per question—cutting sign-flip accidents and speeding final-pass verification."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Boxed Scribble Habit",
+          "detail": "Dividing blank rough pages into neat quadrants prevents copying an intermediate number from the neighboring problem."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix jee mock test mentorship program until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Unit & Sign Audit",
+          "detail": "Mentors track whether lost marks came from concept blanks or rushed centimeter-to-meter conversions."
         },
         {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Draft Speed Benchmarks",
+          "detail": "Spotting redundant derivation steps trims ten to fifteen wasted minutes across Physics alone."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Mastering Three-Round CBT Triage Under the 180-Minute Clock",
+      "subheading": "Ensuring every easy question across all 75 items gets seen calmly",
       "paragraphs": [
-        "Achieving a decisive breakthrough in jee mock test mentorship program requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Every question in this 75-item PCM computer test carries full compulsory weight. Walking linearly from Q1 to Q75 lets three brutal early puzzles shake morale and bury easy closing marks.",
+        "Round 1 clears fast Chemistry and direct Physics in 55 minutes. Round 2 resolves familiar derivations over 80 minutes. Round 3 spends 45 minutes strictly on flagged long Maths integrals or tricky mechanics."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Protect Seen-Rate",
+          "detail": "Never finish a mock leaving the last five Mathematics questions unread because an early problem bruised your ego."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Flexible Subject Order",
+          "detail": "Your mentor tests Chemistry-first versus Physics-first sequences across three trials to confirm your personal peak order."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Using Error Templates to Turn Weekly Post-Mortems Into Permanent Fixes",
+      "subheading": "Categorizing every slip into a concrete seven-day corrective drill",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to jee mock test mentorship program, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Download the JEE Error Log and Mock Analysis CSV templates below right after testing. Sort every miss into five tags: Formula Blank, Concept Misread, Calculation Slip, Time Panic, or Wild Guess.",
+        "Each weekly review attacks solely the top two leaking tags—swapping vague worry for targeted drills like fifteen sign-sensitive Electrostatics sums."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Re-Solve Cold After 7 Days",
+          "detail": "Re-attempt every logged error blank-page a week later; memorizing the printed solution key fools your brain."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Shrink One Bucket Monthly",
+          "detail": "Watch Wild Guess and Calculation Slip totals collapse visibly on the spreadsheet trendline."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in JEE Mock Test Mentorship Program."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with JEE Mock Test Mentorship Program?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in JEE Mock Test Mentorship Program, and builds a personalized daily timetable."
+      "question": "How many full mocks should I log before adjusting my subject order?",
+      "answer": "Run at least two to three consecutive full simulations on one chosen order before changing anything. Switching strategies after a single tough paper mixes normal difficulty swings with actual pacing performance."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "I understand solutions immediately when looking at the answer key—why do I miss them live?",
+      "answer": "That signals passive familiarity rather than retrieval under pressure. In timed calls, mentors train you to state the triggering keyword inside a question stem—the exact phrase that signals conservation of angular momentum or L'Hôpital's rule—before peeking at formulas."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What should I do when a question looks completely solvable yet stalls at step four?",
+      "answer": "Give yourself a strict 90-second restart check. If a second clean approach does not appear immediately, mark it for review and move on. Revisiting the problem thirty minutes later with fresh eyes often exposes the missing algebraic twist instantly."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Do the free CSV templates work without Microsoft Excel?",
+      "answer": "Yes. Both the Error Log and Mock Analysis CSV downloads import directly into Google Sheets, LibreOffice Calc, or Apple Numbers with zero formatting lock-in."
     }
   ],
   "relatedLinks": [
@@ -301,8 +196,22 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "Download Free JEE Error Log Template (CSV)",
+      "url": "/downloads/jee-error-log-template.csv",
+      "note": "Opens directly in Excel or Google Sheets for 7-day mistake tracking.",
+      "download": true
+    },
+    {
+      "label": "Download Free JEE Mock Test Analysis Sheet (CSV)",
+      "url": "/downloads/jee-mock-test-analysis-template.csv",
+      "note": "Log subject-wise accuracy, silly errors, and weekly fix chapters.",
+      "download": true
     }
   ]
 };

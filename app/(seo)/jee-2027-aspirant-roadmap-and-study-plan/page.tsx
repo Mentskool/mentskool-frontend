@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE 2027 Master Roadmap & 2-Year Preparation Blueprint | Mentskool",
-  description: "The definitive 2-year JEE 2027 preparation roadmap for Class 11 & 12 aspirants. Learn how top IIT rankers balance coaching, self-study, backlogs, and mock tests.",
-  keywords: ["jee 2027 roadmap", "jee 2027 preparation strategy", "class 11 jee 2027 timetable", "how to prepare for jee 2027", "jee 2027 study plan", "iit jee 2 year preparation strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2027-aspirant-roadmap-and-study-plan",
+  "title": "JEE 2027 Master Roadmap & 2-Year Preparation Blueprint",
+  "description": "Updated JEE 2027 roadmap as of late Dec 2026: Session 1 (Jan 20-28), Session 2 (Apr 2-7), Advanced (May 23), plus the full multi-phase study plan.",
+  "keywords": [
+    "jee 2027 roadmap",
+    "jee 2027 preparation strategy",
+    "class 11 jee 2027 timetable",
+    "how to prepare for jee 2027",
+    "jee 2027 study plan",
+    "iit jee 2 year preparation strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2027-aspirant-roadmap-and-study-plan"
   },
-  openGraph: {
-    title: "JEE 2027 Master Roadmap & 2-Year Preparation Blueprint | Mentskool",
-    description: "The definitive 2-year JEE 2027 preparation roadmap for Class 11 & 12 aspirants. Learn how top IIT rankers balance coaching, self-study, backlogs, and mock tests.",
-    url: "https://mentskool.com/jee-2027-aspirant-roadmap-and-study-plan",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE 2027 Master Roadmap & 2-Year Preparation Blueprint",
+    "description": "Updated JEE 2027 roadmap as of late Dec 2026: Session 1 (Jan 20-28), Session 2 (Apr 2-7), Advanced (May 23), plus the full multi-phase study plan.",
+    "url": "https://mentskool.com/jee-2027-aspirant-roadmap-and-study-plan",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 2-Year Blueprint to AIR < 500",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE 2027 Strategic Roadmap: The 2-Year Blueprint to AIR < 500"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2027-aspirant-roadmap-and-study-plan",
   "breadcrumbLabel": "JEE 2027 Master Roadmap",
   "examFocus": "JEE",
-  "metaTitle": "JEE 2027 Master Roadmap & 2-Year Preparation Blueprint | Mentskool",
-  "metaDescription": "The definitive 2-year JEE 2027 preparation roadmap for Class 11 & 12 aspirants. Learn how top IIT rankers balance coaching, self-study, backlogs, and mock tests.",
+  "metaTitle": "JEE 2027 Master Roadmap & 2-Year Preparation Blueprint",
+  "metaDescription": "Updated JEE 2027 roadmap as of late Dec 2026: Session 1 (Jan 20-28), Session 2 (Apr 2-7), Advanced (May 23), plus the full multi-phase study plan.",
   "keywords": [
     "jee 2027 roadmap",
     "jee 2027 preparation strategy",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Book a 45-minute private strategy session with an IITian ranker to calibrate your Class 11 progress, audit your daily study blocks, and build a personalized month-by-month syllabus roadmap for JEE 2027.",
   "quickStats": [
     {
-      "label": "Syllabus Target",
-      "value": "Nov 2026",
-      "hint": "4 months prior to Main 1"
+      "label": "Session 1 Exam Dates",
+      "value": "Jan 20-28",
+      "hint": "2027; city slip Dec 30, card Jan 13"
     },
     {
-      "label": "Self-Study Ratio",
-      "value": "60 : 40",
-      "hint": "Problem solving over theory"
+      "label": "Session 2 Window",
+      "value": "Apr 2-7",
+      "hint": "2027; reg opens Jan 5 to Feb 3"
     },
     {
-      "label": "Target Mock Volume",
-      "value": "45+ Tests",
-      "hint": "Full & part syllabus"
+      "label": "JEE Advanced 2027",
+      "value": "May 23",
+      "hint": "Organizing institute: IIT Delhi"
     },
     {
-      "label": "Accuracy Goal",
-      "value": "88%+",
-      "hint": "In timed 3-hour tests"
+      "label": "Main Exam Structure",
+      "value": "75 Qs",
+      "hint": "20 MCQ + 5 comp. num/subj, 180m"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE 2027 Master Roadmap",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with jee 2027 master roadmap are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that complete 2-year preparation architecture from class 11 fundamentals to jee advanced rank mastery requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Connecting the Two-Year Blueprint to Late-December 2026 Reality",
+  "overviewIntro": "For current JEE 2027 candidates checking this blueprint in late December 2026, Session 1 registration closed on November 26 and exams arrive January 20–28, 2027. Below we map both the original multi-phase milestone architecture (useful for seeing where you stand or guiding Class 11 juniors) and the sharp execution timeline across Session 1, Session 2, and JEE Advanced 2027.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Kinematics & NLM stem from concept failure or calculation slips."
+      "title": "Compulsory Numericals Now",
+      "detail": "Every JEE Main paper carries 75 compulsory questions (20 MCQ + 5 numericals per subject) in 180 minutes for 300 marks with no 5-of-10 choice."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is balancing massive theoretical lecture volume with timed problem-solving consistency. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Key Official Dates Verified",
+      "detail": "Session 1 city slip releases Dec 30 and admit card Jan 13; Session 2 registration runs Jan 5–Feb 3 for April 2–7 exams."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Realistic Percentile Benchmarks",
+      "detail": "On moderate shifts, roughly 90–105 marks aligns near 90 percentile, 115–135 near 95, and 170–195+ near 99 percentile."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Syllabus Guardrails Active",
+      "detail": "Skip deleted units like Communication Systems, transistors, potentiometer, States of Matter, s-Block, Surface Chemistry, Polymers, and Metallurgy."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Kinematics & NLM and Mole Concept & Chemical Bonding.",
-      "deliverables": [
-        "Itemized diagnostic audit of JEE 2027 Master Roadmap",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Complete 2-year preparation architecture from Class 11 fundamentals to JEE Advanced rank mastery.",
-      "deliverables": [
-        "Mastery of core concepts in Kinematics & NLM and Mole Concept & Chemical Bonding",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to JEE 2027 Master Roadmap",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Kinematics & NLM and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE 2027 Master Roadmap: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "How the Classic Four-Phase JEE Architecture Compresses Now",
+      "subheading": "Bridging foundational Class 11–12 stages into your final five months",
       "paragraphs": [
-        "When students and parents confront challenges around jee 2027 master roadmap, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by balancing massive theoretical lecture volume with timed problem-solving consistency.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Kinematics & NLM, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Ideally, a two-year JEE roadmap spends Class 11 locking Mechanics, Mole/Thermodynamics, Quadratic/Coordinate foundations, spends mid-Class 12 finishing Electromagnetism, Optics, Organic synthesis, and Calculus, completes first-pass syllabus by October, and dedicates November through January to full CBT mocks. Whether you hit every milestone or carry partial gaps today, late December shifts priority sharply from adding new chapters to extracting maximum accuracy from what you already know.",
+        "Treat the next twenty-five days before January 20 as Phase 1 Lock-In: complete high-weightage active chapters, review NCERT Inorganic/Organic facts daily, and take alternate-day full-syllabus mocks inside official CBT slots. Immediately after Session 1 finishes, take two recovery days, apply for Session 2 (registration window January 5–February 3, 2027), and execute a clean February–March upgrade targeting remaining gaps before April 2–7."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Session 1 Is Safety Net",
+          "detail": "Aiming to maximize Session 1 reduces pressure and frees April–May for dedicated Advanced depth."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve jee 2027 master roadmap until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "No Deleted Chapter Drag",
+          "detail": "Drop Davisson-Germer, Hydrogen, Everyday Life, and Environmental Chemistry entirely from Main revisions."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Track Official Notices",
+          "detail": "Download city slips and admit cards exclusively from jeemain.nta.nic.in and verify Advanced updates at jeeadv.ac.in."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Subject Priority Matrix Across Session 1, Session 2, and Advanced",
+      "subheading": "Balance scoring velocity in Main with multi-concept depth for May 23",
       "paragraphs": [
-        "Achieving a decisive turnaround in jee 2027 master roadmap requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of complete 2-year preparation architecture from class 11 fundamentals to jee advanced rank mastery into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Mole Concept & Chemical Bonding, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "JEE Main rewards broad, error-free coverage across formula-driven Physics (Modern Physics, Electrostatics, Current Electricity, Optics, Kinematics/Laws), crisp NCERT-aligned Chemistry, and selective high-yield Maths (Vectors & 3D, Matrices/Determinants, Sequences, Definite Integration, Differential Equations). Attempting all 5 compulsory numericals calmly without sloppy rounding lifts totals dramatically because every question counts equally.",
+        "Between Session 2 and JEE Advanced 2027 (May 23, organized by IIT Delhi), pivot toward multi-concept synthesis, non-standard derivations, integer-type precision, and paragraph comprehension. Reference the 2026 Advanced qualifying cutoffs out of 360 for grounding: CRL 92, OBC-NCL/EWS 82, and SC/ST/PwD 46—remembering that securing competitive IIT branches requires pushing well past baseline qualification through disciplined mock stamina."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Maths Realism",
+          "detail": "Solving 10–13 clean, verified Maths problems per Main paper often anchors 99-percentile composites alongside strong Chem/Physics."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Chemistry Time Dividend",
+          "detail": "Closing Chemistry in 35–42 minutes buys indispensable calculation headroom for Physics and Maths."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Advanced Pivot Window",
+          "detail": "Use mid-April through May 20 exclusively on past Advanced papers and dual-shift paper endurance."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Execution Habits That Separate Steady Rank Climbers",
+      "subheading": "Daily architecture beats ambitious yet broken spreadsheets",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in jee 2027 master roadmap, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Kinematics & NLM,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Top performers run lean systems: one concise mistake notebook per subject, fixed sleep hours aligned to morning test slots, and ruthless post-mock surgery. Whenever a mock score dips, classify every lost mark as Conceptual Gap, Formula Slip, Misread Prompt, or Time Trap instead of blaming difficulty. Fix two specific recurring patterns before sitting the next paper.",
+        "If you also have Class 12 CBSE or state boards overlapping between February and March, blend NCERT derivations and descriptive board answers straight into your JEE revision block rather than treating boards as a separate interruption. Steady execution across five disciplined months consistently outperforms frantic bursts driven by social-media countdown panic."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Zero Passive Rereading",
+          "detail": "Convert every revision slot into timed active recall or fresh PYQ execution."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Board-JEE Synergy",
+          "detail": "Master NCERT Physics derivations and Organic named reactions once for both board marks and JEE accuracy."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Protect Exam Composure",
+          "detail": "Schedule light tapered days directly before Jan 20, Apr 2, and May 23 to arrive mentally fresh."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding jee 2027 master roadmap for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in JEE 2027 Master Roadmap?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is it too late on December 26, 2026 to start pushing for a strong JEE 2027 score?",
+      "answer": "You have roughly 25 days to Session 1 (Jan 20–28) and over three months to Session 2 (Apr 2–7, 2027). Complete perfection of the whole syllabus isn't realistic in 25 days, yet focusing on high-yield chapters, NCERT Chemistry, and clean mock execution can lift scores significantly—then Session 2 gives a full second runway."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "What are the verified dates for JEE Main 2027 Session 2 registration?",
+      "answer": "Session 2 registration is scheduled from January 5 to February 3, 2027, ahead of the April 2–7, 2027 exam window. Confirm any schedule updates strictly on jeemain.nta.nic.in."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "What marks roughly correspond to 95 and 99 percentile in JEE Main?",
+      "answer": "On moderate-difficulty shifts, roughly 90–105 marks sits near 90 percentile, 115–135 near 95 percentile, and 170–195+ near 99 percentile out of 300. Exact cutoffs shift per session depending on relative paper difficulty and normalization."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Who is conducting JEE Advanced 2027 and when is the exam?",
+      "answer": "IIT Delhi is organizing JEE Advanced 2027, scheduled for May 23, 2027. Always verify eligibility, registration windows, and brochures directly at jeeadv.ac.in."
     }
   ],
   "relatedLinks": [

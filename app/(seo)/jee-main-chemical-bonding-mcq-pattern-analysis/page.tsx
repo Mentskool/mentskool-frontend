@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-chemical-bonding-mcq-pattern-analysis",
   "breadcrumbLabel": "Chemical Bonding Pattern Analysis",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Chemical Bonding MCQ Pattern Analysis: VSEPR, MOT, Hybridization & Exceptions",
+  "metaTitle": "JEE Main Chemical Bonding MCQ Pattern Analysis",
   "metaDescription": "Master JEE Main Chemical Bonding with 5-year MCQ pattern analysis. Covers VSEPR lone-pair geometries, Molecular Orbital Theory bond orders, dipole moments, and H-bonding traps.",
   "keywords": [
     "JEE Main chemical bonding MCQ pattern",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "chemical bonding exceptions JEE"
   ],
   "h1": "Chemical Bonding in JEE Main: MCQ Pattern Analysis, MOT & Exception Blueprint",
-  "readTime": "12 min read",
+  "readTime": "16 min read",
   "quickSummary": "Chemical Bonding is the undisputed foundation of JEE Chemistry, averaging 2 to 3 direct questions (8–12 marks) per shift—plus indirectly powering Coordination Compounds, GOC, and p-Block chemistry. Analyzing 5 years of NTA MCQs reveals clear repeating templates around VSEPR distortion, MOT magnetic behavior, solid-state hybridization shifts, and Fajan's rules.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Chemical Bonding Pattern Analysis",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Day 1 (VSEPR & Bent's)",
-            "Steric Number, Shapes & Bond Angle Order",
-            "Master all 16 VSEPR shapes (sp to sp³d³), Bent's rule (more electronegative atoms prefer axial/less-s positions), and Drago's rule.",
-            "Memorize all lone-pair shape names; Master ClF₃ (bent T-shape) & XeF₄ (square planar); Solve 25 bond angle ranking PYQs; Verify PCl₃F₂ axial vs equatorial F placement"
-          ],
-          [
-            "Day 2 (MOT & Magnetic)",
-            "Molecular Orbital Theory & Bond Length/Energy",
-            "Master 14-electron mixing, fractional bond orders (1.5, 2.5), paramagnetic vs diamagnetic species (B₂, O₂), and CO/NO⁺.",
-            "Draw 1-14 vs 15-20 e⁻ MO diagrams; Master O₂²⁻, O₂⁻, O₂, O₂⁺ bond order order; Verify B₂ and O₂ paramagnetism; Solve 20 MOT Statement/Match PYQs"
-          ],
-          [
-            "Day 3 (Exceptions & Solid)",
-            "Solid-State Hybrids, Back-Bonding & Bridges",
-            "Memorize auto-ionization of PCl₅, PBr₅, I₂Cl₆, Cl₂O₆, banana bonds (B₂H₆), and pπ-dπ vs pπ-pπ back-bonding.",
-            "Memorize 8 solid-state ionic crystal pairs; Master B₂H₆ (3c-2e) vs Al₂Cl₆ (3c-4e); Compare N(CH₃)₃ pyramidal vs N(SiH₃)₃ planar; Check BF₃ > BCl₃ > BBr₃ Lewis acidity"
-          ],
-          [
-            "Day 4 (Dipole, Fajan & H-Bond)",
-            "Dipole Moments, Fajan's Rules & Mixed Drills",
-            "Master Fajan's covalent character rules, ortho vs para nitrophenol boiling points, and timed 2020–2026 PYQ sets.",
-            "Rank LiCl > NaCl > KCl covalent character; Master NH₃ vs NF₃ vector dipole addition; Solve 30 recent JEE Main Bonding PYQs; Review exception flash-sheet with mentor"
-          ]
-        ]
       }
     },
     {

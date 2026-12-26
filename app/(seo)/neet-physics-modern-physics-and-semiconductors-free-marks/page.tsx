@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Modern Physics & Semiconductors for NEET: The 40 Guaranteed Marks Blueprint in Physics with Zero Heavy Mechanics | Mentskool",
-  description: "Dual Nature, Atoms, Nuclei, and Semiconductor Electronics provide 8 to 10 straightforward formula-based questions. Learn how to secure 40 marks in just 3 d",
-  keywords: ["neet physics modern physics semiconductors free marks", "neet physics modern physics semiconductors free marks 2027", "neet physics modern physics and semiconductors free marks", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-physics-modern-physics-and-semiconductors-free-marks",
-  },
-  openGraph: {
-    title: "Modern Physics & Semiconductors for NEET: The 40 Guaranteed Marks Blueprint in Physics with Zero Heavy Mechanics | Mentskool",
-    description: "Dual Nature, Atoms, Nuclei, and Semiconductor Electronics provide 8 to 10 straightforward formula-based questions. Learn how to secure 40 marks in just 3 d",
-    url: "https://mentskool.com/neet-physics-modern-physics-and-semiconductors-free-marks",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Modern Physics & Semiconductors for NEET",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-physics-modern-physics-and-semiconductors-free-marks",
-  "breadcrumbLabel": "Modern Physics & Semiconductors NEET",
-  "examFocus": "NEET",
-  "metaTitle": "Modern Physics & Semiconductors for NEET: The 40 Guaranteed Marks Blueprint in Physics with Zero Heavy Mechanics | Mentskool",
-  "metaDescription": "Dual Nature, Atoms, Nuclei, and Semiconductor Electronics provide 8 to 10 straightforward formula-based questions. Learn how to secure 40 marks in just 3 d",
+  "title": "Modern Physics & Semiconductors for NEET",
+  "description": "High-ROI Modern Physics and Semiconductors plan for NEET 2027. Focus on Dual Nature, Atoms, Nuclei, and logic gates while skipping deleted transistor topics.",
   "keywords": [
     "neet physics modern physics semiconductors free marks",
     "neet physics modern physics semiconductors free marks 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "Free 40 Marks \u2022 3-Day Sprint",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-physics-modern-physics-and-semiconductors-free-marks"
+  },
+  "openGraph": {
+    "title": "Modern Physics & Semiconductors for NEET",
+    "description": "High-ROI Modern Physics and Semiconductors plan for NEET 2027. Focus on Dual Nature, Atoms, Nuclei, and logic gates while skipping deleted transistor topics.",
+    "url": "https://mentskool.com/neet-physics-modern-physics-and-semiconductors-free-marks",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Modern Physics & Semiconductors for NEET: The 40 Guaranteed Marks Blueprint in Physics with Zero Heavy Mechanics"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-physics-modern-physics-and-semiconductors-free-marks",
+  "breadcrumbLabel": "Modern Physics & Semiconductors NEET",
+  "examFocus": "NEET",
+  "metaTitle": "Modern Physics & Semiconductors for NEET",
+  "metaDescription": "High-ROI Modern Physics and Semiconductors plan for NEET 2027. Focus on Dual Nature, Atoms, Nuclei, and logic gates while skipping deleted transistor topics.",
+  "keywords": [
+    "neet physics modern physics semiconductors free marks",
+    "neet physics modern physics semiconductors free marks 2027",
+    "neet physics modern physics and semiconductors free marks",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "Free 40 Marks • 3-Day Sprint",
   "h1Prefix": "Modern Physics & Semiconductors for NEET:",
   "h1Highlight": "The 40 Guaranteed Marks Blueprint in Physics with Zero Heavy Mechanics",
   "heroDescription": "Dual Nature, Atoms, Nuclei, and Semiconductor Electronics provide 8 to 10 straightforward formula-based questions. Learn how to secure 40 marks in just 3 days of focused revision.",
   "serviceTitle": "1:1 High-Yield Physics Score Sprint Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Dual Nature, Atoms, Nuclei, and Semiconductor Electronics provide 8 to 10 straightforward formula-based questions. Learn how to secure 40 marks in just 3 days of focused revision.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Expected Weight",
+      "value": "7–10 Qs",
+      "hint": "Roughly 28–40 marks in Physics"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Revision Window",
+      "value": "3–4 Days",
+      "hint": "Compact, low-mechanics load"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Deleted Topics",
+      "value": "Cut Early",
+      "hint": "No Davisson-Germer or transistors"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Top Quick Win",
+      "value": "Logic Gates",
+      "hint": "Boolean truth tables take 5 sec"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Modern Physics & Semiconductors for NEET",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting modern physics & semiconductors for neet are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering modern physics & semiconductors for neet requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Modern Physics Offers the Highest Marks-Per-Hour Ratio in Class 12",
+  "overviewIntro": "Unlike Rotational Motion or Fluid Mechanics, Modern Physics requires virtually zero pulley diagrams or messy vector decompositions. Four compact NCERT chapters—Dual Nature, Atoms, Nuclei, and Semiconductors—deliver steady conceptual and single-step formula marks in just a few calm days of focused study.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Modern Physics & Semiconductors for NEET."
+      "title": "Filter Deleted Syllabus Firmly",
+      "detail": "Skip Davisson-Germer diffraction, transistor amplifiers/oscillators, and outdated lengthy alpha-beta decay theory outside current NMC guidelines."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Modern Physics & Semiconductors for NEET is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Keep Units in eV & Nanometers",
+      "detail": "Using hc ≈ 1240 eV·nm and 1 amu ≈ 931.5 MeV avoids crushing 10⁻³⁴ decimal multiplication mistakes."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Master Logic Gate Equivalences",
+      "detail": "AND, OR, NOT, NAND, and NOR truth tables plus De Morgan flips solve almost instantaneously with zero arithmetic."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Connect Directly With Chemistry",
+      "detail": "Bohr radii, energy levels (−13.6 Z²/n² eV), and Rydberg spectral lines count double across both Physics and Atomic Structure."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Modern Physics & Semiconductors for NEET.",
-      "deliverables": [
-        "Itemized diagnostic report for Modern Physics & Semiconductors for NEET",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Modern Physics & Semiconductors for NEET without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Subject Strategy",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Modern Physics & Semiconductors for NEET."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Modern Physics & Semiconductors for NEET: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Dual Nature, Atoms & Nuclei: Exact Core Formulas to Lock",
+      "subheading": "Covering eighty percent of Modern Physics in one clean page",
       "paragraphs": [
-        "When students and parents face challenges surrounding modern physics & semiconductors for neet, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "In Dual Nature of Radiation & Matter, memorize Einstein's photoelectric equation (K_max = hν − Φ₀ = eV₀), intensity vs frequency rules (intensity lifts photocurrent only; frequency lifts stopping potential/KE), and de Broglie wavelength λ = h/p = h/√(2mK) alongside the electron shortcut λ ≈ 12.27/√V Å. Remember Davisson-Germer experiment details are excluded from current syllabus.",
+        "In Atoms, anchor Bohr radius r_n = 0.529 (n²/Z) Å, speed v_n ∝ Z/n, energy E_n = −13.6 (Z²/n²) eV, and emission transitions (Lyman UV, Balmer Visible, Paschen IR). In Nuclei, lock nuclear radius R = R₀A^(1/3), constant nuclear density (~2.3×10¹⁷ kg/m³—independent of A!), mass defect Δm × 931.5 MeV binding energy, binding-energy curve peak near Fe-56, and fission versus fusion basics."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Watch Work Function Units",
+          "detail": "Check whether Φ₀ is printed in eV or Joules—convert via 1 eV = 1.6×10⁻¹⁹ J only when matching final units."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix modern physics & semiconductors for neet until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Double-Check Spectral Transitions",
+          "detail": "Number of distinct emission lines from level n down to ground equals n(n−1)/2—a five-second favorite MCQ."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Semiconductor Electronics After Syllabus Rationalization",
+      "subheading": "Focusing solely on active diodes, rectifiers, and Boolean gates",
       "paragraphs": [
-        "Achieving a decisive breakthrough in modern physics & semiconductors for neet requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Rationalized NCERT simplified Semiconductors significantly—cutting out transistors, common-emitter amplifiers, and oscillator feedback loops (always cross-check exact active bullets on nmc.org.in). Invest your full attention into intrinsic vs extrinsic semiconductors (pentavalent n-type donors vs trivalent p-type acceptors, n_e·n_h = n_i²), energy band gaps (metals overlap, Si ≈ 1.1 eV, Ge ≈ 0.7 eV, insulators >3 eV), and p-n junction depletion-region behavior.",
+        "Practice forward-bias versus reverse-bias diode circuit puzzles (ideal diode acts as closed zero-resistance wire when forward biased, open switch when reversed), half-wave vs full-wave rectifier output frequencies (f vs 2f), and Boolean logic-gate circuits. Practice testing input pairs (0,0), (0,1), (1,0), (1,1) cleanly right beside the diagram instead of guessing gate names."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Rectifier Ripple Trap",
+          "detail": "Full-wave rectifier doubles input frequency (50 Hz AC -> 100 Hz ripple); half-wave keeps 50 Hz unchanged."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Always Draw Truth Rows",
+          "detail": "Substituting 0 and 1 through cascaded NAND/NOR diagrams takes 15 seconds and removes Boolean algebra slips."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Three-Day High-ROI Sprint Sequence (No Heavy Mechanics Needed)",
+      "subheading": "Honest realistic marks boost before your next mock",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to modern physics & semiconductors for neet, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Day 1 covers Dual Nature + Atoms NCERT text, examples, and past 10-year PYQs (roughly 90 minutes reading + 60 MCQs). Day 2 covers Nuclei + active Semiconductor theory including band diagrams, diode circuits, and rectifier curves. Day 3 mixes forty logic-gate/diode drills plus one complete 45-question Modern Physics timer sprint.",
+        "Stay realistic: no chapter in NEET hands out literally 'guaranteed' marks without reading carefully—careless power-of-ten slips in Rydberg fractions or misreading forward/reverse arrow polarity still trigger −1 penalties. Still, these four chapters reward calm preparation more generously than nearly any other Physics block."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Check Minority Carrier Labels",
+          "detail": "In p-type silicon, holes stay majority and electrons minority—read statement-based Semiconductor questions slowly."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Pair With Atomic Structure",
+          "detail": "Review Chemistry Atomic Structure the same week so Bohr equations stick effortlessly across both sections."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Modern Physics & Semiconductors for NEET."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Modern Physics & Semiconductors for NEET?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Modern Physics & Semiconductors for NEET, and builds a personalized daily timetable."
+      "question": "How many questions come from Modern Physics and Semiconductors in NEET?",
+      "answer": "Recent NEET papers typically pull 7 to 10 questions across Dual Nature, Atoms, Nuclei, and Semiconductor Electronics—roughly 28 to 40 marks depending on annual distribution."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Are transistors and logic gates both in the NEET 2027 syllabus?",
+      "answer": "Transistors and transistor-based amplifiers were dropped under NCERT rationalization, whereas diodes, rectifiers, and logic gates remain heavily relevant—always verify the final NMC NEET 2027 syllabus PDF on nmc.org.in."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Should I still memorize Radioactivity half-life formulas if NCERT trimmed them?",
+      "answer": "Verify the current NMC Physics PDF explicitly for radioactivity inclusion; glancing lightly at N = N₀(1/2)^(t/T) takes five minutes and also directly supports Chemical Kinetics first-order decay in Chemistry."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Can a student weak in mechanics realistically score 30+ from this block alone?",
+      "answer": "Yes. Modern Physics and Semiconductors rely almost completely on basic algebra, graphs, truth tables, and light conceptual reading—minimal rotational or pulley background is required."
     }
   ],
   "relatedLinks": [
@@ -301,8 +194,15 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

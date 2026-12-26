@@ -20,25 +20,17 @@ import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "NEET 2027 Exam Date: Tentative Schedule, Registration Timeline & NTA Calendar",
+  title: "NEET 2027 Exam Date: Tentative Schedule, Registration",
   description:
     "Official tentative NEET UG 2027 exam date (First Sunday of May 2027), registration opening (February), timing (2:00 PM to 5:20 PM), eligibility codes, and AIIMS 680+ study plan.",
-  keywords: [
-    "neet 2027 exam date",
-    "neet ug 2027 registration date",
-    "nta neet 2027 application form date",
-    "neet 2027 syllabus update",
-    "neet 2027 exam timing",
-    "neet 2027 eligibility criteria",
-    "neet 2027 preparation timetable",
-  ],
+  keywords: ["neet 2027 exam date", "neet ug 2027 registration date", "nta neet 2027 application form date", "neet 2027 syllabus update", "neet 2027 exam timing", "neet 2027 eligibility criteria", "neet 2027 preparation timetable"],
   alternates: {
     canonical: "https://mentskool.com/neet-2027-exam-dates",
   },
   openGraph: {
     title: "NEET 2027 Exam Date & Registration Schedule — NTA Calendar & Timeline",
     description:
-      "Everything you need to know about NEET 2027: Tentative May exam date, application window, 200-minute test format, and month-by-month NCERT blueprint by AIIMS mentors.",
+      "Everything you need to know about NEET 2027: Tentative May exam date, application window, 180-minute compulsory test format, and month-by-month NCERT blueprint by AIIMS mentors.",
     url: "https://mentskool.com/neet-2027-exam-dates",
     siteName: "Mentskool",
     images: [
@@ -61,7 +53,7 @@ const faqs: FaqItem[] = [
   {
     question: "When will the NEET 2027 application form be released?",
     answer:
-      "NTA is expected to release the official information bulletin and open online application forms on exams.nta.ac.in/NEET in the second week of February 2027. The application portal typically remains open for 30 to 40 days, closing in mid-March 2027.",
+      "NTA is expected to release the official information bulletin and open online application forms on neet.nta.nic.in in the second week of February 2027. The application portal typically remains open for 30 to 40 days, closing in mid-March 2027.",
   },
   {
     question: "Will NEET 2027 be conducted online (CBT) or offline on OMR sheets?",
@@ -71,7 +63,7 @@ const faqs: FaqItem[] = [
   {
     question: "What is the total duration and question count for NEET 2027?",
     answer:
-      "The exam duration is 3 hours and 20 minutes (200 minutes total), held from 2:00 PM to 5:20 PM. The question paper contains 200 questions across Physics (50), Chemistry (50), and Biology (Botany 50 + Zoology 50). Students must attempt 180 questions for a total of 720 marks.",
+      "The exam duration is 3 hours (180 minutes total, 180 compulsory questions, no optional Section B), held from 2:00 PM to 5:00 PM (verify exact slot on the official NTA bulletin). The question paper contains 200 questions across Physics (50), Chemistry (50), and Biology (Botany 50 + Zoology 50). Students must attempt 180 questions for a total of 720 marks.",
   },
   {
     question: "What is the minimum age eligibility for NEET 2027?",
@@ -99,7 +91,7 @@ export default function Neet2027ExamDatesPage() {
         "@type": "Article",
         headline: "NEET 2027 Exam Date, Schedule, Application Timeline & NTA Calendar",
         description:
-          "Comprehensive guide to NEET UG 2027 examination dates, February application process, 200-minute exam format, and AIIMS ranker preparation timeline.",
+          "Comprehensive guide to NEET UG 2027 examination dates, February application process, 180-minute exam format, and AIIMS ranker preparation timeline.",
         url: "https://mentskool.com/neet-2027-exam-dates",
         author: {
           "@type": "Organization",
@@ -196,7 +188,7 @@ export default function Neet2027ExamDatesPage() {
               </div>
               <div>
                 <span className="text-slate-400 block">Exam Timing</span>
-                <strong className="text-white">2:00 PM – 5:20 PM (200 Mins)</strong>
+                <strong className="text-white">2:00 PM – 5:00 PM (180 Mins)</strong>
               </div>
               <div>
                 <span className="text-slate-400 block">Total Marks</span>
@@ -289,7 +281,7 @@ export default function Neet2027ExamDatesPage() {
               <div>
                 <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20 mb-4">
                   <Clock className="w-3.5 h-3.5" />
-                  <span>Exam Slot: 02:00 PM to 05:20 PM (200 Mins)</span>
+                  <span>Exam Slot: 02:00 PM to 05:00 PM (180 Mins)</span>
                 </div>
                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
                   Strict Center Entry &amp; Frisking Protocol
@@ -309,7 +301,7 @@ export default function Neet2027ExamDatesPage() {
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                    <span><strong>02:00 PM:</strong> Test begins. Candidates must carefully budget 200 minutes across 180 questions.</span>
+                    <span><strong>02:00 PM:</strong> Test begins. Candidates must carefully budget 180 minutes across 180 compulsory questions.</span>
                   </li>
                 </ul>
               </div>
@@ -322,7 +314,7 @@ export default function Neet2027ExamDatesPage() {
               <div>
                 <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sky-400 bg-sky-500/10 px-3 py-1 rounded-full border border-sky-500/20 mb-4">
                   <HeartPulse className="w-3.5 h-3.5" />
-                  <span>Optimal 200-Minute Paper Allocation</span>
+                  <span>Optimal 180-Minute Paper Allocation</span>
                 </div>
                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
                   The AIIMS Topper 3-Round Speed Formula
@@ -342,7 +334,7 @@ export default function Neet2027ExamDatesPage() {
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
-                    <span><strong>Buffer (30 Mins):</strong> Reserved for tricky calculation re-checks, verifying Section B 10/15 counts, and checking OMR serial alignment.</span>
+                    <span><strong>Buffer (30 Mins):</strong> Reserved for tricky calculation re-checks, verifying all 180 questions are reviewed, and checking OMR serial alignment.</span>
                   </li>
                 </ul>
               </div>

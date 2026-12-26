@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main Tie-Breaking Criteria: The Official NTA Sequence: Subject Order, Negative Marks & Rank Allocation | Mentskool",
-  description: "When two students achieve the exact same total percentile, how does NTA decide who gets the higher rank? Complete guide to the official tie-breaking sequen",
-  keywords: ["jee main tie breaking criteria rule changes", "jee main tie-breaking criteria", "jee exam strategy guide", "jee 2027 preparation plan", "jee 1 on 1 mentor call", "jee topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-tie-breaking-criteria-rule-changes",
+  "title": "JEE Main Tie-Breaking Criteria",
+  "description": "When two students achieve the exact same total percentile, how does NTA decide who gets the higher rank? Complete guide to the official tie-breaking sequence.",
+  "keywords": [
+    "jee main tie breaking criteria rule changes",
+    "jee main tie-breaking criteria",
+    "jee exam strategy guide",
+    "jee 2027 preparation plan",
+    "jee 1 on 1 mentor call",
+    "jee topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-tie-breaking-criteria-rule-changes"
   },
-  openGraph: {
-    title: "JEE Main Tie-Breaking Criteria: The Official NTA Sequence: Subject Order, Negative Marks & Rank Allocation | Mentskool",
-    description: "When two students achieve the exact same total percentile, how does NTA decide who gets the higher rank? Complete guide to the official tie-breaking sequen",
-    url: "https://mentskool.com/jee-main-tie-breaking-criteria-rule-changes",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main Tie-Breaking Criteria",
+    "description": "When two students achieve the exact same total percentile, how does NTA decide who gets the higher rank? Complete guide to the official tie-breaking sequence.",
+    "url": "https://mentskool.com/jee-main-tie-breaking-criteria-rule-changes",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Subject Order, Negative Marks & Rank Allocation",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main Tie-Breaking Criteria: The Official NTA Sequence: Subject Order, Negative Marks & Rank Allocation"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-tie-breaking-criteria-rule-changes",
   "breadcrumbLabel": "JEE Main Tie-Breaking Criteria",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Tie-Breaking Criteria: The Official NTA Sequence: Subject Order, Negative Marks & Rank Allocation | Mentskool",
-  "metaDescription": "When two students achieve the exact same total percentile, how does NTA decide who gets the higher rank? Complete guide to the official tie-breaking sequen",
+  "metaTitle": "JEE Main Tie-Breaking Criteria",
+  "metaDescription": "When two students achieve the exact same total percentile, how does NTA decide who gets the higher rank? Complete guide to the official tie-breaking sequence.",
   "keywords": [
     "jee main tie breaking criteria rule changes",
     "jee main tie-breaking criteria",
@@ -47,235 +54,116 @@ const config: BookCallPageConfig = {
   "h1Highlight": "Subject Order, Negative Marks & Rank Allocation",
   "heroDescription": "When two students achieve the exact same total percentile, how does NTA decide who gets the higher rank? Complete guide to the official tie-breaking sequence.",
   "serviceTitle": "1:1 JEE Main Tie-Breaking Criteria Strategy & Guidance Call",
-  "serviceDescription": "Review your preparation and build a personalized 30-day comeback plan with an IITian Senior Mentor.",
+  "serviceDescription": "When two students achieve the exact same total percentile, how does NTA decide who gets the higher rank? Complete guide to the official tie-breaking sequence.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college cutoff"
+      "label": "Step 1 Subject",
+      "value": "Maths",
+      "hint": "Highest subject NTA score wins first"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Steps 2 & 3",
+      "value": "Phys → Chem",
+      "hint": "Checked in order if Maths ties"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Accuracy Tie",
+      "value": "Low Wrong",
+      "hint": "Lower incorrect/correct ratio overall & per subj"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Final Fallback",
+      "value": "Same Rank",
+      "hint": "Shared AIR if all metrics remain equal"
     }
   ],
-  "overviewHeading": "Why Most Aspirants Struggle with JEE Main Tie-Breaking Criteria",
-  "overviewIntro": "In coaching institutes across India, students preparing for jee main tie-breaking criteria often get overwhelmed by massive formula booklets, confusing advice, and high-pressure test series. Top rankers crack tie-break hierarchy: mathematics percentile ➔ physics percentile ➔ chemistry percentile ➔ ratio of negative to positive answers ➔ age rule not by solving 500 random problems, but by following a step-by-step method: identifying the exact question patterns NTA repeats, fixing silly calculation slips, and managing time efficiently. The comparison below shows how personal 1-on-1 mentorship gives you the exact blueprint you need.",
+  "overviewHeading": "How NTA Ranks Thousands of Identical Percentiles",
+  "overviewIntro": "With over a million test-takers compressed onto a 300-mark scale and 7-decimal percentiles, identical overall NTA scores happen constantly—especially near 99.5, 99.0, and 95.0. NTA resolves every tie deterministically using subject priority and mistake ratios, making disciplined accuracy worth real rank leaps.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Random Lecture Watching",
-      "detail": "Watching more video lectures rarely fixes mistakes. An IITian Senior Mentor reviews your rough work to pinpoint whether slips in Official NTA JEE Main Bulletin come from formula confusion, calculation errors, or rushing."
+      "title": "Exact Subject Hierarchy",
+      "detail": "Tie-breakers evaluate Mathematics NTA score first, then Physics NTA score, followed by Chemistry NTA score."
     },
     {
-      "title": "Fixing the Real Obstacle",
-      "detail": "For most students, the hardest part is ignoring mathematics accuracy, resulting in losing tie-breakers and dropping 1,500 ranks at the exact same overall percentile. Your mentor breaks this down into simple daily tasks so you know exactly what to study every morning."
+      "title": "Accuracy Ratio Enters Next",
+      "detail": "If all three subjects tie identically, NTA picks the candidate with a lower ratio of incorrect answers to correct answers overall."
     },
     {
-      "title": "Smart Problem Solving",
-      "detail": "Instead of passively copying teacher solutions, you practice solving problems out loud with your mentor, building real exam-hall speed and confidence."
+      "title": "Subject-Wise Ratios Follow",
+      "detail": "Persistent ties compare lower incorrect-to-correct ratios in Maths, then Physics, then Chemistry."
     },
     {
-      "title": "Weekly Tracking & Accountability",
-      "detail": "Without regular check-ins, study schedules quickly fall apart. Your mentor tracks your daily study hours, mock scores, and question logs every week to ensure steady improvement."
+      "title": "Equal Ranks Are Allowed",
+      "detail": "If every single metric matches down the full list, NTA assigns the exact same All India Rank—no arbitrary age or roll-number cuts."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor reviews your recent test papers, formula sheets, and study habits to find the exact gaps in Official NTA JEE Main Bulletin and Subject-wise percentile breakdown.",
-      "deliverables": [
-        "Itemized diagnostic review of JEE Main Tie-Breaking Criteria",
-        "Identification of top 3 recurring error patterns",
-        "Custom daily timetable built around your most productive hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & PYQ Mastery",
-      "description": "Targeted practice of the most frequent question types in Tie-break hierarchy using verified previous years' papers.",
-      "deliverables": [
-        "Mastery of high-frequency questions in Official NTA JEE Main Bulletin and Subject-wise percentile breakdown",
-        "Setting up your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Full Exam Timing & Accuracy Surgery",
-      "description": "Practicing full-length exam papers under real NTA timing rules to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Cutting down silly calculation and reading mistakes",
-        "Hitting a smooth pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision & Exam-Day Strategy",
-      "description": "Locking down high-yield formulas, short notes, and calm exam-hall tactics to ensure you score at your maximum potential.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple calming techniques for handling tough question streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Shows only your total marks and rank without explaining why you lost marks.",
-      "mentskool1on1": "Reviews your rough paper line by line to identify why you slipped in Official NTA JEE Main Bulletin."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "Rigid coaching batch schedule that leaves you behind if you get sick or have school exams.",
-      "mentskool1on1": "A completely flexible daily timetable built around your strengths and target score."
-    },
-    {
-      "aspect": "Doubt Solving",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute answer.",
-      "mentskool1on1": "Private 1-on-1 video call where your mentor walks you through the concept step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "No one checks whether you completed your daily homework or stayed on track.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Reality of JEE Main Tie-Breaking Criteria in Competitive Exams",
-      "subheading": "What Actually Works vs What Coaching Institutes Promise",
+      "heading": "The Official Tie-Breaker Sequence Step by Step",
+      "subheading": "Verifying all 8 resolution levels in exact order",
       "paragraphs": [
-        "Preparing for JEE Advanced & Main is not about solving every complex reference book available in the market. In jee main tie-breaking criteria, thousands of sincere students study 10 hours a day yet see their marks stagnate because they focus on the wrong things. They get bogged down in obscure formulas while NTA examiners repeatedly ask questions based on core concepts and standard PYQ patterns.",
-        "The main problem is that ignoring mathematics accuracy, resulting in losing tie-breakers and dropping 1,500 ranks at the exact same overall percentile. When students get stuck on Official NTA JEE Main Bulletin, they often panic and jump from one YouTube lecture to another without practicing questions on paper. In a timed examination where every single question counts toward your dream college, passive video watching will not build problem-solving speed. You need hands-on problem practice under real exam conditions.",
-        "This is where talking directly with an IITian Senior Mentor makes an enormous difference. A mentor who recently cracked the exam with an AIR < 500 can look at your test paper, show you which questions you should have skipped, and help you lock in guaranteed marks with simple, repeatable rules."
+        "Whenever two candidates finish with identical overall NTA scores (from their best session among January 20–28 or April 2–7, 2027), ranking proceeds cleanly downward: (1) Higher NTA score in Mathematics; (2) Higher NTA score in Physics; (3) Higher NTA score in Chemistry; (4) Lower ratio of attempted incorrect answers to attempted correct answers across the full paper.",
+        "If still deadlocked: (5) Lower incorrect-to-correct ratio in Mathematics; (6) Lower incorrect-to-correct ratio in Physics; (7) Lower incorrect-to-correct ratio in Chemistry. Should two extraordinary profiles match across all seven checks, (8) both candidates share the identical rank. Confirm exact current-year bulletin clauses on jeemain.nta.nic.in before result day."
       ],
       "keyTakeaways": [
         {
-          "title": "Focus on High-Frequency Question Models",
-          "detail": "Over 70% of NTA questions follow predictable patterns from past 5 years' papers."
+          "title": "Check Note on Single-Session Ratios",
+          "detail": "Because subject scores and mistake ratios tie to the specific best-session paper used for merit, one sharp, clean session beats sloppy guesswork."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of video."
+          "title": "Age & Application Number Are Out",
+          "detail": "Older tie rules favoring senior age or earlier registration timestamps are no longer part of this sequence."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Scores",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Worked Example: Why Guessing Costs Double on Tie-Breakers",
+      "subheading": "Two students both land on 99.1245612 percentile",
       "paragraphs": [
-        "To master tie-break hierarchy, you need a simple 3-part routine: Concept Check, Timed Sprints, and Mistake Logs. First, do a rapid concept check on Official NTA JEE Main Bulletin. Write down the core formulas and boundary conditions on a single sheet without looking at your notes. If you can't write it from memory, you don't truly know it yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without looking at the answer key. If you cannot figure out the method within 60 seconds, circle the question, move on, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Suppose Kabir and Dev tie on overall NTA score and also match identically in Maths, Physics, and Chemistry percentiles. Kabir got 52 right and 4 wrong (ratio: 4/52 ≈ 0.077). Dev gambled aggressively on five shaky MCQs and numericals—getting 55 right and 16 wrong (same raw score: 204 marks!—ratio: 16/55 ≈ 0.291).",
+        "Even though both earned the exact same 204 raw marks, Kabir's 0.077 error ratio decisively outranks Dev's 0.291 ratio—leapfrogging hundreds of seats in crowded mid-99 and mid-95 percentile bands. Under the 75 compulsory-question pattern (+4/-1 on both MCQs and Section B numericals), blind flukes punish you twice: once via negative marks, and a second time inside tie-break sorting."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you don't know the setup within 60 seconds, skip immediately. Never let one tough question steal time from easy ones."
+          "title": "Mathematics Acts as Rank Amplifier",
+          "detail": "Adding just one clean +4 solve in Maths beats an identical +4 gain in Chemistry whenever overall ties occur."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Track Error Ratio in Every Mock",
+          "detail": "Divide wrong answers by right answers after each full test—aim steadily below 0.15 before January 20."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Smart Strategy Implications for JEE Main 2027",
+      "subheading": "Translating rulebook math into exam-hall choices",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you don't have a clear strategy. When taking JEE Advanced & Main, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve the standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle the longer questions if time permits. This ensures you never miss out on easy marks.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
-        },
-        {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking JEE Advanced & Main is about daily consistency, not pulling all-nighters. To master jee main tie-breaking criteria while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your IITian Senior Mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
-        }
+        "Students sometimes overreact by turning paranoid in Mathematics and spending 90 minutes grinding impossible algebraic monsters just to win hypothetical tie-breaks. Do not sacrifice 16 easy Chemistry marks to squeeze 4 painful Maths marks—overall NTA score ALWAYS dominates every tie-breaker.",
+        "Instead, use tie-break logic selectively during the final 10 minutes: avoid firing blind guesses on unverified numerical inputs or 50/50 traps with zero elimination logic, and lock high-confidence Maths questions early enough that fatigue never pushes avoidable sign mistakes."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with JEE Main Tie-Breaking Criteria?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in jee main tie-breaking criteria, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "If two students tie at 100.0000000 percentile, who gets AIR 1?",
+      "answer": "NTA runs the exact same sequence—Maths NTA score, Physics, Chemistry, then lower incorrect-to-correct ratio overall and subject-wise. If every metric matches, both share Rank 1."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Why does Mathematics sit ahead of Physics and Chemistry?",
+      "answer": "NTA prioritizes analytical quantitative proficiency for engineering programs, placing Maths first, Physics second, and Chemistry third during identical overall scores."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Do negative marks in Section B numericals count toward the incorrect/correct ratio?",
+      "answer": "Yes. Because numerical questions in JEE Main carry compulsory -1 negative marking, every wrong numerical input increments your incorrect tally identically to an MCQ error."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Can I combine my January Maths score with my April Chemistry score?",
+      "answer": "No. You cannot cherry-pick subject peaks across attempts—NTA takes the complete scorecard of whichever single session produced your higher overall NTA score."
     }
   ],
   "relatedLinks": [
@@ -290,6 +178,18 @@ const config: BookCallPageConfig = {
     {
       "label": "Free 1:1 Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
     }
   ]
 };

@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "State Quota vs All India Quota NEET Cutoffs & Strategy: How to Maximize Your College Allotment | Mentskool",
-  description: "Should you apply through MCC 15% AIQ or your State 85% quota? Complete guide to closing ranks, domicile eligibility, internal institutional preferences, an",
-  keywords: ["state quota vs all india quota neet cutoffs", "state vs aiq neet cutoffs", "neet exam strategy guide", "neet 2027 high score blueprint", "neet 1 on 1 personal mentor", "neet topper error reduction"],
-  alternates: {
-    canonical: "https://mentskool.com/state-quota-vs-all-india-quota-neet-cutoffs",
+  "title": "State Quota vs All India Quota NEET Cutoffs & Strategy",
+  "description": "NEET 15% All India Quota (MCC) vs 85% State Quota explained: domicile rules, closing rank gaps, institutional quotas, and smart choice-filling order.",
+  "keywords": [
+    "state quota vs all india quota neet cutoffs",
+    "state vs aiq neet cutoffs",
+    "neet exam strategy guide",
+    "neet 2027 high score blueprint",
+    "neet 1 on 1 personal mentor",
+    "neet topper error reduction"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/state-quota-vs-all-india-quota-neet-cutoffs"
   },
-  openGraph: {
-    title: "State Quota vs All India Quota NEET Cutoffs & Strategy: How to Maximize Your College Allotment | Mentskool",
-    description: "Should you apply through MCC 15% AIQ or your State 85% quota? Complete guide to closing ranks, domicile eligibility, internal institutional preferences, an",
-    url: "https://mentskool.com/state-quota-vs-all-india-quota-neet-cutoffs",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "State Quota vs All India Quota NEET Cutoffs & Strategy",
+    "description": "NEET 15% All India Quota (MCC) vs 85% State Quota explained: domicile rules, closing rank gaps, institutional quotas, and smart choice-filling order.",
+    "url": "https://mentskool.com/state-quota-vs-all-india-quota-neet-cutoffs",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "How to Maximize Your College Allotment",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "State Quota vs All India Quota NEET Cutoffs & Strategy: How to Maximize Your College Allotment"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "state-quota-vs-all-india-quota-neet-cutoffs",
   "breadcrumbLabel": "State vs AIQ NEET Cutoffs",
   "examFocus": "NEET",
-  "metaTitle": "State Quota vs All India Quota NEET Cutoffs & Strategy: How to Maximize Your College Allotment | Mentskool",
-  "metaDescription": "Should you apply through MCC 15% AIQ or your State 85% quota? Complete guide to closing ranks, domicile eligibility, internal institutional preferences, an",
+  "metaTitle": "State Quota vs All India Quota NEET Cutoffs & Strategy",
+  "metaDescription": "NEET 15% All India Quota (MCC) vs 85% State Quota explained: domicile rules, closing rank gaps, institutional quotas, and smart choice-filling order.",
   "keywords": [
     "state quota vs all india quota neet cutoffs",
     "state vs aiq neet cutoffs",
@@ -47,235 +54,121 @@ const config: BookCallPageConfig = {
   "h1Highlight": "How to Maximize Your College Allotment",
   "heroDescription": "Should you apply through MCC 15% AIQ or your State 85% quota? Complete guide to closing ranks, domicile eligibility, internal institutional preferences, and seat matrix optimization.",
   "serviceTitle": "1:1 State vs AIQ NEET Cutoffs Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Should you apply through MCC 15% AIQ or your State 85% quota? Complete guide to closing ranks, domicile eligibility, internal institutional preferences, and seat matrix optimization.",
   "quickStats": [
     {
-      "label": "Target Score Milestone",
-      "value": "650+ / 99%ile",
-      "hint": "Top college cutoff"
+      "label": "AIQ Share (MCC)",
+      "value": "15% Govt Seats",
+      "hint": "Plus 100% AIIMS/JIPMER/Deemed"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "State Quota Share",
+      "value": "85% Govt Seats",
+      "hint": "Domicile eligibility required"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS Doctors"
+      "label": "AIIMS Delhi 2026 UR",
+      "value": "AIR 52 (~695)",
+      "hint": "MCC final AIQ benchmark"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "KGMU 2026 UR AIQ",
+      "value": "~1,349–1,600+",
+      "hint": "MCC UR (~650+ zone)"
     }
   ],
-  "overviewHeading": "Why Traditional Methods Fail in State vs AIQ NEET Cutoffs",
-  "overviewIntro": "In conventional coaching classrooms across India, students dealing with state vs aiq neet cutoffs are subjected to passive lectures, mass test rankings, and public anxiety. Empirical examination of top rankers reveals that all india quota round progression (r1, r2, mop-up/r3, stray vacancy), security deposit forfeiture rules, and state counseling timing alignment requires personalized diagnostic analysis, rapid error correction, and step-by-step problem solving. The table below illustrates why 1-on-1 mentorship consistently yields superior outcomes.",
+  "overviewHeading": "How Dual Counseling Lets You Maximize Every Single MBBS Seat Option",
+  "overviewIntro": "Every government medical college in India contributes 15% of its MBBS seats to central MCC counseling (mcc.nic.in) and retains 85% for home-state domicile candidates. Treating them as two separate exams or picking blindly between them costs students surprisingly strong colleges—understanding exact seat pools, institutional preferences, and round timings puts your real rank to maximum work.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Mass Lectures",
-      "detail": "Mass batches assume all 120 students have identical learning bottlenecks. A dedicated AIIMS Doctor Mentor audits your exact rough work to verify whether errors in Official State Domicile Certificate arise from conceptual gaps or time-pressure slips."
+      "title": "100% Central Institutions Inside MCC",
+      "detail": "AIIMS campuses, JIPMER, BHU, AMU, ESIC (select seats), AFMC (screening + MCC), and Deemed Universities run strictly inside MCC—zero state domicile barrier for AIIMS/Deemed."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central barrier is blocking a low-tier college in aiq round 2 and losing eligibility to compete for a top-tier state government medical college. Rather than superficial motivational cliches, 1-on-1 mentorship breaks this obstacle into clear daily micro-milestones."
+      "title": "Huge State-by-State Cutoff Divergence",
+      "detail": "85% State Quota often beats AIQ drastically in high-seat/moderate-competition states (e.g., Karnataka, Maharashtra, Assam, MP), yet runs tighter or competitive in Delhi/Rajasthan/Kerala."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship requires you to articulate your reasoning live, cementing long-term active memory."
+      "title": "Internal Institutional Quotas",
+      "detail": "Delhi (DU/IPU internal quotas for Class 11–12 Delhi schoolers), AMU internal, and BHU institutional perks reward specific schooling histories—verify eligibility clauses early."
     },
     {
-      "title": "Continuous Accountability & Weekly Audits",
-      "detail": "Without external accountability, self-study schedules collapse into procrastination. Your mentor conducts weekly reviews of your error notebooks, study hours, and mock test post-mortems."
+      "title": "Parallel Participation Is Completely Legal",
+      "detail": "Candidates may register for BOTH MCC AIQ and their eligible home-state portal concurrently, comparing allotments safely before locking final joining."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily routine to uncover hidden vulnerabilities in Official State Domicile Certificate and MCC Counseling Candidate Information Bulletin.",
-      "deliverables": [
-        "Itemized diagnostic audit of State vs AIQ NEET Cutoffs",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with peak energy hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Core Reconstruction & Speed Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in All India Quota round progression (R1, R2, Mop-Up/R3, Stray Vacancy), security deposit forfeiture rules, and state counseling timing alignment.",
-      "deliverables": [
-        "Mastery of core concepts in Official State Domicile Certificate and MCC Counseling Candidate Information Bulletin",
-        "Creation of a physical Error Vault / Mistake Notebook",
-        "Timed 45-minute problem-solving sprints without solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Advanced Application & Mock Calibration",
-      "description": "Transition from single-concept practice to mixed multi-chapter questions and full-length exam simulations under strict NTA conditions.",
-      "deliverables": [
-        "Full-length timed mock tests with itemized mistake classification",
-        "Elimination of recurring calculation and reading slips",
-        "Pacing calibration: under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Peak Performance & Exam Hall Strategy",
-      "description": "Consolidation of high-frequency formulas, memorized reaction maps, and mental resilience drills to guarantee peak performance on test day.",
-      "deliverables": [
-        "Final 1-page formula summaries and NCERT exception sheets",
-        "Psychological de-escalation protocols for handling difficult question streaks",
-        "Final strategy calibration with your personal mentor"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Precision",
-      "genericCoaching": "Generic percentage scores without granular classification of conceptual, calculation, or reading errors.",
-      "mentskool1on1": "Line-by-line inspection of your rough work to pinpoint the exact failure point in Official State Domicile Certificate."
-    },
-    {
-      "aspect": "Pacing & Customization",
-      "genericCoaching": "Strict syllabus schedule dictated by top batch pace, leaving behind students who fall sick or struggle.",
-      "mentskool1on1": "100% personalized pacing designed around your exact strengths, target score, and available daily hours."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Waiting in 30-student queues at coaching doubt counters for brief 2-minute formula explanations.",
-      "mentskool1on1": "Private screen-sharing video sessions where your mentor breaks down multi-step logic from first principles."
-    },
-    {
-      "aspect": "Behavioral Accountability",
-      "genericCoaching": "Zero tracking of daily study hours, phone screentime, or emotional burnout between tests.",
-      "mentskool1on1": "Weekly check-ins, study habit tracking, and direct parental alignment to maintain unshakeable focus."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Understanding the Anatomy of State vs AIQ NEET Cutoffs",
-      "subheading": "Deconstructing Common Misconceptions and Exam Realities",
+      "heading": "When 15% AIQ Wins vs When 85% State Quota Wins",
+      "subheading": "Mapping your exact rank to the sharper seat advantage",
       "paragraphs": [
-        "In the high-stakes environment of NEET-UG, many students spend months working relentlessly without realizing that their core methodology is fundamentally flawed. When tackling state vs aiq neet cutoffs, traditional advice often emphasizes brute-force memorization and passive video watching. However, top percentile rankers view this topic through an analytical lens: breaking down complex concepts into verifiable rules and systematic problem-solving heuristics.",
-        "The central bottleneck is that blocking a low-tier college in aiq round 2 and losing eligibility to compete for a top-tier state government medical college. When students encounter friction in Official State Domicile Certificate, their natural instinct is either to avoid the chapter entirely or to copy solutions passively. In a competitive examination where single-mark differences alter college allotments by thousands of ranks, this passive approach is fatal. What is required instead is hands-on problem practice: testing assumptions, sketching flowcharts, and applying concepts under strict time limits.",
-        "Personalized 1-on-1 mentorship replaces guesswork with scientific structure. By auditing your specific problem attempts in real time, a dedicated AIIMS Doctor Mentor identifies whether your errors stem from foundational knowledge deficits, misreading of question constraints, or algebraic execution errors. This precision intervention saves dozens of hours of futile study and directly accelerates score improvement."
+        "For elite national ranks, AIQ opens flagship institutions unreachable via state lists alone. Reference MCC 2026 UR AIQ final closing ranks: AIIMS Delhi 52 (~695), VMMC 124 (~690), MAMC 129 (~690), AIIMS Jodhpur 344 (~676), JIPMER 407 (~675), AIIMS Bhopal 573 (~669), and KGMU ~1,349–1,600+ (~650+). Top scorers from smaller states often snag premier national campuses through AIQ with zero state-bond burdens.",
+        "Conversely, mid-to-strong government-seat contenders typically gain far more leverage through their 85% State Quota—getting closer home colleges, lower living expenses, familiar language clinics, and noticeably softer closing ranks in states with abundant newer GMCs."
       ],
       "keyTakeaways": [
         {
-          "title": "Active Reconstruction Over Passive Consumption",
-          "detail": "Watching lectures creates an false sense of confidence; only unassisted timed problem solving creates true neural pathways."
+          "title": "Compare Both PDFs Side by Side",
+          "detail": "Look up your AIR against both last year's MCC Round 2/3 PDF and your home state's Round 2 merit cutoff before ordering choices."
         },
         {
-          "title": "Root Cause Diagnosis",
-          "detail": "Every mistake in Official State Domicile Certificate has an identifiable trigger that can be permanently corrected with targeted drills."
+          "title": "Factor Service Bonds Into Cross-State Moves",
+          "detail": "An AIQ state GMC in a distant state may carry a 1–5 year rural bond—always weigh bond duration against a local college."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Strategic Framework for Mastery",
-      "subheading": "Building a Robust, Repeatable System for High-Pressure Exams",
+      "heading": "Round Synchronization, Free Exits, and Security Forfeiture Traps",
+      "subheading": "Avoiding accidental lockouts across July–September",
       "paragraphs": [
-        "Achieving mastery in all india quota round progression (r1, r2, mop-up/r3, stray vacancy), security deposit forfeiture rules, and state counseling timing alignment requires a structured 3-stage protocol: Conceptual Stabilization, Timed Execution, and Error Surgery. During Conceptual Stabilization, you must verify that all definitions, core formulas, and boundary assumptions in Official State Domicile Certificate are thoroughly understood. Rather than highlighting textbooks passively, summarize the core theorems on a single blank sheet from memory.",
-        "Once concepts are stabilized, transition immediately to Timed Execution. In NEET-UG, having 10 minutes to solve a problem is meaningless if the actual exam permits only 90 to 120 seconds. Practice with 25-question problem sprints, strictly enforcing zero-peeking at solution manuals. If you cannot make meaningful progress on a problem within 60 seconds, mark it, skip it, and return during your review cycle.",
-        "The final and most crucial pillar is Error Surgery. Every evening, spend 30 minutes transcribing incorrect and skipped questions into your Error Vault. Categorize each error: Was it a Conceptual Deficit, a Calculation Slip, a Question Misinterpretation, or Panic-Induced Guessing? By reviewing this ledger twice a week with your mentor, you systematically eliminate the exact traps that cost you marks."
+        "MCC Round 1 permits a 'free exit' if you skip reporting, preserving your refundable security deposit. From Round 2 onward, exiting an allotted seat typically forfeits deposits—and once you join a Round 3 / Stray Vacancy seat through MCC, central regulations lock you from grabbing state stray seats afterward to prevent seat-blocking.",
+        "Keep a clean calendar noting exact registration windows, document verification slots, and resignation deadlines for both portals. Original Class 10/12 certificates stay submitted once you physically join a college, so plan upgrades carefully before handing originals to your second-preference institute."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Rule",
-          "detail": "If you cannot identify the governing theorem and setup within 60 seconds, skip the question immediately to preserve momentum."
+          "title": "Never Fill Colleges You Would Refuse to Join",
+          "detail": "Listing an expensive deemed or distant rural campus just 'to fill rows' can trap you into deposit forfeiture if allotted."
         },
         {
-          "title": "The Error Ledger Habit",
-          "detail": "Documenting error triggers in an Error Vault reduces recurring mistakes by up to 80% within three weeks."
+          "title": "Verify Category Certificate Scope",
+          "detail": "MCC accepts Central OBC-NCL/EWS lists strictly; state portals honor respective State lists—carrying the wrong version drops you into General UR."
         }
       ]
     },
     {
-      "heading": "Exam-Day Psychology and Pacing Optimization",
-      "subheading": "Preventing Cognitive Fatigue and Pressure-Induced Blankouts",
+      "heading": "Open-State Private Rules vs Domicile Boundaries",
+      "subheading": "Checking third-tier backups safely",
       "paragraphs": [
-        "Test temperament is often the invisible differentiator between students who score at their potential and those who underperform by 40 to 60 marks. When facing NEET-UG, many test-takers experience sudden adrenaline surges, panic and tunnel vision, and racing thoughts—particularly when confronted with an unfamiliar question in state vs aiq neet cutoffs.",
-        "To maintain peak cognitive state throughout the multi-hour test, adopt the 3-Round Clockwork Strategy. In Round 1, sweep through the paper solving only the direct, single-step questions you can crack with 100% certainty in under 45 seconds. In Round 2, tackle questions requiring standard 2-step calculations. Reserve Round 3 for lengthier numerical challenges. This structure ensures that easy marks are banked early, establishing calm confidence.",
-        "If you notice cognitive fatigue or panic setting in, execute the physiological sigh: two rapid nasal inhales followed by a prolonged, patient mouth exhale. This immediately reduces sympathetic nervous system arousal, restores prefrontal cortex activity, and clears mental fog within 15 seconds."
+        "If borderline between government and private, remember your home state quota covers 85% of GMCs plus local subsidized private merit seats, whereas outsiders may enter private-open pools ONLY in designated open states (such as Karnataka, UP private, or Kerala private) at higher tuition tiers."
       ],
       "keyTakeaways": [
         {
-          "title": "3-Round Attempting Discipline",
-          "detail": "Bank high-confidence easy marks in Round 1 before investing energy into multi-step problems."
-        },
-        {
-          "title": "Physiological Reset",
-          "detail": "Two quick nasal inhales followed by a long exhale resets your heart rate and restores analytical focus during exam hall anxiety."
-        }
-      ]
-    },
-    {
-      "heading": "Long-Term Retention and Weekly Habit Architecture",
-      "subheading": "Maintaining High Energy and Consistent Output Across the Preparation Journey",
-      "paragraphs": [
-        "Competitive exam preparation is a marathon where consistency consistently defeats sporadic 14-hour study sprints. To sustain elite focus without burning out while managing state vs aiq neet cutoffs, organize your study day into 90-minute focused study blocks separated by 15-minute active recovery breaks.",
-        "During focus blocks, your smartphone must be physically placed in another room with all notifications silenced. Deep problem solving in MCC Counseling Candidate Information Bulletin demands undivided working memory. When you divide attention between social media notifications and physics calculations, cognitive switching penalties degrade problem-solving speed by over 30%.",
-        "Your weekly schedule must also incorporate mandatory active recall sessions. Instead of re-reading chapters, utilize flashcards or blank-sheet retrieval drills. Schedule a weekly 1-on-1 video session with your AIIMS Doctor Mentor to review completed DPPs, audit mock score trajectories, and recalibrate goals for the upcoming week."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work in 90-minute distraction-free blocks with physical phone isolation to achieve deep cognitive engagement."
-        },
-        {
-          "title": "External Accountability",
-          "detail": "Weekly audits with a verified ranker provide the behavioral guardrails necessary to maintain relentless consistency."
+          "title": "Trust Only Official Bulletins",
+          "detail": "Bookmark mcc.nic.in, neet.nta.nic.in, nmc.org.in, and your state DME portal—ignore WhatsApp rumors promising seat transfers."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from premier institutes who mastered your exact target exam and match your academic learning style."
-    },
-    {
-      "step": "02",
-      "title": "Choose an Open Slot",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits seamlessly around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Upload Diagnostic Materials",
-      "description": "Share your recent mock test scorecards, rough work samples, and top 3 academic pain points for your mentor to pre-analyze."
-    },
-    {
-      "step": "04",
-      "title": "Execute Your Strategy Plan",
-      "description": "Join the private 1-on-1 video session, receive your customized 30-day comeback blueprint, and begin your score transformation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me improve in State vs AIQ NEET Cutoffs?",
-      "answer": "Most students experience immediate relief and clarity during the very first 45-minute diagnostic session, as their mentor identifies hidden error triggers and establishes an exact daily study blueprint. Within 14 to 21 days of disciplined execution, students consistently report measurable score increases and reduced test anxiety."
+      "question": "Can I participate in two different states' 85% State Quotas?",
+      "answer": "Only if you legally fulfill strict domicile/schooling eligibility in each (e.g., parents in central services or state-specific rules permitting dual eligibility), and never by claiming false residence affidavits. Check each state's prospectus carefully."
     },
     {
-      "question": "Is this strategy session helpful if I am already enrolled in an offline coaching institute?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students attend offline coaching institutes (Allen, Aakash, FIITJEE). Your mentor will audit which coaching materials and lectures are truly benefiting you and which are causing unproductive fatigue, helping you optimize your self-study hours."
+      "question": "Does Delhi give 85% State Quota solely on permanent address?",
+      "answer": "No—DU and IPU internal quotas generally require completing Class 11 and 12 from a recognized school located within Delhi NCT, regardless of permanent home address."
     },
     {
-      "question": "Will I speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool never uses sales counselors or junior coordinators for academic sessions. Every 1-on-1 consultation is conducted personally by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the competitive exam."
+      "question": "Do AIQ seats carry higher fees than State Quota seats inside the same GMC?",
+      "answer": "No. Once admitted to a government medical college, AIQ and State Quota students pay identical government tuition and follow the exact same academic classes and hospital duties."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy call?",
-      "answer": "Yes, parents are warmly invited to participate, especially in the opening 10 minutes and concluding 15 minutes of the session. Your mentor will share objective insights on realistic cutoffs, marks trends, and how to create a supportive home study environment."
-    },
-    {
-      "question": "What documents or materials should I prepare before attending the session?",
-      "answer": "To get the highest value from your session, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "If I skip MCC Round 1 after registering, can I still sit in Round 2?",
+      "answer": "Yes—you may freely participate in Round 2 fresh choice filling, subject to current MCC Information Bulletin guidelines."
     }
   ],
   "relatedLinks": [
@@ -294,6 +187,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "All India Quota (15%), AIIMS, JIPMER, BHU, AMU, and Deemed University counseling notices."
     }
   ]
 };

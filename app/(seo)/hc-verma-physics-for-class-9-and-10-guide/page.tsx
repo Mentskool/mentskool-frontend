@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Read HC Verma in Class 9 & 10: The Selective Guide | Mentskool",
-  description: "Can a Class 9 or 10 student read HC Verma? Yes! Discover the curated chapter reading list and conceptual questions that build early physics genius without advanced math.",
-  keywords: ["how to read hc verma in class 9 10", "can class 9 student read hc verma", "selective reading guide hc verma", "hc verma concepts of physics for young students", "best chapters in hc verma for 10th", "physics thought experiments hc verma"],
-  alternates: {
-    canonical: "https://mentskool.com/hc-verma-physics-for-class-9-and-10-guide",
+  "title": "How to Read HC Verma in Class 9 & 10: The Selective Guide",
+  "description": "A selective Class 9 and 10 reading guide for HC Verma Concepts of Physics. Pick the right chapters, skip heavy calculus, and enjoy conceptual clarity.",
+  "keywords": [
+    "how to read hc verma in class 9 10",
+    "can class 9 student read hc verma",
+    "selective reading guide hc verma",
+    "hc verma concepts of physics for young students",
+    "best chapters in hc verma for 10th",
+    "physics thought experiments hc verma"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/hc-verma-physics-for-class-9-and-10-guide"
   },
-  openGraph: {
-    title: "How to Read HC Verma in Class 9 & 10: The Selective Guide | Mentskool",
-    description: "Can a Class 9 or 10 student read HC Verma? Yes! Discover the curated chapter reading list and conceptual questions that build early physics genius without advanced math.",
-    url: "https://mentskool.com/hc-verma-physics-for-class-9-and-10-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Read HC Verma in Class 9 & 10: The Selective Guide",
+    "description": "A selective Class 9 and 10 reading guide for HC Verma Concepts of Physics. Pick the right chapters, skip heavy calculus, and enjoy conceptual clarity.",
+    "url": "https://mentskool.com/hc-verma-physics-for-class-9-and-10-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Selective Chapter Reading Guide for Young Minds",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Read HC Verma in Class 9 & 10: The Selective Chapter Reading Guide for Young Minds"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "hc-verma-physics-for-class-9-and-10-guide",
   "breadcrumbLabel": "HC Verma for Class 9 and 10 Guide",
   "examFocus": "BOTH",
-  "metaTitle": "How to Read HC Verma in Class 9 & 10: The Selective Guide | Mentskool",
-  "metaDescription": "Can a Class 9 or 10 student read HC Verma? Yes! Discover the curated chapter reading list and conceptual questions that build early physics genius without advanced math.",
+  "metaTitle": "How to Read HC Verma in Class 9 & 10: The Selective Guide",
+  "metaDescription": "A selective Class 9 and 10 reading guide for HC Verma Concepts of Physics. Pick the right chapters, skip heavy calculus, and enjoy conceptual clarity.",
   "keywords": [
     "how to read hc verma in class 9 10",
     "can class 9 student read hc verma",
@@ -50,242 +57,123 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Explore Chapter 3 (Rest and Motion) or Chapter 5 (Newton's Laws) live with an IITian mentor to learn how Dr. Verma's thought experiments build profound physical intuition.",
   "quickStats": [
     {
-      "label": "Accessible Chapters",
-      "value": "6 Core Units",
-      "hint": "Kinematics, NLM, Gravitation, Work"
+      "label": "Safe Share of Vol 1",
+      "value": "~25%–30%",
+      "hint": "Early mechanics, optics & sound"
     },
     {
-      "label": "Primary Section",
-      "value": "'Questions for Short Answer'",
-      "hint": "Tests pure intuition, zero math"
+      "label": "Skip Until Class 11",
+      "value": "Calculus",
+      "hint": "Integrals, rotation, SHM math"
     },
     {
-      "label": "Math Requirement",
-      "value": "Basic 9th Algebra",
-      "hint": "Skip calculus problems for now"
+      "label": "Weekly Pace",
+      "value": "2–3 Hrs",
+      "hint": "Read slowly alongside school"
     },
     {
-      "label": "Intuition Impact",
-      "value": "Profound",
-      "hint": "Transforms how you see the world"
+      "label": "Best Problem Set",
+      "value": "Obj I + Short",
+      "hint": "Concept checks before long math"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in HC Verma for Class 9 and 10 Guide",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with hc verma for class 9 and 10 guide are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that guiding young students through dr. h.c. verma's thought experiments and conceptual paradoxes without getting bogged down in complex integration requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Reading Concepts of Physics Without Intimidation",
+  "overviewIntro": "Dr. H.C. Verma's Concepts of Physics is written for Class 11 and 12 students, yet its prose feels remarkably conversational—like a patient teacher thinking aloud. A curious Class 9 or 10 student can enjoy roughly a quarter of Volume 1 plus selected optics chapters, provided they skip calculus-heavy derivations and treat the book as curiosity reading rather than a race.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian / AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Concepts of Physics Vol 1 by HC Verma stem from concept failure or calculation slips."
+      "title": "Start With Narrative Chapters",
+      "detail": "Reading Introduction to Physics, Kinematics descriptions, and Newton's Laws prose builds physical intuition far earlier than formula sheets."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is attempting chapter 3 calculus-heavy numericals, getting stuck, and falsely concluding that physics is too difficult. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Ignore Derivative Shortcuts",
+      "detail": "Skip any boxed equation featuring integrals or differential vectors until Class 11 Basic Mathematics formally introduces them."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Short-Answer Goldmine",
+      "detail": "The 'Questions for Short Answer' section sharpens everyday reasoning without demanding tedious arithmetic."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Keep School First",
+      "detail": "Use HC Verma strictly as a weekend companion alongside NCERT Science so board concepts never feel rushed or tangled."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Concepts of Physics Vol 1 by HC Verma and Notebook for thought experiments.",
-      "deliverables": [
-        "Itemized diagnostic audit of HC Verma for Class 9 and 10 Guide",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Guiding young students through Dr. H.C. Verma's thought experiments and conceptual paradoxes without getting bogged down in complex integration.",
-      "deliverables": [
-        "Mastery of core concepts in Concepts of Physics Vol 1 by HC Verma and Notebook for thought experiments",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE & NEET.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian / AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to HC Verma for Class 9 and 10 Guide",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Concepts of Physics Vol 1 by HC Verma and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing HC Verma for Class 9 and 10 Guide: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Which Chapters Fit Class 9 and 10 Minds Safely",
+      "subheading": "An honest chapter-by-chapter green, yellow, and red list",
       "paragraphs": [
-        "When students and parents confront challenges around hc verma for class 9 and 10 guide, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE & NEET, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by attempting chapter 3 calculus-heavy numericals, getting stuck, and falsely concluding that physics is too difficult.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Concepts of Physics Vol 1 by HC Verma, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "For Class 9 students, the green zone includes Chapter 1 (Introduction to Physics), conceptual parts of Chapter 3 (Rest and Motion: Kinematics, focusing on constant acceleration and graphs), the story-driven explanations in Chapter 5 (Newton's Laws of Motion), and selected parts of Chapter 8 (Work and Energy) using straight-line forces only. Chapter 17 (Sound Waves descriptive sections) also connects nicely to school acoustics.",
+        "In Class 10, students can comfortably explore Geometric Optics (reflection, refraction, lenses, and prisms) along with basic DC circuits and resistance networks in Electric Current. Keep Rotation, Gravitation calculus derivations, Fluid Dynamics, Thermodynamics, and Electromagnetic Induction strictly in the red zone—waiting for Class 11 and 12 preserves enthusiasm."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Follow School Sequence",
+          "detail": "Read the HC Verma section only after finishing the matching NCERT school chapter first."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve hc verma for class 9 and 10 guide until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Skip Deleted Exam Topics",
+          "detail": "Leave out legacy topics like potentiometer details and Communication Systems entirely."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "How to Solve Exercises Without Getting Discouraged",
+      "subheading": "Pick the questions that spark insight, not frustration",
       "paragraphs": [
-        "Achieving a decisive turnaround in hc verma for class 9 and 10 guide requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of guiding young students through dr. h.c. verma's thought experiments and conceptual paradoxes without getting bogged down in complex integration into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Notebook for thought experiments, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Do not judge yourself by finishing all 60 end-of-chapter exercises. Start by reading the solved worked examples slowly with a pencil, covering each solution line before peeking at the next step. Then try 'Questions for Short Answer' and 'Objective I'—those single-choice puzzles uncover hidden misconceptions like confusing velocity with acceleration or misreading friction direction.",
+        "From the numerical Exercise section, attempt only the first ten to fifteen problems that rely purely on algebra and basic trigonometry. If a question takes more than twenty minutes and uses tilted multi-pulley constraints or calculus, bookmark it cheerfully for Class 11 and move on."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Respect the Difficulty Ramp",
+          "detail": "Questions 1–15 build foundation; later problems often require Class 11 vector fluency."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Talk Through Short Answers",
+          "detail": "Explaining an answer aloud to a sibling or parent catches sloppy wording fast."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Turning Reading Into Lasting Scientific Habit",
+      "subheading": "Focus on free-body diagrams and real-world checks",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in hc verma for class 9 and 10 guide, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Concepts of Physics Vol 1 by HC Verma,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Every time a chapter describes a block sliding on a table, a ball rising against gravity, or light bending inside glass, sketch a large, neat diagram on blank unruled paper. Label units on every number—metres, seconds, newtons—and pause to ask whether the final answer makes everyday physical sense.",
+        "Keep a slim notebook titled 'Why Things Happen' containing one curious question per week inspired by your reading. That playful curiosity produces calmer, stronger problem solvers than pushing through three books out of peer pressure."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Check Units & Magnitude",
+          "detail": "Sanity-checking whether 2 m/s or 200 m/s sounds realistic builds exam-day error shields."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Pair With Outdoor Observation",
+          "detail": "Spot inertia on a bus, echoes in halls, and shadows near streetlamps to ground formulas."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian / AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding hc verma for class 9 and 10 guide for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in HC Verma for Class 9 and 10 Guide?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is Class 9 too early to buy HC Verma Volume 1?",
+      "answer": "Not if you enjoy physics and understand you will only use a small slice now. The same clean book serves you fully across Class 11 and 12 anyway, so buying it early avoids wasted money if handled calmly."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Do I need coaching to read HC Verma in Class 10?",
+      "answer": "No. Read slowly after your school teacher finishes the matching NCERT chapter. Looking up an occasional confusing line with a trusted teacher or mentor is plenty without enrolling in heavy early coaching."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Should a Class 10 NEET aspirant also browse HC Verma?",
+      "answer": "Yes—selectively. Reading the narrative explanations for Motion, Laws of Motion, Work-Energy, and Optics builds intuitive Physics comfort early, which often becomes a huge advantage for NEET candidates later."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What should I do if the math in a chapter looks scary?",
+      "answer": "Skip that paragraph immediately without guilt. Calculus notation appears naturally once you enter Class 11, and forcing it early usually creates unnecessary fear of physics."
     }
   ],
   "relatedLinks": [
@@ -304,6 +192,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

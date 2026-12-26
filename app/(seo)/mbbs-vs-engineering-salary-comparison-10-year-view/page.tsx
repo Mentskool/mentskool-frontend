@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "mbbs-vs-engineering-salary-comparison-10-year-view",
   "breadcrumbLabel": "MBBS vs Engineering 10-Year ROI",
   "examFocus": "NEET",
-  "metaTitle": "MBBS vs Engineering Salary Comparison (10-Year View): Honest Income, Stress & ROI",
+  "metaTitle": "MBBS vs Engineering Salary Comparison (10-Year View)",
   "metaDescription": "Doctor vs Engineer in India: compare total study years, private vs govt fees, starting pay at age 22 vs 27, and 10-year cumulative earnings.",
   "keywords": [
     "MBBS vs engineering salary comparison",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "MBBS vs BTech income"
   ],
   "h1": "MBBS vs Engineering Salary Comparison (10-Year View): Honest Income, Stress & ROI",
-  "readTime": "11 min read",
+  "readTime": "3 min read",
   "quickSummary": "Engineering pays much earlier (at age 21–22 after a 4-year B.Tech), while Medicine takes 9–11 years (MBBS + MD/MS) before peak consultant earnings kick in around age 30–32—but offers unmatched late-career stability and social autonomy.",
   "sections": [
     {
@@ -76,86 +76,6 @@ const config: EditorialGuideConfig = {
         {
           "lead": "Pick Based on 30-Year Daily Work",
           "text": "Ask yourself: would you rather debug systems/products in an office or treat patients in a hospital for the next 30 years?"
-        }
-      ]
-    },
-    {
-      "heading": "How to Evaluate MBBS vs Engineering 10-Year ROI Without Parental or Peer Pressure",
-      "paragraphs": [
-        "When weighing MBBS vs Engineering 10-Year ROI, look past short-term social prestige and evaluate three concrete numbers: total degree cost (including living expenses), time to first independent paycheck, and 5-year skill growth.",
-        "Talking to one working professional or senior currently 3–5 years ahead in that exact field gives you clearer insight than 50 anonymous forum threads."
-      ],
-      "table": {
-        "caption": "5-Point Career Evaluation Checklist for MBBS vs Engineering 10-Year ROI",
-        "headers": [
-          "Decision Factor",
-          "What to Check",
-          "Red Flag to Avoid"
-        ],
-        "rows": [
-          [
-            "1. Degree Accreditation",
-            "AICTE / UGC / NMC / PCI / ICAR / DGCA approval",
-            "Unaccredited private colleges promising '100% placement'"
-          ],
-          [
-            "2. Fee-to-Starting-Pay Ratio",
-            "Total 4-yr cost vs realistic fresher package",
-            "Taking ₹25L–₹80L loans for low-starting-pay degrees"
-          ],
-          [
-            "3. Skill Compounding",
-            "Clear PG/skill/exam ladder (GATE, NIMCET, CAT, NORCET)",
-            "Degrees with zero clear next step after graduation"
-          ],
-          [
-            "4. Daily Work Fit",
-            "Lab vs hospital vs software vs fieldwork reality",
-            "Choosing solely on someone else's salary screenshot"
-          ],
-          [
-            "5. Backup Mobility",
-            "Can you pivot into MBA, Data, or Global Masters?",
-            "Dead-end niche diplomas with narrow hiring"
-          ]
-        ]
-      }
-    },
-    {
-      "heading": "90-Day Action Plan After Choosing Your Path",
-      "paragraphs": [
-        "Once you pick your direction, commit fully for the first year: lock your college admission cleanly, learn the foundational toolkit early (coding/SQL, research methods, or clinical/exam prep), and build a strong semester-1 GPA.",
-        "Most regret happens not from picking an alternative path—it happens from drifting through Year 1 without a plan."
-      ],
-      "formulaBox": {
-        "label": "Long-Term Career Compounding",
-        "formula": "Clean Accredited Degree + Early High-Demand Skills + Strong Mentorship = Outperforms Exam Rank by Year 4",
-        "example": "Five years after Class 12, your execution and portfolio matter infinitely more than your entrance rank."
-      },
-      "bullets": [
-        {
-          "lead": "Verify Official Deadlines Early",
-          "text": "Track CUET, state CETs, NIMCET, JAM, NORCET, or DGCA timelines on official portals—never trust unverified agents."
-        },
-        {
-          "lead": "Keep Upskilling Continuously",
-          "text": "Combine domain knowledge with communication, data literacy, and real internships."
-        }
-      ]
-    },
-    {
-      "heading": "Talk to a Senior Mentor Before Locking Your 4-Year Decision",
-      "paragraphs": [
-        "Choosing a college branch, backup degree, or career pivot after JEE or NEET affects your next 4–5 years. A 15-minute conversation with an IITian or AIIMS/medical senior on Mentskool helps you compare real placements, workloads, and next-step exams calmly."
-      ],
-      "bullets": [
-        {
-          "lead": "Compare Real 5-Year Trajectories",
-          "text": "Look at where graduates are at age 26, not just Week-1 campus hype."
-        },
-        {
-          "lead": "Protect Financial Health",
-          "text": "Avoid crushing education loans when affordable government or high-ROI alternatives exist."
         }
       ]
     }

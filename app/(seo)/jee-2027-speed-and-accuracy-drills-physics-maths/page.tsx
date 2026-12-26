@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Speed & Accuracy Drills for JEE 2027: Physics & Maths | Mentskool",
-  description: "Cut your solving time in half for JEE 2027 Physics and Maths. Master rough-sheet quadrant discipline, rapid option elimination, and speed drills.",
-  keywords: ["speed and accuracy drills for jee 2027", "how to solve physics numericals faster jee", "increase math speed in jee main", "rough sheet management in jee exam", "time management during jee main paper", "solve jee questions under 2 minutes"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2027-speed-and-accuracy-drills-physics-maths",
+  "title": "Speed & Accuracy Drills for JEE 2027: Physics & Maths",
+  "description": "Cut Physics and Maths solving times under JEE Main's 75 compulsory questions and 180-minute clock using quadrant rough work, checks, and timed sprints.",
+  "keywords": [
+    "speed and accuracy drills for jee 2027",
+    "how to solve physics numericals faster jee",
+    "increase math speed in jee main",
+    "rough sheet management in jee exam",
+    "time management during jee main paper",
+    "solve jee questions under 2 minutes"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2027-speed-and-accuracy-drills-physics-maths"
   },
-  openGraph: {
-    title: "Speed & Accuracy Drills for JEE 2027: Physics & Maths | Mentskool",
-    description: "Cut your solving time in half for JEE 2027 Physics and Maths. Master rough-sheet quadrant discipline, rapid option elimination, and speed drills.",
-    url: "https://mentskool.com/jee-2027-speed-and-accuracy-drills-physics-maths",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Speed & Accuracy Drills for JEE 2027: Physics & Maths",
+    "description": "Cut Physics and Maths solving times under JEE Main's 75 compulsory questions and 180-minute clock using quadrant rough work, checks, and timed sprints.",
+    "url": "https://mentskool.com/jee-2027-speed-and-accuracy-drills-physics-maths",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Cutting Solving Time from 6 to 2.5 Minutes",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Speed & Accuracy Drills for JEE 2027: Cutting Solving Time from 6 to 2.5 Minutes"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2027-speed-and-accuracy-drills-physics-maths",
   "breadcrumbLabel": "Speed & Accuracy Drills JEE",
   "examFocus": "JEE",
-  "metaTitle": "Speed & Accuracy Drills for JEE 2027: Physics & Maths | Mentskool",
-  "metaDescription": "Cut your solving time in half for JEE 2027 Physics and Maths. Master rough-sheet quadrant discipline, rapid option elimination, and speed drills.",
+  "metaTitle": "Speed & Accuracy Drills for JEE 2027: Physics & Maths",
+  "metaDescription": "Cut Physics and Maths solving times under JEE Main's 75 compulsory questions and 180-minute clock using quadrant rough work, checks, and timed sprints.",
   "keywords": [
     "speed and accuracy drills for jee 2027",
     "how to solve physics numericals faster jee",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Solve 10 timed problems live under mentor observation to identify your calculation bottlenecks and learn rapid approximation shortcuts.",
   "quickStats": [
     {
-      "label": "Target Speed",
-      "value": "2 Mins (Phys) / 3 Mins (Math)",
-      "hint": "Leaves time for chemistry"
+      "label": "Raw Time Per Question",
+      "value": "2m 24s",
+      "hint": "75 compulsory Qs in 180 min"
     },
     {
-      "label": "Rough Sheet Rule",
-      "value": "Quadrant Method",
-      "hint": "No messy overwriting"
+      "label": "Target Physics Split",
+      "value": "50-55m",
+      "hint": "Leaving room for Maths algebra"
     },
     {
-      "label": "Daily Drill Time",
-      "value": "30 Minutes",
-      "hint": "10 questions under clock"
+      "label": "Daily Speed Drill",
+      "value": "30 Min",
+      "hint": "10 mixed timed sprint items"
     },
     {
-      "label": "Accuracy Target",
-      "value": "90%+",
-      "hint": "Under strict time limits"
+      "label": "Rough Sheet System",
+      "value": "4 Zones",
+      "hint": "Folded grid stops rework errors"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Speed & Accuracy Drills JEE",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with speed & accuracy drills jee are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that behavioral conditioning for high-speed calculation: rough-sheet formatting, mental estimation, and rapid question classification requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Raw Knowledge Stalls Without Clock-Calibrated Calculation Habits",
+  "overviewIntro": "Knowing how to solve a problem slowly at your study desk counts for very little when JEE Main gives exactly 2 minutes 24 seconds per question across 75 compulsory items—with zero optional numerical choice to skip messy calculations. Speed comes less from frantic rushing and more from clean algebraic layout, instant option filtering, and knowing when to abort.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Physical countdown timer stem from concept failure or calculation slips."
+      "title": "Eliminate Re-Reading Waste",
+      "detail": "Underlining exact target units, 'magnitude only,' or vector components on pass one cuts silent re-reads and silly inversions."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is messy, disorganized rough work leading to recalculating the same algebraic step three times during an exam. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Fold Rough Sheets Cleanly",
+      "detail": "Chaotic diagonal scribbling hides minus signs and forces full restarts during final review; quadrants make auditing instantaneous."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Exploit Multiple-Choice Physics",
+      "detail": "Dimensional analysis, symmetry checks, and extreme-value plugging (θ = 0, m₁ = m₂) eliminate two or three options within seconds."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Daily Sprint Conditioning",
+      "detail": "Solving ten familiar PYQs against a hard 25-minute timer rewires mental pacing far better than untimed weekend marathons."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Physical countdown timer and A4 rough sheets divided in quadrants.",
-      "deliverables": [
-        "Itemized diagnostic audit of Speed & Accuracy Drills JEE",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Behavioral conditioning for high-speed calculation.",
-      "deliverables": [
-        "Mastery of core concepts in Physical countdown timer and A4 rough sheets divided in quadrants",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to Speed & Accuracy Drills JEE",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Physical countdown timer and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Speed & Accuracy Drills JEE: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Building the Thirty-Minute Daily Speed Sprint",
+      "subheading": "Train crisp decision speed separate from slow concept learning",
       "paragraphs": [
-        "When students and parents confront challenges around speed & accuracy drills jee, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by messy, disorganized rough work leading to recalculating the same algebraic step three times during an exam.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Physical countdown timer, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Concept building belongs untimed; speed belongs strictly on a ticking clock. Pick ten mixed questions from chapters you already studied—five Physics, five Maths—and set a firm twenty-five-minute countdown with zero peeking. Use realistic NTA discipline: +4 for right, -1 for wrong, and zero rounding leeway on numerical entries.",
+        "Immediately after the timer rings, measure two numbers: accuracy and longest single question stall. Any item consuming past three and a half minutes needs a shortcut audit—could you have retained symbols until the final step instead of multiplying 3.14 × 9.8 early? Could symmetry or odd-even function properties bypass messy integration limits entirely?"
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Symbolic Until Last Line",
+          "detail": "Keep π, g, R, and √2 symbolic through intermediate algebra so common factors cancel cleanly before arithmetic."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve speed & accuracy drills jee until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Common Fraction Reflexes",
+          "detail": "Know quick decimal equivalents (1/6, 1/7, 1/8, √2, √3, ln 2) cold to trim mental division pauses."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Separate Guess Restraint",
+          "detail": "Practice marking 'Skip cleanly' at 90 seconds whenever the path stays completely foggy—saving energy for easy marks ahead."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Rapid Verification Shortcuts Inside Physics and Mathematics",
+      "subheading": "Smart sanity checks that protect accuracy without extra minutes",
       "paragraphs": [
-        "Achieving a decisive turnaround in speed & accuracy drills jee requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of behavioral conditioning for high-speed calculation: rough-sheet formatting, mental estimation, and rapid question classification into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in A4 rough sheets divided in quadrants, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "In Physics MCQs, run quick dimension checks whenever answers contain algebraic variables—any term adding inconsistent powers vanishes instantly. Next test simple boundary limits: setting friction μ = 0, spring constant k → ∞, or angle θ = 90° reduces scary multi-line expressions into trivial mental cases matching one sole option.",
+        "In Maths, smart substitution tames sluggish algebra: plug clean values like x = 0, 1, or -1 into functional identities, check determinant/matrix choices using simple diagonal test entries, and spot symmetric Definite Integration intervals [-a, a] or King's property (a + b - x) within the opening ten seconds before grinding antiderivatives. Always reserve extra vigilance for the 5 compulsory numericals per subject, where zero options act as error nets."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Verify Option Spread",
+          "detail": "If MCQ options sit far apart (say 12, 24, 48, 96), round g ≈ 10 safely; if clustered (1.82 vs 1.86), keep tight precision."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Unit Prefix Trap Watch",
+          "detail": "Circle cm, mm, kJ, mA, and eV visibly before plugging numbers into equations."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Numerical Sign Audit",
+          "detail": "Spend five crisp extra seconds re-checking decimal rounding instructions on every integer/numerical field."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Quadrant Rough-Sheet Discipline for Official CBT Centers",
+      "subheading": "Zero lost minutes hunting where line three disappeared",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in speed & accuracy drills jee, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Physical countdown timer,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "At official NTA exam halls you receive limited ruled/blank rough sheets sequentially, yet nervous students sprawl equations diagonally until arithmetic tangles hide lost minus signs. Fold every sheet neatly into four quadrants and label each attempt cleanly with question number (e.g., 'P-14' or 'M-62') right in the corner.",
+        "That single habit unlocks huge value inside the final fifteen-minute review sweep: revisiting any 'Marked for Review' item takes zero restart time because steps one through three sit cleanly indexed in front of you. Practice this identical quadrant grid during every practice mock ahead of Session 1 (Jan 20–28, 2027) and Session 2 (Apr 2–7, 2027)."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Index Every Box",
+          "detail": "Tag question numbers at the corner of each quadrant for effortless final-round revisiting."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Vertical Equals Alignment",
+          "detail": "Write fraction bars and equals signs vertically down clean lines—never sideways."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Fresh Margin Check",
+          "detail": "Use extra rough space calmly rather than cramming microscopic digits into corners where 3 masquerades as 8."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding speed & accuracy drills jee for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Speed & Accuracy Drills JEE?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Why does speed drop sharply right after switching from study practice to CBT mocks?",
+      "answer": "Reading equations off a vertical monitor while juggling a physical mouse and separate rough pad breaks visual hand-eye flow. Running regular full-length CBT mocks on desktop screens—never only printed PDFs—rebuilds fluency within two weeks."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should I approximate π = 3 or g = 10 in JEE Main compulsory numerical questions?",
+      "answer": "Follow explicit question hints strictly (NTA typically specifies 'use g = 10 m/s²' when desired). When unspecified and numerical tolerance stays tight, use g = 9.8 and π = 3.142 carefully so rounding never misses the exact integer target."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Is solving slow Maths faster than skipping straight to easy Physics?",
+      "answer": "Almost never. Every question across Physics, Chemistry, and Maths awards the exact same +4 marks in JEE Main. Harvest crisp 60-second Chemistry and 90-second Physics wins before wrestling five-minute Maths integrations."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How long does it take daily 30-minute speed drills to show measurable mock improvement?",
+      "answer": "Most disciplined learners notice cleaner pacing and five to eight extra attempted accurate items within roughly three to four weeks of consistent timed sprints paired with quadrant rough-sheet habits."
     }
   ],
   "relatedLinks": [
@@ -304,6 +204,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

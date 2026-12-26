@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "AIIMS Delhi Toppers' Daily Study Timetable & Sleep Routine: AIR < 50 | Mentskool",
-  description: "The exact daily schedule, study blocks, NCERT active recall cycles, and mock test routines of top 50 rankers at AIIMS New Delhi.",
-  keywords: ["aiims delhi toppers daily study timetable", "daily routine of neet topper air 1 to 50", "how aiims delhi rankers study", "neet topper timetable for droppers 12th", "how many hours to study for aiims delhi", "ncert revision routine neet toppers"],
-  alternates: {
-    canonical: "https://mentskool.com/aiims-delhi-toppers-daily-study-timetable",
+  "title": "AIIMS Delhi Toppers' Daily Study Timetable & Sleep Routine",
+  "description": "The exact daily schedule, study blocks, NCERT active recall cycles, and mock test routines of top 50 rankers at AIIMS New Delhi.",
+  "keywords": [
+    "aiims delhi toppers daily study timetable",
+    "daily routine of neet topper air 1 to 50",
+    "how aiims delhi rankers study",
+    "neet topper timetable for droppers 12th",
+    "how many hours to study for aiims delhi",
+    "ncert revision routine neet toppers"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/aiims-delhi-toppers-daily-study-timetable"
   },
-  openGraph: {
-    title: "AIIMS Delhi Toppers' Daily Study Timetable & Sleep Routine: AIR < 50 | Mentskool",
-    description: "The exact daily schedule, study blocks, NCERT active recall cycles, and mock test routines of top 50 rankers at AIIMS New Delhi.",
-    url: "https://mentskool.com/aiims-delhi-toppers-daily-study-timetable",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "AIIMS Delhi Toppers' Daily Study Timetable & Sleep Routine",
+    "description": "The exact daily schedule, study blocks, NCERT active recall cycles, and mock test routines of top 50 rankers at AIIMS New Delhi.",
+    "url": "https://mentskool.com/aiims-delhi-toppers-daily-study-timetable",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Blueprint to AIR < 50",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "AIIMS Delhi Rankers' Routine: The Blueprint to AIR < 50"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "aiims-delhi-toppers-daily-study-timetable",
   "breadcrumbLabel": "AIIMS Delhi Topper Timetable",
   "examFocus": "NEET",
-  "metaTitle": "AIIMS Delhi Toppers' Daily Study Timetable & Sleep Routine: AIR < 50 | Mentskool",
+  "metaTitle": "AIIMS Delhi Toppers' Daily Study Timetable & Sleep Routine",
   "metaDescription": "The exact daily schedule, study blocks, NCERT active recall cycles, and mock test routines of top 50 rankers at AIIMS New Delhi.",
   "keywords": [
     "aiims delhi toppers daily study timetable",
@@ -79,7 +86,7 @@ const config: BookCallPageConfig = {
     },
     {
       "title": "The 2:00 PM to 5:20 PM Exam Slot Conditioning",
-      "detail": "Writing full 3-hour-20-minute mock papers strictly during the official afternoon exam window to condition the brain against post-lunch drowsiness."
+      "detail": "Writing full 3-hour (180-minute) mock papers strictly during the official afternoon exam window to condition the brain against post-lunch drowsiness."
     },
     {
       "title": "Active NCERT Blind Recall",

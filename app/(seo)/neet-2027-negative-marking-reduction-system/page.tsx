@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Eliminating Negative Marking in NEET 2027: The Surgical Protocol | Mentskool",
-  description: "Stop losing 50+ marks to negative marking in NEET 2027. Discover the surgical protocol used by AIIMS rankers to eliminate wild guessing and score with 95% accuracy.",
-  keywords: ["eliminate negative marking in neet", "how to reduce negative marks in neet", "stop wild guessing neet exam", "neet accuracy improvement strategy", "avoid silly mistakes in neet", "test temperament for medical aspirants"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-negative-marking-reduction-system",
+  "title": "Eliminating Negative Marking in NEET 2027",
+  "description": "Stop losing 40 to 60 marks to negative marking in NEET UG 2027. Use a targeted behavioral audit, bubbling guardrails, and smart blank rules to lift accuracy.",
+  "keywords": [
+    "eliminate negative marking in neet",
+    "how to reduce negative marks in neet",
+    "stop wild guessing neet exam",
+    "neet accuracy improvement strategy",
+    "avoid silly mistakes in neet",
+    "test temperament for medical aspirants"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-negative-marking-reduction-system"
   },
-  openGraph: {
-    title: "Eliminating Negative Marking in NEET 2027: The Surgical Protocol | Mentskool",
-    description: "Stop losing 50+ marks to negative marking in NEET 2027. Discover the surgical protocol used by AIIMS rankers to eliminate wild guessing and score with 95% accuracy.",
-    url: "https://mentskool.com/neet-2027-negative-marking-reduction-system",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Eliminating Negative Marking in NEET 2027",
+    "description": "Stop losing 40 to 60 marks to negative marking in NEET UG 2027. Use a targeted behavioral audit, bubbling guardrails, and smart blank rules to lift accuracy.",
+    "url": "https://mentskool.com/neet-2027-negative-marking-reduction-system",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Surgical Protocol to Stop -1 Bleeds",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Eliminating Negative Marking in NEET 2027: The Surgical Protocol to Stop -1 Bleeds"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-2027-negative-marking-reduction-system",
   "breadcrumbLabel": "Negative Marking Reduction System",
   "examFocus": "NEET",
-  "metaTitle": "Eliminating Negative Marking in NEET 2027: The Surgical Protocol | Mentskool",
-  "metaDescription": "Stop losing 50+ marks to negative marking in NEET 2027. Discover the surgical protocol used by AIIMS rankers to eliminate wild guessing and score with 95% accuracy.",
+  "metaTitle": "Eliminating Negative Marking in NEET 2027",
+  "metaDescription": "Stop losing 40 to 60 marks to negative marking in NEET UG 2027. Use a targeted behavioral audit, bubbling guardrails, and smart blank rules to lift accuracy.",
   "keywords": [
     "eliminate negative marking in neet",
     "how to reduce negative marks in neet",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Conduct a live negative-marking autopsy with an AIIMS doctor to discover whether your errors are triggered by speed panic, ambiguous options, or compulsive guessing.",
   "quickStats": [
     {
-      "label": "Lost Marks Recovered",
-      "value": "35 - 55 Marks",
-      "hint": "Equivalent to 30,000 ranks"
+      "label": "Rank Swing",
+      "value": "10–12 Wrong",
+      "hint": "Costs 50–60 net marks (-5 each)"
     },
     {
-      "label": "Guessing Rule",
-      "value": "Zero Wild Guesses",
-      "hint": "Only 50-50 elimination allowed"
+      "label": "Biology Ceiling",
+      "value": "≤ 4 Errors",
+      "hint": "Target inside 90 compulsory MCQs"
     },
     {
-      "label": "Read Speed",
-      "value": "Pencil Pointing",
-      "hint": "Point to each word in question"
+      "label": "Format Rule",
+      "value": "180 / 180 min",
+      "hint": "All compulsory, +4/-1 in 2027"
     },
     {
-      "label": "Target Accuracy",
-      "value": "92%+",
-      "hint": "Across all 180 questions attempted"
+      "label": "Blank Comfort",
+      "value": "Zero Shame",
+      "hint": "Strategic skips protect GMCs"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Negative Marking Reduction System",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with negative marking reduction system are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that behavioral conditioning, question-reading disciplines, and strict elimination heuristics to minimize wrong responses on the omr requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Behavioral Protocol to Stop -1 Bleed",
+  "overviewIntro": "Inside NEET UG 2027's hyper-compressed merit list (~1,36,939 MBBS seats, ~63,296 government), losing ten avoidable questions swings your net score down 50 potential marks—often pushing a comfortable GMC contender out of contention entirely. Negative marking rarely reflects missing knowledge; it leaks out through rushing Biology stems, double-guessing memorized facts, and gambling on hazy options during the final stressful half hour.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Last mock test response sheet stem from concept failure or calculation slips."
+      "title": "Trace Your First-Instinct Record",
+      "detail": "Audit 20 eraser-marks or changed bubbles across past OMR runs to see whether second-guessing actually helps or hurts you."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is gambling on 50-50 options when not 100% sure, turning potential 0s into -1s that ruin overall percentile. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Use a Strict Blank Rule on Biology",
+      "detail": "When facing truly unknown Latin names or obscure off-NCERT phrasing, circle 'Skip' cleanly instead of tossing a coin."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Read All Four Choices Every Time",
+      "detail": "Stopping at Option A when it 'looks right' fuels classic partial-truth traps in Statement and 'All of the above' items."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Separate Calculation & Bubble Fatigue",
+      "detail": "Slow breathing for five seconds before Physics rounding eliminates hasty exponent, sign, and row-shift errors."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Last mock test response sheet and List of all -1 questions.",
-      "deliverables": [
-        "Itemized diagnostic audit of Negative Marking Reduction System",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Behavioral conditioning, question-reading disciplines, and strict elimination heuristics to minimize wrong responses on the OMR.",
-      "deliverables": [
-        "Mastery of core concepts in Last mock test response sheet and List of all -1 questions",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Negative Marking Reduction System",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Last mock test response sheet and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Negative Marking Reduction System: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "The Four NEET-Specific Triggers Behind 40+ Marks of Avoidable Bleed",
+      "subheading": "Diagnose behavioral leaks on your printed OMR before blaming 'silly luck.'",
       "paragraphs": [
-        "When students and parents confront challenges around negative marking reduction system, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by gambling on 50-50 options when not 100% sure, turning potential 0s into -1s that ruin overall percentile.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Last mock test response sheet, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Trigger 1 is Biology overconfidence speed: students blitz through 90 Biology MCQs in 30 minutes, glancing right past 'NOT correct', 'excluding', or swapped organ names (ileum vs ilium, ureter vs urethra). Trigger 2 is FOMO full-attempt mania—feeling compelled to bubble all 180 circles even when 8 questions feel genuinely unfamiliar, chasing social myths that toppers 'never leave blanks.'",
+        "Trigger 3 strikes during Chemistry and Physics fatigue between minute 110 and minute 165: dropping factor-of-2 constants, inverting pH vs pOH, forgetting diameter vs radius, or reading 'increasing order' backwards. Trigger 4 is the quiet killer—phantom second-guessing, erasing/scribbling over a crisp first NCERT gut recall after staring at a distractor too long. Remember: once ink touches a NEET OMR circle, you cannot cleanly un-bubble it."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Ban '180/180 Ego'",
+          "detail": "Leaving 4 genuinely baffling items blank preserves 704 possible marks; forcing 4 blind guesses routinely bleeds -1 to -4 net."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve negative marking reduction system until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Watch Twin-Term Traps",
+          "detail": "Check spelling pairs carefully in Biology: e.g., afferent vs efferent, corpus luteum vs albicans, mitosis vs meiosis II."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Two-Finger Option Scan",
+          "detail": "Touch all four options A–D briefly with your pen before marking A, catching 'Both A & C' or subtler exact choices."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Building the 3-Color Tier Tagging System While Solving Your Booklet",
+      "subheading": "Make risk visible right beside each printed question number before filling ink.",
       "paragraphs": [
-        "Achieving a decisive turnaround in negative marking reduction system requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of behavioral conditioning, question-reading disciplines, and strict elimination heuristics to minimize wrong responses on the omr into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in List of all -1 questions, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Keep tiny pencil shorthand beside question numbers inside your test booklet as you sweep forward: a small tick (✓) means 95–100% certainty—bubble immediately on your current batch pass. A triangle (△) marks genuine 50:50 elimination where two choices are indisputably ruled out by NCERT logic—hold these strictly for calm revisit if buffer allows. A clean cross (✕) tags unfamiliar trivia or monster calculations you refuse to touch unless every triangle is closed.",
+        "Before darkening any triangle inside your final fifteen minutes, verify expected value calmly against your personal mock history: review the last five CSV error logs to measure your actual hit rate on 50:50 guesses. Students hitting above 55% win net marks; students hovering near 35% bleed score and should tighten their triangle rule immediately."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Pencil First, Ink Once",
+          "detail": "Since OMR ink is irreversible, pause two seconds confirming booklet answer vs row number before darkening each circle."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Personal 50:50 Threshold",
+          "detail": "Track true hit rate on your △ items across 4 mocks—only retain 50:50 attempts that visibly yield positive net points."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Zero Final-Minute Panic Marks",
+          "detail": "Put your pen down calmly if the final minute arrives on an unverified guess; preserve earned marks proudly."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Running a 30-Day Negative-Marking Rehab Before May 2027",
+      "subheading": "Track wrong-answer count as fiercely as raw score inside your weekly CSV.",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in negative marking reduction system, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Last mock test response sheet,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Open the downloadable NEET error log sheet right after each Sunday mock and compute one ruthless KPI: 'Total Negative Marks = Wrong Count × 5' (counting missed +4 plus -1!). Most 540-to-610 plateau students sit shocked seeing 75 to 105 potential marks sitting purely inside wrong circles from studied chapters.",
+        "Over your next four full-length 180-minute tests, impose a hard ceiling experiment—drop attempts by 5–8 shaky questions if needed solely to crush wrong count from 18 down to 8 or fewer. Watching total net score jump cleanly even with fewer bubbles inked rewires exam-hall bravery from reckless clicking toward surgical precision."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Measure ×5 Lost Impact",
+          "detail": "Seeing '14 wrong = 70 lost potential marks' builds instant respect for pausing five seconds on qualifiers."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Weekly Pre-Test Mantra",
+          "detail": "Write 'Read all 4 options • Box NOT • Zero blind guesses' neatly inside your test booklet cover before starting."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Check Official Rules",
+          "detail": "Confirm marking scheme (+4/-1, zero bonus for unattempted) and bubbling norms on https://neet.nta.nic.in/."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding negative marking reduction system for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Negative Marking Reduction System?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "What happens if I realize I bubbled the wrong option on a NEET OMR sheet?",
+      "answer": "Do NOT scratch, apply whitener, or double-bubble the row—double marking invalidates the question completely and scores 0 or -1 per official OMR scanner rules. Accept that single loss calmly, take one deep breath, and focus 100% on staying clean across remaining items."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "How many wrong answers typically separate a 600 score from a 660 score?",
+      "answer": "Every wrong answer swings net score by 5 marks compared to getting it right (or 1 mark versus leaving it blank). Converting 10–12 avoidable misreads/guesses into clean hits bridges that 50–60 mark leap without learning a single brand-new chapter."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Why do I get more negative marks in Biology than in Physics?",
+      "answer": "Students allocate just 20–25 seconds per Biology MCQ and rely on visual skim recognition, letting single flipped NCERT words slide past unnoticed. Slowing Biology gently from 32 minutes to 44–48 minutes often rescues 20–30 marks immediately."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Is leaving 6 to 8 tough questions blank acceptable in NEET UG 2027?",
+      "answer": "Yes, if they represent genuine gaps or unverified 4-way guesses. Leaving an unknown question blank scores 0, whereas wild guessing risks -1 repeatedly and drags morale down when reviewing after the exam."
     }
   ],
   "relatedLinks": [
@@ -304,6 +204,30 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA NEET-UG Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://neet.nta.nic.in/",
+      "note": "Official NTA site for NEET-UG information bulletins, applications, and results."
+    },
+    {
+      "label": "National Medical Commission (NMC) Official Website",
+      "url": "https://www.nmc.org.in/",
+      "note": "Official NEET-UG syllabus notifications and medical education regulations."
+    },
+    {
+      "label": "Download Free NEET Error Log Template (CSV)",
+      "url": "/downloads/neet-error-log-template.csv",
+      "note": "Track NCERT lines, statement traps, and OMR slips.",
+      "download": true
+    },
+    {
+      "label": "Download Free NEET Mock Test Tracker (CSV)",
+      "url": "/downloads/neet-mock-test-tracker-template.csv",
+      "note": "Track Bio/Chem/Physics scores, time budget, and OMR mistakes.",
+      "download": true
     }
   ]
 };

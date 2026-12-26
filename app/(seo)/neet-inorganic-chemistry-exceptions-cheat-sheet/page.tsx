@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Inorganic Chemistry Exceptions Cheat Sheet: 100% NCERT Recall | Mentskool",
-  description: "All anomalous trends, oxidation state exceptions, ionization enthalpy drops, and coordination color charts for NEET Inorganic Chemistry in one cheat sheet.",
-  keywords: ["neet inorganic chemistry exceptions cheat sheet", "inorganic chemistry exceptions ncert neet", "ionization enthalpy exceptions group 13 14 15 16", "coordination compounds color and magnetic moment neet", "how to remember inorganic chemistry for neet", "d and f block exceptions ncert notes"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-inorganic-chemistry-exceptions-cheat-sheet",
+  "title": "NEET Inorganic Chemistry Exceptions Cheat Sheet",
+  "description": "All anomalous trends, oxidation state exceptions, ionization enthalpy drops, and coordination color charts for NEET Inorganic Chemistry in one cheat sheet.",
+  "keywords": [
+    "neet inorganic chemistry exceptions cheat sheet",
+    "inorganic chemistry exceptions ncert neet",
+    "ionization enthalpy exceptions group 13 14 15 16",
+    "coordination compounds color and magnetic moment neet",
+    "how to remember inorganic chemistry for neet",
+    "d and f block exceptions ncert notes"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-inorganic-chemistry-exceptions-cheat-sheet"
   },
-  openGraph: {
-    title: "NEET Inorganic Chemistry Exceptions Cheat Sheet: 100% NCERT Recall | Mentskool",
-    description: "All anomalous trends, oxidation state exceptions, ionization enthalpy drops, and coordination color charts for NEET Inorganic Chemistry in one cheat sheet.",
-    url: "https://mentskool.com/neet-inorganic-chemistry-exceptions-cheat-sheet",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Inorganic Chemistry Exceptions Cheat Sheet",
+    "description": "All anomalous trends, oxidation state exceptions, ionization enthalpy drops, and coordination color charts for NEET Inorganic Chemistry in one cheat sheet.",
+    "url": "https://mentskool.com/neet-inorganic-chemistry-exceptions-cheat-sheet",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The NCERT Exceptions Cheat Sheet",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Inorganic Chemistry: The NCERT Exceptions Cheat Sheet"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-inorganic-chemistry-exceptions-cheat-sheet",
   "breadcrumbLabel": "Inorganic Exceptions Cheat Sheet",
   "examFocus": "NEET",
-  "metaTitle": "NEET Inorganic Chemistry Exceptions Cheat Sheet: 100% NCERT Recall | Mentskool",
+  "metaTitle": "NEET Inorganic Chemistry Exceptions Cheat Sheet",
   "metaDescription": "All anomalous trends, oxidation state exceptions, ionization enthalpy drops, and coordination color charts for NEET Inorganic Chemistry in one cheat sheet.",
   "keywords": [
     "neet inorganic chemistry exceptions cheat sheet",
@@ -293,6 +300,25 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 NEET Mentorship Call",
       "href": "/book-1-on-1-neet-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
+    },
+    {
+      "label": "Download Free NEET Error Log Template (CSV)",
+      "url": "/downloads/neet-error-log-template.csv",
+      "note": "Track NCERT lines, statement traps, and OMR slips.",
+      "download": true
+    },
+    {
+      "label": "Download Free NEET Mock Test Tracker (CSV)",
+      "url": "/downloads/neet-mock-test-tracker-template.csv",
+      "note": "Track Bio/Chem/Physics scores, time budget, and OMR mistakes.",
+      "download": true
     }
   ]
 };

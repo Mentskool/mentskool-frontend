@@ -6,14 +6,14 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "MBBS Internship: Safe & Flexible Side Income Through Mentorship | Mentskool",
+  title: "MBBS Internship: Safe & Flexible Side Income Through",
   description: "How MBBS interns in India earn ₹25,000–₹50,000 per month mentoring NEET aspirants online without burnout or violating hospital shift obligations.",
   keywords: ["mbbs internship safe side income mentoring", "how to earn money during mbbs internship", "side income for medical interns india", "mbbs intern stipend vs online mentorship", "part time jobs for doctors in internship", "mentskool doctor mentor signup"],
   alternates: {
     canonical: "https://mentskool.com/mbbs-internship-safe-side-income-mentoring",
   },
   openGraph: {
-    title: "MBBS Internship: Safe & Flexible Side Income Through Mentorship | Mentskool",
+    title: "MBBS Internship: Safe & Flexible Side Income Through Mentorship",
     description: "How MBBS interns in India earn ₹25,000–₹50,000 per month mentoring NEET aspirants online without burnout or violating hospital shift obligations.",
     url: "https://mentskool.com/mbbs-internship-safe-side-income-mentoring",
     siteName: "Mentskool",
@@ -32,7 +32,7 @@ const config: MentorGuidePageConfig = {
   "slug": "mbbs-internship-safe-side-income-mentoring",
   "breadcrumbLabel": "MBBS Internship Safe Side Income",
   "audience": "NEET",
-  "metaTitle": "MBBS Internship: Safe & Flexible Side Income Through Mentorship | Mentskool",
+  "metaTitle": "MBBS Internship: Safe & Flexible Side Income Through Mentorship",
   "metaDescription": "How MBBS interns in India earn ₹25,000–₹50,000 per month mentoring NEET aspirants online without burnout or violating hospital shift obligations.",
   "keywords": [
     "mbbs internship safe side income mentoring",

@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC1Extensions } from "@/lib/seo/extensions/batchC1";
 
 export const metadata: Metadata = {
-  title: "JEE Main Chapter-Wise Weightage: 5-Year Trends & High-Yield Topics (Physics, Chem, Maths)",
+  title: "JEE Main Chapter-Wise Weightage",
   description:
     "Empirical 5-year chapter-wise weightage analysis for JEE Main (2021-2026). Discover the 80/20 Pareto high-yield chapters across Physics, Chemistry, and Mathematics, question frequencies, and scoring prioritization.",
-  keywords: [
-    "jee main chapter wise weightage",
-    "jee main important chapters 5 years",
-    "jee high weightage chapters",
-    "physics important chapters jee main",
-    "chemistry chapter weightage jee",
-    "maths most repeated topics jee main",
-    "jee main pareto principle 80 20",
-  ],
+  keywords: ["jee main chapter wise weightage", "jee main important chapters 5 years", "jee high weightage chapters", "physics important chapters jee main", "chemistry chapter weightage jee", "maths most repeated topics jee main", "jee main pareto principle 80 20"],
   alternates: {
     canonical: "https://mentskool.com/jee-main-chapter-wise-weightage-trends",
   },

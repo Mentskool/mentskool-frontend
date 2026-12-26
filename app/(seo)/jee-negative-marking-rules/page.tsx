@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "JEE Negative Marking Rules: Math of Guessing & How to Save 25+ Marks",
+  title: "JEE Negative Marking Rules",
   description:
     "Master the probability mathematics of JEE negative marking (-1 and -2 penalties). Understand expected value calculation, intelligent option elimination heuristics, and the 5-mark loss reality.",
-  keywords: [
-    "jee negative marking rules",
-    "how to avoid negative marking in jee",
-    "negative marking in jee main section b",
-    "intelligent guessing in jee",
-    "probability of guessing in jee main",
-    "expected value of guessing jee",
-    "jee negative marks reduction strategy",
-  ],
+  keywords: ["jee negative marking rules", "how to avoid negative marking in jee", "negative marking in jee main section b", "intelligent guessing in jee", "probability of guessing in jee main", "expected value of guessing jee", "jee negative marks reduction strategy"],
   alternates: {
     canonical: "https://mentskool.com/jee-negative-marking-rules",
   },

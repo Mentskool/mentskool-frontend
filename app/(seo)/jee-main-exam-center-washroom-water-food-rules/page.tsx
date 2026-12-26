@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-main-exam-center-washroom-water-food-rules",
   "breadcrumbLabel": "JEE Exam Center Rules & Facilities",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Exam Center Washroom, Water & Food Rules: What NTA Actually Allows",
+  "metaTitle": "JEE Main Exam Center Washroom, Water & Food Rules",
   "metaDescription": "Can you use the washroom during JEE Main? Are water bottles, chocolates, or glucose allowed inside? Know the exact NTA exam-hall rules.",
   "keywords": [
     "JEE Main washroom rules",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "JEE exam center food rules"
   ],
   "h1": "JEE Main Exam Center Washroom, Water & Food Rules: What NTA Actually Allows",
-  "readTime": "11 min read",
+  "readTime": "6 min read",
   "quickSummary": "Knowing NTA's exact rules on washroom breaks, transparent water bottles, and medical food exceptions removes avoidable anxiety on exam day and stops you from losing valuable solving minutes.",
   "sections": [
     {

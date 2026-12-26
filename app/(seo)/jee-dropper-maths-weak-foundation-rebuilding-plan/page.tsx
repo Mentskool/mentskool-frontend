@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-dropper-maths-weak-foundation-rebuilding-plan",
   "breadcrumbLabel": "JEE Dropper Maths Rebuild",
   "examFocus": "JEE",
-  "metaTitle": "JEE Dropper Maths Weak? Foundation Rebuilding Plan From Scratch (to 55+ Marks)",
+  "metaTitle": "JEE Dropper Maths Weak? Foundation Rebuilding Plan From",
   "metaDescription": "Scoring under 20 in JEE Maths? Rebuild your Maths foundation from Quadratic, Log, and Vectors/3D to hit 50–65+ percentile-boosting marks.",
   "keywords": [
     "JEE dropper maths weak",
@@ -17,7 +17,7 @@ const config: EditorialGuideConfig = {
     "how to score 50 in JEE maths"
   ],
   "h1": "JEE Dropper Maths Weak? Foundation Rebuilding Plan From Scratch (to 55+ Marks)",
-  "readTime": "11 min read",
+  "readTime": "3 min read",
   "quickSummary": "In recent tough JEE Main sessions, scoring 45–60/100 in Maths puts you in the 98.5–99.5+ Maths percentile bracket! You don't need 100/100—you need rock-solid command over the 12 most predictable chapters.",
   "sections": [
     {
@@ -76,91 +76,6 @@ const config: EditorialGuideConfig = {
         {
           "lead": "Never Read Maths Solutions Like a Novel",
           "text": "Always write every algebraic step with pen and paper to build calculation stamina."
-        }
-      ]
-    },
-    {
-      "heading": "Weekly Execution Framework for JEE Dropper Maths Rebuild",
-      "paragraphs": [
-        "Knowing what to do in JEE Dropper Maths Rebuild matters only when translated into a repeatable Monday-to-Sunday rhythm. Most JEE droppers burn out in October because they rely on daily willpower instead of fixed time blocks.",
-        "Pair morning problem-solving with afternoon consolidation and Sunday cumulative testing so May's chapters stay sharp through January."
-      ],
-      "table": {
-        "caption": "Weekly Action Rhythm (JEE Dropper Maths Rebuild)",
-        "headers": [
-          "Day / Slot",
-          "Core Focus",
-          "Non-Negotiable Output"
-        ],
-        "rows": [
-          [
-            "Mon – Fri Morning",
-            "Physics & Maths Deep Solving",
-            "35–45 timed PYQs before noon"
-          ],
-          [
-            "Mon – Fri Afternoon",
-            "Lectures / Concept Patch + Notes",
-            "Clear same-day doubts immediately"
-          ],
-          [
-            "Mon – Fri Night",
-            "Chemistry NCERT + Formula Recall",
-            "45 mins active Organic/Inorganic recall"
-          ],
-          [
-            "Saturday",
-            "Cumulative Revision + Weak Bucket",
-            "Re-solve Mistake Notebook entries"
-          ],
-          [
-            "Sunday (9 AM – 4 PM)",
-            "Timed Test + 90-Min Error Audit",
-            "Evening 4 PM onwards guilt-free reset"
-          ]
-        ]
-      }
-    },
-    {
-      "heading": "The Mistake Notebook System That Unlocks +35 Marks",
-      "paragraphs": [
-        "Every JEE dropper solves thousands of questions, yet many repeat the same 15 errors in every mock test. Keep one slim Mistake Notebook split into Physics, Chemistry, and Maths.",
-        "Whenever you miss a PYQ or mock question twice, write ONLY the exact trap trigger and 2-line fix—never copy the whole question."
-      ],
-      "formulaBox": {
-        "label": "Drop-Year Compounding Rule",
-        "formula": "1 Primary Module + 2019–2026 PYQs (2x) + Weekly Mistake Notebook = 99+ Percentile Engine",
-        "example": "Re-solving your own Mistake Notebook 3 times before January eliminates up to 70% of repeat negative marks."
-      },
-      "bullets": [
-        {
-          "lead": "Audit Accuracy Weekly",
-          "text": "Aim for >=80% accuracy on attempted PYQs before chasing faster speed."
-        },
-        {
-          "lead": "Protect Chemistry Daily",
-          "text": "Chemistry yields the fastest rank jump per hour in JEE Main—never sideline it for tough Maths."
-        }
-      ]
-    },
-    {
-      "heading": "Balancing JEE Main January Attempt vs JEE Advanced Prep",
-      "paragraphs": [
-        "Locking 98.5–99.5+ percentile in January Session 1 completely changes your drop year—it secures top NIT/IIIT options early and frees February–May 100% for JEE Advanced.",
-        "Keep your NCERT + JEE Main speed sharp from October through January, then layer multi-concept Advanced problems immediately after Session 1."
-      ],
-      "bullets": [
-        {
-          "lead": "Step 1 — Core Notes & Official PYQs",
-          "text": "Finish 2019–2026 JEE Main PYQs cleanly across high-weightage chapters first."
-        },
-        {
-          "lead": "Step 2 — Realistic CBT Simulation",
-          "text": "Take full 3-hour mocks at 9 AM or 3 PM so exam stamina is automatic."
-        },
-        {
-          "lead": "Step 3 — 1:1 IITian Mentor Feedback",
-          "text": "Get a quick monthly check-in with an IIT senior on Mentskool to catch blind spots before months slip away."
         }
       ]
     }

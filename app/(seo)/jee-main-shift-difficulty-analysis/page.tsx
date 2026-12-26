@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC2Extensions } from "@/lib/seo/extensions/batchC2";
 
 export const metadata: Metadata = {
-  title: "JEE Main Shift Difficulty Analysis: Score Normalization & Shift Variance Decoded",
+  title: "JEE Main Shift Difficulty Analysis",
   description:
     "Authoritative guide to JEE Main shift difficulty variance, NTA's percentile normalization formula, and how to manage tough vs easy shifts on exam day without losing composure.",
-  keywords: [
-    "jee main shift difficulty analysis",
-    "toughest shift in jee main",
-    "jee main normalization formula",
-    "why jee main percentile varies between shifts",
-    "how nta normalizes jee scores",
-    "jee main easy shift vs tough shift marks",
-    "shift wise marks vs percentile",
-  ],
+  keywords: ["jee main shift difficulty analysis", "toughest shift in jee main", "jee main normalization formula", "why jee main percentile varies between shifts", "how nta normalizes jee scores", "jee main easy shift vs tough shift marks", "shift wise marks vs percentile"],
   alternates: {
     canonical: "https://mentskool.com/jee-main-shift-difficulty-analysis",
   },

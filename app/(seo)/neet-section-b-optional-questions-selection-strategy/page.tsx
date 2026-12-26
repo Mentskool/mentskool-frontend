@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Section B Optional Questions Selection Strategy: How to Pick 10 High-Accuracy Questions in 90 Seconds | Mentskool",
-  description: "Section B gives you 15 questions per subject where you must attempt exactly 10. Learn the skimming heuristic that filters out calculation traps and identif",
-  keywords: ["neet section b optional questions selection strategy", "neet section b selection strategy", "neet exam strategy guide", "neet 2027 high score blueprint", "neet 1 on 1 personal mentor", "neet topper error reduction"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-section-b-optional-questions-selection-strategy",
-  },
-  openGraph: {
-    title: "NEET Section B Optional Questions Selection Strategy: How to Pick 10 High-Accuracy Questions in 90 Seconds | Mentskool",
-    description: "Section B gives you 15 questions per subject where you must attempt exactly 10. Learn the skimming heuristic that filters out calculation traps and identif",
-    url: "https://mentskool.com/neet-section-b-optional-questions-selection-strategy",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "How to Pick 10 High-Accuracy Questions in 90 Seconds",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-section-b-optional-questions-selection-strategy",
-  "breadcrumbLabel": "NEET Section B Selection Strategy",
-  "examFocus": "NEET",
-  "metaTitle": "NEET Section B Optional Questions Selection Strategy: How to Pick 10 High-Accuracy Questions in 90 Seconds | Mentskool",
-  "metaDescription": "Section B gives you 15 questions per subject where you must attempt exactly 10. Learn the skimming heuristic that filters out calculation traps and identif",
+  "title": "NEET Section B Removed: New 180-Q Compulsory Exam Strategy",
+  "description": "Optional Section B (10 of 15) was removed in NEET UG. Prepare for 180 compulsory MCQs in 180 minutes with smart pacing, skip discipline, and OMR timing.",
   "keywords": [
     "neet section b optional questions selection strategy",
     "neet section b selection strategy",
@@ -42,240 +16,164 @@ const config: BookCallPageConfig = {
     "neet 1 on 1 personal mentor",
     "neet topper error reduction"
   ],
-  "badgeText": "Section B Triage • 10 Out of 15",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-section-b-optional-questions-selection-strategy"
+  },
+  "openGraph": {
+    "title": "NEET Section B Removed: New 180-Q Compulsory Exam Strategy",
+    "description": "Optional Section B (10 of 15) was removed in NEET UG. Prepare for 180 compulsory MCQs in 180 minutes with smart pacing, skip discipline, and OMR timing.",
+    "url": "https://mentskool.com/neet-section-b-optional-questions-selection-strategy",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Section B Optional Questions Selection Strategy: Why Optional Choice Was Removed & 180-Q Strategy in 90 Seconds"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-section-b-optional-questions-selection-strategy",
+  "breadcrumbLabel": "NEET Section B Selection Strategy",
+  "examFocus": "NEET",
+  "metaTitle": "NEET Section B Removed: New 180-Q Compulsory Exam Strategy",
+  "metaDescription": "Optional Section B (10 of 15) was removed in NEET UG. Prepare for 180 compulsory MCQs in 180 minutes with smart pacing, skip discipline, and OMR timing.",
+  "keywords": [
+    "neet section b optional questions selection strategy",
+    "neet section b selection strategy",
+    "neet exam strategy guide",
+    "neet 2027 high score blueprint",
+    "neet 1 on 1 personal mentor",
+    "neet topper error reduction"
+  ],
+  "badgeText": "180 Compulsory MCQs • 180 Minutes",
   "h1Prefix": "NEET Section B Optional Questions Selection Strategy:",
-  "h1Highlight": "How to Pick 10 High-Accuracy Questions in 90 Seconds",
-  "heroDescription": "Section B gives you 15 questions per subject where you must attempt exactly 10. Learn the skimming heuristic that filters out calculation traps and identifies clean theoretical points.",
+  "h1Highlight": "Why Optional Choice Was Removed & 180-Q Strategy in 90 Seconds",
+  "heroDescription": "Optional Section B (attempting 10 of 15 questions) and the extra 20 minutes are no longer part of NEET UG. NEET 2027 tests 180 compulsory MCQs in 180 minutes—every single question counts. Here is how to pivot your time allocation, question triage, and OMR bubbling strategy.",
   "serviceTitle": "1:1 NEET Section B Selection Strategy Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Optional Section B (attempting 10 of 15) is gone—adapt your pacing for 180 compulsory MCQs in 180 minutes with an AIIMS doctor mentor to cut time panic and negative marking.",
   "quickStats": [
     {
-      "label": "Target Score Milestone",
-      "value": "650+ / 99%ile",
-      "hint": "Top college cutoff"
+      "label": "Current Structure",
+      "value": "180 / 180 Qs",
+      "hint": "All compulsory, zero Section B"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Total Duration",
+      "value": "180 Minutes",
+      "hint": "No 200-minute buffer today"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS Doctors"
+      "label": "Marks Breakdown",
+      "value": "360 / 180 / 180",
+      "hint": "Bio 90, Chem 45, Phys 45"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Scoring Rule",
+      "value": "+4 / −1",
+      "hint": "No compulsory guess rule"
     }
   ],
-  "overviewHeading": "Why Traditional Methods Fail in NEET Section B Selection Strategy",
-  "overviewIntro": "In conventional coaching classrooms across India, students dealing with neet section b selection strategy are subjected to passive lectures, mass test rankings, and public anxiety. Empirical examination of top rankers reveals that 90-second section b question triage, avoiding multi-step calculation traps, and preventing unintentional bubbling of excess questions requires personalized diagnostic analysis, rapid error correction, and step-by-step problem solving. The table below illustrates why 1-on-1 mentorship consistently yields superior outcomes.",
+  "overviewHeading": "Why Old Section B '10 Out of 15' Advice Can Hurt Your NEET 2027 Score",
+  "overviewIntro": "Plenty of outdated blogs and YouTube clips still coach students to skim 15 optional Section B questions and pick 10 across 200 minutes. That pandemic-era format was officially retired—NEET UG 2027 returns squarely to 180 compulsory questions inside 180 minutes, making balanced preparation and crisp time management essential.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Mass Lectures",
-      "detail": "Mass batches assume all 120 students have identical learning bottlenecks. A dedicated AIIMS Doctor Mentor audits your exact rough work to verify whether errors in NTA NEET 200-Question Exam Format arise from conceptual gaps or time-pressure slips."
+      "title": "No Chapter Escape Hatch",
+      "detail": "Without five spare questions per section, skipping weak Physics or Organic units leaves exposed marks with no substitute."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central barrier is attempting the first 10 questions sequentially without reading questions 11 to 15, missing simpler direct questions. Rather than superficial motivational cliches, 1-on-1 mentorship breaks this obstacle into clear daily micro-milestones."
+      "title": "Twenty Fewer Exam Minutes",
+      "detail": "Moving from 200 minutes down to 180 minutes raises speed pressure—every minute per question averages exactly 60 seconds including OMR."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship requires you to articulate your reasoning live, cementing long-term active memory."
+      "title": "Two-Pass Triage Replaces Selection",
+      "detail": "You can no longer 'drop' five hard items cleanly inside a pool; instead, skip temporarily and protect your right to skip permanently when blank."
     },
     {
-      "title": "Continuous Accountability & Weekly Audits",
-      "detail": "Without external accountability, self-study schedules collapse into procrastination. Your mentor conducts weekly reviews of your error notebooks, study hours, and mock test post-mortems."
+      "title": "Update All Practice Test Sheets",
+      "detail": "Ban old 200-question mock PDFs and 200-minute timers—train exclusively on 180-row OMR sheets with a strict 180-minute stopwatch."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily routine to uncover hidden vulnerabilities in NTA NEET 200-Question Exam Format and Rapid Question Scanning Agility.",
-      "deliverables": [
-        "Itemized diagnostic audit of NEET Section B Selection Strategy",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with peak energy hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Core Reconstruction & Speed Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in 90-second Section B question triage, avoiding multi-step calculation traps, and preventing unintentional bubbling of excess questions.",
-      "deliverables": [
-        "Mastery of core concepts in NTA NEET 200-Question Exam Format and Rapid Question Scanning Agility",
-        "Creation of a physical Error Vault / Mistake Notebook",
-        "Timed 45-minute problem-solving sprints without solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Advanced Application & Mock Calibration",
-      "description": "Transition from single-concept practice to mixed multi-chapter questions and full-length exam simulations under strict NTA conditions.",
-      "deliverables": [
-        "Full-length timed mock tests with itemized mistake classification",
-        "Elimination of recurring calculation and reading slips",
-        "Pacing calibration: under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Peak Performance & Exam Hall Strategy",
-      "description": "Consolidation of high-frequency formulas, memorized reaction maps, and mental resilience drills to guarantee peak performance on test day.",
-      "deliverables": [
-        "Final 1-page formula summaries and NCERT exception sheets",
-        "Psychological de-escalation protocols for handling difficult question streaks",
-        "Final strategy calibration with your personal mentor"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Precision",
-      "genericCoaching": "Generic percentage scores without granular classification of conceptual, calculation, or reading errors.",
-      "mentskool1on1": "Line-by-line inspection of your rough work to pinpoint the exact failure point in NTA NEET 200-Question Exam Format."
-    },
-    {
-      "aspect": "Pacing & Customization",
-      "genericCoaching": "Strict syllabus schedule dictated by top batch pace, leaving behind students who fall sick or struggle.",
-      "mentskool1on1": "100% personalized pacing designed around your exact strengths, target score, and available daily hours."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Waiting in 30-student queues at coaching doubt counters for brief 2-minute formula explanations.",
-      "mentskool1on1": "Private screen-sharing video sessions where your mentor breaks down multi-step logic from first principles."
-    },
-    {
-      "aspect": "Behavioral Accountability",
-      "genericCoaching": "Zero tracking of daily study hours, phone screentime, or emotional burnout between tests.",
-      "mentskool1on1": "Weekly check-ins, study habit tracking, and direct parental alignment to maintain unshakeable focus."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Understanding the Anatomy of NEET Section B Selection Strategy",
-      "subheading": "Deconstructing Common Misconceptions and Exam Realities",
+      "heading": "What Changed—and Why Old Mock Habits Create Time Shock",
+      "subheading": "Retiring the 200-minute pandemic-era comfort zone completely",
       "paragraphs": [
-        "In the high-stakes environment of NEET-UG, many students spend months working relentlessly without realizing that their core methodology is fundamentally flawed. When tackling neet section b selection strategy, traditional advice often emphasizes brute-force memorization and passive video watching. However, top percentile rankers view this topic through an analytical lens: breaking down complex concepts into verifiable rules and systematic problem-solving heuristics.",
-        "The central bottleneck is that attempting the first 10 questions sequentially without reading questions 11 to 15, missing simpler direct questions. When students encounter friction in NTA NEET 200-Question Exam Format, their natural instinct is either to avoid the chapter entirely or to copy solutions passively. In a competitive examination where single-mark differences alter college allotments by thousands of ranks, this passive approach is fatal. What is required instead is hands-on problem practice: testing assumptions, sketching flowcharts, and applying concepts under strict time limits.",
-        "Personalized 1-on-1 mentorship replaces guesswork with scientific structure. By auditing your specific problem attempts in real time, a dedicated AIIMS Doctor Mentor identifies whether your errors stem from foundational knowledge deficits, misreading of question constraints, or algebraic execution errors. This precision intervention saves dozens of hours of futile study and directly accelerates score improvement."
+        "Between 2021 and 2024, NTA added optional Section B (15 questions per subject, pick 10) plus 20 extra minutes to cushion disrupted schooling. Students grew used to bypassing lengthy Rotational calculations, tricky Thermodynamics graphs, or obscure Inorganic lines simply by picking ten cleaner neighbors.",
+        "Under the current restored pattern for NEET UG 2027 (verify final instructions on neet.nta.nic.in), all 180 questions count toward 720 marks: Biology 90 MCQs (360 marks), Chemistry 45 MCQs (180 marks), and Physics 45 MCQs (180 marks) inside 180 flat minutes. Relying on outdated 200-minute pacing suddenly leaves your final fifteen Physics items unread when the bell rings."
       ],
       "keyTakeaways": [
         {
-          "title": "Active Reconstruction Over Passive Consumption",
-          "detail": "Watching lectures creates an false sense of confidence; only unassisted timed problem solving creates true neural pathways."
+          "title": "Verify Official Bulletin",
+          "detail": "Ignore recycled exam-pattern reels; confirm exact timings, total questions, and OMR rules solely on neet.nta.nic.in."
         },
         {
-          "title": "Root Cause Diagnosis",
-          "detail": "Every mistake in NTA NEET 200-Question Exam Format has an identifiable trigger that can be permanently corrected with targeted drills."
+          "title": "Remember Syllabus Alignment",
+          "detail": "Alongside removing optional choice, rationalized syllabus cuts removed major chapters—keeping active study focused and achievable."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Strategic Framework for Mastery",
-      "subheading": "Building a Robust, Repeatable System for High-Pressure Exams",
+      "heading": "The 90-Second Two-Pass Triage Replacing Section B Skimming",
+      "subheading": "How to hit 180 compulsory items cleanly inside 180 minutes",
       "paragraphs": [
-        "Achieving mastery in 90-second section b question triage, avoiding multi-step calculation traps, and preventing unintentional bubbling of excess questions requires a structured 3-stage protocol: Conceptual Stabilization, Timed Execution, and Error Surgery. During Conceptual Stabilization, you must verify that all definitions, core formulas, and boundary assumptions in NTA NEET 200-Question Exam Format are thoroughly understood. Rather than highlighting textbooks passively, summarize the core theorems on a single blank sheet from memory.",
-        "Once concepts are stabilized, transition immediately to Timed Execution. In NEET-UG, having 10 minutes to solve a problem is meaningless if the actual exam permits only 90 to 120 seconds. Practice with 25-question problem sprints, strictly enforcing zero-peeking at solution manuals. If you cannot make meaningful progress on a problem within 60 seconds, mark it, skip it, and return during your review cycle.",
-        "The final and most crucial pillar is Error Surgery. Every evening, spend 30 minutes transcribing incorrect and skipped questions into your Error Vault. Categorize each error: Was it a Conceptual Deficit, a Calculation Slip, a Question Misinterpretation, or Panic-Induced Guessing? By reviewing this ledger twice a week with your mentor, you systematically eliminate the exact traps that cost you marks."
+        "Run a strict subject-time budget: Biology in 40–45 minutes (including ~6 min block OMR bubbling), Chemistry in 40–45 minutes (including ~4 min bubbling), and Physics in 70–75 minutes (including ~5 min bubbling)—retaining 15–20 calm buffer minutes at the end for flagged items and blank checks.",
+        "Inside every subject, enforce the 90-Second Bailout Rule on numericals: if your Physics or Physical Chemistry setup still looks tangled after sixty to ninety seconds, draw a neat triangle beside the booklet number and keep moving immediately. Remember: leaving an unattempted question scores 0, which beats burning four minutes AND losing −1 on a rushed guess."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Rule",
-          "detail": "If you cannot identify the governing theorem and setup within 60 seconds, skip the question immediately to preserve momentum."
+          "title": "Easy Q180 = Hard Q145",
+          "detail": "Every single MCQ carries the exact same +4 marks—never let ego trap five minutes on one stubborn Electrostatics problem."
         },
         {
-          "title": "The Error Ledger Habit",
-          "detail": "Documenting error triggers in an Error Vault reduces recurring mistakes by up to 80% within three weeks."
+          "title": "Triangle vs Circle Code",
+          "detail": "Mark a triangle for 'solvable with extra time' and an X for 'totally unfamiliar' so Pass 2 jumps straight to recoverable marks."
         }
       ]
     },
     {
-      "heading": "Exam-Day Psychology and Pacing Optimization",
-      "subheading": "Preventing Cognitive Fatigue and Pressure-Induced Blankouts",
+      "heading": "Adjusting Your Syllabus Strategy With Zero Optional Cushion",
+      "subheading": "Closing exposed weak chapters before spring mocks begin",
       "paragraphs": [
-        "Test temperament is often the invisible differentiator between students who score at their potential and those who underperform by 40 to 60 marks. When facing NEET-UG, many test-takers experience sudden adrenaline surges, panic and tunnel vision, and racing thoughts—particularly when confronted with an unfamiliar question in neet section b selection strategy.",
-        "To maintain peak cognitive state throughout the multi-hour test, adopt the 3-Round Clockwork Strategy. In Round 1, sweep through the paper solving only the direct, single-step questions you can crack with 100% certainty in under 45 seconds. In Round 2, tackle questions requiring standard 2-step calculations. Reserve Round 3 for lengthier numerical challenges. This structure ensures that easy marks are banked early, establishing calm confidence.",
-        "If you notice cognitive fatigue or panic setting in, execute the physiological sigh: two rapid nasal inhales followed by a prolonged, patient mouth exhale. This immediately reduces sympathetic nervous system arousal, restores prefrontal cortex activity, and clears mental fog within 15 seconds."
+        "With optional choice gone, weak-chapter hedging stops working—a single completely abandoned chapter like Ray Optics or Coordination Compounds can easily cost 8–16 unavoidable marks. Still, you do not need Olympiad mastery everywhere: aim for baseline formula + PYQ comfort even in disliked chapters so easy +4 items inside them never slip away.",
+        "Re-check all mock test series you subscribe to: confirm every full-length test from January onward strictly prints 180 compulsory questions inside 180 minutes. Practicing real time compression calmly across twenty mocks reduces exam-day shock sharply on exam Sunday."
       ],
       "keyTakeaways": [
         {
-          "title": "3-Round Attempting Discipline",
-          "detail": "Bank high-confidence easy marks in Round 1 before investing energy into multi-step problems."
+          "title": "Do Floor-Level Patchwork",
+          "detail": "In your toughest two chapters, master just the top five recurring PYQ formulas rather than leaving them at zero percent."
         },
         {
-          "title": "Physiological Reset",
-          "detail": "Two quick nasal inhales followed by a long exhale resets your heart rate and restores analytical focus during exam hall anxiety."
-        }
-      ]
-    },
-    {
-      "heading": "Long-Term Retention and Weekly Habit Architecture",
-      "subheading": "Maintaining High Energy and Consistent Output Across the Preparation Journey",
-      "paragraphs": [
-        "Competitive exam preparation is a marathon where consistency consistently defeats sporadic 14-hour study sprints. To sustain elite focus without burning out while managing neet section b selection strategy, organize your study day into 90-minute focused study blocks separated by 15-minute active recovery breaks.",
-        "During focus blocks, your smartphone must be physically placed in another room with all notifications silenced. Deep problem solving in Rapid Question Scanning Agility demands undivided working memory. When you divide attention between social media notifications and physics calculations, cognitive switching penalties degrade problem-solving speed by over 30%.",
-        "Your weekly schedule must also incorporate mandatory active recall sessions. Instead of re-reading chapters, utilize flashcards or blank-sheet retrieval drills. Schedule a weekly 1-on-1 video session with your AIIMS Doctor Mentor to review completed DPPs, audit mock score trajectories, and recalibrate goals for the upcoming week."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work in 90-minute distraction-free blocks with physical phone isolation to achieve deep cognitive engagement."
-        },
-        {
-          "title": "External Accountability",
-          "detail": "Weekly audits with a verified ranker provide the behavioral guardrails necessary to maintain relentless consistency."
+          "title": "Practice Afternoon Stamina",
+          "detail": "Train continuous 180-minute concentration with zero mid-test breaks so decision speed stays crisp during the final hour."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified Mentor",
-      "description": "Browse top AIIMS Doctor Mentors from premier institutes who mastered your exact target exam and match your academic learning style."
-    },
-    {
-      "step": "02",
-      "title": "Choose an Open Slot",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits seamlessly around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Upload Diagnostic Materials",
-      "description": "Share your recent mock test scorecards, rough work samples, and top 3 academic pain points for your mentor to pre-analyze."
-    },
-    {
-      "step": "04",
-      "title": "Execute Your Strategy Plan",
-      "description": "Join the private 1-on-1 video session, receive your customized 30-day comeback blueprint, and begin your score transformation."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me improve in NEET Section B Selection Strategy?",
-      "answer": "Most students experience immediate relief and clarity during the very first 45-minute diagnostic session, as their mentor identifies hidden error triggers and establishes an exact daily study blueprint. Within 14 to 21 days of disciplined execution, students consistently report measurable score increases and reduced test anxiety."
+      "question": "Is Section B completely removed in NEET UG 2027?",
+      "answer": "Yes—following the restored standard format, NEET UG uses 180 compulsory MCQs across 180 minutes (720 marks, +4/−1) with no optional Section B and no 200-minute extension. Always verify the official NEET 2027 information bulletin on neet.nta.nic.in upon release."
     },
     {
-      "question": "Is this strategy session helpful if I am already enrolled in an offline coaching institute?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students attend offline coaching institutes (Allen, Aakash, FIITJEE). Your mentor will audit which coaching materials and lectures are truly benefiting you and which are causing unproductive fatigue, helping you optimize your self-study hours."
+      "question": "Why does this page URL still mention 'section-b-optional-questions'?",
+      "answer": "Many aspirants search for Section B rules after seeing older prep videos or senior guides. This updated guide preserves the link while clarifying clearly that optional Section B no longer applies."
     },
     {
-      "question": "Will I speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool never uses sales counselors or junior coordinators for academic sessions. Every 1-on-1 consultation is conducted personally by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the competitive exam."
+      "question": "If all 180 questions are compulsory, am I forced to guess every question?",
+      "answer": "No! 'Compulsory' means all 180 count in the paper pool with zero pick-10-of-15 substitution. Leaving an unknown question blank scores 0, whereas a blind wrong guess penalizes you −1."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy call?",
-      "answer": "Yes, parents are warmly invited to participate, especially in the opening 10 minutes and concluding 15 minutes of the session. Your mentor will share objective insights on realistic cutoffs, marks trends, and how to create a supportive home study environment."
-    },
-    {
-      "question": "What documents or materials should I prepare before attending the session?",
-      "answer": "To get the highest value from your session, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "How should I adapt my Biology-Chemistry-Physics order for 180 minutes?",
+      "answer": "Keeping Biology first (~40–45m), Chemistry second (~40–45m), and Physics third (~70–75m) with distributed block bubbling works well for most aspirants—just enforce firm section caps so Physics never gets squeezed under 60 minutes."
     }
   ],
   "relatedLinks": [

@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Manage Time in NEET Exam Hall (200 Minutes): The 40-Min Biology, 50-Min Chemistry, 70-Min Physics Execution Matrix | Mentskool",
-  description: "Running out of time in Section B is the #1 reason students miss GMC cutoffs. Learn the calibrated time-split protocol tested and verified by top AIIMS rank",
-  keywords: ["how to manage time in neet exam hall 180 minutes", "how to manage time in neet exam hall 180 minutes 2027", "how to manage time in neet exam hall 180 minutes", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-manage-time-in-neet-exam-hall-180-minutes",
+  "title": "How to Manage Time in NEET Exam Hall (180 Minutes)",
+  "description": "Master the 180-minute NEET exam hall clock with a 40m Bio, 50m Chem, 70m Phys, and 20m OMR/review matrix across 180 compulsory MCQs.",
+  "keywords": [
+    "how to manage time in neet exam hall 180 minutes",
+    "how to manage time in neet exam hall 180 minutes 2027",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-manage-time-in-neet-exam-hall-180-minutes"
   },
-  openGraph: {
-    title: "How to Manage Time in NEET Exam Hall (200 Minutes): The 40-Min Biology, 50-Min Chemistry, 70-Min Physics Execution Matrix | Mentskool",
-    description: "Running out of time in Section B is the #1 reason students miss GMC cutoffs. Learn the calibrated time-split protocol tested and verified by top AIIMS rank",
-    url: "https://mentskool.com/how-to-manage-time-in-neet-exam-hall-180-minutes",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Manage Time in NEET Exam Hall (180 Minutes)",
+    "description": "Master the 180-minute NEET exam hall clock with a 40m Bio, 50m Chem, 70m Phys, and 20m OMR/review matrix across 180 compulsory MCQs.",
+    "url": "https://mentskool.com/how-to-manage-time-in-neet-exam-hall-180-minutes",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Manage Time in NEET Exam Hall",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Manage Time in NEET Exam Hall (180 Minutes): The 40-Min Biology, 50-Min Chemistry, 70-Min Physics Execution Matrix"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-manage-time-in-neet-exam-hall-180-minutes",
   "breadcrumbLabel": "Manage Time in NEET Exam Hall",
   "examFocus": "NEET",
-  "metaTitle": "How to Manage Time in NEET Exam Hall (200 Minutes): The 40-Min Biology, 50-Min Chemistry, 70-Min Physics Execution Matrix | Mentskool",
-  "metaDescription": "Running out of time in Section B is the #1 reason students miss GMC cutoffs. Learn the calibrated time-split protocol tested and verified by top AIIMS rank",
+  "metaTitle": "How to Manage Time in NEET Exam Hall (180 Minutes)",
+  "metaDescription": "Master the 180-minute NEET exam hall clock with a 40m Bio, 50m Chem, 70m Phys, and 20m OMR/review matrix across 180 compulsory MCQs.",
   "keywords": [
     "how to manage time in neet exam hall 180 minutes",
     "how to manage time in neet exam hall 180 minutes 2027",
-    "how to manage time in neet exam hall 180 minutes",
     "1 on 1 neet mentorship call",
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "3 Hours 20 Mins \u2022 Strict Time-Boxing",
-  "h1Prefix": "How to Manage Time in NEET Exam Hall (200 Minutes):",
+  "badgeText": "180 Minutes • Strict Time-Boxing",
+  "h1Prefix": "How to Manage Time in NEET Exam Hall (180 Minutes):",
   "h1Highlight": "The 40-Min Biology, 50-Min Chemistry, 70-Min Physics Execution Matrix",
-  "heroDescription": "Running out of time in Section B is the #1 reason students miss GMC cutoffs. Learn the calibrated time-split protocol tested and verified by top AIIMS rankers.",
+  "heroDescription": "Poor pacing across 180 compulsory questions in 180 minutes is a top reason students miss GMC cutoffs. Learn the calibrated time-split protocol tested and verified by top AIIMS rankers.",
   "serviceTitle": "1:1 Exam Hall Time-Boxing & Pressure Simulation Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Poor pacing across 180 compulsory questions in 180 minutes is a top reason students miss GMC cutoffs. Learn the calibrated time-split protocol tested and verified by top AIIMS rankers.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Biology Slot",
+      "value": "40 Min",
+      "hint": "90 compulsory MCQs (~27s/Q)"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Chemistry Slot",
+      "value": "50 Min",
+      "hint": "45 MCQs (~66s/Q incl calc)"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Physics Slot",
+      "value": "70 Min",
+      "hint": "45 MCQs (~93s/Q numericals)"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "OMR & Reserve",
+      "value": "20 Min",
+      "hint": "Bubbling check + flagged pass"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Manage Time in NEET Exam Hall",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting manage time in neet exam hall are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering manage time in neet exam hall requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Executing the 40-50-70-20 Matrix Under Real Exam-Hall Pressure",
+  "overviewIntro": "Knowing all 180 answers means little if you walk out leaving twelve solvable Physics numericals untouched on page 28. With NEET UG firmly set at 180 compulsory MCQs inside 180 flat minutes—no optional Section B and no extra twenty-minute buffer—time boxing acts as your survival rail. Assigning crisp wall-clock boundaries prevents any single tricky question from hijacking your score.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Manage Time in NEET Exam Hall."
+      "title": "Bank Surplus Minutes Early",
+      "detail": "Fast NCERT recall lets you finish 90 Biology items in 40 minutes, gifting precious breathing room to heavy Physics arithmetic."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Manage Time in NEET Exam Hall is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Hard Stop Rules Save Marks",
+      "detail": "Never chase a single 4-mark Physics numerical past 120 seconds on round one when three direct questions wait ahead."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Treat OMR as a Timed Task",
+      "detail": "Allocate dedicated minutes explicitly to clean shading and serial-number alignment so hand speed never causes cascading errors."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Watch the Physical Clock",
+      "detail": "Convert relative durations into exact afternoon checkpoints: 2:40 PM, 3:30 PM, 4:40 PM, and 5:00 PM final bell."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Manage Time in NEET Exam Hall.",
-      "deliverables": [
-        "Itemized diagnostic report for Manage Time in NEET Exam Hall",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Manage Time in NEET Exam Hall without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Exam Day Protocol",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Manage Time in NEET Exam Hall."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Manage Time in NEET Exam Hall: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Afternoon Wall-Clock Anchors (2:00 PM – 5:00 PM)",
+      "subheading": "Four unforgettable timestamps to check cleanly",
       "paragraphs": [
-        "When students and parents face challenges surrounding manage time in neet exam hall, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "2:00 PM to 2:40 PM (Biology sprint): scan rapid factual, diagram, and matching questions cleanly. Circle slow multi-statement items lightly and move ahead. At 2:40 PM, transition directly to Chemistry—spending 60 minutes reading Biology politely eats Physics alive later.",
+        "2:40 PM to 3:30 PM (Chemistry block): knock out Inorganic and Organic recalls in ~20 minutes, keeping ~30 minutes strictly for Physical Chemistry calculations (molarity, equilibrium, kinetics). At 3:30 PM, step into Physics with a full ninety minutes remaining: 70 minutes (3:30–4:40 PM) for active solving across all 45 Physics items, leaving 4:40–5:00 PM solely for clean final bubbling, circled items, and hygiene verification."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Memorize 2:40, 3:30, 4:40",
+          "detail": "Exact afternoon clock times feel easier to obey under adrenaline than subtracting elapsed minutes."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix manage time in neet exam hall until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Keep 3-Step Skip Symbols",
+          "detail": "Dot = quick retry, Circle = lengthy calc, Cross = leave blank cleanly."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "The 90-Second Bailout Rule Inside Physics",
+      "subheading": "Protect morale and arithmetic accuracy during the toughest hour",
       "paragraphs": [
-        "Achieving a decisive breakthrough in manage time in neet exam hall requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "By 3:45 PM, mental fatigue kicks in right when rotation, electrodynamics, and optics demand clean arithmetic. Adopt a strict bailout trigger: if your pencil has not produced a clear setup equation inside 45 seconds—or clean numeric progress by 90 seconds—circle it and skip immediately to scan the remaining Physics booklet.",
+        "Physics papers routinely scatter eight to ten crisp one-line graph, logic-gate, modern-physics, and dimension questions toward the very back pages. Candidates who stall early on Question 144 never even see easy free marks sitting at Questions 171–180."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Hunt Easy Tail Questions First",
+          "detail": "Every single 4-mark MCQ weighs the same—easy modern physics beats a monster pulley."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Double-Check Powers of Ten",
+          "detail": "Half of rushed Physics slips come from cm/mm, micro/milli, or g/kg unit swaps."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Drilling Pacing Habits So Invigilator Interruptions Never Throw You",
+      "subheading": "Simulate realistic hall friction during April mocks",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to manage time in neet exam hall, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Real exam rooms rarely feel whisper-quiet: attendance sheets, thumbprints, signature logs, and sticker verification quietly pull three to five minutes out of your afternoon. Keep your mock timer slightly tighter (practice finishing round one by minute 155–160) so ordinary administrative interruptions feel completely harmless.",
+        "Use an analog wristwatch mindset during home tests (remember real NTA halls supply room clocks and disallow personal watches/electronics). Sitting where you practice glancing up once every 20 minutes trains calm internal rhythm ahead of NEET UG 2027."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Practice Signature Interruptions",
+          "detail": "Pause deliberately for 3 minutes during two practice mocks to rehearse calm re-entry."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Train at 175 Minutes",
+          "detail": "Building a 5-minute cushion absorbs hall checks without forcing rushed OMR shading."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Manage Time in NEET Exam Hall."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Manage Time in NEET Exam Hall?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Manage Time in NEET Exam Hall, and builds a personalized daily timetable."
+      "question": "Is 40 minutes really enough to read and answer 90 Biology MCQs accurately?",
+      "answer": "After multiple NCERT reads and timed drills, most direct Biology questions take 15–20 seconds, leaving room for careful statement checks within 40–45 minutes. If you currently need 55 minutes, borrow 10 minutes gradually from Physics round-two buffer while building reading speed."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I fill OMR bubbles after every single page or after each subject?",
+      "answer": "Page-by-page or subject-block bubbling both protect against end-of-exam panic; most students find every 15–20 questions (roughly two booklet pages) hits the sweet spot between minimal context switching and zero line-shift risk."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What if my paper happens to have extra-long Biology Assertion-Reason statements?",
+      "answer": "Allow yourself up to 48 minutes on Biology without panicking, and immediately tighten Chemistry round one to skip lengthy Physical Chemistry arithmetic into your final review pass."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Do I lose time checking deleted chapters inside mock booklets?",
+      "answer": "Skip third-party outdated mocks that still include 200-minute Section B layouts or removed Chemistry chapters; stick strictly to updated 180-MCQ/180-min simulations."
     }
   ],
   "relatedLinks": [
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

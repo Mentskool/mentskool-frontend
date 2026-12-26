@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Eliminate Negative Marking in JEE Main: The 50:50 Rule, Calculation Cross-Verification & Guesswork Ban | Mentskool",
-  description: "Most students score 180 in knowledge but end up with 140 due to negative marking. Learn the exact cognitive protocol top IITians use to stop bleeding 25+ m",
-  keywords: ["how to reduce negative marking in jee main", "how to reduce negative marking in jee main 2027", "jee main negative marking trap reduction", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-negative-marking-trap-reduction",
-  },
-  openGraph: {
-    title: "How to Eliminate Negative Marking in JEE Main: The 50:50 Rule, Calculation Cross-Verification & Guesswork Ban | Mentskool",
-    description: "Most students score 180 in knowledge but end up with 140 due to negative marking. Learn the exact cognitive protocol top IITians use to stop bleeding 25+ m",
-    url: "https://mentskool.com/jee-main-negative-marking-trap-reduction",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Eliminate Negative Marking in JEE Main",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "jee-main-negative-marking-trap-reduction",
-  "breadcrumbLabel": "Reduce Negative Marking in JEE Main",
-  "examFocus": "JEE",
-  "metaTitle": "How to Eliminate Negative Marking in JEE Main: The 50:50 Rule, Calculation Cross-Verification & Guesswork Ban | Mentskool",
-  "metaDescription": "Most students score 180 in knowledge but end up with 140 due to negative marking. Learn the exact cognitive protocol top IITians use to stop bleeding 25+ m",
+  "title": "How to Eliminate Negative Marking in JEE Main",
+  "description": "Most students lose 25 to 40 marks per JEE Main mock to negative marking. Follow a structured 50:50 rule, cross-check protocol, and zero-guesswork system.",
   "keywords": [
     "how to reduce negative marking in jee main",
     "how to reduce negative marking in jee main 2027",
@@ -42,245 +16,176 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Save 30 Marks \u2022 Zero Blind Guesswork",
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-negative-marking-trap-reduction"
+  },
+  "openGraph": {
+    "title": "How to Eliminate Negative Marking in JEE Main",
+    "description": "Most students lose 25 to 40 marks per JEE Main mock to negative marking. Follow a structured 50:50 rule, cross-check protocol, and zero-guesswork system.",
+    "url": "https://mentskool.com/jee-main-negative-marking-trap-reduction",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Eliminate Negative Marking in JEE Main: The 50:50 Rule, Calculation Cross-Verification & Guesswork Ban"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "jee-main-negative-marking-trap-reduction",
+  "breadcrumbLabel": "Reduce Negative Marking in JEE Main",
+  "examFocus": "JEE",
+  "metaTitle": "How to Eliminate Negative Marking in JEE Main",
+  "metaDescription": "Most students lose 25 to 40 marks per JEE Main mock to negative marking. Follow a structured 50:50 rule, cross-check protocol, and zero-guesswork system.",
+  "keywords": [
+    "how to reduce negative marking in jee main",
+    "how to reduce negative marking in jee main 2027",
+    "jee main negative marking trap reduction",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "Save 30 Marks • Zero Blind Guesswork",
   "h1Prefix": "How to Eliminate Negative Marking in JEE Main:",
   "h1Highlight": "The 50:50 Rule, Calculation Cross-Verification & Guesswork Ban",
   "heroDescription": "Most students score 180 in knowledge but end up with 140 due to negative marking. Learn the exact cognitive protocol top IITians use to stop bleeding 25+ marks in every mock test.",
   "serviceTitle": "1:1 Negative Marking Diagnosis & Strategy Session",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Most students score 180 in knowledge but end up with 140 due to negative marking. Learn the exact cognitive protocol top IITians use to stop bleeding 25+ marks in every mock test.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Single-Error Cost",
+      "value": "5 marks",
+      "hint": "+4 missed opportunity plus -1 penalty"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Typical Bleed",
+      "value": "20–35",
+      "hint": "Marks recoverable via accuracy audit"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Paper Format",
+      "value": "75 Qs",
+      "hint": "All compulsory, +4/-1 in 2027"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Min Accuracy Goal",
+      "value": "85%+",
+      "hint": "For stable 95–99%ile climb"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Eliminate Negative Marking in JEE Main",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting eliminate negative marking in jee main are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering eliminate negative marking in jee main requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Surgical Negative-Marking Audit",
+  "overviewIntro": "Every incorrect click in JEE Main 2027 does not subtract 1 mark—it destroys 5 potential marks (+4 lost plus -1 penalty) across all 75 compulsory questions. Six avoidable errors pull a student from 182 (moderate-shift 99%ile territory) down to 152 instantly. Cutting bleed requires classifying exactly how errors happen before trying to speed up.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Eliminate Negative Marking in JEE Main."
+      "title": "Use a Strict 4-Tag Error Log",
+      "detail": "Label every wrong mock answer as Concept Gap, Misread Condition, Calculation Slip, or Impulsive Guess—never vague 'silly mistake'."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Eliminate Negative Marking in JEE Main is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Enforce the 50:50 Discipline",
+      "detail": "Only weigh calculated choices when two options are genuinely ruled out by logic or math; ban 4-way and 3-way gut clicks completely."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Run a 3-Second Prompt Re-Read",
+      "detail": "Before clicking Save, re-check the final line for 'not', 'incorrect', units (cm vs m, kJ vs J), and exact parameter asked."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Cross-Verify Numericals Differently",
+      "detail": "Recompute compulsory integer answers via dimensional scaling, order-of-magnitude bounds, or reverse substitution."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Eliminate Negative Marking in JEE Main.",
-      "deliverables": [
-        "Itemized diagnostic report for Eliminate Negative Marking in JEE Main",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Eliminate Negative Marking in JEE Main without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Exam Analytics",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Eliminate Negative Marking in JEE Main."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Eliminate Negative Marking in JEE Main: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Why Your Brain Keeps Falling Into NTA's Classic Distractor Traps",
+      "subheading": "Four predictable psychological triggers cause nearly all negative bleed under CBT timers.",
       "paragraphs": [
-        "When students and parents face challenges surrounding eliminate negative marking in jee main, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "First comes partial-answer seduction: NTA test designers deliberately place intermediate values (like radius instead of diameter, or velocity of center of mass instead of peak point) directly in Option A or B. Students exhausted after ninety minutes spot their calculated number on screen and smash Save without confirming which variable the prompt demanded.",
+        "Second is sunk-cost pride: after investing four minutes wrestling with a nasty Electrostatics or Rotational question, leaving it blank feels like wasted labor, pushing students into a desperate guess. Add fatigue misreads—flipping 'increasing' to 'decreasing', ignoring standard sign conventions in Thermodynamics (physics vs chemistry work sign!), or confusing enthalpy of formation per mole versus total reaction—and 25+ marks vanish silently."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Intermediate-Value Check",
+          "detail": "Match your final number's symbol and unit explicitly against the boxed target variable in the prompt."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix eliminate negative marking in jee main until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Sunk-Cost Immunity",
+          "detail": "Accept that leaving a stuck question blank costs 0 marks, whereas forcing a guess statistically erodes hard-earned points."
         },
         {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Thermo Sign Guard",
+          "detail": "Write 'Chem: +w on system / Phys: +w by system' at the top of your rough pad before starting."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "The Micro-Check Protocol for MCQs and Compulsory Numericals",
+      "subheading": "Spend 10 seconds verifying each answer instead of hunting for one more low-probability guess.",
       "paragraphs": [
-        "Achieving a decisive breakthrough in eliminate negative marking in jee main requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Run a lightweight three-step gate before locking any MCQ. Step one: whisper the question's negative modifier or unit target silently ('asks INCORRECT', 'in eV', 'molarity not molality'). Step two: verify limiting behavior—does your formula increase when mass increases, or vanish when angle hits zero? Step three: scan sign and decimal exponent (10^-3 vs 10^-6) across your last two arithmetic lines.",
+        "On JEE Main 2027's 5 compulsory numericals per subject, precision rules matter doubly because there are no options to catch a factor-of-two mistake. Write powers of ten explicitly in scientific notation instead of trailing zeros, substitute the candidate answer back into an untouched equation when possible, and check rounding instructions carefully ('nearest integer' vs decimal truncation)."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Order-of-Magnitude Gate",
+          "detail": "Sanity-check numeric outputs against physical reality—an electron speed above 3x10^8 m/s screams algebra error."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
+          "title": "Expected-Value Clarity",
+          "detail": "True blind 1-in-4 guessing averages +0.25 per question with huge downside variance; only informed 50:50 checks justify risk."
         },
         {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Two-Column Rough Work",
+          "detail": "Messy diagonal scratch math causes copying errors like turning a 7 into a 1 or dropping minus signs between steps."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Fixing Negative Marking Over Your Next Four Mock Tests",
+      "subheading": "Replace vague willpower promises with measurable pre-paper caps and post-test audits.",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to eliminate negative marking in jee main, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "In your downloadable CSV error log, record every negative mark from your last three mocks before changing study hours. Count how many negatives belonged to genuinely unknown theory versus sloppy misreads or risky guesses. Most aspirants scoring 110–150 discover that 60% of their lost marks came from chapters they already studied decently.",
+        "Before your next mock—especially during the final stretch before Jan 20–28, 2027—write one concrete constraint at the top of your rough sheet, such as 'maximum 2 educated 50:50 marks per subject, zero 3-way guesses, underline every NOT/INCORRECT.' Celebrate cutting negatives from 12 to 4 even if raw attempt count dips slightly; higher accuracy stabilizes percentile swings across shifts."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Measure Wrong-Count First",
+          "detail": "Track total negatives per subject alongside total score—target 4 or fewer wrong answers in Physics and Chemistry combined."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
+          "title": "Fix One Habit Per Mock",
+          "detail": "Tackle sign errors in Mock 1, unit conversions in Mock 2, and guess restraint in Mock 3 so habits stick."
         },
         {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Simulate CBT Reading",
+          "detail": "Never print mock PDFs to underline with a pen; train your eyes to catch 'NOT' and qualifiers directly on screen."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Eliminate Negative Marking in JEE Main."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Eliminate Negative Marking in JEE Main?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Eliminate Negative Marking in JEE Main, and builds a personalized daily timetable."
+      "question": "Should I guess when I have cleanly eliminated two of the four MCQ options?",
+      "answer": "If two options are genuinely ruled out by sound physics, math, or chemistry reasoning, expected value turns positive (+1.5 per question statistically) assuming your eliminations are truly reliable. Audit your last five mocks first—many students discover their '50:50 guesses' actually hit below 40% accuracy due to misread traps."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "How many wrong answers are acceptable if I am aiming for 99 percentile in JEE Main 2027?",
+      "answer": "To hit 170–195+ on a moderate shift (around 99 percentile), top scorers generally hold accuracy near 88–92%, meaning roughly 4 to 7 total wrong answers across 50 to 56 attempted questions. Double-digit errors rapidly push scores down toward 95–96 percentile."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Why do I keep losing marks in Thermodynamics and Electrochemistry specifically?",
+      "answer": "Both topics mix opposite sign conventions across textbooks and switch frequently between joules/kilojoules or standard/non-standard units. Always convert every input into SI or matched units on line one before plugging into a formula."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Does pausing 10 seconds to double-check slow me down too much in 180 minutes?",
+      "answer": "No. Checking 45 solid attempts costs roughly 7.5 minutes total—easily recouped by skipping unsolvable ego traps earlier—and typically rescues 15 to 25 marks per exam."
     }
   ],
   "relatedLinks": [
@@ -301,8 +206,32 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
+    },
+    {
+      "label": "Download Free JEE Error Log Template (CSV)",
+      "url": "/downloads/jee-error-log-template.csv",
+      "note": "Opens directly in Excel or Google Sheets for 7-day mistake tracking.",
+      "download": true
+    },
+    {
+      "label": "Download Free JEE Mock Test Analysis Sheet (CSV)",
+      "url": "/downloads/jee-mock-test-analysis-template.csv",
+      "note": "Log subject-wise accuracy, silly errors, and weekly fix chapters.",
+      "download": true
     }
   ]
 };

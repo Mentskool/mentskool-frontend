@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "home-state-vs-other-state-quota-nit-cutoff-gap-explained",
   "breadcrumbLabel": "Home vs Other State NIT Cutoff Gap",
   "examFocus": "JEE",
-  "metaTitle": "Home State vs Other State Quota in NITs: Cutoff Gap Analysis & JoSAA Rules (2027)",
+  "metaTitle": "Home State vs Other State Quota in NITs",
   "metaDescription": "Discover why NIT cutoffs differ by up to 50,000 ranks between Home State (HS) and Other State (OS) quotas: Analysis across 31 NITs, eligibility rules, and CSAB conversion.",
   "keywords": [
     "home state vs other state quota NIT",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "JoSAA home state conversion rules"
   ],
   "h1": "Home State vs Other State Quota: Why NIT Cutoffs Differ by 50,000 Ranks (2027)",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "Every National Institute of Technology reserves 50% of its undergraduate seats for local state candidates and 50% for applicants from the rest of India. In several states, this creates staggering cutoff disparities of 20,000 to 70,000 ranks for the exact same engineering branch. Understand the mathematical mechanics, eligibility rules, and counseling strategies.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for Home vs Other State NIT Cutoff Gap",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Stage 1 (Class 12 Registration)",
-            "State Code of Eligibility Determination",
-            "Ensure your JEE Main application correctly selects the state code of eligibility based on the physical state where you appeared for Class 12.",
-            "State code verification; School address proof; JEE Main admit card audit; Eligibility declaration"
-          ],
-          [
-            "Stage 2 (June)",
-            "Dual Cutoff Benchmarking (HS vs OS)",
-            "Map your All India Rank against both Home State and Other State closing tables across all 31 NITs on the JoSAA portal.",
-            "Home state closing rank list; Other state target matrix; Branch-preference architecture; Mock allotment review"
-          ],
-          [
-            "Stage 3 (July)",
-            "JoSAA Allocation & Float Strategy",
-            "Leverage your Home State advantage to secure high-demand branches (CSE, IT, ECE) at your regional NIT while floating for top Other State options.",
-            "Seat acceptance fee payment; Document verification clearance; Float selection execution; Provisional seat slip"
-          ],
-          [
-            "Stage 4 (August)",
-            "CSAB Special Round Upgradation",
-            "If your home state allocation was unsatisfactory, participate in CSAB special rounds where converted vacant seats often experience late drops.",
-            "CSAB portal registration; Upgraded branch confirmation; Campus physical reporting; Freshman onboarding"
-          ]
-        ]
       }
     },
     {
@@ -389,6 +347,18 @@ const config: EditorialGuideConfig = {
       "label": "IIT Branch Change Policy",
       "href": "/iit-branch-change-policy-cgpa-cutoff-all-iits-2027",
       "tag": "Rules Guide"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JoSAA Official Counseling & Cutoff Ranks",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening and closing ranks for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round schedules and seat vacancy data."
     }
   ]
 };

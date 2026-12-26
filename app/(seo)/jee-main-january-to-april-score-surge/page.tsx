@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main January to April Score Surge: From 90 to 99+ Percentile Roadmap | Mentskool",
-  description: "A step-by-step strategy to boost your JEE Main score by 40-70 marks between the January and April sessions. Chapter triage, mock test frequency, and board balance.",
-  keywords: ["jee main january to april score surge", "how to improve jee main score between session 1 and 2", "from 90 percentile to 99 percentile in april jee", "jee main april session strategy", "balancing board exams with jee main april", "jee score booster plan 60 days"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-january-to-april-score-surge",
+  "title": "JEE Main January to April Score Surge",
+  "description": "A step-by-step strategy to boost your JEE Main score by 40-70 marks between the January and April sessions. Chapter triage, mock test frequency, and board balance.",
+  "keywords": [
+    "jee main january to april score surge",
+    "how to improve jee main score between session 1 and 2",
+    "from 90 percentile to 99 percentile in april jee",
+    "jee main april session strategy",
+    "balancing board exams with jee main april",
+    "jee score booster plan 60 days"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-january-to-april-score-surge"
   },
-  openGraph: {
-    title: "JEE Main January to April Score Surge: From 90 to 99+ Percentile Roadmap | Mentskool",
-    description: "A step-by-step strategy to boost your JEE Main score by 40-70 marks between the January and April sessions. Chapter triage, mock test frequency, and board balance.",
-    url: "https://mentskool.com/jee-main-january-to-april-score-surge",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main January to April Score Surge",
+    "description": "A step-by-step strategy to boost your JEE Main score by 40-70 marks between the January and April sessions. Chapter triage, mock test frequency, and board balance.",
+    "url": "https://mentskool.com/jee-main-january-to-april-score-surge",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "From 90 to 99+ Percentile",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "January to April Score Surge: From 90 to 99+ Percentile"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-january-to-april-score-surge",
   "breadcrumbLabel": "Jan to Apr Score Surge",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main January to April Score Surge: From 90 to 99+ Percentile Roadmap | Mentskool",
+  "metaTitle": "JEE Main January to April Score Surge",
   "metaDescription": "A step-by-step strategy to boost your JEE Main score by 40-70 marks between the January and April sessions. Chapter triage, mock test frequency, and board balance.",
   "keywords": [
     "jee main january to april score surge",

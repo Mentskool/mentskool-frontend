@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE 2028 Summer Mathematics Starter Kit (Algebra & Trig) | Mentskool",
-  description: "Prepare for Class 11 JEE Maths during the post-10th summer break. Master sets, quadratic inequalities, wavy curve method, and trigonometry transformations.",
-  keywords: ["jee 2028 summer maths starter kit", "class 10 to 11 maths bridge course", "wavy curve method class 11", "trigonometry formulas for jee 2028", "quadratic inequalities practice jee", "early preparation for class 11 maths"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-2028-class-10-to-11-summer-maths-starter",
+  "title": "JEE 2028 Summer Mathematics Starter Kit (Algebra & Trig)",
+  "description": "Prepare smoothly for Class 11 JEE Maths during the post-10th break. Master sets, wavy-curve inequalities, logs, and trig identities calmly.",
+  "keywords": [
+    "jee 2028 summer maths starter kit",
+    "class 10 to 11 maths bridge course",
+    "wavy curve method class 11",
+    "trigonometry formulas for jee 2028",
+    "quadratic inequalities practice jee",
+    "early preparation for class 11 maths"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-2028-class-10-to-11-summer-maths-starter"
   },
-  openGraph: {
-    title: "JEE 2028 Summer Mathematics Starter Kit (Algebra & Trig) | Mentskool",
-    description: "Prepare for Class 11 JEE Maths during the post-10th summer break. Master sets, quadratic inequalities, wavy curve method, and trigonometry transformations.",
-    url: "https://mentskool.com/jee-2028-class-10-to-11-summer-maths-starter",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE 2028 Summer Mathematics Starter Kit (Algebra & Trig)",
+    "description": "Prepare smoothly for Class 11 JEE Maths during the post-10th break. Master sets, wavy-curve inequalities, logs, and trig identities calmly.",
+    "url": "https://mentskool.com/jee-2028-class-10-to-11-summer-maths-starter",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Sets, Quadratic Inequalities & Trigonometry Mastery",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE 2028 Summer Mathematics Starter Kit: Sets, Quadratic Inequalities & Trigonometry Mastery"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-2028-class-10-to-11-summer-maths-starter",
   "breadcrumbLabel": "Summer Maths Starter JEE 2028",
   "examFocus": "JEE",
-  "metaTitle": "JEE 2028 Summer Mathematics Starter Kit (Algebra & Trig) | Mentskool",
-  "metaDescription": "Prepare for Class 11 JEE Maths during the post-10th summer break. Master sets, quadratic inequalities, wavy curve method, and trigonometry transformations.",
+  "metaTitle": "JEE 2028 Summer Mathematics Starter Kit (Algebra & Trig)",
+  "metaDescription": "Prepare smoothly for Class 11 JEE Maths during the post-10th break. Master sets, wavy-curve inequalities, logs, and trig identities calmly.",
   "keywords": [
     "jee 2028 summer maths starter kit",
     "class 10 to 11 maths bridge course",
@@ -50,242 +57,135 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Deconstruct wavy curve method, absolute value inequalities, and compound angle identities with an IITian math specialist.",
   "quickStats": [
     {
-      "label": "Bridge Horizon",
-      "value": "14 Days",
-      "hint": "75 mins daily practice"
+      "label": "Daily Practice Target",
+      "value": "12-15 Qs",
+      "hint": "Crisp focused problems per day"
     },
     {
-      "label": "Key Methods",
-      "value": "Wavy Curve & Modulus",
-      "hint": "Core inequality toolkit"
+      "label": "Core Bridge Units",
+      "value": "4 Tools",
+      "hint": "Sets, Wavy Curve, Logs, Trig"
     },
     {
-      "label": "Trig Formulas",
-      "value": "24 Essential Identities",
-      "hint": "Compound angles & products"
+      "label": "Break Timeline",
+      "value": "4 Weeks",
+      "hint": "Leaves ample rest before Term 1"
     },
     {
-      "label": "Confidence Delta",
-      "value": "Zero Math Shock",
-      "hint": "Smooth transition into 11th"
+      "label": "Calculator Policy",
+      "value": "Zero",
+      "hint": "Mental fraction & sign checks"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Summer Maths Starter JEE 2028",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with summer maths starter jee 2028 are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that building algebraic fluidity with intervals, set notation, root analysis of polynomials, and trigonometric identity transformations requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Basic Inequalities and Trigonometry Decide First-Term Confidence",
+  "overviewIntro": "Almost every incoming student expects JEE Maths to start with terrifying new symbols. Instead, Class 11 immediately assumes complete fluency in sign schemes, modulus brackets, logarithms, and compound-angle trigonometry—waving past them quickly inside Week 3. Spending four calm summer weeks mastering those four tools prevents endless downstream friction.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated IITian Senior Mentor audits your exact rough work to detect whether errors in Class 10 Quadratic equation solving stem from concept failure or calculation slips."
+      "title": "Wavy Curve Rules Domains",
+      "detail": "Solving rational polynomial inequalities accurately underpins Functions, Limits, Monotonicity, and Calculus two years running."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is making sign mistakes in rational inequalities because of unfamiliarity with roots of even/odd multiplicity. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Logs Unlock Both Subjects",
+      "detail": "Logarithm base changes and domain checks power Maths equations plus Chemistry pH, Kinetics, and Thermodynamics instantly."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Trig Fluency Trims Work",
+      "detail": "Visualizing unit-circle signs and deriving double/triple angles organically eliminates brittle rote memorizing."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Modulus As Distance",
+      "detail": "Reading |x - a| geometrically as distance from point a shrinks scary algebraic casework down to instant sketches."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Class 10 Quadratic equation solving and Factoring polynomials.",
-      "deliverables": [
-        "Itemized diagnostic audit of Summer Maths Starter JEE 2028",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Building algebraic fluidity with intervals, set notation, root analysis of polynomials, and trigonometric identity transformations.",
-      "deliverables": [
-        "Mastery of core concepts in Class 10 Quadratic equation solving and Factoring polynomials",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in JEE Advanced & Main.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified IITian Senior Mentor."
-    },
-    {
-      "aspect": "Approach to Summer Maths Starter JEE 2028",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Class 10 Quadratic equation solving and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Summer Maths Starter JEE 2028: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Weeks 1–2: Sets, Intervals, Wavy Curve, and Modulus Thinking",
+      "subheading": "Building ironclad inequality discipline before tackling Functions",
       "paragraphs": [
-        "When students and parents confront challenges around summer maths starter jee 2028, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like JEE Advanced & Main, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by making sign mistakes in rational inequalities because of unfamiliarity with roots of even/odd multiplicity.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Class 10 Quadratic equation solving, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Start by mastering clean interval notation—open brackets ( ) excluding endpoints, closed [ ] including roots, and union ∪ symbols—paired with basic Sets and Venn region logic (NCERT Class 11 Ch 1). Next comes the single biggest Class 11 upgrade: the wavy-curve method for rational expressions. Factor numerator and denominator fully, keep leading x-coefficients positive, plot every critical point, flip signs across odd-power roots, and bounce cleanly across even-power roots—always excluding denominator zeros regardless of ≥ or ≤ signs.",
+        "Finish Week 2 playing with Absolute Value |x| and basic Quadratics. Read |x - 3| < 5 visually on a number line ('points strictly closer than 5 units to 3') before grinding piecewise cases. Never blindly cross-multiply an unknown variable x across an inequality sign without checking whether x could be negative or zero—that single slip causes countless Class 11 mistakes."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Never Drop Denominators",
+          "detail": "Even when ≤ or ≥ appears, denominator roots stay open circles forever—division by zero breaks domain."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve summer maths starter jee 2028 until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Positive Lead Coefficient",
+          "detail": "Pull minus signs out front (e.g., (2 - x) → -(x - 2)) so right-most interval always opens confidently with '+'."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Even-Power Root Watch",
+          "detail": "Check isolated zeros explicitly whenever (x - 2)² appears inside ≥ 0 or > 0 prompts."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Weeks 3–4: Logarithms and Compound-Angle Trigonometry",
+      "subheading": "Derive core identities cleanly instead of pasting giant unreadable posters",
       "paragraphs": [
-        "Achieving a decisive turnaround in summer maths starter jee 2028 requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of building algebraic fluidity with intervals, set notation, root analysis of polynomials, and trigonometric identity transformations into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Factoring polynomials, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Introduce log_a(b) strictly beside its three sacred validity guards: b > 0, a > 0, and a ≠ 1. Practice converting exponential forms into log form, change-of-base expansions, and strict inequality flips when base sits between 0 and 1 (e.g., log_{0.5}(x) decreases as x grows!). Every time you finish solving a log equation, plug roots straight back into original brackets to discard extraneous fakes.",
+        "Close summer bridging Class 10 right-triangle ratios onto the full 360° unit circle (ASTC quadrant signs, allied angles like 90° ± θ and 180° ± θ). Derive cos(A ± B), sin(A ± B), tan(A ± B), double angles, triple angles, and product-to-sum rules personally on one clean sheet—watching how twenty identities collapse logically from just two starting formulas."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Domain Guard First",
+          "detail": "Write log domain restrictions at line one—and intersect final answers cleanly at the last line."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Base < 1 Flip Alert",
+          "detail": "Highlight 0 < base < 1 inequalities in color so you remember reversing < to > immediately."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Unit Circle Visualization",
+          "detail": "Sketch quick quadrant circles rather than memorizing giant 90-entry sine/cosine tables."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Running a Light, Joyful Summer Routine Without Burnout",
+      "subheading": "Consistency beats speed racing into Class 12 Calculus",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in summer maths starter jee 2028, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Class 10 Quadratic equation solving,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Avoid tempting YouTube titles promising 'Finish Class 11 Maths in 30 Days!' Rushing Differential Calculus without crisp inequality and trigonometric instincts produces fragile confusion once tricky JEE Advanced domains appear. Limit practice cleanly to twelve to fifteen varied exercises across sixty-to-seventy-five weekday minutes—leaving full space for rest, outdoor play, and broad reading.",
+        "Log any surprising trick on one thin A4 sheet labeled 'Algebra Toolbox.' When regular Class 11 lectures kick off, solving quadratic ranges and trig equations inside class will feel effortless, letting you focus real mental bandwidth on deeper problem-solving strategies right from Day 1."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Check Signs Aloud",
+          "detail": "Re-verify one test value (like x = 100) inside solved wavy-curve answers to build instant self-checking."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
+          "title": "Pair With Basic Physics",
+          "detail": "Trig component resolution immediately simplifies summer Vector reading right beside Maths."
         },
         {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Single Starter Source",
+          "detail": "NCERT Class 11 Chapters 1 and 3 plus foundational textbook problems cover every summer need cleanly."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IITian Senior Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding summer maths starter jee 2028 for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Summer Maths Starter JEE 2028?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Should I start learning Differentiation and Integration during my post-10th Maths summer break?",
+      "answer": "Limit calculus exposure to basic visual slopes and areas needed inside early Physics (just polynomials, sin/cos, simple chain intuition). Save formal JEE Maths Calculus until Functions, Inequalities, and Trigonometry feel completely solid."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Why does everyone obsess over the wavy-curve method in Class 11?",
+      "answer": "Because nearly every algebraic inequality—inside Quadratics, Logarithms, Domains, Derivatives, and Probability constraints—reduces smoothly to factored signs. Mastering it early prevents losing easy marks across both Class 11 and 12."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How can I remember thirty trigonometric identities without forgetting them in exams?",
+      "answer": "Memorize strictly the core compound-angle formulas sin(A±B), cos(A±B), and tan(A±B), then actively practice deriving double-angle, half-angle, and sum-to-product variants repeatedly over three weeks until recall turns automatic."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What if my Class 10 board Maths felt average around 75–85 percent?",
+      "answer": "Strong Class 11 Maths rewards systematic daily practice much more than innate speed in Class 10. Taking four calm summer weeks to repair factorizations, fractions, exponents, and basic logs often lifts Class 11 confidence dramatically."
     }
   ],
   "relatedLinks": [

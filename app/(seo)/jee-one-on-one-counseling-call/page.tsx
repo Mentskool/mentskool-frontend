@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE 1-on-1 Academic Counseling & Strategy Call | Mentskool",
-  description: "Break free from score plateaus and test anxiety. Book a private 1-on-1 counseling video call with an IITian ranker to audit your JEE preparation schedule and mindset.",
-  keywords: ["jee 1 on 1 counseling call", "iit jee academic counseling online", "jee preparation strategy call", "talk to iitian counselor", "jee score plateau guidance"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-one-on-one-counseling-call",
+  "title": "JEE 1-on-1 Academic Counseling & Strategy Call",
+  "description": "Break free from score plateaus and test anxiety. Book a private 1-on-1 counseling video call with an IITian ranker to audit your JEE preparation schedule and mindset.",
+  "keywords": [
+    "jee 1 on 1 counseling call",
+    "iit jee academic counseling online",
+    "jee preparation strategy call",
+    "talk to iitian counselor",
+    "jee score plateau guidance"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-one-on-one-counseling-call"
   },
-  openGraph: {
-    title: "JEE 1-on-1 Academic Counseling & Strategy Call | Mentskool",
-    description: "Break free from score plateaus and test anxiety. Book a private 1-on-1 counseling video call with an IITian ranker to audit your JEE preparation schedule and mindset.",
-    url: "https://mentskool.com/jee-one-on-one-counseling-call",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE 1-on-1 Academic Counseling & Strategy Call",
+    "description": "Break free from score plateaus and test anxiety. Book a private 1-on-1 counseling video call with an IITian ranker to audit your JEE preparation schedule and mindset.",
+    "url": "https://mentskool.com/jee-one-on-one-counseling-call",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 JEE Academic Counseling & Psychological Alignment",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 Academic Counseling Call for JEE Main & Advanced Aspirants"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-one-on-one-counseling-call",
   "breadcrumbLabel": "JEE 1-on-1 Counseling Call",
   "examFocus": "JEE",
-  "metaTitle": "JEE 1-on-1 Academic Counseling & Strategy Call | Mentskool",
+  "metaTitle": "JEE 1-on-1 Academic Counseling & Strategy Call",
   "metaDescription": "Break free from score plateaus and test anxiety. Book a private 1-on-1 counseling video call with an IITian ranker to audit your JEE preparation schedule and mindset.",
   "keywords": [
     "jee 1 on 1 counseling call",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 12 Min",
+      "timeframe": "00 – 12 Min",
       "phaseTitle": "Psychological & Schedule Audit",
       "description": "Evaluate sleep patterns, coaching commute stress, and burnout markers.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "12 \u2013 25 Min",
+      "timeframe": "12 – 25 Min",
       "phaseTitle": "Academic Bottleneck Deconstruction",
       "description": "Inspect subject confidence levels and why specific chapters create immense test paralysis.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Timetable & Routine Restructuring",
       "description": "Build a realistic 6-day weekly block routine with built-in buffers for revision and physical exercise.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Confidence Blueprint & Q&A",
       "description": "Synthesize clear weekly commitments and address parental anxieties.",
       "deliverables": [
@@ -187,7 +193,7 @@ const config: BookCallPageConfig = {
       "heading": "Rebuilding Confidence After Test Setbacks",
       "subheading": "The Post-Test Reset Framework Used by Top 100 Rankers",
       "paragraphs": [
-        "A disastrous mock score can destroy 3 weeks of hard work if not processed correctly. Many aspirants spiral into days of avoidance\u2014skipping classes and procrastinating because looking at their books triggers intense anxiety. This cycle of avoidance is the number one killer of JEE dreams.",
+        "A disastrous mock score can destroy 3 weeks of hard work if not processed correctly. Many aspirants spiral into days of avoidance—skipping classes and procrastinating because looking at their books triggers intense anxiety. This cycle of avoidance is the number one killer of JEE dreams.",
         "Your IITian counselor equips you with a clinical emotional detachment framework. You will learn to treat mock tests as diagnostic blood reports rather than personal judgments of your intelligence. By categorizing errors within 2 hours of receiving your answer key, you transform negative feelings into clear action items."
       ],
       "keyTakeaways": [
@@ -296,6 +302,18 @@ const config: BookCallPageConfig = {
     {
       "label": "Free Strategy Call",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JoSAA Official Counseling & Cutoff Archive",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening & closing ranks (OR-CR) for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Official Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round vacancy matrices and counseling schedules for NIT+ system seats."
     }
   ]
 };

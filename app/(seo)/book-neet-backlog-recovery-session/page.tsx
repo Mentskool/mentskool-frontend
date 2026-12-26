@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 NEET Backlog Elimination & NCERT Alignment Call | Mentskool",
-  description: "Behind in NEET Biology, Chemistry, or Physics? Book a 1-on-1 video session with an AIIMS doctor to clear backlogs systematically while keeping current coaching on track.",
-  keywords: ["book neet backlog recovery session", "neet 11th backlog clearance 1 on 1", "neet backlog elimination strategy", "clear medical entrance backlogs", "talk to aiims mentor for backlogs"],
-  alternates: {
-    canonical: "https://mentskool.com/book-neet-backlog-recovery-session",
+  "title": "Book 1:1 NEET Backlog Elimination & NCERT Alignment Call",
+  "description": "Behind in NEET Biology, Chemistry, or Physics? Book a 1-on-1 video session with an AIIMS doctor to clear backlogs systematically while keeping current coaching on track.",
+  "keywords": [
+    "book neet backlog recovery session",
+    "neet 11th backlog clearance 1 on 1",
+    "neet backlog elimination strategy",
+    "clear medical entrance backlogs",
+    "talk to aiims mentor for backlogs"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/book-neet-backlog-recovery-session"
   },
-  openGraph: {
-    title: "Book 1:1 NEET Backlog Elimination & NCERT Alignment Call | Mentskool",
-    description: "Behind in NEET Biology, Chemistry, or Physics? Book a 1-on-1 video session with an AIIMS doctor to clear backlogs systematically while keeping current coaching on track.",
-    url: "https://mentskool.com/book-neet-backlog-recovery-session",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 NEET Backlog Elimination & NCERT Alignment Call",
+    "description": "Behind in NEET Biology, Chemistry, or Physics? Book a 1-on-1 video session with an AIIMS doctor to clear backlogs systematically while keeping current coaching on track.",
+    "url": "https://mentskool.com/book-neet-backlog-recovery-session",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 NEET Backlog Clearance & NCERT Alignment Session",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 Backlog Elimination Call with an AIIMS Doctor for NEET"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "book-neet-backlog-recovery-session",
   "breadcrumbLabel": "NEET Backlog Recovery Session",
   "examFocus": "NEET",
-  "metaTitle": "Book 1:1 NEET Backlog Elimination & NCERT Alignment Call | Mentskool",
+  "metaTitle": "Book 1:1 NEET Backlog Elimination & NCERT Alignment Call",
   "metaDescription": "Behind in NEET Biology, Chemistry, or Physics? Book a 1-on-1 video session with an AIIMS doctor to clear backlogs systematically while keeping current coaching on track.",
   "keywords": [
     "book neet backlog recovery session",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "PCB Backlog Diagnostic",
       "description": "Review pending chapters across Botany, Zoology, Organic, Inorganic, Physical, and Physics.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Fast-Track NCERT Strategy",
       "description": "Demonstrate the active annotation technique to read and absorb an entire NCERT Biology chapter in 2.5 hours.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Physics & Chemistry Backlog Stabilization",
       "description": "Identify high-yield formula chapters in Physics and essential reaction reagents in Chemistry.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "30-Day Recovery Blueprint & Q&A",
       "description": "Deliver a detailed 4-week daily schedule integrating current coaching with auxiliary backlog sprints.",
       "deliverables": [

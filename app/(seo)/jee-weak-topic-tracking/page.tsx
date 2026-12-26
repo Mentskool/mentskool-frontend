@@ -26,17 +26,10 @@ import { batchB1Extensions } from "@/lib/seo/extensions/batchB1";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "JEE Weak Topic Tracking & Improvement — Surgical Remediation with IITians",
+  title: "JEE Weak Topic Tracking & Improvement",
   description:
     "Terrified of Rotational Motion, Complex Numbers, or Ionic Equilibrium? Learn how to isolate, diagnose, and fix weak JEE chapters using the 5-Problem Confidence Bridge without halting your ongoing syllabus.",
-  keywords: [
-    "JEE weak topic tracking",
-    "how to improve weak chapters in JEE",
-    "JEE weak areas improvement with mentor",
-    "rotational motion weak JEE",
-    "ionic equilibrium improvement JEE",
-    "best JEE mentor for weak students",
-  ],
+  keywords: ["JEE weak topic tracking", "how to improve weak chapters in JEE", "JEE weak areas improvement with mentor", "rotational motion weak JEE", "ionic equilibrium improvement JEE", "best JEE mentor for weak students"],
   alternates: {
     canonical: "https://mentskool.com/jee-weak-topic-tracking",
   },

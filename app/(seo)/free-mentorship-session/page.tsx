@@ -23,20 +23,12 @@ export const metadata: Metadata = {
   title: "Free 1-on-1 Mentorship Session & Strategy Audit — JEE & NEET",
   description:
     "Claim your free 1-on-1 strategy consultation with a verified IITian or AIIMS ranker. Get your personalized syllabus roadmap, backlog diagnosis, and mock test score audit with zero commitment.",
-  keywords: [
-    "free mentorship session for JEE",
-    "free 60 minute NEET mentorship demo",
-    "free JEE study roadmap",
-    "free mentor consultation IITian",
-    "free NEET doctor mentorship",
-    "free mentor demo India",
-    "free study timetable for JEE droppers",
-  ],
+  keywords: ["free mentorship session for JEE", "free 60 minute NEET mentorship demo", "free JEE study roadmap", "free mentor consultation IITian", "free NEET doctor mentorship", "free mentor demo India", "free study timetable for JEE droppers"],
   alternates: {
     canonical: "https://mentskool.com/free-mentorship-session",
   },
   openGraph: {
-    title: "Claim Your Free 1:1 JEE & NEET Mentorship Session | Mentskool",
+    title: "Claim Your Free 1:1 JEE & NEET Mentorship Session",
     description:
       "Get a 1-on-1 strategy audit from a top IIT or AIIMS ranker. Identify your preparation bottlenecks, fix backlogs, and plan your rank breakthrough.",
     url: "https://mentskool.com/free-mentorship-session",

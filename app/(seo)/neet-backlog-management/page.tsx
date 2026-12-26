@@ -25,18 +25,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC3Extensions } from "@/lib/seo/extensions/batchC3";
 
 export const metadata: Metadata = {
-  title: "NEET Backlog Management & Recovery Guide — AIIMS Doctor Framework",
+  title: "NEET Backlog Management & Recovery Guide",
   description:
     "Suffering from heavy backlogs in NEET Biology, Physics, or Chemistry? Learn how AIIMS New Delhi toppers clear Class 11 and 12 backlogs using the 3-Bucket Medical Recovery Protocol without dropping ongoing coaching classes.",
-  keywords: [
-    "NEET backlog management",
-    "how to clear backlogs in NEET",
-    "class 11 backlog in class 12 NEET",
-    "NEET biology backlog recovery",
-    "NEET physics backlog strategy",
-    "clear NEET backlogs with mentor",
-    "best way to cover backlog for NEET",
-  ],
+  keywords: ["NEET backlog management", "how to clear backlogs in NEET", "class 11 backlog in class 12 NEET", "NEET biology backlog recovery", "NEET physics backlog strategy", "clear NEET backlogs with mentor", "best way to cover backlog for NEET"],
   alternates: {
     canonical: "https://mentskool.com/neet-backlog-management",
   },

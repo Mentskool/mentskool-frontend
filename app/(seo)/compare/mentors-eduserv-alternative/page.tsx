@@ -12,18 +12,10 @@ import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "Mentors Eduserv Alternative & Review (2027/2028) — 1:1 Online vs Mass Offline Batches",
+  title: "Mentors Eduserv Alternative & Review (2027/2028)",
   description:
     "Comparing Mentors Eduserv with 1:1 online mentorship? See why JEE & NEET aspirants choose Mentskool for personal 1-on-1 guidance by IITians & AIIMS doctors over 100+ student offline classroom batches.",
-  keywords: [
-    "Mentors Eduserv alternative",
-    "Mentors Eduserv review",
-    "Mentors Eduserv online",
-    "Mentors Eduserv vs Mentskool",
-    "best JEE coaching in Patna alternative",
-    "personal mentorship vs offline coaching",
-    "1 on 1 JEE mentorship by IITians",
-  ],
+  keywords: ["Mentors Eduserv alternative", "Mentors Eduserv review", "Mentors Eduserv online", "Mentors Eduserv vs Mentskool", "best JEE coaching in Patna alternative", "personal mentorship vs offline coaching", "1 on 1 JEE mentorship by IITians"],
   alternates: {
     canonical: "https://mentskool.com/compare/mentors-eduserv-alternative",
   },

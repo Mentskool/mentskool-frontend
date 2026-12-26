@@ -6,281 +6,167 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "What to Do in the Last 3 Days Before JEE Main: The 72-Hour Cognitive Tapering, Sleep Calibration & Formula Recall Plan | Mentskool",
-  description: "Solving tough mock tests in the final 72 hours only breeds panic. Discover how IIT rankers spend the last 3 days revising short notes, fixing sleep cycles,",
-  keywords: ["what to do in last 3 days before jee main", "what to do in last 3 days before jee main 2027", "what to do in last 3 days before jee main", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/what-to-do-in-last-3-days-before-jee-main",
+  "title": "What to Do in the Last 3 Days Before JEE Main",
+  "description": "Last 72 hours before JEE Main 2027: calm formula recall, circadian sleep tapering, zero desperate mocks, and exam-hall checklist for clear execution.",
+  "keywords": [
+    "what to do in last 3 days before jee main",
+    "what to do in last 3 days before jee main 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/what-to-do-in-last-3-days-before-jee-main"
   },
-  openGraph: {
-    title: "What to Do in the Last 3 Days Before JEE Main: The 72-Hour Cognitive Tapering, Sleep Calibration & Formula Recall Plan | Mentskool",
-    description: "Solving tough mock tests in the final 72 hours only breeds panic. Discover how IIT rankers spend the last 3 days revising short notes, fixing sleep cycles,",
-    url: "https://mentskool.com/what-to-do-in-last-3-days-before-jee-main",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "What to Do in the Last 3 Days Before JEE Main",
+    "description": "Last 72 hours before JEE Main 2027: calm formula recall, circadian sleep tapering, zero desperate mocks, and exam-hall checklist for clear execution.",
+    "url": "https://mentskool.com/what-to-do-in-last-3-days-before-jee-main",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Last 3 Days Before JEE Main Plan",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "What to Do in the Last 3 Days Before JEE Main: The 72-Hour Cognitive Tapering, Sleep Calibration & Formula Recall Plan"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "what-to-do-in-last-3-days-before-jee-main",
   "breadcrumbLabel": "Last 3 Days Before JEE Main",
   "examFocus": "JEE",
-  "metaTitle": "What to Do in the Last 3 Days Before JEE Main: The 72-Hour Cognitive Tapering, Sleep Calibration & Formula Recall Plan | Mentskool",
-  "metaDescription": "Solving tough mock tests in the final 72 hours only breeds panic. Discover how IIT rankers spend the last 3 days revising short notes, fixing sleep cycles,",
+  "metaTitle": "What to Do in the Last 3 Days Before JEE Main",
+  "metaDescription": "Last 72 hours before JEE Main 2027: calm formula recall, circadian sleep tapering, zero desperate mocks, and exam-hall checklist for clear execution.",
   "keywords": [
     "what to do in last 3 days before jee main",
     "what to do in last 3 days before jee main 2027",
-    "what to do in last 3 days before jee main",
     "1 on 1 jee mentorship call",
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "Peak Tapering \u2022 Zero Desperation",
+  "badgeText": "Peak Tapering • Zero Desperation",
   "h1Prefix": "What to Do in the Last 3 Days Before JEE Main:",
   "h1Highlight": "The 72-Hour Cognitive Tapering, Sleep Calibration & Formula Recall Plan",
   "heroDescription": "Solving tough mock tests in the final 72 hours only breeds panic. Discover how IIT rankers spend the last 3 days revising short notes, fixing sleep cycles, and entering peak cognitive flow.",
   "serviceTitle": "1:1 Final 72-Hour Exam Readiness & Confidence Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Solving tough mock tests in the final 72 hours only breeds panic. Discover how IIT rankers spend the last 3 days revising short notes, fixing sleep cycles, and entering peak cognitive flow.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Window",
+      "value": "Final 72 Hours",
+      "hint": "Cognitive tapering phase"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Full Mock Tests",
+      "value": "0 Mocks Allowed",
+      "hint": "Protects confidence & clarity"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Daily Study Cap",
+      "value": "4–6 Light Hrs",
+      "hint": "Notes + key tables only"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Night-Before Cutoff",
+      "value": "Stop by 6:00 PM",
+      "hint": "Quiet evening & early bed"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Last 3 Days Before JEE Main Plan",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting last 3 days before jee main plan are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering last 3 days before jee main plan requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Tapering Hard in the Final 72 Hours Beats Last-Minute Grinding",
+  "overviewIntro": "Marathon runners never sprint 30 kilometers the morning before a race—yet countless JEE aspirants wreck months of hard preparation by taking brutal coaching mocks 48 hours before Session 1 or pulling all-night formula binges. Your brain consolidates recall best when mildly rested and calm. These final three days exist strictly to protect freshness, confidence, and sharp error-checking reflexes.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Last 3 Days Before JEE Main Plan."
+      "title": "T-Minus 72 Hours: Formula & Mistake Sweep",
+      "detail": "Skim concise Physics/Maths formula sheets and your top recurring silly errors calmly—zero new problem books, zero difficult mock tests."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Last 3 Days Before JEE Main Plan is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "T-Minus 48 Hours: Memory-Heavy Chemistry Lock",
+      "detail": "Lightly refresh Inorganic NCERT exceptions, Organic reagent cards, Biomolecules, Coordination bonding, and physical constants/units."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "T-Minus 24 Hours: Logistics, Gentle Walk & Rest",
+      "detail": "Confirm center printout, route, valid photo ID, and simple snacks; keep afternoon reading ultra-light and close books by early evening."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Zero Panic-Channel Exposure",
+      "detail": "Log out of comparison WhatsApp groups, rank-predictor sites, and tough-shift chatter completely until after your own shift ends."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Last 3 Days Before JEE Main Plan.",
-      "deliverables": [
-        "Itemized diagnostic report for Last 3 Days Before JEE Main Plan",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Last 3 Days Before JEE Main Plan without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Exam Day Protocol",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Last 3 Days Before JEE Main Plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Last 3 Days Before JEE Main Plan: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Day-by-Day 72-Hour Tapering Schedule",
+      "subheading": "Light, predictable rhythm keeping focus razor sharp",
       "paragraphs": [
-        "When students and parents face challenges surrounding last 3 days before jee main plan, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "On Day -3, run two relaxed 2.5-hour daytime sessions: morning skimming Physics formulas (Modern Physics, Optics, Electrostatics, Current, Magnetism, Thermo signs) and afternoon glancing through Maths core results (Integrals, Vector/3D, Matrices, Conic standard forms, Differential Eqns) plus solving 8–10 easy, familiar PYQs solely to feel smooth solving rhythm. Take a full evening walk outdoors.",
+        "On Day -2, devote morning hours to crisp Chemistry recall—d/f-Block colors/states, periodic trends, redox/electrochemistry equations, and standard Organic named conversions—avoiding deleted topics completely. Spend the evening verifying admit-card instructions and organizing clothes, transparent pouch, and travel plan so morning stress drops to zero."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Never Chase 'What Did I Forget?' Lists",
+          "detail": "Opening random textbook pages triggers phantom panic—stick strictly to your own condensed revision sheets."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix last 3 days before jee main plan until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Keep Daytime Nap Off (If Afternoon Shift)",
+          "detail": "Stay mildly active post-lunch so your mind naturally peaks between 3:00 and 6:00 PM."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Handling the Final Evening and Exam-Morning Routine",
+      "subheading": "Calm physical resets when sleep feels light",
       "paragraphs": [
-        "Achieving a decisive breakthrough in last 3 days before jee main plan requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Stop studying by 6:00 PM on Day -1. Eat familiar, light home food, pack your folder beside the door, put your phone away by 9:30 PM, and read light fiction or sit quietly in dim light. Even if exam excitement makes sleep lighter than usual, lying peacefully in darkness restores neural stamina well—one restless night barely dents performance when the preceding week averaged 7+ hours.",
+        "On exam morning, skip last-minute cramming at the center gate among stressed crowds. Breathe gently, wear comfortable layers suited for AC or warm rooms, and walk to your CBT terminal smiling softly—your preparation is already banked."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Arrive 60 Minutes Before Gate Close",
+          "detail": "Early entry skips rushed biometric queues and gives calm minutes to adjust desk height and mouse feel."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Use the First 60 Seconds to Breathe",
+          "detail": "Drop your shoulders once instructions load; steady pacing on Q1–Q10 unlocks smooth momentum for all 180 minutes."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Smart First-10-Minute Opening Discipline",
+      "subheading": "Converting calm tapering straight into clean marks",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to last 3 days before jee main plan, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Click swiftly past intimidating opening Maths walls if starting there, or lock quick, verified Chemistry scores first to trigger calm dopamine. Keep every calculation spacious and tidy on rough sheets labeled by question number—messy scratch paper creates nearly half of late-exam numerical sign slips."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Verify Question Number Before Clicking",
+          "detail": "Especially after skipping around, double-check you are marking the intended item and units."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Last 3 Days Before JEE Main Plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Last 3 Days Before JEE Main Plan?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Last 3 Days Before JEE Main Plan, and builds a personalized daily timetable."
+      "question": "What if I suddenly remember a weak formula at 9 PM the night before JEE Main?",
+      "answer": "Take 90 calm seconds to glance at that one line, close the sheet, write it mentally once, and let it go. Do NOT open the entire chapter and spiral into midnight stress."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I drink extra coffee before my 9 AM or 3 PM shift?",
+      "answer": "Only consume what your body already takes normally on mock days. Sudden double doses provoke racing heartbeat, shaky hands, and hasty option clicks."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Can I solve one easy confidence paper 2 days before?",
+      "answer": "Skip full 3-hour scoring; doing 10–15 familiar, untimed warm-up questions gives smooth confidence without risking an unexpected rough score."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "What documents should I double-check inside my bag on Day -1?",
+      "answer": "Printed admit card (all pages per NTA notice), original valid photo ID (e.g., Aadhaar/Passport/School ID as allowed), matching passport photos, simple ballpoint pen, and clear water bottle—verify latest checklist at jeemain.nta.nic.in."
     }
   ],
   "relatedLinks": [
@@ -301,7 +187,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

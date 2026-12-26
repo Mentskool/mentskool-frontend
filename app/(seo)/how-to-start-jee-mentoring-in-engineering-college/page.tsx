@@ -6,14 +6,14 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Start JEE Mentoring in Engineering College: Complete Step-by-Step Guide | Mentskool",
+  title: "How to Start JEE Mentoring in Engineering College",
   description: "A complete beginner's guide for IIT, NIT, and IIIT students to launch a successful online JEE mentoring practice. Onboarding, mock audit templates, and client management.",
   keywords: ["how to start jee mentoring in engineering college", "start online mentorship business as iitian", "how to mentor jee aspirants guide", "mentoring skills for engineering students", "mentskool mentor onboarding walkthrough", "college student side hustle iit nit"],
   alternates: {
     canonical: "https://mentskool.com/how-to-start-jee-mentoring-in-engineering-college",
   },
   openGraph: {
-    title: "How to Start JEE Mentoring in Engineering College: Complete Step-by-Step Guide | Mentskool",
+    title: "How to Start JEE Mentoring in Engineering College: Complete Step-by-Step Guide",
     description: "A complete beginner's guide for IIT, NIT, and IIIT students to launch a successful online JEE mentoring practice. Onboarding, mock audit templates, and client management.",
     url: "https://mentskool.com/how-to-start-jee-mentoring-in-engineering-college",
     siteName: "Mentskool",
@@ -32,7 +32,7 @@ const config: MentorGuidePageConfig = {
   "slug": "how-to-start-jee-mentoring-in-engineering-college",
   "breadcrumbLabel": "Start JEE Mentoring in College",
   "audience": "BOTH",
-  "metaTitle": "How to Start JEE Mentoring in Engineering College: Complete Step-by-Step Guide | Mentskool",
+  "metaTitle": "How to Start JEE Mentoring in Engineering College: Complete Step-by-Step Guide",
   "metaDescription": "A complete beginner's guide for IIT, NIT, and IIIT students to launch a successful online JEE mentoring practice. Onboarding, mock audit templates, and client management.",
   "keywords": [
     "how to start jee mentoring in engineering college",

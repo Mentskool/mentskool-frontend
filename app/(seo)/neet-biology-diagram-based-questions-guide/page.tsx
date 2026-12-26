@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Biology Diagram-Based Questions: The Complete Guide | Mentskool",
-  description: "Master every single NCERT Biology diagram for NEET 2027. Learn the blank-template blinder recall protocol to never lose marks on diagram-based questions.",
-  keywords: ["neet biology diagram questions", "important diagrams for neet biology", "ncert biology diagrams class 11 and 12", "diagram based mcqs neet", "how to remember biology diagrams", "botany and zoology diagrams neet"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-biology-diagram-based-questions-guide",
+  "title": "NEET Biology Diagram-Based Questions: The Complete Guide",
+  "description": "Master NCERT Biology diagram-based questions for NEET using the blank-template blinder recall protocol. Lock in A-B-C labels, axes, and captions cleanly.",
+  "keywords": [
+    "neet biology diagram questions",
+    "important diagrams for neet biology",
+    "ncert biology diagrams class 11 and 12",
+    "diagram based mcqs neet",
+    "how to remember biology diagrams",
+    "botany and zoology diagrams neet"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-biology-diagram-based-questions-guide"
   },
-  openGraph: {
-    title: "NEET Biology Diagram-Based Questions: The Complete Guide | Mentskool",
-    description: "Master every single NCERT Biology diagram for NEET 2027. Learn the blank-template blinder recall protocol to never lose marks on diagram-based questions.",
-    url: "https://mentskool.com/neet-biology-diagram-based-questions-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Biology Diagram-Based Questions: The Complete Guide",
+    "description": "Master NCERT Biology diagram-based questions for NEET using the blank-template blinder recall protocol. Lock in A-B-C labels, axes, and captions cleanly.",
+    "url": "https://mentskool.com/neet-biology-diagram-based-questions-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Visual Blinder Recall Protocol for NEET",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NCERT Biology Diagram-Based Questions: The Visual Blinder Recall Protocol for NEET"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-biology-diagram-based-questions-guide",
   "breadcrumbLabel": "NCERT Biology Diagrams Guide",
   "examFocus": "NEET",
-  "metaTitle": "NEET Biology Diagram-Based Questions: The Complete Guide | Mentskool",
-  "metaDescription": "Master every single NCERT Biology diagram for NEET 2027. Learn the blank-template blinder recall protocol to never lose marks on diagram-based questions.",
+  "metaTitle": "NEET Biology Diagram-Based Questions: The Complete Guide",
+  "metaDescription": "Master NCERT Biology diagram-based questions for NEET using the blank-template blinder recall protocol. Lock in A-B-C labels, axes, and captions cleanly.",
   "keywords": [
     "neet biology diagram questions",
     "important diagrams for neet biology",
@@ -50,242 +57,123 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Test your visual memory live on 30 unlabelled NCERT Class 11 and 12 diagrams with a medical mentor, identifying label traps and diagram-caption footnotes.",
   "quickStats": [
     {
-      "label": "Diagram Weightage",
-      "value": "6 - 8 Questions",
-      "hint": "24 to 32 marks in exam"
+      "label": "Active Chapters",
+      "value": "32 NCERT Units",
+      "hint": "Class 11 + 12 rationalized books"
     },
     {
-      "label": "Total Diagrams",
-      "value": "115 Core NCERT Figures",
-      "hint": "Across Class 11 & 12"
+      "label": "Typical Weight",
+      "value": "4–8 Qs / Paper",
+      "hint": "16–32 fast, visual marks"
     },
     {
-      "label": "Memory Method",
-      "value": "Unlabeled Tracing",
-      "hint": "Cover labels with sticky notes"
+      "label": "Recall Method",
+      "value": "Blank Blinder",
+      "hint": "Mask labels & write A–F cold"
     },
     {
-      "label": "Footnote Traps",
-      "value": "100% Audited",
-      "hint": "Read captions below images"
+      "label": "Time Per Q",
+      "value": "20–30 Seconds",
+      "hint": "Once visual cues are automatic"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NCERT Biology Diagrams Guide",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with ncert biology diagrams guide are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that visual memory anchoring of biological schematics, histological sections, life-cycle flowcharts, and floral diagrams requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Looking at Labeled Diagrams Fails Under Exam Pressure",
+  "overviewIntro": "Reading an already-labeled textbook illustration tricks your brain into mistaking familiarity for mastery. When NTA removes the words, replaces pointers with letters A, B, C, and D, and occasionally mirrors or rotates the sketch, students confuse neighboring layers instantly.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in NCERT Biology textbook stem from concept failure or calculation slips."
+      "title": "Study Both Graphic and Caption",
+      "detail": "Many direct questions quote the miniature italicized caption printed beneath the diagram—not the main paragraph above it."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is glancing at diagrams casually without ever practicing labeling parts a, b, c, d from memory. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Watch Axis Labels on Graphs",
+      "detail": "Ecology species-area curves, enzyme velocity plots, and oxygen dissociation graphs invert traps simply by changing X-Y units or log scales."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Compare Left-Right Anatomy",
+      "detail": "Confirm whether an organ diagram uses anatomical view (patient's left on your right) so heart chambers and valves never flip."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Skip Deleted Chapter Figures",
+      "detail": "Leave out figures from deleted units such as Digestion & Absorption, Transport in Plants, and Mineral Nutrition to save memory bandwidth."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in NCERT Biology textbook and Printout of unlabelled diagrams.",
-      "deliverables": [
-        "Itemized diagnostic audit of NCERT Biology Diagrams Guide",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Visual memory anchoring of biological schematics, histological sections, life-cycle flowcharts, and floral diagrams.",
-      "deliverables": [
-        "Mastery of core concepts in NCERT Biology textbook and Printout of unlabelled diagrams",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to NCERT Biology Diagrams Guide",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in NCERT Biology textbook and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NCERT Biology Diagrams Guide: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "The Blank-Template Blinder Recall Routine",
+      "subheading": "Four steps that convert passive eyes into exact label memory",
       "paragraphs": [
-        "When students and parents confront challenges around ncert biology diagrams guide, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by glancing at diagrams casually without ever practicing labeling parts a, b, c, d from memory.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in NCERT Biology textbook, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Take a plain translucent sheet or slim sticky notes and cover every printed label on a high-yield NCERT Biology figure—keep only the leader lines visible. Write numbers beside each hidden line on scrap paper, recite both its exact name and one-line function aloud, then peel back the note to grade yourself honestly.",
+        "Do not stop at pure nouns. For every figure in Plant Anatomy, Cell Division, Biotechnology (like pBR322 restriction sites), or Human Reproduction (gametogenesis and menstrual cycle hormones), practice sketching the rough orientation once without looking so a rotated or flipped exam drawing cannot rattle your spatial memory."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Flag Only Missed Pointers",
+          "detail": "Place a tiny pencil dot beside any label you guessed wrong and re-test only dotted labels forty-eight hours later."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve ncert biology diagrams guide until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Test Bidirectional Cues",
+          "detail": "Sometimes point to the structure and name it; other times read the name and physically touch its exact site."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Highest-Yield Visual Clusters in Active Class 11 & 12 NCERT",
+      "subheading": "Prioritizing diagrams that historically yield repeat MCQs",
       "paragraphs": [
-        "Achieving a decisive turnaround in ncert biology diagrams guide requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of visual memory anchoring of biological schematics, histological sections, life-cycle flowcharts, and floral diagrams into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Printout of unlabelled diagrams, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "In Class 11, focus tightly on fungal/algal life-cycle variations, aestivation and placentation rings, floral diagrams (Fabaceae/Solanaceae/Liliaceae as applicable to current NMC syllabus), monocot versus dicot stem-root transverse sections, fluid mosaic membrane lipids, mitosis/meiosis chromosome phases, chloroplast/mitochondria ultrastructure, ECG wave peaks (P, QRS, T), nephron counter-current labels, and sliding-filament sarcomere bands.",
+        "In Class 12, prioritize embryo sac stages, pollen grain layers, seminiferous tubule/Graafian follicle diagrams, menstrual cycle hormonal curves (FSH, LH, estrogen, progesterone), Hershey-Chase and Meselson-Stahl experimental flows, lac operon regulatory segments, pBR322 vector antibiotic markers (ampR, tetR, rop), PCR thermal steps, and biodiversity pie charts."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Master pBR322 Cold",
+          "detail": "Recall the exact enzyme positions (EcoRI, BamHI, SalI, PvuI, PstI) and which marker gets disrupted during insertion."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Read Floral Dot Symbols",
+          "detail": "Verify mother-axis dot position, fused brackets, adhesion arcs, and actinomorphic vs zygomorphic notation."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Decoding Graph Slopes, Pie Charts & Flowcharts Quickly",
+      "subheading": "Handling quantitative Biology visuals without guesswork",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in ncert biology diagrams guide, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in NCERT Biology textbook,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "For the oxygen-haemoglobin dissociation curve, anchor the central sigmoid midpoint first, then trace Bohr shift directions (right shift when CO2, H+, or temperature rise). For the population growth graph, contrast exponential J-shaped versus logistic S-shaped carrying-capacity equations and mark inflection zones.",
+        "On biodiversity pie charts, rank segments purely from largest to smallest rather than guessing exact degrees—for instance, remembering insects dominate invertebrates, and fishes lead vertebrates while mammals form a small slice. Pair every chart with its one-line ecological implication."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Read Units Before Curves",
+          "detail": "Confirm whether the vertical axis plots pH, partial pressure, log richness, or enzyme reaction velocity."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Ten-Minute Weekly Sweep",
+          "detail": "Flip purely through NCERT illustrations every Sunday evening—it refreshes visual recall far faster than re-reading prose."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding ncert biology diagrams guide for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in NCERT Biology Diagrams Guide?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "How many Biology diagrams exist in the current rationalized NCERT textbooks?",
+      "answer": "Across the 32 rationalized Class 11 and 12 chapters, roughly 130–140 substantive illustrations, flowcharts, graphs, and pie charts are active. About fifty core multi-label figures generate the majority of direct questions."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Can I rely on colored coaching wall charts instead of black-and-white NCERT figures?",
+      "answer": "Use coaching charts only as supplements. Exam papers replicate or trace directly from NCERT's layout and terminology, so always verify exact spelling and arrow placement inside the NCERT PDFs on ncert.nic.in."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Should I memorize the tiny text printed inside flowcharts and tables too?",
+      "answer": "Yes. Flowcharts covering blood clotting cascades, PCR temperatures, sewage treatment stages, and taxonomic hierarchy tables regularly appear as fill-in-the-blank match questions."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Do I still need to draw neat diagrams by hand if NEET is an MCQ exam?",
+      "answer": "Rough five-second sketches suffice—artistic shading wastes time. Drawing a quick skeleton forces spatial encoding so swapped A-B-C labels jump out immediately."
     }
   ],
   "relatedLinks": [
@@ -304,6 +192,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

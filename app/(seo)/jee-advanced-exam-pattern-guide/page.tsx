@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "JEE Advanced Exam Pattern Guide: Partial Marking, Multi-Correct & Paper Secrets",
+  title: "JEE Advanced Exam Pattern Guide",
   description:
     "Master the unpredictable JEE Advanced exam pattern. Detailed guide to Paper 1 and Paper 2 structure, multi-correct partial marking rules, subject cutoffs, matrix match, and 6-hour stamina strategy.",
-  keywords: [
-    "jee advanced exam pattern",
-    "jee advanced marking scheme",
-    "jee advanced partial marking rules",
-    "jee advanced multi correct strategy",
-    "jee advanced paper 1 and paper 2 timings",
-    "jee advanced subject cutoff",
-    "iit jee question types explained",
-  ],
+  keywords: ["jee advanced exam pattern", "jee advanced marking scheme", "jee advanced partial marking rules", "jee advanced multi correct strategy", "jee advanced paper 1 and paper 2 timings", "jee advanced subject cutoff", "iit jee question types explained"],
   alternates: {
     canonical: "https://mentskool.com/jee-advanced-exam-pattern-guide",
   },

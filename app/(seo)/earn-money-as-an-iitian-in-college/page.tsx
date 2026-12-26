@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Earn Money as an IITian in College Without Hurting CGPA | Mentskool",
+  title: "How to Earn Money as an IITian in College Without Hurting CGPA",
   description:
     "Discover smart ways to earn money as an IITian while studying in college. Monetize your JEE rank via verified 1:1 online mentorship on Mentskool and earn ₹15k–₹45k/mo.",
-  keywords: [
-    "earn money as an IITian",
-    "how IITians earn money in college",
-    "income sources for IIT students",
-    "financial independence in IIT",
-    "IITian mentor earn money online",
-  ],
+  keywords: ["earn money as an IITian", "how IITians earn money in college", "income sources for IIT students", "financial independence in IIT", "IITian mentor earn money online"],
   alternates: {
     canonical: "https://mentskool.com/earn-money-as-an-iitian-in-college",
   },

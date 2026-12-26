@@ -26,21 +26,15 @@ import { batchB2Extensions } from "@/lib/seo/extensions/batchB2";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "Class 11 & 12 Foundation Mentorship — Balance Board Exams & JEE/NEET",
+  title: "Class 11 & 12 Foundation Mentorship",
   description:
     "Master Class 11-12 school board exams while building an ironclad foundation for JEE & NEET. 1:1 mentorship from top IIT and AIIMS rankers with synchronized dual-track study schedules.",
-  keywords: [
-    "Class 11 JEE foundation mentorship",
-    "Class 12 board and entrance management",
-    "balance board exam and JEE NEET",
-    "foundation mentorship IIT AIIMS",
-    "Class 11 backlog clearance",
-  ],
+  keywords: ["Class 11 JEE foundation mentorship", "Class 12 board and entrance management", "balance board exam and JEE NEET", "foundation mentorship IIT AIIMS", "Class 11 backlog clearance"],
   alternates: {
     canonical: "https://mentskool.com/class-11-12-mentorship",
   },
   openGraph: {
-    title: "Class 11 & 12 Foundation Mentorship | Mentskool",
+    title: "Class 11 & 12 Foundation Mentorship",
     description:
       "Dual-track roadmaps for school exams and entrance ranks from mentors who scored 95%+ in boards and cracked top AIR ranks.",
     url: "https://mentskool.com/class-11-12-mentorship",

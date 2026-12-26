@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchB3Extensions } from "@/lib/seo/extensions/batchB3";
 
 export const metadata: Metadata = {
-  title: "NTA Exam Calendar 2027: JEE Main, NEET UG & CUET Official Dates & Annual Schedule",
+  title: "NTA Exam Calendar 2027",
   description:
     "Official predicted schedule for NTA 2027 examinations. Complete calendar for JEE Main 2027 (Session 1 & 2), NEET UG 2027, and CUET UG. Registration windows, admit cards, and policy changes.",
-  keywords: [
-    "nta exam calendar 2027",
-    "jee main 2027 exam calendar",
-    "neet 2027 exam schedule",
-    "nta annual exam schedule 2027",
-    "cuet 2027 exam dates",
-    "nta jee neet 2027 dates notification",
-    "upcoming exam dates 2027 aspirants",
-  ],
+  keywords: ["nta exam calendar 2027", "jee main 2027 exam calendar", "neet 2027 exam schedule", "nta annual exam schedule 2027", "cuet 2027 exam dates", "nta jee neet 2027 dates notification", "upcoming exam dates 2027 aspirants"],
   alternates: {
     canonical: "https://mentskool.com/nta-2027-exam-calendar-jee-neet",
   },

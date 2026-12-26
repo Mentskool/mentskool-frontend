@@ -29,14 +29,7 @@ export const metadata: Metadata = {
   title: "Personalized NEET Mentorship — 1:1 Guidance with AIIMS Doctors",
   description:
     "Looking for personalized NEET mentorship? Get customized daily schedules, NCERT active recall audits, individual Physics numerical coaching, and 1:1 Google Meet calls with verified AIIMS doctors.",
-  keywords: [
-    "personalized NEET mentorship",
-    "customized medical coaching NEET",
-    "personal NEET mentor online",
-    "personalized NEET study schedule",
-    "AIIMS doctor personal mentor",
-    "best personalized mentorship for NEET UG",
-  ],
+  keywords: ["personalized NEET mentorship", "customized medical coaching NEET", "personal NEET mentor online", "personalized NEET study schedule", "AIIMS doctor personal mentor", "best personalized mentorship for NEET UG"],
   alternates: {
     canonical: "https://mentskool.com/personalized-neet-mentorship",
   },

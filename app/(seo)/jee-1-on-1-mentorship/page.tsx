@@ -25,17 +25,10 @@ import { batchB2Extensions } from "@/lib/seo/extensions/batchB2";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "1-on-1 JEE Mentorship with Verified IIT Bombay & Delhi Rankers — Mentskool",
+  title: "1-on-1 JEE Mentorship with Verified IIT Bombay & Delhi Rankers",
   description:
     "Private, personalized 1-on-1 IIT JEE mentorship via weekly Google Meet strategy sessions, daily task tracking, and rough-sheet mock test audits. Strict 30-student mentor caps, zero annual lock-ins.",
-  keywords: [
-    "1 on 1 JEE mentorship",
-    "personal JEE mentor online",
-    "IIT JEE 1 to 1 guidance",
-    "private mentor for IIT JEE",
-    "best 1 on 1 mentorship for JEE Advanced",
-    "JEE personal study coach",
-  ],
+  keywords: ["1 on 1 JEE mentorship", "personal JEE mentor online", "IIT JEE 1 to 1 guidance", "private mentor for IIT JEE", "best 1 on 1 mentorship for JEE Advanced", "JEE personal study coach"],
   alternates: {
     canonical: "https://mentskool.com/jee-1-on-1-mentorship",
   },

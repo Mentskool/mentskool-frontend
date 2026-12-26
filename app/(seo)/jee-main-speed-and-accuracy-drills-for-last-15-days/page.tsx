@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main Speed & Accuracy Drills for Final 15 Days: Timed 45-Minute Problem Sprints & Error Calibration Protocol | Mentskool",
-  description: "Reading books won't increase your speed in the final two weeks. Practice timed 25-question sprints under real CBT time pressure with active post-sprint cal",
-  keywords: ["jee main speed and accuracy drills last 15 days", "jee main speed and accuracy drills last 15 days 2027", "jee main speed and accuracy drills for last 15 days", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-speed-and-accuracy-drills-for-last-15-days",
-  },
-  openGraph: {
-    title: "JEE Main Speed & Accuracy Drills for Final 15 Days: Timed 45-Minute Problem Sprints & Error Calibration Protocol | Mentskool",
-    description: "Reading books won't increase your speed in the final two weeks. Practice timed 25-question sprints under real CBT time pressure with active post-sprint cal",
-    url: "https://mentskool.com/jee-main-speed-and-accuracy-drills-for-last-15-days",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "JEE Speed & Accuracy Drills for Last 15 Days",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "jee-main-speed-and-accuracy-drills-for-last-15-days",
-  "breadcrumbLabel": "JEE Speed & Accuracy Drills (15 Days)",
-  "examFocus": "JEE",
-  "metaTitle": "JEE Main Speed & Accuracy Drills for Final 15 Days: Timed 45-Minute Problem Sprints & Error Calibration Protocol | Mentskool",
-  "metaDescription": "Reading books won't increase your speed in the final two weeks. Practice timed 25-question sprints under real CBT time pressure with active post-sprint cal",
+  "title": "JEE Main Speed & Accuracy Drills for Final 15 Days",
+  "description": "Skip passive reading in the final two weeks before JEE Main 2027. Run timed 45-minute 25-question CBT sprints with active post-sprint error audits.",
   "keywords": [
     "jee main speed and accuracy drills last 15 days",
     "jee main speed and accuracy drills last 15 days 2027",
@@ -42,245 +16,176 @@ const config: BookCallPageConfig = {
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "15-Day Countdown \u2022 Time-Capped Sprints",
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-speed-and-accuracy-drills-for-last-15-days"
+  },
+  "openGraph": {
+    "title": "JEE Main Speed & Accuracy Drills for Final 15 Days",
+    "description": "Skip passive reading in the final two weeks before JEE Main 2027. Run timed 45-minute 25-question CBT sprints with active post-sprint error audits.",
+    "url": "https://mentskool.com/jee-main-speed-and-accuracy-drills-for-last-15-days",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main Speed & Accuracy Drills for Final 15 Days: Timed 45-Minute Problem Sprints & Error Calibration Protocol"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "jee-main-speed-and-accuracy-drills-for-last-15-days",
+  "breadcrumbLabel": "JEE Speed & Accuracy Drills (15 Days)",
+  "examFocus": "JEE",
+  "metaTitle": "JEE Main Speed & Accuracy Drills for Final 15 Days",
+  "metaDescription": "Skip passive reading in the final two weeks before JEE Main 2027. Run timed 45-minute 25-question CBT sprints with active post-sprint error audits.",
+  "keywords": [
+    "jee main speed and accuracy drills last 15 days",
+    "jee main speed and accuracy drills last 15 days 2027",
+    "jee main speed and accuracy drills for last 15 days",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "badgeText": "15-Day Countdown • Time-Capped Sprints",
   "h1Prefix": "JEE Main Speed & Accuracy Drills for Final 15 Days:",
   "h1Highlight": "Timed 45-Minute Problem Sprints & Error Calibration Protocol",
   "heroDescription": "Reading books won't increase your speed in the final two weeks. Practice timed 25-question sprints under real CBT time pressure with active post-sprint calculation reviews.",
   "serviceTitle": "1:1 Final 15 Days Speed Drill Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Reading books won't increase your speed in the final two weeks. Practice timed 25-question sprints under real CBT time pressure with active post-sprint calculation reviews.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "Sprint Block",
+      "value": "45 min",
+      "hint": "Single-subject 25-Q timed set"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Daily Cadence",
+      "value": "2 Sprints + Audit",
+      "hint": "Paired with targeted formula fix"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Exam Window",
+      "value": "Jan 20–28, 2027",
+      "hint": "Session 1 peak-sharpening phase"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Review Ratio",
+      "value": "1 : 1",
+      "hint": "Match review minutes to sprint minutes"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Speed & Accuracy Drills for Last 15 Days",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting jee speed & accuracy drills for last 15 days are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering jee speed & accuracy drills for last 15 days requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Final-Fortnight High-Tempo Calibration",
+  "overviewIntro": "Passively re-reading coaching notes during the last fifteen days before JEE Main 2027 Session 1 (Jan 20–28, 2027) creates an illusion of readiness without strengthening recall under ticking clocks. High-velocity 45-minute sprints mirror real computer-based pressure, expose slow algebraic habits quickly, and sharpen your instinct for when to skip versus commit across 75 compulsory questions.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in JEE Speed & Accuracy Drills for Last 15 Days."
+      "title": "Use Official Past Shifts Only",
+      "detail": "Pull 25-question sets from recent NTA sessions rather than obscure coaching booklets with skewed difficulty."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in JEE Speed & Accuracy Drills for Last 15 Days is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Calibrate Distinct Subject Tempos",
+      "detail": "Run Chemistry in 30–35 minutes, Physics in 40–45 minutes, and pick-and-solve Maths sprints at 12–15 selected questions in 45 minutes."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Zero Mid-Sprint Pausing",
+      "detail": "Treat every alarm like an invigilator—no bathroom breaks, no formula peeks, and compulsory auto-submit when time hits zero."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Immediate 30-Minute Autopsy",
+      "detail": "Grade every sprint right after completion while your reasoning flaws are still fresh in working memory."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in JEE Speed & Accuracy Drills for Last 15 Days.",
-      "deliverables": [
-        "Itemized diagnostic report for JEE Speed & Accuracy Drills for Last 15 Days",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in JEE Speed & Accuracy Drills for Last 15 Days without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Exam Analytics",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in JEE Speed & Accuracy Drills for Last 15 Days."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Speed & Accuracy Drills for Last 15 Days: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Why Timed 45-Minute Sprints Outperform Marathon Passive Reading",
+      "subheading": "Train rapid question recognition, switching speed, and composure on screen.",
       "paragraphs": [
-        "When students and parents face challenges surrounding jee speed & accuracy drills for last 15 days, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "Reading a solved derivation tricks the hippocampus into mistaking familiarity for retrievability. Under the live CBT interface, you must identify the right chapter, recall the exact equation, execute clean arithmetic on blank A4 sheets, and decide within ninety seconds whether a problem deserves another two minutes. Full 3-hour mocks remain vital every second or third day, while compact 45-minute sprints plug weak subject pacing on alternating days without draining mental energy.",
+        "Set up realistic conditions: sit upright at a cleared desk with a mouse, two loose rough sheets, a blue ballpoint pen, and a countdown timer visible only at the corner of the screen. Ban phone checks or music completely so your nervous system adapts to quiet exam-hall tension ahead of late January."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Realistic Chemistry Tempo",
+          "detail": "Push Inorganic/Organic factual recognition under 35 minutes so Physical calculations get comfortable breathing room."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix jee speed & accuracy drills for last 15 days until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Maths Cherry-Pick Sprint",
+          "detail": "During 45-minute Maths drills, forbid reading sequentially past stubborn items—target 8–10 clean hits with zero negatives."
         },
         {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "No Formula-Sheet Crutches",
+          "detail": "Staring at a wall chart mid-sprint hides gaps; let the blank recall moment sting so the formula locks afterward."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Structuring Days 1 to 15: The Alternating Mock-and-Sprint Schedule",
+      "subheading": "Balance full-paper stamina with targeted subject surgical drills—then taper cleanly.",
       "paragraphs": [
-        "Achieving a decisive breakthrough in jee speed & accuracy drills for last 15 days requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Days 15 down to 6: alternate between a full 180-minute CBT mock (scheduled in either the 9 AM–12 PM or 3 PM–6 PM slot to match your circadian rhythm) and a sprint day consisting of two 45-minute subject drills in your two weakest areas, each paired with a 30-minute review and 60 minutes of light revision on missed NCERT lines or formula sheets. Avoid opening brand-new chapters here; only patch recurring leaks in topics you already studied.",
+        "Days 5 down to 2: drop down to one full mock on Day 5 and one final gentle confidence mock on Day 3, switching otherwise to error-log reading, crisp short-note sweeps, and 20-minute mental calculation warm-ups. On the final day before your exam shift, stop timed tests completely so brain glycogen and focus peak when your real paper opens."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Match Exam-Slot Biology",
+          "detail": "Run mocks inside the actual 9–12 or 3–6 window once your city slip/admit card confirms your shift timing."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
+          "title": "Freeze New Chapters",
+          "detail": "Learning unfamiliar mechanics or organic mechanisms at Day -7 crowds out sharp recall on chapters you already own."
         },
         {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Two-Day Taper Rule",
+          "detail": "Stop hard timed mocks 48 hours before the real paper so eye fatigue and anxiety dissipate fully."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "The Post-Sprint Error Calibration Sheet That Converts Speed Into Marks",
+      "subheading": "Measure three concrete KPIs instead of staring only at raw percentage.",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to jee speed & accuracy drills for last 15 days, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "After every 45-minute sprint, log three numbers on one page: average time per correct answer, total marks lost to wrong answers (remember each wrong costs 5 potential marks), and number of 'solvable but skipped' easy questions sitting in the back third. Speed drills fail when students chase faster clicks at the cost of accuracy—your goal is cutting hesitation on routine setups while keeping accuracy above 85%.",
+        "Re-solve every skipped easy problem and calculation slip completely from scratch without peeking at the solution key until you hit a wall. One hour of deep correction on your own errors beats downloading three extra mock PDFs you never properly analyze."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Speed Without Bleed",
+          "detail": "If wrong answers jump above 4 in a 25-Q sprint, slow your prompt-reading pace by 10% on the very next drill."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
+          "title": "Blind Re-Attempt First",
+          "detail": "Attempt missed questions a second time unassisted; only read solution steps after giving yourself two fresh minutes."
         },
         {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Delete Solved Mistakes",
+          "detail": "Cross out error-log entries once you solve the exact pattern correctly twice on separate days."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in JEE Speed & Accuracy Drills for Last 15 Days."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with JEE Speed & Accuracy Drills for Last 15 Days?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in JEE Speed & Accuracy Drills for Last 15 Days, and builds a personalized daily timetable."
+      "question": "How many full mocks should I take in the final 15 days before JEE Main Session 1?",
+      "answer": "Take 4 to 5 well-analyzed full-length 180-minute CBT mocks spaced 2 to 3 days apart, filling alternate days with compact 45-minute subject sprints and deep error-log cleanup. Daily double mocks usually trigger burnout and mask accuracy leaks."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should my sprints include optional numerical choice like older PYQ papers?",
+      "answer": "No. Older 2021–2024 papers showed 10 numericals with 5 optional; for JEE Main 2027, select only 5 compulsory numericals per subject so every sprint obeys the exact 25-question, 75-total, +4/-1 compulsory structure."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What if a sprint score suddenly drops 25 marks below my average 10 days before the exam?",
+      "answer": "Single-sprint dips usually stem from shift variance or sleep debt, not lost mastery. Inspect whether the dip came from unfamiliar deleted-adjacent syllabus traps or tired arithmetic, correct the specific leak, get a full night's rest, and keep the taper schedule steady."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Is revising Chemistry NCERT still important during speed-drill weeks?",
+      "answer": "Yes—spend 45–60 minutes nightly skimming highlighted Inorganic tables (d- & f-block, Coordination, p-block active trends), Biomolecules, and named Organic reagents directly from NCERT to lock fast sub-45-second marks."
     }
   ],
   "relatedLinks": [
@@ -301,7 +206,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

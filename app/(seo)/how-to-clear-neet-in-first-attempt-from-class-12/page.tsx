@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "How to Crack NEET in First Attempt from Class 12: Daily Routine, Board Exam Overlap Strategy & 650+ Target Plan | Mentskool",
-  description: "You don't need a drop year to get a top government medical seat. Learn how first-attempt toppers synchronize CBSE board syllabus with deep NEET numerical p",
-  keywords: ["how to clear neet in first attempt from class 12", "how to clear neet in first attempt from class 12 2027", "how to clear neet in first attempt from class 12", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-clear-neet-in-first-attempt-from-class-12",
+  "title": "How to Crack NEET in First Attempt from Class 12",
+  "description": "Practical Class 12 blueprint to clear NEET 2027 on your first attempt: align CBSE boards, patch Class 11 gaps, and master 180-minute pacing.",
+  "keywords": [
+    "how to clear neet in first attempt from class 12",
+    "how to clear neet in first attempt from class 12 2027",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-clear-neet-in-first-attempt-from-class-12"
   },
-  openGraph: {
-    title: "How to Crack NEET in First Attempt from Class 12: Daily Routine, Board Exam Overlap Strategy & 650+ Target Plan | Mentskool",
-    description: "You don't need a drop year to get a top government medical seat. Learn how first-attempt toppers synchronize CBSE board syllabus with deep NEET numerical p",
-    url: "https://mentskool.com/how-to-clear-neet-in-first-attempt-from-class-12",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "How to Crack NEET in First Attempt from Class 12",
+    "description": "Practical Class 12 blueprint to clear NEET 2027 on your first attempt: align CBSE boards, patch Class 11 gaps, and master 180-minute pacing.",
+    "url": "https://mentskool.com/how-to-clear-neet-in-first-attempt-from-class-12",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Clear NEET in First Attempt from Class 12",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "How to Crack NEET in First Attempt from Class 12: Daily Routine, Board Exam Overlap Strategy & 650+ Target Plan"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-clear-neet-in-first-attempt-from-class-12",
   "breadcrumbLabel": "Clear NEET in First Attempt Class 12",
   "examFocus": "NEET",
-  "metaTitle": "How to Crack NEET in First Attempt from Class 12: Daily Routine, Board Exam Overlap Strategy & 650+ Target Plan | Mentskool",
-  "metaDescription": "You don't need a drop year to get a top government medical seat. Learn how first-attempt toppers synchronize CBSE board syllabus with deep NEET numerical p",
+  "metaTitle": "How to Crack NEET in First Attempt from Class 12",
+  "metaDescription": "Practical Class 12 blueprint to clear NEET 2027 on your first attempt: align CBSE boards, patch Class 11 gaps, and master 180-minute pacing.",
   "keywords": [
     "how to clear neet in first attempt from class 12",
     "how to clear neet in first attempt from class 12 2027",
-    "how to clear neet in first attempt from class 12",
     "1 on 1 neet mentorship call",
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "Zero Drop Year \u2022 Board Synchronization",
+  "badgeText": "Zero Drop Year • Board Synchronization",
   "h1Prefix": "How to Crack NEET in First Attempt from Class 12:",
   "h1Highlight": "Daily Routine, Board Exam Overlap Strategy & 650+ Target Plan",
   "heroDescription": "You don't need a drop year to get a top government medical seat. Learn how first-attempt toppers synchronize CBSE board syllabus with deep NEET numerical practice.",
   "serviceTitle": "1:1 Class 12 First-Attempt NEET Strategy Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "You don't need a drop year to get a top government medical seat. Learn how first-attempt toppers synchronize CBSE board syllabus with deep NEET numerical practice.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Board Overlap",
+      "value": "~50%–55%",
+      "hint": "Class 12 carries heavy NEET weight"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Govt MBBS Pool",
+      "value": "~63,296",
+      "hint": "NMC 2026 Govt seats (1,36,939 total)"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "NEET 2027 Window",
+      "value": "~May 2, 2027",
+      "hint": "180 compulsory MCQs, 180 min"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Weekend Class 11",
+      "value": "5–6 Hrs",
+      "hint": "Focused backlog repair slot"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Clear NEET in First Attempt from Class 12",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting clear neet in first attempt from class 12 are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering clear neet in first attempt from class 12 requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Cracking NEET Straight Out of Class 12 Without Panic",
+  "overviewIntro": "Many Class 12 students quietly assume a drop year is mandatory to secure a government medical seat. In truth, fresher candidates enjoy a built-in advantage: fresh classroom momentum across Genetics, Human Reproduction, Electrostatics, Current Electricity, and Coordination Compounds—all directly aligned with CBSE boards. Treat boards and NEET as one unified syllabus rather than two competing wars.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Clear NEET in First Attempt from Class 12."
+      "title": "Unify NCERT Notes Early",
+      "detail": "Write one clean margin layer inside NCERT while preparing for school tests so January board prep doubles as NEET Biology revision."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Clear NEET in First Attempt from Class 12 is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Patch Class 11 Selectively",
+      "detail": "Use Saturday and Sunday afternoons strictly for high-frequency Class 11 pillars like Cell Biology, GOC, Equilibrium, and Rotational/Mechanics basics."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Protect Jan–Mar Transition",
+      "detail": "Keep daily 45-minute MCQ touches running even during practicals and board exams so objective speed never goes rusty."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Target Real Score Brackets",
+      "detail": "MCC 2026 UR AIQ closing ranks ranged from AIIMS Delhi (52, ~695) to KGMU (~1,349–1,600+, ~650+); build steadily toward your state's realistic cutoff."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Clear NEET in First Attempt from Class 12.",
-      "deliverables": [
-        "Itemized diagnostic report for Clear NEET in First Attempt from Class 12",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Clear NEET in First Attempt from Class 12 without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Foundation Mentorship",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Clear NEET in First Attempt from Class 12."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Clear NEET in First Attempt from Class 12: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Synchronizing School Pre-Boards With Objective MCQ Speed",
+      "subheading": "Stop switching clumsily between long answers and bubbling",
       "paragraphs": [
-        "When students and parents face challenges surrounding clear neet in first attempt from class 12, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Descriptive board answers test presentation, diagrams, and step-marking; NEET UG tests rapid elimination across 180 compulsory MCQs in 180 minutes. The smart bridge is simple: finish every Class 12 chapter in NCERT first, solve board-style derivations to cement logic, and immediately run 40–50 timed objective questions on that same chapter before moving on.",
+        "During October through December, school teachers repeat full chapters for pre-boards. Use that repetition actively—treat every school theory revision as your second closed-book NCERT pass rather than complaining that school steals coaching time."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "One Chapter, Dual Output",
+          "detail": "Pair board diagram practice directly with labeling-based NEET MCQs the same afternoon."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix clear neet in first attempt from class 12 until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Keep 180-Min Stamina Alive",
+          "detail": "Fit one biweekly full-syllabus test even during busy Class 12 autumn months."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Managing Class 11 Backlog Inside a Regular School Year",
+      "subheading": "High-yield repair beats attempting every single leftover sheet",
       "paragraphs": [
-        "Achieving a decisive breakthrough in clear neet in first attempt from class 12 requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Resist the urge to rebuild every Class 11 chapter evenly from scratch. Prioritize the high-leverage bridges: Plant Physiology, Cell Cycle & Biomolecules, Human Physiology, Mole Concept, Chemical Bonding, Thermodynamics, Equilibrium, GOC, Kinematics, Laws of Motion, Work-Energy, and Gravitation. Leave ultra-low-frequency corners for quick NCERT reading in March.",
+        "Dedicate five focused hours every weekend to closing one Class 11 unit using NCERT plus past 10-year NEET questions. Finishing one chapter cleanly per weekend resolves twenty core units between July and December without derailing Class 12 school marks."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "PYQs Define Depth",
+          "detail": "Skip oversized coaching booklets for backlog units; NCERT and authentic past questions carry real weight."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Exclude Deleted Chapters",
+          "detail": "Do not spend weekend recovery slots on Hydrogen, s-Block, Polymers, or Environmental Chemistry."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "The Crucial 35-Day Sprint Between Boards and May 2",
+      "subheading": "Convert school-fresh Class 12 accuracy into full-paper composure",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to clear neet in first attempt from class 12, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "The moment your final CBSE paper ends in late March, you typically hold five to six golden weeks before NEET UG 2027 (tentative ~May 2, 2027). Freshers who stumble here either keep reading theory passively or drown in two mocks per day without auditing mistakes.",
+        "Switch to an alternating rhythm: take one strict 2:00 PM–5:00 PM pen-and-paper mock every second day using real OMR sheets, spend the off-day fixing weak Class 11 recall gaps and tightening Physics numericals, and guard seven hours of sleep so exam-day recall stays crisp."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Practice Zero-Choice Pacing",
+          "detail": "Train strictly on 180 compulsory MCQs in 180 minutes—no legacy 200-minute mock timers."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Trust Fresh Class 12 Memory",
+          "detail": "Capitalize on Genetics, Optics, and Organic reactions still vivid from March boards."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Clear NEET in First Attempt from Class 12."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Clear NEET in First Attempt from Class 12?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Clear NEET in First Attempt from Class 12, and builds a personalized daily timetable."
+      "question": "Is 650+ realistic on a first attempt without taking a drop year?",
+      "answer": "Yes—thousands of fresher students clear strong government MBBS seats every year by keeping NCERT Biology tight, unifying Class 12 board study with objective drills, and steadily repairing Class 11 weekends early."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I drop NEET prep completely during February board exams?",
+      "answer": "Pause full 3-hour mocks during exam weeks, but keep a light 30-minute daily MCQ review and formula glance. Stopping completely for six weeks makes restarting Physics speed unnecessarily painful."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "How many Class 12 NCERT Biology reads should I finish before April?",
+      "answer": "Aim for four to five deliberate reads across Class 12 Biology—classroom read, unit-test read, pre-board read, board-final read, and one rapid April recall sweep focusing on tables, labels, and exceptions."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "What if my Class 11 Physics still feels weak in November?",
+      "answer": "Target the most predictable Class 11 blocks first—Kinematics, Laws of Motion, Work-Energy-Power, Gravitation, Thermal Physics, and Oscillations/Waves—using direct formula sheets and PYQs instead of perfectionist deep dives."
     }
   ],
   "relatedLinks": [
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

@@ -6,35 +6,47 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Parents' Guide to JEE Main Scorecard: Percentile & CRL Explained | Mentskool",
-  description: "A clear, jargon-free guide for parents to understand NTA percentiles, common rank list (CRL), category cutoffs, and how to support their child emotionally between shifts.",
-  keywords: ["parents guide jee main scorecard", "percentile vs percentage jee explained parents", "crl vs category rank meaning", "how to read jee main result", "supporting child after jee january"],
-  alternates: {
-    canonical: "https://mentskool.com/parents-guide-to-jee-main-scorecard-and-rank-meaning",
+  "title": "Parents' Guide to JEE Main Scorecard",
+  "description": "Plain-English guide for parents on JEE Main percentiles vs marks, CRL vs category ranks, JoSAA cutoffs, and calm support between Session 1 and 2.",
+  "keywords": [
+    "parents guide jee main scorecard",
+    "percentile vs percentage jee explained parents",
+    "crl vs category rank meaning",
+    "how to read jee main result",
+    "supporting child after jee january"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/parents-guide-to-jee-main-scorecard-and-rank-meaning"
   },
-  openGraph: {
-    title: "Parents' Guide to JEE Main Scorecard: Percentile & CRL Explained | Mentskool",
-    description: "A clear, jargon-free guide for parents to understand NTA percentiles, common rank list (CRL), category cutoffs, and how to support their child emotionally between shifts.",
-    url: "https://mentskool.com/parents-guide-to-jee-main-scorecard-and-rank-meaning",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Parents' Guide to JEE Main Scorecard",
+    "description": "Plain-English guide for parents on JEE Main percentiles vs marks, CRL vs category ranks, JoSAA cutoffs, and calm support between Session 1 and 2.",
+    "url": "https://mentskool.com/parents-guide-to-jee-main-scorecard-and-rank-meaning",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Percentile vs Percentage, CRL vs Category Rank Explained",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Parents' Guide to JEE Main Scorecard: Percentile vs Percentage, CRL vs Category Rank Explained"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "parents-guide-to-jee-main-scorecard-and-rank-meaning",
   "breadcrumbLabel": "Parents' Guide to JEE Main Scorecard",
   "examFocus": "JEE",
-  "metaTitle": "Parents' Guide to JEE Main Scorecard: Percentile & CRL Explained | Mentskool",
-  "metaDescription": "A clear, jargon-free guide for parents to understand NTA percentiles, common rank list (CRL), category cutoffs, and how to support their child emotionally between shifts.",
-  "keywords": ["parents guide jee main scorecard", "percentile vs percentage jee explained parents", "crl vs category rank meaning", "how to read jee main result", "supporting child after jee january"],
+  "metaTitle": "Parents' Guide to JEE Main Scorecard",
+  "metaDescription": "Plain-English guide for parents on JEE Main percentiles vs marks, CRL vs category ranks, JoSAA cutoffs, and calm support between Session 1 and 2.",
+  "keywords": [
+    "parents guide jee main scorecard",
+    "percentile vs percentage jee explained parents",
+    "crl vs category rank meaning",
+    "how to read jee main result",
+    "supporting child after jee january"
+  ],
   "badgeText": "Parents Guide • NTA Scorecards Explained",
   "h1Prefix": "Parents' Guide to JEE Main Scorecard:",
   "h1Highlight": "Percentile vs Percentage, CRL vs Category Rank Explained",
@@ -43,248 +55,139 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Walk through your child's percentile, realistic college prospects, and improvement options with an IIT mentor.",
   "quickStats": [
     {
-      "label": "Target Score / Rank",
-      "value": "Top 1%ile / Top Med",
-      "hint": "Proven roadmap"
+      "label": "99%ile Score Band",
+      "value": "~170–195+ / 300",
+      "hint": "Moderate JEE Main shift"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "95%ile Score Band",
+      "value": "~115–135 / 300",
+      "hint": "Roughly mid-tier options open"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "90%ile Score Band",
+      "value": "~90–105 / 300",
+      "hint": "Often near Adv qualifying zone"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "JEE Adv 2027 Date",
+      "value": "May 23, 2027",
+      "hint": "Hosted by IIT Delhi"
     }
   ],
-  "overviewHeading": "Why Most Students Struggle with Parents' Guide to JEE Main Scorecard",
-  "overviewIntro": "In coaching institutes across India, students dealing with understanding JEE Main scorecards, percentiles, and category ranks for parents frequently get lost in generalized advice, massive problem sheets, and confusing peer discussions. Top rankers approach understanding JEE Main scorecards, percentiles, and category ranks for parents not by brute-force memorization, but through a structured, repeatable methodology: recognizing recurring problem patterns, managing time with surgical precision, and eliminating silly mistakes. The comparison below illustrates why personal 1-on-1 mentorship with someone who has actually cracked the exam produces immediate, measurable score gains.",
+  "overviewHeading": "Reading Your Child's NTA Scorecard Without Panic or Confusion",
+  "overviewIntro": "An NTA scorecard filled with seven decimal places can feel intimidating at first glance—especially when parents hear neighbors quoting raw marks, percentiles, and category ranks interchangeably. Knowing exactly how JEE Main 2027 Session 1 (Jan 20–28) and Session 2 (Apr 2–7) translate into JoSAA admissions helps your family make calm, data-backed decisions instead of reacting to WhatsApp rumors.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Passive Lecture Watching",
-      "detail": "Watching another 3-hour marathon lecture will not fix your test-hall slips. A senior mentor inspects your rough work sheets line-by-line to diagnose whether mistakes in NTA Scorecard Architecture & JoSAA Category Allocation Matrices stem from conceptual gaps, calculation errors, or time panic."
+      "title": "Percentile Is Not Percentage",
+      "detail": "An 88 percentile does NOT mean your child got 88% of marks right; it means they outperformed 88% of students who wrote that exact shift paper."
     },
     {
-      "title": "Overcoming the Primary Obstacle",
-      "detail": "The most common issue students face is parents mistaking an 85 percentile score for 85% marks and not understanding that 85%ile means roughly 1.8 lakh rank. Your mentor deconstructs this challenge into clear, actionable daily drills so you know exactly what to execute every morning."
+      "title": "Best-of-Two Sessions Counts",
+      "detail": "If your child writes both January and April attempts, NTA automatically uses the higher NTA Score (percentile) for final All India Rank calculations."
     },
     {
-      "title": "Systematic Problem-Solving Speed",
-      "detail": "Rather than copying teacher solutions passively, you practice active problem deconstruction out loud with your mentor, mastering providing a clear mathematical translation table between percentile, approximate CRL rank, and realistic NIT/IIIT cutoffs under timed exam conditions."
+      "title": "CRL vs Category Rank",
+      "detail": "Every student gets a Common Rank List (CRL) rank. Reserved candidates (EWS, OBC-NCL, SC, ST) also get a category rank used specifically inside reserved JoSAA seat pools."
     },
     {
-      "title": "Weekly Accountability & Score Tracking",
-      "detail": "Without weekly check-ins, study plans collapse into backlogs. Your mentor audits your daily question logs, mock percentiles, and revision notebooks every 7 days to keep you on track."
+      "title": "Separate Qualifying Cutoffs",
+      "detail": "Clearing the JEE Main cutoff only grants eligibility for JEE Advanced 2027 (May 23, IIT Delhi); NIT and IIIT seats depend on final JEE Main rank, not just qualifying."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Diagnostic Paper Audit & Gap Identification",
-      "description": "Your mentor analyzes your recent mock papers, study routine, and rough notes to map out the exact deficiencies in NTA Scorecard Architecture & JoSAA Category Allocation Matrices.",
-      "deliverables": [
-        "Itemized diagnostic review of Parents' Guide to JEE Main Scorecard",
-        "Pinpointing your top 3 recurring mistake patterns",
-        "Personalized daily timetable tailored to your peak focus hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & Pattern Mastery",
-      "description": "Focused problem-solving sprints targeting recurring questions using verified previous years' papers and exam frameworks.",
-      "deliverables": [
-        "Mastering high-yield concepts and recurring formats in NTA Scorecard Architecture & JoSAA Category Allocation Matrices",
-        "Setting up and organizing your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Speed Optimization & Negative Marking Control",
-      "description": "Simulating full-length test papers under strict exam conditions to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Eliminating silly calculation, reading, and unit conversion slips",
-        "Hitting a consistent solving pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision Vault & Exam-Day Strategy",
-      "description": "Consolidating core formulas, short revision notes, and exam-hall calming techniques to ensure peak performance on exam day.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple breathing and refocusing techniques for handling tough streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Gives you a total score and batch rank without diagnosing why you lost marks.",
-      "mentskool1on1": "Examines your rough sheets line by line to identify exactly why you slipped in NTA Scorecard Architecture & JoSAA Category Allocation Matrices."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "One rigid schedule for 150 students that leaves you behind if you miss a topic.",
-      "mentskool1on1": "A custom daily timetable built around your personal strengths, weaknesses, and target score."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video call where your mentor walks you through core concepts step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "Zero follow-up on whether you completed homework or retained previous chapters.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Practical Reality of Parents' Guide to JEE Main Scorecard",
-      "subheading": "What Actually Drives High Ranks vs Common Coaching Myths",
+      "heading": "Why Raw Marks Vary Across Shifts (and How Normalization Works)",
+      "subheading": "Understanding fair comparison across easier and tougher papers",
       "paragraphs": [
-        "Preparing for national entrance exams like JEE and NEET is fundamentally an exercise in precision and consistency, not endless book collecting. When dealing with understanding JEE Main scorecards, percentiles, and category ranks for parents, thousands of sincere students study 10 to 12 hours every day yet see their test scores stagnate. They spend weeks reading heavy reference volumes while examiners repeatedly test core fundamentals, standard question templates, and clean conceptual execution.",
-        "The primary bottleneck that holds students back is parents mistaking an 85 percentile score for 85% marks and not understanding that 85%ile means roughly 1.8 lakh rank. When faced with difficult questions or complex mock scores, many students panic and cycle between random YouTube lectures, Telegram channels, and new books without solving problems on paper. In a timed competitive examination where every mark determines college allotment, passive video watching will never build exam-hall speed. You need active, timed problem practice under realistic exam conditions.",
-        "Connecting directly with an IITian Senior Mentor or AIIMS Doctor transforms your entire preparation trajectory. A verified mentor who recently scored in the top 1% can inspect your test papers, show you which questions to attempt first and which to skip, and help you lock in consistent marks through simple, proven protocols."
+        "JEE Main runs across multiple days and shifts, and no two question papers have identical difficulty. Scoring 145 out of 300 in an unusually tough Physics-heavy shift can easily earn a higher percentile than scoring 165 in an easier shift. Because NTA converts raw scores into relative shift percentiles first, never compare your child's raw score directly against a cousin's score from a different date.",
+        "In a typical moderate shift, 99 percentile sits roughly around 170–195+ marks, 95 percentile around 115–135, and 90 percentile around 90–105. Once Session 2 concludes, NTA merges unique candidates across both windows and publishes final CRL and category ranks out of the total unique test-takers—often around 13 to 15 lakh candidates."
       ],
       "keyTakeaways": [
         {
-          "title": "Master Predictable Question Formats",
-          "detail": "Over 70% of exam questions follow recognizable patterns from past 5 years' papers."
+          "title": "Check Final Decimal Places Carefully",
+          "detail": "Around the 95–99 zone, even 0.2 percentile difference shifts CRL rank by several thousand seats."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of lectures."
+          "title": "Wait for Official Final Ranks",
+          "detail": "Session 1 shows only percentile; final CRL rank appears only after Session 2 results are released at jeemain.nta.nic.in."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Performance",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Translating Rank Into Realistic IIT, NIT, and IIIT Benchmarks",
+      "subheading": "Reference points from JoSAA 2026 General OS closing ranks",
       "paragraphs": [
-        "To truly conquer understanding JEE Main scorecards, percentiles, and category ranks for parents, you need a simple 3-part routine: Concept Verification, Timed Sprints, and Mistake Audits. First, verify your foundational concepts from NTA Scorecard Architecture & JoSAA Category Allocation Matrices. Write down key equations, boundary conditions, and definitions on a single blank sheet without consulting your books. If you cannot write them from memory, you do not truly own them yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without peeking at the solutions. If you cannot identify the solving pathway within 60 seconds, circle the question, move to the next one immediately, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time on exam day.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "To anchor expectations calmly, look at official JoSAA 2026 final General Other-State closing ranks: IIT Bombay CSE closed at 67 and IIT Delhi EE at 612 (via JEE Advanced). For JEE Main pathways, NIT Trichy CSE closed at 1,373, NIT Surathkal CSE near 1,954, NIT Warangal CSE near 2,581, and IIIT Allahabad IT around 4,969–5,029. Remember that Home State quota and non-CSE core branches stretch considerably wider.",
+        "Also keep JEE Advanced 2026 qualifying marks (out of 360) in perspective: CRL 92, OBC-NCL/EWS 82, and SC/ST/PwD 46. Missing an NIT CSE cutoff does not mean weak career prospects—dozens of strong state government universities, IIITs, core NIT branches, and private engineering colleges offer thriving placements."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you do not see the method within 60 seconds, skip immediately. Never let one difficult problem steal time from three easy ones."
+          "title": "Verify Home-State Advantage",
+          "detail": "A student's Class 12 board state determines Home State NIT quota, which often relaxes cutoffs sharply for local branches."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Check Documentation Early",
+          "detail": "EWS, OBC-NCL, and income certificates must match the current financial year format issued on or after the official cutoff date."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "How to Respond on Result Night Between January and April",
+      "subheading": "Protecting confidence when 65 days remain for improvement",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you do not have a battle-tested strategy. When taking high-stakes papers, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle longer numericals or complex problems if time permits. This ensures you never leave easy marks unattempted.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "The single most valuable gift a parent can give on January result night is emotional steadiness. Resist announcing your child's percentile to relatives, comparing with classmates, or asking 'where did the fees go?' Students already carry harsh internal judgment; loud disappointment shuts down honest error analysis right when 65 days remain to jump dramatically in Session 2.",
+        "Wait 24 hours before discussing strategy. Then ask calmly: 'What felt hardest inside the exam hall—time management, revision gaps, or nerves?' Partnering on concrete fixes (like board exam pacing, steady sleep, and targeted mock reviews) routinely turns a rocky January outing into a far stronger April finish."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Separate Result Day from Planning Day",
+          "detail": "Give emotions one full evening to settle before opening notebooks or counseling portals."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking national competitive exams is about daily consistency, not pulling all-nighters. To master understanding JEE Main scorecards, percentiles, and category ranks for parents while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Shield Your Child From Relative Calls",
+          "detail": "Keep score discussions private inside immediate family so social pressure does not sabotage Session 2."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian and AIIMS Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with Parents' Guide to JEE Main Scorecard?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in understanding JEE Main scorecards, percentiles, and category ranks for parents, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "If my child scores lower in Session 2 than Session 1, does the rank drop?",
+      "answer": "No. NTA considers the best of the two session percentiles for final ranking, so attempting Session 2 carries zero downside risk to an already earned January percentile."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "Does the 75% Class 12 Board criterion still matter after getting a good JEE percentile?",
+      "answer": "Yes—for NIT, IIIT, GFTI, and IIT admissions through JoSAA, candidates normally need 75% aggregate (65% for SC/ST) in Class 12 boards or to sit inside their board's top 20 percentile. Always verify the current year's official JoSAA brochure."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Should we download scorecards and confirm details right away?",
+      "answer": "Yes. Save PDF copies of both Session 1 and Session 2 scorecards from jeemain.nta.nic.in and verify spelling, category tag, state of eligibility, and birth date well before JoSAA registration opens."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "What if my child lands near 85 to 92 percentile—is a drop the only option?",
+      "answer": "Not at all. Between state-level exams, Home State NIT/GFTI lower branches, IIITs, BITSAT/VITEEE/COMEDK pathways, and a strong April jump, families should review all active options before ever discussing a drop year."
     }
   ],
   "relatedLinks": [
     {
-        "label": "How NTA Calculates JEE Main Percentile",
-        "href": "/how-nta-calculates-jee-main-percentile-formula"
+      "label": "How NTA Calculates JEE Main Percentile",
+      "href": "/how-nta-calculates-jee-main-percentile-formula"
     },
     {
-        "label": "Scored 70 to 80 Percentile in JEE What Next",
-        "href": "/scored-70-to-80-percentile-in-jee-january-what-next"
+      "label": "Scored 70 to 80 Percentile in JEE What Next",
+      "href": "/scored-70-to-80-percentile-in-jee-january-what-next"
     },
     {
-        "label": "Free 1:1 Strategy Session",
-        "href": "/free-mentorship-session"
+      "label": "Free 1:1 Strategy Session",
+      "href": "/free-mentorship-session"
     }
-]
+  ]
 };
 
 export default function Page() {

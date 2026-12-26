@@ -19,18 +19,10 @@ import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "JEE Main 2027 Registration Guide: Application Process, Documents & Aadhaar Rules",
+  title: "JEE Main 2027 Registration Guide",
   description:
     "Complete step-by-step guide to JEE Main 2027 registration. Avoid application rejection with exact photo/signature specifications, Aadhaar UIDAI verification, category certificate dates, and fee details.",
-  keywords: [
-    "jee main 2027 registration process",
-    "documents for jee main 2027",
-    "aadhaar verification jee main",
-    "how to fill jee main 2027 application form",
-    "jee main photo signature size",
-    "jee main 2027 registration fee",
-    "jee main category certificate rules",
-  ],
+  keywords: ["jee main 2027 registration process", "documents for jee main 2027", "aadhaar verification jee main", "how to fill jee main 2027 application form", "jee main photo signature size", "jee main 2027 registration fee", "jee main category certificate rules"],
   alternates: {
     canonical: "https://mentskool.com/jee-main-2027-registration-guide",
   },

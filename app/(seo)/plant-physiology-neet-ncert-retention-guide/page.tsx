@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Plant Physiology for NEET: 100% NCERT Retention Protocol | Mentskool",
-  description: "Stop forgetting Photosynthesis, Respiration, Mineral Nutrition, and Plant Growth Regulators. Master ATP balances, C3/C4 pathways, and hormone functions for NEET.",
-  keywords: ["plant physiology neet ncert retention guide", "photosynthesis in higher plants neet notes", "c3 c4 pathway comparison neet questions", "respiration in plants atp calculation tricks", "plant growth regulators auxins gibberellins cytokinins neet", "mineral nutrition deficiency symptoms mnemonic"],
-  alternates: {
-    canonical: "https://mentskool.com/plant-physiology-neet-ncert-retention-guide",
+  "title": "Plant Physiology for NEET: 100% NCERT Retention Protocol",
+  "description": "Stop forgetting Photosynthesis, Respiration, Mineral Nutrition, and Plant Growth Regulators. Master ATP balances, C3/C4 pathways, and hormone functions for NEET.",
+  "keywords": [
+    "plant physiology neet ncert retention guide",
+    "photosynthesis in higher plants neet notes",
+    "c3 c4 pathway comparison neet questions",
+    "respiration in plants atp calculation tricks",
+    "plant growth regulators auxins gibberellins cytokinins neet",
+    "mineral nutrition deficiency symptoms mnemonic"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/plant-physiology-neet-ncert-retention-guide"
   },
-  openGraph: {
-    title: "Plant Physiology for NEET: 100% NCERT Retention Protocol | Mentskool",
-    description: "Stop forgetting Photosynthesis, Respiration, Mineral Nutrition, and Plant Growth Regulators. Master ATP balances, C3/C4 pathways, and hormone functions for NEET.",
-    url: "https://mentskool.com/plant-physiology-neet-ncert-retention-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Plant Physiology for NEET: 100% NCERT Retention Protocol",
+    "description": "Stop forgetting Photosynthesis, Respiration, Mineral Nutrition, and Plant Growth Regulators. Master ATP balances, C3/C4 pathways, and hormone functions for NEET.",
+    "url": "https://mentskool.com/plant-physiology-neet-ncert-retention-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 100% NCERT Retention Protocol",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Plant Physiology: The 100% NCERT Retention Protocol"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "plant-physiology-neet-ncert-retention-guide",
   "breadcrumbLabel": "Plant Physiology Retention Guide",
   "examFocus": "NEET",
-  "metaTitle": "Plant Physiology for NEET: 100% NCERT Retention Protocol | Mentskool",
+  "metaTitle": "Plant Physiology for NEET: 100% NCERT Retention Protocol",
   "metaDescription": "Stop forgetting Photosynthesis, Respiration, Mineral Nutrition, and Plant Growth Regulators. Master ATP balances, C3/C4 pathways, and hormone functions for NEET.",
   "keywords": [
     "plant physiology neet ncert retention guide",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 NEET Mentorship Call",
       "href": "/book-1-on-1-neet-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

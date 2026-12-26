@@ -26,19 +26,10 @@ import { TableOfContents } from "@/components/seo/AutoLinkContent";
 import { EmbeddedQuickEstimator } from "@/components/seo/EmbeddedQuickEstimator";
 
 export const metadata: Metadata = {
-  title: "Best Mentorship Program for JEE (Mains & Advanced 2027/2028) — The Definitive Selection Guide",
+  title: "Best Mentorship Program for JEE (Mains & Advanced 2027/2028)",
   description:
     "Looking for the best mentorship for JEE? Compare 1:1 ranker platforms vs mass coaching. Discover how Mentskool's IIT Bombay & Delhi mentors deliver 94% task accountability, mock test error audits, and backlog elimination.",
-  keywords: [
-    "best mentorship for JEE",
-    "best mentorship program for JEE Mains and Advanced",
-    "best JEE mentorship by IITians",
-    "best mentorship for JEE droppers",
-    "top JEE mentors online",
-    "IIT JEE 1 on 1 personal mentor",
-    "JEE 2028 mentorship",
-    "JEE 2027 mentorship",
-  ],
+  keywords: ["best mentorship for JEE", "best mentorship program for JEE Mains and Advanced", "best JEE mentorship by IITians", "best mentorship for JEE droppers", "top JEE mentors online", "IIT JEE 1 on 1 personal mentor", "JEE 2028 mentorship", "JEE 2027 mentorship"],
   alternates: {
     canonical: "https://mentskool.com/best-jee-mentorship",
   },

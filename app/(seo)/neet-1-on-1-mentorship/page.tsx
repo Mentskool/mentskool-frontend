@@ -26,17 +26,10 @@ import { batchB2Extensions } from "@/lib/seo/extensions/batchB2";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "1-on-1 NEET Mentorship with AIIMS Doctors & GMC Rankers — Mentskool",
+  title: "1-on-1 NEET Mentorship with AIIMS Doctors & GMC Rankers",
   description:
     "Private, personalized 1-on-1 NEET mentorship via weekly Google Meet strategy sessions, NCERT active recall audits, and rough-sheet mock test post-mortems with verified AIIMS doctors.",
-  keywords: [
-    "1 on 1 NEET mentorship",
-    "personal NEET mentor online",
-    "AIIMS doctor 1 to 1 guidance",
-    "private mentor for NEET UG",
-    "best 1 on 1 mentorship for NEET",
-    "NEET personal medical coach",
-  ],
+  keywords: ["1 on 1 NEET mentorship", "personal NEET mentor online", "AIIMS doctor 1 to 1 guidance", "private mentor for NEET UG", "best 1 on 1 mentorship for NEET", "NEET personal medical coach"],
   alternates: {
     canonical: "https://mentskool.com/neet-1-on-1-mentorship",
   },

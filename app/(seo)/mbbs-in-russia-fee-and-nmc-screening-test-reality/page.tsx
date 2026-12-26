@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "mbbs-in-russia-fee-and-nmc-screening-test-reality",
   "breadcrumbLabel": "MBBS in Russia Reality",
   "examFocus": "NEET",
-  "metaTitle": "MBBS in Russia 2027: Total Fees, NMC FMGL Rules & FMGE Screening Test Reality",
+  "metaTitle": "MBBS in Russia 2027: Total Fees, NMC FMGL Rules & FMGE",
   "metaDescription": "Honest 2027 guide to MBBS in Russia for Indian NEET aspirants. Compare total 6-year tuition + hostel costs, NMC 54-month + internship regulations, and actual NBE FMGE pass rates.",
   "keywords": [
     "MBBS in Russia fee structure",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "NEET score for MBBS in Russia"
   ],
   "h1": "MBBS in Russia 2027: Total Fee, NMC Rules & FMGE Pass Rate Reality",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "With Indian private medical college fees crossing ₹70 Lakh to ₹1.2 Crore, thousands of NEET-qualified students look toward Russian medical universities advertising total packages of ₹22–35 Lakh. Before signing with an overseas education consultant, examine the unvarnished truth about NMC's strict FMGL 2021 rules, the mandatory 1-year Russian internship, language barriers in clinical wards, and historical FMGE pass rates.",
   "sections": [
     {
@@ -83,48 +83,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for MBBS in Russia Reality",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Years 1 - 3 (Pre-Clinical)",
-            "Basic Sciences & Russian Language Acquisition",
-            "Study Anatomy, Physiology, and Biochemistry in English while aggressively learning conversational Russian for upcoming hospital rotations.",
-            "Verify 100% English medium official status; Build Russian clinical vocabulary early; Maintain Indian NMC NCERT/MBBS alignment; Avoid unverified local agent fee markups"
-          ],
-          [
-            "Years 4 - 6 (Clinical & Intern)",
-            "Hospital Rotations, FMGE/NExT Prep & Licensing",
-            "Complete clinical ward postings in Medicine, Surgery, OBGYN, and Pediatrics alongside dedicated Indian FMGE/NExT video-bank preparation.",
-            "Complete 12-month internship in same university; Pass Russian federal licensing examination; Finish Marrow/PrepLadder Indian syllabus; Secure valid apostilled degree & transcripts"
-          ],
-          [
-            "Year 7 (Indian Licensing)",
-            "Clearing FMGE / NExT Screening Exam",
-            "Return to India, verify documents with NMC/NBE, and clear the national medical licensing exam (50% passing threshold).",
-            "Submit NMC Eligibility & apostilled docs; Pass FMGE/NExT Step 1 on first attempt; Apply for State Medical Council registration; Secure provisional registration slot"
-          ],
-          [
-            "Year 8 (CRMI India)",
-            "12-Month Indian Internship (CRMI)",
-            "Complete mandatory 1-year Compulsory Rotating Medical Internship in an NMC-approved Indian hospital to earn permanent registration.",
-            "Finish 12-month CRMI rotations; Obtain permanent MCI/NMC registration; Prepare for NEET PG / NExT Step 2; Begin independent medical practice"
-          ]
-        ]
       }
     },
     {

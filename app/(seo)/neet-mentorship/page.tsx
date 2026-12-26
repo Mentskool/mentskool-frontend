@@ -26,22 +26,15 @@ import { batchB2Extensions } from "@/lib/seo/extensions/batchB2";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "1:1 NEET Mentorship by AIIMS & Top GMC Rankers — NEET-UG 680+ Strategy",
+  title: "1:1 NEET Mentorship by AIIMS & Top GMC Rankers",
   description:
     "Target 680+ in NEET-UG with 1-on-1 personal mentorship from rankers at AIIMS New Delhi and top government medical colleges. NCERT active recall, Physics numerical speed, and test error audits.",
-  keywords: [
-    "1 on 1 NEET mentorship",
-    "NEET personal mentor AIIMS rankers",
-    "AIIMS MBBS mentor guidance",
-    "NEET dropper mentorship",
-    "best mentorship for NEET",
-    "score 680 in NEET",
-  ],
+  keywords: ["1 on 1 NEET mentorship", "NEET personal mentor AIIMS rankers", "AIIMS MBBS mentor guidance", "NEET dropper mentorship", "best mentorship for NEET", "score 680 in NEET"],
   alternates: {
     canonical: "https://mentskool.com/neet-mentorship",
   },
   openGraph: {
-    title: "1:1 NEET Mentorship by AIIMS & GMC Rankers | Mentskool",
+    title: "1:1 NEET Mentorship by AIIMS & GMC Rankers",
     description:
       "Target 680+ with personalized weekly schedules, NCERT line retention tests, and mock error audits from AIIMS medical students.",
     url: "https://mentskool.com/neet-mentorship",

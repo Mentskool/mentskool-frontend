@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Self-Study Timetable for Droppers: 10-Hour Deep Work Blueprint | Mentskool",
-  description: "The definitive daily timetable for JEE droppers and repeaters studying without full-time coaching. Subject rotation, mock cadence, and mental health protocols.",
-  keywords: ["jee self study timetable for droppers", "dropper daily routine for iit jee", "how many hours to study for jee as a dropper", "self study plan for repeaters jee 2026", "dropper to iitian success strategy", "how to avoid depression during dropper year"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-self-study-timetable-for-droppers",
+  "title": "JEE Self-Study Timetable for Droppers",
+  "description": "The definitive daily timetable for JEE droppers and repeaters studying without full-time coaching. Subject rotation, mock cadence, and mental health protocols.",
+  "keywords": [
+    "jee self study timetable for droppers",
+    "dropper daily routine for iit jee",
+    "how many hours to study for jee as a dropper",
+    "self study plan for repeaters jee 2026",
+    "dropper to iitian success strategy",
+    "how to avoid depression during dropper year"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-self-study-timetable-for-droppers"
   },
-  openGraph: {
-    title: "JEE Self-Study Timetable for Droppers: 10-Hour Deep Work Blueprint | Mentskool",
-    description: "The definitive daily timetable for JEE droppers and repeaters studying without full-time coaching. Subject rotation, mock cadence, and mental health protocols.",
-    url: "https://mentskool.com/jee-self-study-timetable-for-droppers",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Self-Study Timetable for Droppers",
+    "description": "The definitive daily timetable for JEE droppers and repeaters studying without full-time coaching. Subject rotation, mock cadence, and mental health protocols.",
+    "url": "https://mentskool.com/jee-self-study-timetable-for-droppers",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 10-Hour Daily Protocol",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Dropper Self-Study: The 10-Hour Daily Protocol"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-self-study-timetable-for-droppers",
   "breadcrumbLabel": "Dropper Self-Study Timetable",
   "examFocus": "JEE",
-  "metaTitle": "JEE Self-Study Timetable for Droppers: 10-Hour Deep Work Blueprint | Mentskool",
+  "metaTitle": "JEE Self-Study Timetable for Droppers",
   "metaDescription": "The definitive daily timetable for JEE droppers and repeaters studying without full-time coaching. Subject rotation, mock cadence, and mental health protocols.",
   "keywords": [
     "jee self study timetable for droppers",

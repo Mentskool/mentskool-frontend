@@ -24,17 +24,10 @@ import { batchC1Extensions } from "@/lib/seo/extensions/batchC1";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "JEE Mentorship Fees & Pricing Guide (2027/2028) — Honest Cost Comparison",
+  title: "JEE Mentorship Fees & Pricing Guide (2027/2028)",
   description:
     "How much does 1-on-1 JEE mentorship cost? Compare Mentskool's flexible monthly plans vs ₹2.5 Lakh offline Kota coaching and expensive hourly marketplace platforms. Zero annual lock-ins, 94% efficiency scoring.",
-  keywords: [
-    "JEE mentorship fees",
-    "cost of JEE mentorship",
-    "IIT JEE personal mentor pricing",
-    "is JEE mentorship worth it",
-    "compare JEE coaching fees vs mentorship",
-    "best affordable JEE mentorship",
-  ],
+  keywords: ["JEE mentorship fees", "cost of JEE mentorship", "IIT JEE personal mentor pricing", "is JEE mentorship worth it", "compare JEE coaching fees vs mentorship", "best affordable JEE mentorship"],
   alternates: {
     canonical: "https://mentskool.com/jee-mentorship-fees",
   },

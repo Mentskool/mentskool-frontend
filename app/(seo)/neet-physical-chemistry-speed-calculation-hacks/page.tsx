@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Physical Chemistry Speed Calculation Hacks: Solve in 45 Seconds | Mentskool",
-  description: "Master approximation shortcuts, logarithm tricks, equilibrium pH calculations, and electrochemistry Nernst speed hacks to solve NEET Physical Chemistry in 45 seconds.",
-  keywords: ["neet physical chemistry speed calculation hacks", "physical chemistry shortcut tricks neet", "how to calculate log without log table neet", "ionic equilibrium ph calculation shortcuts", "chemical kinetics half life tricks neet", "how to score 160 in neet chemistry"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-physical-chemistry-speed-calculation-hacks",
+  "title": "NEET Physical Chemistry Speed Calculation Hacks",
+  "description": "Master approximation shortcuts, logarithm tricks, equilibrium pH calculations, and electrochemistry Nernst speed hacks to solve NEET Physical Chemistry in 45 seconds.",
+  "keywords": [
+    "neet physical chemistry speed calculation hacks",
+    "physical chemistry shortcut tricks neet",
+    "how to calculate log without log table neet",
+    "ionic equilibrium ph calculation shortcuts",
+    "chemical kinetics half life tricks neet",
+    "how to score 160 in neet chemistry"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-physical-chemistry-speed-calculation-hacks"
   },
-  openGraph: {
-    title: "NEET Physical Chemistry Speed Calculation Hacks: Solve in 45 Seconds | Mentskool",
-    description: "Master approximation shortcuts, logarithm tricks, equilibrium pH calculations, and electrochemistry Nernst speed hacks to solve NEET Physical Chemistry in 45 seconds.",
-    url: "https://mentskool.com/neet-physical-chemistry-speed-calculation-hacks",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Physical Chemistry Speed Calculation Hacks",
+    "description": "Master approximation shortcuts, logarithm tricks, equilibrium pH calculations, and electrochemistry Nernst speed hacks to solve NEET Physical Chemistry in 45 seconds.",
+    "url": "https://mentskool.com/neet-physical-chemistry-speed-calculation-hacks",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The 45-Second Speed Calculation Hacks",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Physical Chemistry: The 45-Second Speed Calculation Hacks"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-physical-chemistry-speed-calculation-hacks",
   "breadcrumbLabel": "Physical Chemistry Speed Hacks",
   "examFocus": "NEET",
-  "metaTitle": "NEET Physical Chemistry Speed Calculation Hacks: Solve in 45 Seconds | Mentskool",
+  "metaTitle": "NEET Physical Chemistry Speed Calculation Hacks",
   "metaDescription": "Master approximation shortcuts, logarithm tricks, equilibrium pH calculations, and electrochemistry Nernst speed hacks to solve NEET Physical Chemistry in 45 seconds.",
   "keywords": [
     "neet physical chemistry speed calculation hacks",
@@ -293,6 +300,13 @@ const config: BookCallPageConfig = {
     {
       "label": "Book 1:1 NEET Mentorship Call",
       "href": "/book-1-on-1-neet-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

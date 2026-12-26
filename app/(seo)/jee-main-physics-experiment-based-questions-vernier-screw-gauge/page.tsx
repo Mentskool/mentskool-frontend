@@ -6,285 +6,195 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main Physics Experiment-Based Questions: Vernier & Screw Gauge | Mentskool",
-  description: "Step-by-step masterclass on pitch, least count, zero error correction, meter bridge, potentiometer, and resonance tube questions frequently asked in JEE Main.",
-  keywords: ["jee main physics experimental questions", "vernier caliper least count questions", "screw gauge zero error formula", "meter bridge resonance tube jee pyqs", "jee physics practical skills"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-physics-experiment-based-questions-vernier-screw-gauge",
+  "title": "JEE Main Physics Experiment-Based Questions",
+  "description": "Master Vernier Callipers, Screw Gauge zero error, error propagation, meter bridge, resonance tube, and pendulum formulas for JEE Main Experimental Skills.",
+  "keywords": [
+    "jee main physics experimental questions",
+    "vernier caliper least count questions",
+    "screw gauge zero error formula",
+    "meter bridge resonance tube jee pyqs",
+    "jee physics practical skills"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-physics-experiment-based-questions-vernier-screw-gauge"
   },
-  openGraph: {
-    title: "JEE Main Physics Experiment-Based Questions: Vernier & Screw Gauge | Mentskool",
-    description: "Step-by-step masterclass on pitch, least count, zero error correction, meter bridge, potentiometer, and resonance tube questions frequently asked in JEE Main.",
-    url: "https://mentskool.com/jee-main-physics-experiment-based-questions-vernier-screw-gauge",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main Physics Experiment-Based Questions",
+    "description": "Master Vernier Callipers, Screw Gauge zero error, error propagation, meter bridge, resonance tube, and pendulum formulas for JEE Main Experimental Skills.",
+    "url": "https://mentskool.com/jee-main-physics-experiment-based-questions-vernier-screw-gauge",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Vernier Callipers, Screw Gauge & Error Analysis Solved",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main Physics Experiment-Based Questions: Vernier Callipers, Screw Gauge & Error Analysis Solved"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-physics-experiment-based-questions-vernier-screw-gauge",
   "breadcrumbLabel": "Physics Practical Experiments Questions",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Physics Experiment-Based Questions: Vernier & Screw Gauge | Mentskool",
-  "metaDescription": "Step-by-step masterclass on pitch, least count, zero error correction, meter bridge, potentiometer, and resonance tube questions frequently asked in JEE Main.",
-  "keywords": ["jee main physics experimental questions", "vernier caliper least count questions", "screw gauge zero error formula", "meter bridge resonance tube jee pyqs", "jee physics practical skills"],
+  "metaTitle": "JEE Main Physics Experiment-Based Questions",
+  "metaDescription": "Master Vernier Callipers, Screw Gauge zero error, error propagation, meter bridge, resonance tube, and pendulum formulas for JEE Main Experimental Skills.",
+  "keywords": [
+    "jee main physics experimental questions",
+    "vernier caliper least count questions",
+    "screw gauge zero error formula",
+    "meter bridge resonance tube jee pyqs",
+    "jee physics practical skills"
+  ],
   "badgeText": "Practical Physics • Guaranteed 8 Marks",
   "h1Prefix": "JEE Main Physics Experiment-Based Questions:",
   "h1Highlight": "Vernier Callipers, Screw Gauge & Error Analysis Solved",
-  "heroDescription": "Step-by-step masterclass on pitch, least count, zero error correction, meter bridge, potentiometer, and resonance tube questions frequently asked in JEE Main.",
+  "heroDescription": "Step-by-step guide to pitch, least count, zero error sign rules, fractional error propagation, meter bridge, and resonance tube questions tested in JEE Main Physics (noting potentiometer removal from the rationalised syllabus).",
   "serviceTitle": "1:1 JEE Experimental Physics & Error Calculation Session",
-  "serviceDescription": "Lock in guaranteed 8 to 12 marks on experimental questions with an IIT Bombay physics mentor.",
+  "serviceDescription": "Step-by-step guide to Vernier Callipers, Screw Gauge, error analysis, meter bridge, and resonance tube calculations for JEE Main Experimental Physics.",
   "quickStats": [
     {
-      "label": "Target Score / Rank",
-      "value": "Top 1%ile / Top Med",
-      "hint": "Proven roadmap"
+      "label": "Shift Yield",
+      "value": "1–2 Qs",
+      "hint": "High-accuracy Practical Physics"
     },
     {
-      "label": "Session Duration",
-      "value": "45 Minutes",
-      "hint": "Personal video consultation"
+      "label": "Prep Effort",
+      "value": "~6 Hours",
+      "hint": "Full instrument mastery"
     },
     {
-      "label": "Mentor Caliber",
-      "value": "AIR < 500",
-      "hint": "IITians & AIIMS Doctors"
+      "label": "Top Trap",
+      "value": "Zero Error",
+      "hint": "Signed subtraction law"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "100% Free Consultation"
+      "label": "Syllabus Note",
+      "value": "No Potent.",
+      "hint": "Potentiometer cut; Bridge stays"
     }
   ],
-  "overviewHeading": "Why Most Students Struggle with Physics Practical Experiments Questions",
-  "overviewIntro": "In coaching institutes across India, students dealing with experimental physics instruments and error analysis in JEE Main frequently get lost in generalized advice, massive problem sheets, and confusing peer discussions. Top rankers approach experimental physics instruments and error analysis in JEE Main not by brute-force memorization, but through a structured, repeatable methodology: recognizing recurring problem patterns, managing time with surgical precision, and eliminating silly mistakes. The comparison below illustrates why personal 1-on-1 mentorship with someone who has actually cracked the exam produces immediate, measurable score gains.",
+  "overviewHeading": "Locking 4–8 High-Certainty Marks From Practical Physics",
+  "overviewIntro": "Experimental Skills items skip heavy calculus completely—demanding only least-count math and clean sign rules. Mastering Vernier, Screw Gauge, errors, Meter Bridge, Resonance Tube, and Pendulum yields elite marks-per-hour.",
   "overviewPoints": [
     {
-      "title": "Clear Mistake Analysis vs Passive Lecture Watching",
-      "detail": "Watching another 3-hour marathon lecture will not fix your test-hall slips. A senior mentor inspects your rough work sheets line-by-line to diagnose whether mistakes in NCERT Class 11 & 12 Practical Physics Lab Manuals stem from conceptual gaps, calculation errors, or time panic."
+      "title": "Zero-Error Law",
+      "detail": "True = Observed − (Zero Error with sign); positive subtracts, negative adds."
     },
     {
-      "title": "Overcoming the Primary Obstacle",
-      "detail": "The most common issue students face is getting confused between positive and negative zero errors in screw gauges and miscalculating fractional error percentages. Your mentor deconstructs this challenge into clear, actionable daily drills so you know exactly what to execute every morning."
+      "title": "Instrument LCs",
+      "detail": "Vernier LC = 1 MSD − 1 VSD; Screw Gauge LC = Pitch ÷ circular divisions."
     },
     {
-      "title": "Systematic Problem-Solving Speed",
-      "detail": "Rather than copying teacher solutions passively, you practice active problem deconstruction out loud with your mentor, mastering mastering the universal instrument equation: Measured Value = Main Scale + (Coinciding Division * Least Count) - (Zero Error with Sign) under timed exam conditions."
+      "title": "Max Relative Error",
+      "detail": "For Z=AᵃBᵇ/Cᶜ, always ADD magnitudes: |a|ΔA/A + |b|ΔB/B + |c|ΔC/C."
     },
     {
-      "title": "Weekly Accountability & Score Tracking",
-      "detail": "Without weekly check-ins, study plans collapse into backlogs. Your mentor audits your daily question logs, mock percentiles, and revision notebooks every 7 days to keep you on track."
+      "title": "Active Scope",
+      "detail": "Meter Bridge stays tested; Potentiometer was dropped—confirm via jeemain.nta.nic.in."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Diagnostic Paper Audit & Gap Identification",
-      "description": "Your mentor analyzes your recent mock papers, study routine, and rough notes to map out the exact deficiencies in NCERT Class 11 & 12 Practical Physics Lab Manuals.",
-      "deliverables": [
-        "Itemized diagnostic review of Physics Practical Experiments Questions",
-        "Pinpointing your top 3 recurring mistake patterns",
-        "Personalized daily timetable tailored to your peak focus hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "High-Yield Chapter Drills & Pattern Mastery",
-      "description": "Focused problem-solving sprints targeting recurring questions using verified previous years' papers and exam frameworks.",
-      "deliverables": [
-        "Mastering high-yield concepts and recurring formats in NCERT Class 11 & 12 Practical Physics Lab Manuals",
-        "Setting up and organizing your physical mistake notebook",
-        "Timed 45-minute question sprints with zero solution peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Speed Optimization & Negative Marking Control",
-      "description": "Simulating full-length test papers under strict exam conditions to eliminate negative marks and master question selection.",
-      "deliverables": [
-        "Full-length timed mock tests with mistake categorization",
-        "Eliminating silly calculation, reading, and unit conversion slips",
-        "Hitting a consistent solving pace of under 90 seconds per question"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Final Revision Vault & Exam-Day Strategy",
-      "description": "Consolidating core formulas, short revision notes, and exam-hall calming techniques to ensure peak performance on exam day.",
-      "deliverables": [
-        "One-page quick formula summaries and memory cheat sheets",
-        "Simple breathing and refocusing techniques for handling tough streaks",
-        "Final 1-on-1 strategy call with your mentor before exam day"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized guidance beats generic classroom lectures",
-  "comparisonRows": [
-    {
-      "aspect": "Mistake Diagnosis",
-      "genericCoaching": "Gives you a total score and batch rank without diagnosing why you lost marks.",
-      "mentskool1on1": "Examines your rough sheets line by line to identify exactly why you slipped in NCERT Class 11 & 12 Practical Physics Lab Manuals."
-    },
-    {
-      "aspect": "Study Schedule",
-      "genericCoaching": "One rigid schedule for 150 students that leaves you behind if you miss a topic.",
-      "mentskool1on1": "A custom daily timetable built around your personal strengths, weaknesses, and target score."
-    },
-    {
-      "aspect": "Doubt Resolution",
-      "genericCoaching": "Standing in long queues at doubt counters for a hurried 2-minute explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video call where your mentor walks you through core concepts step by step."
-    },
-    {
-      "aspect": "Daily Accountability",
-      "genericCoaching": "Zero follow-up on whether you completed homework or retained previous chapters.",
-      "mentskool1on1": "Weekly progress audits and study checks with a verified ranker who keeps you consistent."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "The Practical Reality of Physics Practical Experiments Questions",
-      "subheading": "What Actually Drives High Ranks vs Common Coaching Myths",
+      "heading": "Vernier Callipers & Screw Gauge: LC and Zero-Error Signs",
+      "subheading": "Never flip negative zero-error magnitudes under exam stress",
       "paragraphs": [
-        "Preparing for national entrance exams like JEE and NEET is fundamentally an exercise in precision and consistency, not endless book collecting. When dealing with experimental physics instruments and error analysis in JEE Main, thousands of sincere students study 10 to 12 hours every day yet see their test scores stagnate. They spend weeks reading heavy reference volumes while examiners repeatedly test core fundamentals, standard question templates, and clean conceptual execution.",
-        "The primary bottleneck that holds students back is getting confused between positive and negative zero errors in screw gauges and miscalculating fractional error percentages. When faced with difficult questions or complex mock scores, many students panic and cycle between random YouTube lectures, Telegram channels, and new books without solving problems on paper. In a timed competitive examination where every mark determines college allotment, passive video watching will never build exam-hall speed. You need active, timed problem practice under realistic exam conditions.",
-        "Connecting directly with an IITian Senior Mentor or AIIMS Doctor transforms your entire preparation trajectory. A verified mentor who recently scored in the top 1% can inspect your test papers, show you which questions to attempt first and which to skip, and help you lock in consistent marks through simple, proven protocols."
+        "When n VSD = m MSD, LC = (1−m/n) MSD and Observed = MSR + VSR×LC (MSR immediately left of Vernier zero). Always compute LC fresh for non-standard 20 VSD=19 MSD or 0.5 mm scales.",
+        "Closed jaws: zero right of main zero gives positive error (+k×LC); left gives negative (−(n−k)×LC—subtract from n first!). Apply True = Observed − Zero Error. Screw Gauge mirrors this: Pitch = travel÷rotations, LC = Pitch÷CSR divisions, Observed = PSR + CSR×LC."
       ],
       "keyTakeaways": [
         {
-          "title": "Master Predictable Question Formats",
-          "detail": "Over 70% of exam questions follow recognizable patterns from past 5 years' papers."
+          "title": "mm vs cm Mix",
+          "detail": "Convert LC into requested output unit before multiplying by VSR."
         },
         {
-          "title": "Practice on Paper, Not Screens",
-          "detail": "Solving 20 questions with pencil and rough sheet builds 3x more speed than passively watching 2 hours of lectures."
+          "title": "Backlash Rule",
+          "detail": "Rotate worn screw gauges forward solely in one direction when measuring."
         }
       ]
     },
     {
-      "heading": "Step-by-Step Execution Plan for High Performance",
-      "subheading": "How to Build Speed, Accuracy, and Strong Retention",
+      "heading": "Error Propagation & Significant Figures",
+      "subheading": "30-second wins on percentage-uncertainty MCQs",
       "paragraphs": [
-        "To truly conquer experimental physics instruments and error analysis in JEE Main, you need a simple 3-part routine: Concept Verification, Timed Sprints, and Mistake Audits. First, verify your foundational concepts from NCERT Class 11 & 12 Practical Physics Lab Manuals. Write down key equations, boundary conditions, and definitions on a single blank sheet without consulting your books. If you cannot write them from memory, you do not truly own them yet.",
-        "Second, do timed problem sprints. Set a timer for 45 minutes and solve 20 questions without peeking at the solutions. If you cannot identify the solving pathway within 60 seconds, circle the question, move to the next one immediately, and return only after you have attempted all easy questions. This single habit prevents getting stuck and running out of time on exam day.",
-        "Third, maintain an Error Notebook. Every evening, spend 20 minutes copying the questions you got wrong or guessed. Write down one simple sentence explaining your mistake: 'Forgot minus sign in formula' or 'Misread the question unit.' Reviewing this notebook with your mentor once a week cuts your silly mistakes in half."
+        "Errors compound worst-case even under division: ΔZ/Z = |a|ΔA/A + |b|ΔB/B + |c|ΔC/C; sums/differences add ΔA+ΔB. For tiny errors (≤5%), volume error ≈ 3Δr/r; for large shifts (10–20%), use exact ratio ((1.2³−1)×100 = 72.8%).",
+        "Sig figs: leading zeros never count (0.0045 → 2), trailing decimal zeros count (2.500 → 4); multiply/divide matches fewest sig figs, add/subtract matches fewest decimals."
       ],
       "keyTakeaways": [
         {
-          "title": "The 60-Second Skip Rule",
-          "detail": "If you do not see the method within 60 seconds, skip immediately. Never let one difficult problem steal time from three easy ones."
+          "title": "Missing Uncertainty",
+          "detail": "No ± printed? Take the instrument least count as absolute error."
         },
         {
-          "title": "The Error Notebook Habit",
-          "detail": "Writing down your exact error trigger prevents repeating the same mistake on exam day."
+          "title": "Large-Shift Trap",
+          "detail": "Never apply linear differentials blindly to 15% or 20% changes."
         }
       ]
     },
     {
-      "heading": "Exam Hall Mindset and Time Management",
-      "subheading": "Staying Calm and Avoiding Pressure-Driven Mistakes",
+      "heading": "Meter Bridge, Resonance Tube & Pendulum Checks",
+      "subheading": "Core practical setups remaining inside JEE Main",
       "paragraphs": [
-        "On exam day, nerves and test anxiety can easily cost you 30 to 40 marks if you do not have a battle-tested strategy. When taking high-stakes papers, many students get flustered by the very first difficult question they see, start second-guessing their answers, and rush through calculations.",
-        "Use the simple 3-Round Strategy. In Round 1, solve only the direct, easy questions that take less than 45 seconds. In Round 2, solve standard questions that require 2 or 3 steps of clean calculation. In Round 3, tackle longer numericals or complex problems if time permits. This ensures you never leave easy marks unattempted.",
-        "If you feel your heart racing or your mind going blank during the exam, pause for 15 seconds. Take two quick breaths in through your nose, and a slow, long breath out through your mouth. This simple breathing technique instantly lowers your heart rate and brings your focus back to the question in front of you."
+        "Meter Bridge: R = S·l/(100−l), minimum error near l=50 cm; include end corrections via (l+α) and (100−l+β). Potentiometer experiments are removed—focus instead on bridge plus galvanometer-shunt conversions.",
+        "Resonance Tube: λ=2(l₂−l₁), v=2f(l₂−l₁), end correction e=(l₂−3l₁)/2. Pendulum g=4π²L/T² gives Δg/g = ΔL/L + 2ΔT/T; timing n oscillations cuts timing fractional error t₀/T_total sharply."
       ],
       "keyTakeaways": [
         {
-          "title": "Round 1 Easy Bank",
-          "detail": "Bank all straightforward questions first to build momentum and calm your nerves."
+          "title": "Oscillation Shortcut",
+          "detail": "Doubling oscillation count halves timing percentage error ΔT/T."
         },
         {
-          "title": "The 15-Second Breath Reset",
-          "detail": "Two quick inhales through the nose followed by a slow exhale clears mental panic in 15 seconds."
-        }
-      ]
-    },
-    {
-      "heading": "Building a Healthy, Sustainable Daily Study Routine",
-      "subheading": "Staying Consistent Without Burning Out",
-      "paragraphs": [
-        "Cracking national competitive exams is about daily consistency, not pulling all-nighters. To master experimental physics instruments and error analysis in JEE Main while staying energetic, divide your study day into 90-minute focused blocks with 15-minute breaks in between.",
-        "Keep your smartphone in another room during study blocks. Switching between messaging apps and numerical problems cuts your problem-solving speed by nearly a third. Give yourself full permission to check your phone only during designated break times.",
-        "Finally, have a mentor in your corner. In your weekly 1-on-1 strategy call with your mentor, you review what you accomplished, discuss tough doubts, and set clear goals for the next 7 days. Having someone who has already walked the path keeps you grounded, motivated, and confident."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "90-Minute Focus Blocks",
-          "detail": "Studying in 90-minute phone-free blocks produces better retention than 5 hours of distracted study."
-        },
-        {
-          "title": "Weekly Mentor Guidance",
-          "detail": "Regular guidance from an IITian or AIIMS doctor keeps your preparation focused on what actually yields marks."
+          "title": "Lab Manual Scope",
+          "detail": "Skim Searle Young's modulus, u-v focal length, and capillary rise inside NCERT Lab Manuals."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Choose Your Verified Mentor",
-      "description": "Browse top IITian and AIIMS Senior Mentors from top institutes who conquered your exact exam and understand your study goals."
-    },
-    {
-      "step": "02",
-      "title": "Pick a Suitable Time",
-      "description": "Select a convenient morning, afternoon, or evening video slot that fits around your school or coaching schedule."
-    },
-    {
-      "step": "03",
-      "title": "Share Your Scorecards & Doubts",
-      "description": "Upload your recent test scores, mistake notebook pages, and main challenges so your mentor can review them before the call."
-    },
-    {
-      "step": "04",
-      "title": "Get Your Custom Action Plan",
-      "description": "Join the private 1-on-1 video call, get practical solutions to your roadblocks, and start executing your 30-day comeback plan."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How can 1-on-1 mentorship help me with Physics Practical Experiments Questions?",
-      "answer": "In your 1-on-1 strategy session, your mentor reviews your recent test papers, identifies exactly where you are losing marks in experimental physics instruments and error analysis in JEE Main, and provides a realistic weekly schedule with high-yield PYQs and revision steps."
+      "question": "Is Potentiometer still in JEE Main 2027 Physics?",
+      "answer": "No—it was dropped in the rationalised syllabus while Meter Bridge and galvanometer conversions stayed active. Confirm via jeemain.nta.nic.in."
     },
     {
-      "question": "Can I benefit from this if I already go to coaching like Allen, Aakash, or PW?",
-      "answer": "Yes, absolutely. Most of our students attend coaching institutes. Your mentor helps you filter out unnecessary homework, focus on high-weightage chapters, and make the best use of your limited self-study hours."
+      "question": "How do I remember adding vs subtracting zero error?",
+      "answer": "If closed jaws read +0.04 mm, it over-reads every wire by 0.04 mm—subtract it. If −0.03 mm, subtracting (−0.03) adds +0.03 mm back."
     },
     {
-      "question": "Will I talk directly with an IITian or AIIMS doctor?",
-      "answer": "Yes, 100%. Every single strategy session is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Why is resonance tube end correction (l₂−3l₁)/2?",
+      "answer": "From l₁+e=λ/4 and l₂+e=3λ/4, multiply the first by 3 and equate: 3l₁+3e=l₂+e → e=(l₂−3l₁)/2."
     },
     {
-      "question": "Can parents join the 1-on-1 video call?",
-      "answer": "Yes, parents are very welcome to join. Your mentor can answer questions about realistic cutoffs, college options, and how to maintain a positive, stress-free routine at home."
-    },
-    {
-      "question": "What should I keep ready before my video call?",
-      "answer": "Keep your recent mock test papers, rough work copies, daily study schedule, and your top 3 questions or challenges ready so your mentor can give you specific, personalized advice."
+      "question": "Do negative powers subtract error in R=V/I?",
+      "answer": "Never—maximum error sums constructively with positive signs: ΔR/R = ΔV/V + ΔI/I."
     }
   ],
   "relatedLinks": [
     {
-        "label": "NCERT Points to Ponder for JEE Physics",
-        "href": "/jee-main-physics-ncert-points-to-ponder-summary"
+      "label": "NCERT Points to Ponder for JEE Physics",
+      "href": "/jee-main-physics-ncert-points-to-ponder-summary"
     },
     {
-        "label": "Repeated Physics PYQ Models",
-        "href": "/most-repeated-pyq-models-in-jee-main-physics"
+      "label": "Repeated Physics PYQ Models",
+      "href": "/most-repeated-pyq-models-in-jee-main-physics"
     },
     {
-        "label": "Free 1:1 Strategy Session",
-        "href": "/free-mentorship-session"
+      "label": "Free 1:1 Strategy Session",
+      "href": "/free-mentorship-session"
     }
-]
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
+    }
+  ]
 };
 
 export default function Page() {

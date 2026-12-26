@@ -6,281 +6,172 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Wasted First 6 Months of Class 11? How to Hit the Reset Button and Crack JEE/NEET on Schedule | Mentskool",
-  description: "Wasting the first half of Class 11 is common, but staying stuck in guilt is fatal. Follow a condensed foundation roadmap to clear key prerequisites in 45 d",
-  keywords: ["how to restart jee neet prep after 6 months wasted", "how to restart jee neet prep after 6 months wasted 2027", "how to restart jee neet prep after 6 months wasted", "1 on 1 both mentorship call", "best both guidance platform", "both topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/how-to-restart-jee-neet-prep-after-6-months-wasted",
+  "title": "Wasted First 6 Months of Class 11? How to Hit the Reset",
+  "description": "Lost the first 6 months of Class 11? Use a practical 45-day prerequisite bridge to clear guilt, catch up cleanly, and stay on track for JEE or NEET.",
+  "keywords": [
+    "how to restart jee neet prep after 6 months wasted",
+    "how to restart jee neet prep after 6 months wasted 2027",
+    "1 on 1 both mentorship call",
+    "best both guidance platform",
+    "both topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/how-to-restart-jee-neet-prep-after-6-months-wasted"
   },
-  openGraph: {
-    title: "Wasted First 6 Months of Class 11? How to Hit the Reset Button and Crack JEE/NEET on Schedule | Mentskool",
-    description: "Wasting the first half of Class 11 is common, but staying stuck in guilt is fatal. Follow a condensed foundation roadmap to clear key prerequisites in 45 d",
-    url: "https://mentskool.com/how-to-restart-jee-neet-prep-after-6-months-wasted",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Wasted First 6 Months of Class 11? How to Hit the Reset",
+    "description": "Lost the first 6 months of Class 11? Use a practical 45-day prerequisite bridge to clear guilt, catch up cleanly, and stay on track for JEE or NEET.",
+    "url": "https://mentskool.com/how-to-restart-jee-neet-prep-after-6-months-wasted",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Restart JEE/NEET Prep After 6 Months Wasted",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Wasted First 6 Months of Class 11? How to Hit the Reset Button and Crack JEE/NEET on Schedule"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "how-to-restart-jee-neet-prep-after-6-months-wasted",
   "breadcrumbLabel": "Restart Prep After 6 Months Wasted",
   "examFocus": "BOTH",
-  "metaTitle": "Wasted First 6 Months of Class 11? How to Hit the Reset Button and Crack JEE/NEET on Schedule | Mentskool",
-  "metaDescription": "Wasting the first half of Class 11 is common, but staying stuck in guilt is fatal. Follow a condensed foundation roadmap to clear key prerequisites in 45 d",
+  "metaTitle": "Wasted First 6 Months of Class 11? How to Hit the Reset",
+  "metaDescription": "Lost the first 6 months of Class 11? Use a practical 45-day prerequisite bridge to clear guilt, catch up cleanly, and stay on track for JEE or NEET.",
   "keywords": [
     "how to restart jee neet prep after 6 months wasted",
     "how to restart jee neet prep after 6 months wasted 2027",
-    "how to restart jee neet prep after 6 months wasted",
     "1 on 1 both mentorship call",
     "best both guidance platform",
     "both topper study strategy"
   ],
-  "badgeText": "Class 11 Comeback \u2022 Fresh Blueprint",
+  "badgeText": "Class 11 Comeback • Fresh Blueprint",
   "h1Prefix": "Wasted First 6 Months of Class 11?",
   "h1Highlight": "How to Hit the Reset Button and Crack JEE/NEET on Schedule",
   "heroDescription": "Wasting the first half of Class 11 is common, but staying stuck in guilt is fatal. Follow a condensed foundation roadmap to clear key prerequisites in 45 days.",
   "serviceTitle": "1:1 Prep Reset & Backlog Emergency Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified Verified IIT & AIIMS Rankers mentor.",
+  "serviceDescription": "Wasting the first half of Class 11 is common, but staying stuck in guilt is fatal. Follow a condensed foundation roadmap to clear key prerequisites in 45 days.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "Top 1% Percentile / GMC Seat",
-      "hint": "Top college admission bar"
+      "label": "Recovery Bridge",
+      "value": "45 Days",
+      "hint": "Core prerequisites only — no bloat"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Daily Split",
+      "value": "70% / 30%",
+      "hint": "Current live batch vs backlog"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "Verified IIT & AIIMS Rankers",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Chapters Targeted",
+      "value": "8–10 Pillars",
+      "hint": "Units that unlock Class 12"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Time Remaining",
+      "value": "14–16 Months",
+      "hint": "More than enough for strong ranks"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Restart JEE/NEET Prep After 6 Months Wasted",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting restart jee/neet prep after 6 months wasted are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering restart jee/neet prep after 6 months wasted requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Losing Half of Class 11 Is Still Completely Recoverable",
+  "overviewIntro": "Realizing in October or November that the first six months slipped into confusion, scrolling, or mismatched coaching feels terrifying—yet thousands of strong IIT and MBBS entrants stood in that exact spot. What ruins students is rarely the lost months themselves; it is freezing inside guilt or blindly pausing live classes to watch 300 hours of old recorded lectures.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated Verified IIT & AIIMS Rankers mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in Restart JEE/NEET Prep After 6 Months Wasted."
+      "title": "Stop Adding New Backlog Today",
+      "detail": "Protect 70% of daily energy for your current live chapter so fresh topics never spill into tomorrow's pile."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in Restart JEE/NEET Prep After 6 Months Wasted is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Triage Prerequisites Only",
+      "detail": "Rebuild strictly the 8–10 backbone chapters that Class 12 depends on—skip obscure fringe problems cheerfully."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Swap Full Courses for Concise Sprints",
+      "detail": "Use crisp NCERT reads, summary lectures only where blocked, and 35 core PYQs per bridge chapter."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Forgive Fast, Track Small Wins",
+      "detail": "Ten focused study days wipe away panic faster than spending two more weeks drafting 'perfect' recovery tables."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in Restart JEE/NEET Prep After 6 Months Wasted.",
-      "deliverables": [
-        "Itemized diagnostic report for Restart JEE/NEET Prep After 6 Months Wasted",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in Restart JEE/NEET Prep After 6 Months Wasted without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE & NEET National Entrances.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified Verified IIT & AIIMS Rankers mentor."
-    },
-    {
-      "aspect": "Approach to Score Recovery",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in Restart JEE/NEET Prep After 6 Months Wasted."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Restart JEE/NEET Prep After 6 Months Wasted: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "The 70/30 Rule That Breaks the Backlog Cycle Permanently",
+      "subheading": "Never abandon your active classroom to chase ghosts",
       "paragraphs": [
-        "When students and parents face challenges surrounding restart jee/neet prep after 6 months wasted, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE & NEET National Entrances, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of time-management traps, syllabus backlogs, and mock score plateaus."
+        "The classic recovery blunder is declaring: 'I will pause current lectures for two months until I finish all old chapters.' Meanwhile, live coaching races ahead across ten fresh units, turning a six-month hole into a nine-month disaster. Instead, dedicate roughly 70% of daily self-study squarely to staying current with live classes.",
+        "Carve the remaining 30%—about 90 to 120 daily minutes plus focused Sunday slots—strictly toward your 45-day bridge list. Watching current chapters click cleanly rebuilds morale immediately while the backlog shrinks quietly in the background."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Current Chapter First",
+          "detail": "Even half-understood live lectures shrink future backlog massively compared to skipping class."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix restart jee/neet prep after 6 months wasted until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Sunday Booster Slot",
+          "detail": "Add three dedicated weekend morning hours exclusively for bridge-chapter practice."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE & NEET National Entrances",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Which 8–10 Backbone Chapters Deserve Your 45-Day Bridge",
+      "subheading": "Pick dependencies that power Class 12 rather than random order",
       "paragraphs": [
-        "Achieving a decisive breakthrough in restart jee/neet prep after 6 months wasted requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in PCM & PCB Core Disciplines, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "For JEE aspirants: Vectors/Basic Math & Kinematics, Newton's Laws, Work-Energy-Power; Mole Concept, Chemical Bonding, Atomic Structure, Thermodynamics, and GOC (non-negotiable before Class 12 Organic!); Quadratics, Trigonometry, Sequences, and Straight Lines. Skip heavy Rotation mastery and complex conic derivations until holidays.",
+        "For NEET aspirants: Basic Math & Kinematics, Laws of Motion, Work-Energy; Mole Concept, Chemical Bonding, Equilibrium, GOC; Cell: Unit of Life, Cell Cycle, Biomolecules, and core Human Physiology mechanics. Skip deleted syllabus units (States of Matter, Hydrogen, s-Block, Environmental Chemistry) completely to save precious recovery hours."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Cut Perfectionism",
+          "detail": "Target 75% working fluency (NCERT + basic PYQs) on bridge chapters, not Olympiad extremes."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Use Prerequisite Checks",
+          "detail": "If Class 12 asks for logarithms or bonding, patch that exact sub-skill immediately."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Fixing the Root Habits That Stole the First Six Months",
+      "subheading": "A fresh plan fails if phone loops and short sleep stay unchanged",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to restart jee/neet prep after 6 months wasted, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Spend twenty honest minutes writing down the real three leaks behind the lost term—late-night phone reels, passive video bingeing without pen on paper, or sitting confused silently in coaching without asking doubts. Fix just those three environmental triggers right away: charge your phone outside the bedroom, solve every lecture example solo first, and check in weekly with a mentor, parent, or teacher.",
+        "With roughly 14 to 16 months remaining before Class 12 exams and 2028 entrances (or solid momentum entering Class 12 finals), a calm 45-day reset puts you straight back into serious competitive contention."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Change Environment First",
+          "detail": "App blockers and an out-of-reach charger beat exhausted willpower every evening."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Measure Completed Bridge Units",
+          "detail": "Cross off one chapter every 4–5 days so momentum turns visible fast."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered JEE & NEET National Entrances and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in Restart JEE/NEET Prep After 6 Months Wasted."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with Restart JEE/NEET Prep After 6 Months Wasted?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in Restart JEE/NEET Prep After 6 Months Wasted, and builds a personalized daily timetable."
+      "question": "Can I still crack a top IIT or government MBBS seat after wasting 6 months of Class 11?",
+      "answer": "Absolutely. You still hold more than a full year of runway—longer than many serious repeaters get in a single drop year—if you stop the backlog bleed immediately and prioritize foundational chapters."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Should I watch 8-hour 'one-shot' videos to clear missed chapters fast?",
+      "answer": "Use focused summaries only when a textbook paragraph genuinely confuses you, and never spend more than half a chapter's time passively watching. Solving 35–40 core questions independently is what actually clears a backlog."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including Verified IIT & AIIMS Rankers. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What if my coaching batch is too advanced for me right now?",
+      "answer": "Anchor understanding on NCERT plus Level 1 questions first, attend classes actively for high-level exposure, and speak calmly with a faculty coordinator or mentor if moving to a slightly steadier pace fits better."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "How do I face parents honestly if my first-term test marks dropped?",
+      "answer": "Own the delay calmly without self-hate, show them your written 45-day bridge chapter checklist, and invite a simple weekly check-in rather than hiding mark sheets out of fear."
     }
   ],
   "relatedLinks": [
@@ -289,7 +180,7 @@ const config: BookCallPageConfig = {
       "href": "/tools/jee-neet-backlog-clearance-calculator"
     },
     {
-      "label": "Free Strategy Call (\u20b90)",
+      "label": "Free Strategy Call (₹0)",
       "href": "/free-mentorship-session"
     },
     {
@@ -301,7 +192,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

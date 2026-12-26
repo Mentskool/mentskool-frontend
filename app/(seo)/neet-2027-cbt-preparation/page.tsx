@@ -26,17 +26,10 @@ import { batchB2Extensions } from "@/lib/seo/extensions/batchB2";
 import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 
 export const metadata: Metadata = {
-  title: "NEET 2027 CBT Preparation Guide — Transition from OMR to Computer-Based Test",
+  title: "NEET 2027 CBT Preparation Guide",
   description:
     "Preparing for the potential NEET 2027 Computer-Based Test (CBT) transition? Learn screen-reading strategies, rough-sheet scratchpad discipline, and digital exam navigation with verified AIIMS mentors.",
-  keywords: [
-    "NEET 2027 CBT preparation",
-    "will NEET 2027 be online CBT",
-    "NEET online computer based test strategy",
-    "NEET CBT vs OMR exam difference",
-    "how to prepare for online NEET exam",
-    "AIIMS mentor for NEET CBT",
-  ],
+  keywords: ["NEET 2027 CBT preparation", "will NEET 2027 be online CBT", "NEET online computer based test strategy", "NEET CBT vs OMR exam difference", "how to prepare for online NEET exam", "AIIMS mentor for NEET CBT"],
   alternates: {
     canonical: "https://mentskool.com/neet-2027-cbt-preparation",
   },

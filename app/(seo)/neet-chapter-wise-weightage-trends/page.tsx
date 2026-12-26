@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC2Extensions } from "@/lib/seo/extensions/batchC2";
 
 export const metadata: Metadata = {
-  title: "NEET Chapter-Wise Weightage: 5-Year Trends in Biology, Chemistry & Physics",
+  title: "NEET Chapter-Wise Weightage",
   description:
     "Comprehensive 5-year empirical chapter weightage for NEET UG (2021-2026). Uncover the high-yield units in Botany, Zoology, Chemistry, and Physics, including the 'Golden 25 Chapters' that secure 550+ marks.",
-  keywords: [
-    "neet chapter wise weightage",
-    "neet biology high weightage chapters",
-    "genetics weightage in neet",
-    "neet chemistry most important chapters",
-    "neet physics high yield topics 5 years",
-    "golden chapters for neet 600 plus",
-    "neet topic wise questions trend",
-  ],
+  keywords: ["neet chapter wise weightage", "neet biology high weightage chapters", "genetics weightage in neet", "neet chemistry most important chapters", "neet physics high yield topics 5 years", "golden chapters for neet 600 plus", "neet topic wise questions trend"],
   alternates: {
     canonical: "https://mentskool.com/neet-chapter-wise-weightage-trends",
   },

@@ -25,18 +25,10 @@ import { batchB3Extensions } from "@/lib/seo/extensions/batchB3";
 import { StudyVelocityCalculatorWidget } from "@/components/seo/tools/StudyVelocityCalculatorWidget";
 
 export const metadata: Metadata = {
-  title: "JEE & NEET Daily Study Velocity Calculator: Backlog Triage & Problem Solve Rate",
+  title: "JEE & NEET Daily Study Velocity Calculator",
   description:
     "Interactive Study Pace & Velocity Calculator for JEE and NEET aspirants. Calculate your daily problem-solving rate, time-split ratio (30/50/20 rule), and backlog recovery timetable based on your exam date.",
-  keywords: [
-    "jee study hour calculator",
-    "neet study timetable maker",
-    "study pace calculator",
-    "how many hours to study for jee",
-    "jee backlog clearing calculator",
-    "daily question solving target jee neet",
-    "study velocity calculator",
-  ],
+  keywords: ["jee study hour calculator", "neet study timetable maker", "study pace calculator", "how many hours to study for jee", "jee backlog clearing calculator", "daily question solving target jee neet", "study velocity calculator"],
   alternates: {
     canonical: "https://mentskool.com/tools/jee-neet-daily-study-hour-calculator",
   },

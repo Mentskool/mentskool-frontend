@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 JEE Mock Test Post-Mortem & Error Analysis Call | Mentskool",
-  description: "Stop repeating silly mistakes. Book a 1-on-1 live video mock test analysis with an IITian ranker to audit negative marks, question selection, and test pacing.",
-  keywords: ["book jee mock test analysis call", "jee test series error analysis 1 on 1", "mock test review session jee", "reduce silly mistakes jee main", "jee test post mortem call"],
-  alternates: {
-    canonical: "https://mentskool.com/book-jee-mock-test-analysis-call",
+  "title": "Book 1:1 JEE Mock Test Post-Mortem & Error Analysis Call",
+  "description": "Stop repeating silly mistakes. Book a 1-on-1 live video mock test analysis with an IITian ranker to audit negative marks, question selection, and test pacing.",
+  "keywords": [
+    "book jee mock test analysis call",
+    "jee test series error analysis 1 on 1",
+    "mock test review session jee",
+    "reduce silly mistakes jee main",
+    "jee test post mortem call"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/book-jee-mock-test-analysis-call"
   },
-  openGraph: {
-    title: "Book 1:1 JEE Mock Test Post-Mortem & Error Analysis Call | Mentskool",
-    description: "Stop repeating silly mistakes. Book a 1-on-1 live video mock test analysis with an IITian ranker to audit negative marks, question selection, and test pacing.",
-    url: "https://mentskool.com/book-jee-mock-test-analysis-call",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 JEE Mock Test Post-Mortem & Error Analysis Call",
+    "description": "Stop repeating silly mistakes. Book a 1-on-1 live video mock test analysis with an IITian ranker to audit negative marks, question selection, and test pacing.",
+    "url": "https://mentskool.com/book-jee-mock-test-analysis-call",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 JEE Mock Test Post-Mortem & Error Analysis Session",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 Mock Test Error Analysis Call with an IITian Ranker for JEE"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "book-jee-mock-test-analysis-call",
   "breadcrumbLabel": "JEE Mock Test Analysis Call",
   "examFocus": "JEE",
-  "metaTitle": "Book 1:1 JEE Mock Test Post-Mortem & Error Analysis Call | Mentskool",
+  "metaTitle": "Book 1:1 JEE Mock Test Post-Mortem & Error Analysis Call",
   "metaDescription": "Stop repeating silly mistakes. Book a 1-on-1 live video mock test analysis with an IITian ranker to audit negative marks, question selection, and test pacing.",
   "keywords": [
     "book jee mock test analysis call",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Paper Overview & Metric Audit",
       "description": "Review overall score, accuracy rate, time spent per subject, and negative marks tally.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Question-by-Question Deep Dive",
       "description": "Screen-share your test PDF and examine the 10 most damaging incorrect answers and time sinks.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Triage & Skipping Strategy Calibration",
       "description": "Teach the exact criteria for skipping questions within 30 seconds to protect pacing.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Action Plan for Next Test",
       "description": "Establish concrete rules and benchmark targets for your next mock exam, plus student Q&A.",
       "deliverables": [
@@ -187,7 +193,7 @@ const config: BookCallPageConfig = {
       "heading": "Question Triage: The Art of Skipping to Win",
       "subheading": "Why Top Rankers Spend 40% of Their Exam Time Rejecting Questions",
       "paragraphs": [
-        "Average aspirants view every question as a personal challenge\u2014spending 6 to 8 minutes wrestling with a tough complex numbers problem because they spent 20 hours studying that chapter. In JEE, however, an easy Modern Physics question carries the exact same 4 marks as a brutal Coordinate Geometry question.",
+        "Average aspirants view every question as a personal challenge—spending 6 to 8 minutes wrestling with a tough complex numbers problem because they spent 20 hours studying that chapter. In JEE, however, an easy Modern Physics question carries the exact same 4 marks as a brutal Coordinate Geometry question.",
         "Your mentor teaches you ruthless question triage. You will learn the 30-second scan rule: read the first two lines, inspect the diagram or equation, and if the path to solution is not immediately clear, flag it and move on immediately. By protecting your time, you ensure you never leave easy questions unattempted."
       ],
       "keyTakeaways": [
@@ -257,7 +263,7 @@ const config: BookCallPageConfig = {
     },
     {
       "question": "How many test papers can we review in 45 minutes?",
-      "answer": "We focus deeply on your single latest test paper\u2014reviewing all incorrect and unattempted questions thoroughly\u2014and briefly cross-reference patterns from 1-2 prior tests."
+      "answer": "We focus deeply on your single latest test paper—reviewing all incorrect and unattempted questions thoroughly—and briefly cross-reference patterns from 1-2 prior tests."
     },
     {
       "question": "Do I need my rough sheets for the call?",
@@ -265,7 +271,7 @@ const config: BookCallPageConfig = {
     },
     {
       "question": "Will this help if my score is currently under 100 marks?",
-      "answer": "Yes, students scoring under 100 usually have massive question-selection issues\u2014attempting the wrong 40 questions and suffering 15 negative marks. Correcting triage alone often adds 30 marks."
+      "answer": "Yes, students scoring under 100 usually have massive question-selection issues—attempting the wrong 40 questions and suffering 15 negative marks. Correcting triage alone often adds 30 marks."
     },
     {
       "question": "Can I book a mock review call after every major test?",
@@ -296,6 +302,20 @@ const config: BookCallPageConfig = {
     {
       "label": "Free Mentorship Strategy Call",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "Download Free JEE Error Log Template (CSV)",
+      "url": "/downloads/jee-error-log-template.csv",
+      "note": "Opens directly in Excel or Google Sheets for 7-day mistake tracking.",
+      "download": true
+    },
+    {
+      "label": "Download Free JEE Mock Test Analysis Sheet (CSV)",
+      "url": "/downloads/jee-mock-test-analysis-template.csv",
+      "note": "Log subject-wise accuracy, silly errors, and weekly fix chapters.",
+      "download": true
     }
   ]
 };

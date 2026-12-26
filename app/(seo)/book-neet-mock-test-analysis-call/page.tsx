@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 NEET Mock Test Analysis & Negative-Marking Audit | Mentskool",
-  description: "Losing 60+ marks to negative marking in NEET mock tests? Book a 1-on-1 video test analysis with an AIIMS doctor to audit error patterns and master exam pacing.",
-  keywords: ["book neet mock test analysis call", "neet negative marking audit 1 on 1", "neet test post mortem session", "reduce negative marks neet", "neet mock paper analysis topper"],
-  alternates: {
-    canonical: "https://mentskool.com/book-neet-mock-test-analysis-call",
+  "title": "Book 1:1 NEET Mock Test Analysis & Negative-Marking Audit",
+  "description": "Losing 60+ marks to negative marking in NEET mock tests? Book a 1-on-1 video test analysis with an AIIMS doctor to audit error patterns and master exam pacing.",
+  "keywords": [
+    "book neet mock test analysis call",
+    "neet negative marking audit 1 on 1",
+    "neet test post mortem session",
+    "reduce negative marks neet",
+    "neet mock paper analysis topper"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/book-neet-mock-test-analysis-call"
   },
-  openGraph: {
-    title: "Book 1:1 NEET Mock Test Analysis & Negative-Marking Audit | Mentskool",
-    description: "Losing 60+ marks to negative marking in NEET mock tests? Book a 1-on-1 video test analysis with an AIIMS doctor to audit error patterns and master exam pacing.",
-    url: "https://mentskool.com/book-neet-mock-test-analysis-call",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 NEET Mock Test Analysis & Negative-Marking Audit",
+    "description": "Losing 60+ marks to negative marking in NEET mock tests? Book a 1-on-1 video test analysis with an AIIMS doctor to audit error patterns and master exam pacing.",
+    "url": "https://mentskool.com/book-neet-mock-test-analysis-call",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 NEET Mock Test Post-Mortem & Error Audit Session",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 NEET Mock Test Analysis & Negative-Marking Audit with AIIMS Doctors"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "book-neet-mock-test-analysis-call",
   "breadcrumbLabel": "NEET Mock Test Analysis Call",
   "examFocus": "NEET",
-  "metaTitle": "Book 1:1 NEET Mock Test Analysis & Negative-Marking Audit | Mentskool",
+  "metaTitle": "Book 1:1 NEET Mock Test Analysis & Negative-Marking Audit",
   "metaDescription": "Losing 60+ marks to negative marking in NEET mock tests? Book a 1-on-1 video test analysis with an AIIMS doctor to audit error patterns and master exam pacing.",
   "keywords": [
     "book neet mock test analysis call",
@@ -44,7 +50,7 @@ const config: BookCallPageConfig = {
   "badgeText": "1-on-1 Test Post-Mortem",
   "h1Prefix": "Book a 1:1 NEET Mock Test Analysis &",
   "h1Highlight": "Negative-Marking Audit with AIIMS Doctors",
-  "heroDescription": "Screen-share your latest Allen, Aakash, or Neetprep test paper with a verified AIIMS MBBS doctor. Audit every negative mark, eliminate careless misreadings, and calibrate your 200-minute time allocation.",
+  "heroDescription": "Screen-share your latest Allen, Aakash, or Neetprep test paper with a verified AIIMS MBBS doctor. Audit every negative mark, eliminate careless misreadings, and calibrate your 180-minute time allocation.",
   "serviceTitle": "1:1 NEET Mock Test Post-Mortem & Error Audit Session",
   "serviceDescription": "45-minute live screen-share test paper review with AIIMS and GMC medical students focusing on negative mark elimination, NCERT line verification, and pacing calibration.",
   "quickStats": [
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Macro Score & Time Distribution Audit",
       "description": "Review your score breakdown across Botany, Zoology, Chemistry, and Physics, along with negative mark tallies.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Biology & Organic Negative Mark Autopsy",
       "description": "Review the specific NCERT lines behind every missed Biology and Organic Chemistry question.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Physics Numerical Selection Review",
       "description": "Analyze which Physics problems you should have attempted versus which lengthy traps you should have skipped.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Customized Next-Test Protocol",
       "description": "Co-author strict rules for your next test series paper and answer student and parent questions.",
       "deliverables": [
@@ -165,7 +171,7 @@ const config: BookCallPageConfig = {
       "heading": "The Psychology of Intuitive Guessing in NEET Biology",
       "subheading": "How False Familiarity Costs You 30 Marks on Every Test",
       "paragraphs": [
-        "Because medical students read NCERT multiple times, every option in a Biology question feels vaguely familiar. Under the pressure of a ticking clock, students frequently succumb to 'recognition bias'\u2014selecting an option simply because the words sound like something they saw in the textbook, even though the context is completely wrong.",
+        "Because medical students read NCERT multiple times, every option in a Biology question feels vaguely familiar. Under the pressure of a ticking clock, students frequently succumb to 'recognition bias'—selecting an option simply because the words sound like something they saw in the textbook, even though the context is completely wrong.",
         "In your 1:1 analysis session, an AIIMS doctor demonstrates how to neutralize recognition bias. You will learn to force your brain to identify the precise biological mechanism or anatomical rule before looking at options. By eliminating 'gut feeling' answers, your Biology accuracy jumps from 80% to 96%."
       ],
       "keyTakeaways": [
@@ -184,11 +190,11 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "heading": "Managing the 200-Minute Pacing Clock: Section Timers",
+      "heading": "Managing the 180-Minute Pacing Clock: Section Timers",
       "subheading": "How to Allocate Your Time to Avoid Physics Numerical Panic",
       "paragraphs": [
         "A common tragedy in NEET mock tests is the student who takes 85 minutes on Biology, 55 minutes on Chemistry, and reaches Physics with only 35 minutes remaining. Faced with 45 numerical problems and barely 45 seconds per question, panic takes over, resulting in skipped questions and rushed calculation errors.",
-        "Your mentor audits your section transition timestamps. You will learn to enforce hard time barriers: Biology must be completed and bubbled within 45 minutes; Chemistry within 45 minutes; leaving a full 75 minutes for Physics numericals and 35 minutes for Section B choice selection and final verification."
+        "Your mentor audits your section transition timestamps. You will learn to enforce hard time barriers: Biology must be completed and bubbled within 45 minutes; Chemistry within 45 minutes; leaving a full 75 minutes for Physics numericals and 15 minutes for Pass-2 review and final OMR verification."
       ],
       "keyTakeaways": [
         {
@@ -296,6 +302,20 @@ const config: BookCallPageConfig = {
     {
       "label": "Claim Free Mentorship Strategy Session",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "Download Free NEET Error Log Template (CSV)",
+      "url": "/downloads/neet-error-log-template.csv",
+      "note": "Track NCERT lines, statement traps, and OMR slips.",
+      "download": true
+    },
+    {
+      "label": "Download Free NEET Mock Test Tracker (CSV)",
+      "url": "/downloads/neet-mock-test-tracker-template.csv",
+      "note": "Track Bio/Chem/Physics scores, time budget, and OMR mistakes.",
+      "download": true
     }
   ]
 };

@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "IIT Delhi Computer Science Rankers' Strategy Guide for JEE Advanced | Mentskool",
-  description: "The definitive JEE Advanced preparation blueprint from IIT Delhi CSE rankers: subject prioritization, multi-concept problem attack, and paper-solving choreography.",
-  keywords: ["iit delhi cs rankers strategy guide", "jee advanced preparation strategy iit delhi", "air under 100 jee advanced strategy", "how to get into iit delhi computer science", "iit delhi cse cutoff and rank guide", "advanced physics problem solving methodology"],
-  alternates: {
-    canonical: "https://mentskool.com/iit-delhi-cs-rankers-strategy-guide",
+  "title": "IIT Delhi Computer Science Rankers' Strategy Guide for JEE",
+  "description": "The definitive JEE Advanced preparation blueprint from IIT Delhi CSE rankers: subject prioritization, multi-concept problem attack, and paper-solving choreography.",
+  "keywords": [
+    "iit delhi cs rankers strategy guide",
+    "jee advanced preparation strategy iit delhi",
+    "air under 100 jee advanced strategy",
+    "how to get into iit delhi computer science",
+    "iit delhi cse cutoff and rank guide",
+    "advanced physics problem solving methodology"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/iit-delhi-cs-rankers-strategy-guide"
   },
-  openGraph: {
-    title: "IIT Delhi Computer Science Rankers' Strategy Guide for JEE Advanced | Mentskool",
-    description: "The definitive JEE Advanced preparation blueprint from IIT Delhi CSE rankers: subject prioritization, multi-concept problem attack, and paper-solving choreography.",
-    url: "https://mentskool.com/iit-delhi-cs-rankers-strategy-guide",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "IIT Delhi Computer Science Rankers' Strategy Guide for JEE",
+    "description": "The definitive JEE Advanced preparation blueprint from IIT Delhi CSE rankers: subject prioritization, multi-concept problem attack, and paper-solving choreography.",
+    "url": "https://mentskool.com/iit-delhi-cs-rankers-strategy-guide",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Cracking JEE Advanced AIR < 100",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "IIT Delhi CS Strategy: Cracking JEE Advanced AIR < 100"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "iit-delhi-cs-rankers-strategy-guide",
   "breadcrumbLabel": "IIT Delhi CS Ranker Strategy",
   "examFocus": "JEE",
-  "metaTitle": "IIT Delhi Computer Science Rankers' Strategy Guide for JEE Advanced | Mentskool",
+  "metaTitle": "IIT Delhi Computer Science Rankers' Strategy Guide for JEE",
   "metaDescription": "The definitive JEE Advanced preparation blueprint from IIT Delhi CSE rankers: subject prioritization, multi-concept problem attack, and paper-solving choreography.",
   "keywords": [
     "iit delhi cs rankers strategy guide",

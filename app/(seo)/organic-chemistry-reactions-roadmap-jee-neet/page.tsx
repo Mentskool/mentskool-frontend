@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC2Extensions } from "@/lib/seo/extensions/batchC2";
 
 export const metadata: Metadata = {
-  title: "Complete Organic Chemistry Reaction Roadmap for JEE & NEET: Inter-Conversions & Cheat Sheets",
+  title: "Complete Organic Chemistry Reaction Roadmap for JEE & NEET",
   description:
     "Master the complete Organic Chemistry reaction roadmap for JEE and NEET. Conversions from alkanes to acids, benzene to diazonium salts, reagent selector cheat sheets (PCC, LiAlH4, DIBAL-H), and functional group distinguishing tests.",
-  keywords: [
-    "organic chemistry reaction roadmap",
-    "organic conversions jee neet",
-    "named reactions cheat sheet",
-    "diazonium salt reactions roadmap",
-    "reagent cheat sheet organic chemistry",
-    "distinguishing tests organic chemistry iodoform tollens",
-    "how to master organic chemistry conversions",
-  ],
+  keywords: ["organic chemistry reaction roadmap", "organic conversions jee neet", "named reactions cheat sheet", "diazonium salt reactions roadmap", "reagent cheat sheet organic chemistry", "distinguishing tests organic chemistry iodoform tollens", "how to master organic chemistry conversions"],
   alternates: {
     canonical: "https://mentskool.com/organic-chemistry-reactions-roadmap-jee-neet",
   },

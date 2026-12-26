@@ -70,11 +70,11 @@ export function MentorProgramGuideTemplate({
     "@graph": [
       {
         "@type": "EducationalOrganization",
-        name: "Mentskool Technologies",
+        name: "Mentskool",
         url: "https://mentskool.com",
         logo: "https://mentskool.com/logo.png",
         description:
-          "India's premier paid 1-on-1 JEE & NEET mentorship platform connecting IITians, NITians, and AIIMS/Govt MBBS doctors with serious aspirants.",
+          "Structured mentor-student accountability platform connecting JEE and NEET aspirants with verified IIT and AIIMS rankers.",
       },
       {
         "@type": "Article",
@@ -93,12 +93,7 @@ export function MentorProgramGuideTemplate({
           url: "https://mentskool.com",
         },
         publisher: {
-          "@type": "EducationalOrganization",
-          name: "Mentskool Technologies",
-          logo: {
-            "@type": "ImageObject",
-            url: "https://mentskool.com/logo.png",
-          },
+          "@id": "https://mentskool.com/#organization",
         },
       },
       {
@@ -158,6 +153,7 @@ export function MentorProgramGuideTemplate({
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link
                 href="/signup?role=MENTOR"
+                rel="nofollow"
                 className="px-8 py-3.5 rounded-xl text-base font-bold flex items-center gap-2.5 bg-gradient-to-r from-emerald-600 via-teal-600 to-sky-600 hover:from-emerald-500 hover:to-sky-500 text-white shadow-elevated hover:-translate-y-0.5 transition-all group"
               >
                 <span>Apply as a Verified Mentor</span>

@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET 2027 Human Physiology NCERT Deep Dive (50+ Marks) | Mentskool",
-  description: "Master every line, diagram, and table in NCERT Human Physiology for NEET 2027. Step-by-step active recall guide covering circulation, excretion, and neural systems.",
-  keywords: ["neet 2027 human physiology ncert deep dive", "human physiology line by line neet", "countercurrent mechanism neet questions", "cardiac cycle ecg questions neet", "how to score full marks in human physiology", "ncert biology class 11 physiology notes"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-2027-human-physiology-ncert-deep-dive",
+  "title": "NEET 2027 Human Physiology NCERT Deep Dive (50+ Marks)",
+  "description": "Master active NCERT Human Physiology for NEET 2027: partial pressures, cardiac cycle timings, nephron countercurrent multiplier, and neural impulses.",
+  "keywords": [
+    "neet 2027 human physiology ncert deep dive",
+    "human physiology line by line neet",
+    "countercurrent mechanism neet questions",
+    "cardiac cycle ecg questions neet",
+    "how to score full marks in human physiology",
+    "ncert biology class 11 physiology notes"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-2027-human-physiology-ncert-deep-dive"
   },
-  openGraph: {
-    title: "NEET 2027 Human Physiology NCERT Deep Dive (50+ Marks) | Mentskool",
-    description: "Master every line, diagram, and table in NCERT Human Physiology for NEET 2027. Step-by-step active recall guide covering circulation, excretion, and neural systems.",
-    url: "https://mentskool.com/neet-2027-human-physiology-ncert-deep-dive",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET 2027 Human Physiology NCERT Deep Dive (50+ Marks)",
+    "description": "Master active NCERT Human Physiology for NEET 2027: partial pressures, cardiac cycle timings, nephron countercurrent multiplier, and neural impulses.",
+    "url": "https://mentskool.com/neet-2027-human-physiology-ncert-deep-dive",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Line-by-Line Clinical Recall for 50+ Marks",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Human Physiology NCERT Deep Dive for NEET 2027: Line-by-Line Clinical Recall for 50+ Marks"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-2027-human-physiology-ncert-deep-dive",
   "breadcrumbLabel": "Human Physiology NCERT Deep Dive",
   "examFocus": "NEET",
-  "metaTitle": "NEET 2027 Human Physiology NCERT Deep Dive (50+ Marks) | Mentskool",
-  "metaDescription": "Master every line, diagram, and table in NCERT Human Physiology for NEET 2027. Step-by-step active recall guide covering circulation, excretion, and neural systems.",
+  "metaTitle": "NEET 2027 Human Physiology NCERT Deep Dive (50+ Marks)",
+  "metaDescription": "Master active NCERT Human Physiology for NEET 2027: partial pressures, cardiac cycle timings, nephron countercurrent multiplier, and neural impulses.",
   "keywords": [
     "neet 2027 human physiology ncert deep dive",
     "human physiology line by line neet",
@@ -50,242 +57,113 @@ const config: BookCallPageConfig = {
   "serviceDescription": "Review renal physiology, ECG wave segments, and hormone pathways live with an MBBS medical student who scored 360 in NEET Biology.",
   "quickStats": [
     {
-      "label": "Total Marks",
-      "value": "48 - 56 Marks",
-      "hint": "12 to 14 direct questions"
+      "label": "Expected NEET Share",
+      "value": "11–13 Qs",
+      "hint": "44–52 marks from 6 active chapters"
     },
     {
-      "label": "High-Yield Systems",
-      "value": "Neural, Renal, Cardiac",
-      "hint": "Maximum question concentration"
+      "label": "Deleted Chapter Note",
+      "value": "Digestion Out",
+      "hint": "Verify syllabus on neet.nta.nic.in"
     },
     {
-      "label": "Diagram Count",
-      "value": "24 Critical Figures",
-      "hint": "ECG, nephron, reflex arc"
+      "label": "Peak Trap Zone",
+      "value": "Numbers & Loops",
+      "hint": "mmHg, mOsmol/L, ECG, sarcomere"
     },
     {
-      "label": "Retention Benchmark",
-      "value": "100% Accuracy",
-      "hint": "Zero mistakes in matching sets"
+      "label": "Biology Allocation",
+      "value": "90 Qs / 360",
+      "hint": "Half of total NEET 2027 score"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Human Physiology NCERT Deep Dive",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with human physiology ncert deep dive are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that systematic physiological feedback loops, countercurrent multiplier mechanics, hormonal cascades, and ecg segment interpretation requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Turning Dense Human Physiology Paragraphs Into Exact Clinical Recall",
+  "overviewIntro": "Human Physiology rewards crisp quantitative recall rather than vague storytelling. First, note the syllabus update: Digestion and Absorption is removed from the rationalised Class 11 NCERT textbook and current NTA NEET syllabus, so focus your clinical recall strictly across the six active chapters—Breathing, Circulation, Excretion, Locomotion, Neural Control, and Chemical Coordination. Every single pressure value, ion pump direction, and muscle band width in NCERT is a direct statement-based or match-the-column question waiting to happen.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Class 11 NCERT Biology Unit 5 stem from concept failure or calculation slips."
+      "title": "Gas Exchange Partial Pressures",
+      "detail": "Memorise pO₂ (159 → 104 → 95 → 40 mmHg) and pCO₂ (0.3 → 40 → 45 mmHg) gradients plus the exact Bohr curve right-shift triggers."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is mixing up hormones (adh vs aldosterone vs anf) during high-pressure negative-marking test conditions. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Cardiac Cycle & ECG Timing",
+      "detail": "0.8 s total cycle, 70 mL stroke volume, ~5 L/min cardiac output, lub (AV closure) vs dub (semilunar closure), and P-QRS-T meanings."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Nephron Countercurrent Numbers",
+      "detail": "GFR 125 mL/min (180 L/day), osmolarity climb 300 → 1200 mOsmol/L in inner medulla, and ascending vs descending loop permeabilities."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Sarcomere & Impulse Mechanics",
+      "detail": "During contraction, H-zone and I-band shorten while A-band length stays unchanged; depolarisation opens voltage-gated Na⁺ channels."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Class 11 NCERT Biology Unit 5 and Highlighter for hormone triggers.",
-      "deliverables": [
-        "Itemized diagnostic audit of Human Physiology NCERT Deep Dive",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Systematic physiological feedback loops, countercurrent multiplier mechanics, hormonal cascades, and ECG segment interpretation.",
-      "deliverables": [
-        "Mastery of core concepts in Class 11 NCERT Biology Unit 5 and Highlighter for hormone triggers",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Human Physiology NCERT Deep Dive",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Class 11 NCERT Biology Unit 5 and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Human Physiology NCERT Deep Dive: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Breathing, Circulation & Excretion: The Exact Numbers Table in Prose",
+      "subheading": "Zero-ambiguity quantitative facts tested verbatim in statement questions",
       "paragraphs": [
-        "When students and parents confront challenges around human physiology ncert deep dive, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by mixing up hormones (adh vs aldosterone vs anf) during high-pressure negative-marking test conditions.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Class 11 NCERT Biology Unit 5, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "In Breathing and Exchange of Gases, anchor the partial-pressure ladder: atmospheric air holds pO₂ 159 / pCO₂ 0.3 mmHg; alveoli hold 104 / 40; oxygenated systemic blood holds 95 / 40; deoxygenated venous blood and tissues hold 40 / 45 mmHg. About 97% of O₂ travels as oxyhaemoglobin and 3% dissolved in plasma, while CO₂ travels ~70% as bicarbonate (via carbonic anhydrase), 20–25% as carbaminohaemoglobin, and 7% dissolved. Remember the CADET mnemonic for shifting the sigmoid oxygen dissociation curve to the RIGHT (unloading O₂ in metabolically active tissues): high CO₂, high Acid (H⁺ / low pH), high 2,3-DPG (in physiology generally), Exercise, and high Temperature—NCERT specifically highlights high pCO₂, high H⁺, and higher temperature.",
+        "In Body Fluids and Circulation, joint diastole fills roughly 70% of ventricular volume passively before atrial systole tops up the final 30%—a favorite NTA assertion-reason trap! The first heart sound 'lub' marks AV valve (tricuspid/bicuspid) closure at ventricular systole onset; 'dub' marks semilunar valve closure at ventricular diastole onset. In ECG, P wave = atrial depolarisation, QRS = ventricular depolarisation (contracting starts right after Q), and T wave = ventricular repolarisation (end marks end of systole). In Excretory Products, filtration pressure clears 1100–1200 mL of blood/min (one-fifth of cardiac output), generating 125 mL/min GFR (~180 L/day, of which 99% is reabsorbed). Descending Henle's limb is permeable to water only (filtrate concentrates downward); ascending limb is impermeable to water but transports electrolytes actively/passively (filtrate dilutes upward). Vasa recta + Henle's loop maintain the 300 mOsmol/L cortex to 1200 mOsmol/L inner medulla gradient."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "70% passive filling fact",
+          "detail": "Do NOT claim atrial systole pumps all blood into ventricles—NCERT specifies atrial systole increases flow by ~30%."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve human physiology ncert deep dive until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Erythroblastosis condition",
+          "detail": "Occurs only with Rh⁻ mother carrying an Rh⁺ foetus—risk rises sharply in the SECOND pregnancy unless anti-Rh antibodies are injected after delivery."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Urea role in medulla",
+          "detail": "Small amounts of urea enter the thin ascending limb and exit collecting duct into interstitium to sustain the 1200 mOsmol/L gradient."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Locomotion, Neural Control & Active Recall Interrogation Drills",
+      "subheading": "Converting muscular and synaptic diagrams into error-free responses",
       "paragraphs": [
-        "Achieving a decisive turnaround in human physiology ncert deep dive requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of systematic physiological feedback loops, countercurrent multiplier mechanics, hormonal cascades, and ecg segment interpretation into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Highlighter for hormone triggers, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "In Locomotion and Movement, draw one sarcomere spanning Z-line to Z-line and label every band change during sliding filament contraction: actin filaments slide inward over myosin, so the I-band (actin only) shortens, the H-zone (myosin only, no overlap) narrows or disappears, and Z-lines pull closer—yet the A-band (full myosin length) NEVER changes! Release of Ca²⁺ from sarcoplasmic reticulum binds troponin-C, exposing active myosin-binding sites on actin. ATP hydrolysis energises the myosin head for cross-bridge attachment, whereas binding of a NEW ATP molecule detaches myosin to reset the cycle (absence of ATP causes rigor mortis). Remember vertebral counts (C7 T12 L5 S1 [5 fused] Co1 [4 fused]) and rib pairs (1–7 true, 8–10 vertebrochondral false, 11–12 floating).",
+        "In Neural Control and Coordination, resting membrane potential stays near −70 mV because axonal membranes are more permeable to K⁺ than Na⁺ and Na⁺/K⁺-ATPase pumps 3 Na⁺ OUT for every 2 K⁺ IN. Threshold stimulus opens Na⁺ voltage gates causing rapid depolarisation (+30 to +45 mV), followed immediately by K⁺ efflux causing repolarisation. Distinguish clearly between the limbic system (amygdala/hippocampus regulating emotions, memory, motivation) and hypothalamus (thermoregulation, hunger/thirst, pituitary control), while medulla regulates respiration, cardiovascular reflexes, and gastric secretions. Note: check the current NCERT appendix for any ear/eye sub-section exclusions verified against neet.nta.nic.in before drilling obsolete diagrams."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "ATP binds vs hydrolyses",
+          "detail": "New ATP binding breaks the cross-bridge; ATP hydrolysis cocks the myosin head back—a classic swapped-statement trap."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "3 Na⁺ out / 2 K⁺ in",
+          "detail": "Remember 'NOKIA'—Sodium Out, Potassium In, Always—to keep resting-potential active transport direction instantaneous."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
-        }
-      ]
-    },
-    {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
-      "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in human physiology ncert deep dive, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Class 11 NCERT Biology Unit 5,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
-        },
-        {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Diagram blind-labeling",
+          "detail": "Print blank nephron, sarcomere, and cardiac-cycle diagrams and label every ion arrow and pressure number from memory once a fortnight."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding human physiology ncert deep dive for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Human Physiology NCERT Deep Dive?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is Digestion and Absorption still tested in NEET 2027 Human Physiology?",
+      "answer": "No—it was dropped during NCERT rationalisation and excluded from the current NTA NEET UG syllabus. Confirm any final annual notice directly on neet.nta.nic.in, and put that saved time into Neural Control and Excretion."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Which single Human Physiology chapter causes the most assertion-reason mistakes?",
+      "answer": "Excretory Products and Neural Control lead error logs because NTA subtly swaps 'permeable to water' vs 'impermeable to water' across Henle's limbs, or 'influx of K⁺' vs 'efflux of K⁺' during repolarisation."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How do I memorize cardiac volumes without confusing Tidal Volume and Vital Capacity?",
+      "answer": "Keep Lung Volumes grouped separately: TV 500 mL, IRV 2500–3000 mL, ERV 1000–1100 mL, RV 1100–1200 mL; Vital Capacity = ERV + TV + IRV (~3.5–4.6 L) whereas Total Lung Capacity adds RV (~5.1–5.8 L). Keep Cardiac Output (~5000 mL/min = 70 mL × 72 bpm) on its own card."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Should I memorize clinical disorders outside NCERT like extra ECG blocks?",
+      "answer": "No. Stick strictly to NCERT disorders: asthma, emphysema, occupational respiratory disorders, angina, CAD, heart failure, uremia, renal calculi, glomerulonephritis, myasthenia gravis, muscular dystrophy, tetany, arthritis, osteoporosis, and gout."
     }
   ],
   "relatedLinks": [
@@ -304,6 +182,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

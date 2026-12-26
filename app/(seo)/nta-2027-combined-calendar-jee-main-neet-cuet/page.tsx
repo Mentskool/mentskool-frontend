@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NTA 2027 Combined Examination Calendar: JEE Main, NEET UG & CUET Official Dates, Form Cycles & Results | Mentskool",
-  description: "The definitive master calendar of all national entrance examinations conducted by NTA in 2027. Avoid overlapping clashes between board practicals, JEE Main",
-  keywords: ["nta 2027 combined exam calendar jee neet", "nta 2027 combined exam calendar jee neet 2027", "nta 2027 combined calendar jee main neet cuet", "1 on 1 both mentorship call", "best both guidance platform", "both topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/nta-2027-combined-calendar-jee-main-neet-cuet",
-  },
-  openGraph: {
-    title: "NTA 2027 Combined Examination Calendar: JEE Main, NEET UG & CUET Official Dates, Form Cycles & Results | Mentskool",
-    description: "The definitive master calendar of all national entrance examinations conducted by NTA in 2027. Avoid overlapping clashes between board practicals, JEE Main",
-    url: "https://mentskool.com/nta-2027-combined-calendar-jee-main-neet-cuet",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NTA 2027 Combined Exam Calendar",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "nta-2027-combined-calendar-jee-main-neet-cuet",
-  "breadcrumbLabel": "NTA 2027 Combined Exam Calendar",
-  "examFocus": "BOTH",
-  "metaTitle": "NTA 2027 Combined Examination Calendar: JEE Main, NEET UG & CUET Official Dates, Form Cycles & Results | Mentskool",
-  "metaDescription": "The definitive master calendar of all national entrance examinations conducted by NTA in 2027. Avoid overlapping clashes between board practicals, JEE Main",
+  "title": "NTA 2027 Combined Examination Calendar",
+  "description": "Combined 2027 NTA calendar for JEE Main (Jan 20–28 & Apr 2–7), tentative NEET UG (May 2, 2027), and CUET UG cycles—align prep around board practicals.",
   "keywords": [
     "nta 2027 combined exam calendar jee neet",
     "nta 2027 combined exam calendar jee neet 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best both guidance platform",
     "both topper study strategy"
   ],
-  "badgeText": "National Entrance Schedule \u2022 Master Calendar",
+  "alternates": {
+    "canonical": "https://mentskool.com/nta-2027-combined-calendar-jee-main-neet-cuet"
+  },
+  "openGraph": {
+    "title": "NTA 2027 Combined Examination Calendar",
+    "description": "Combined 2027 NTA calendar for JEE Main (Jan 20–28 & Apr 2–7), tentative NEET UG (May 2, 2027), and CUET UG cycles—align prep around board practicals.",
+    "url": "https://mentskool.com/nta-2027-combined-calendar-jee-main-neet-cuet",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NTA 2027 Combined Examination Calendar: JEE Main, NEET UG & CUET Official Dates, Form Cycles & Results"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "nta-2027-combined-calendar-jee-main-neet-cuet",
+  "breadcrumbLabel": "NTA 2027 Combined Exam Calendar",
+  "examFocus": "BOTH",
+  "metaTitle": "NTA 2027 Combined Examination Calendar",
+  "metaDescription": "Combined 2027 NTA calendar for JEE Main (Jan 20–28 & Apr 2–7), tentative NEET UG (May 2, 2027), and CUET UG cycles—align prep around board practicals.",
+  "keywords": [
+    "nta 2027 combined exam calendar jee neet",
+    "nta 2027 combined exam calendar jee neet 2027",
+    "nta 2027 combined calendar jee main neet cuet",
+    "1 on 1 both mentorship call",
+    "best both guidance platform",
+    "both topper study strategy"
+  ],
+  "badgeText": "National Entrance Schedule • Master Calendar",
   "h1Prefix": "NTA 2027 Combined Examination Calendar:",
   "h1Highlight": "JEE Main, NEET UG & CUET Official Dates, Form Cycles & Results",
   "heroDescription": "The definitive master calendar of all national entrance examinations conducted by NTA in 2027. Avoid overlapping clashes between board practicals, JEE Mains Session 1, and NEET UG.",
   "serviceTitle": "1:1 Multi-Exam 2027 Preparation Timeline & Strategy Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified Verified IIT & AIIMS Rankers mentor.",
+  "serviceDescription": "The definitive master calendar of all national entrance examinations conducted by NTA in 2027. Avoid overlapping clashes between board practicals, JEE Mains Session 1, and NEET UG.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "Top 1% Percentile / GMC Seat",
-      "hint": "Top college admission bar"
+      "label": "JEE Main Sess 1",
+      "value": "Jan 20–28, 2027",
+      "hint": "75 compulsory Qs, 300 marks"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "JEE Main Sess 2",
+      "value": "Apr 2–7, 2027",
+      "hint": "Post-board second attempt"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "Verified IIT & AIIMS Rankers",
-      "hint": "Verified top 0.1% rankers"
+      "label": "NEET UG 2027",
+      "value": "~May 2, 2027",
+      "hint": "Tentative; 180 compulsory Qs"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Official Tracker",
+      "value": "nta.ac.in",
+      "hint": "Verify every notice live"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NTA 2027 Combined Exam Calendar",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting nta 2027 combined exam calendar are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering nta 2027 combined exam calendar requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Mapping Every Major 2027 Entrance Window Against Class 12 Boards",
+  "overviewIntro": "Between January and June 2027, Class 12 students and droppers navigate overlapping registration portals, board practicals, subjective written boards, JEE Main sessions, NEET UG, and CUET UG. Plotting the full five-month timeline on one sheet prevents missed forms and disastrous study clashes.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated Verified IIT & AIIMS Rankers mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NTA 2027 Combined Exam Calendar."
+      "title": "Lock JEE Main Dates First",
+      "detail": "Session 1 runs Jan 20–28, 2027 and Session 2 runs Apr 2–7, 2027—both using 75 compulsory Qs (20 MCQ + 5 numerical per subject) in 180 min."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NTA 2027 Combined Exam Calendar is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Prepare for Tentative NEET Timing",
+      "detail": "NEET UG 2027 falls tentatively around May 2, 2027 under 180 compulsory MCQs (180 min, 720 marks, +4/−1)—no optional Section B."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Expect CUET UG After Early May",
+      "detail": "CUET UG historically runs across mid-May into June; check nta.ac.in carefully so domain selections stay open as a smart backup."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Keep Documents Ready Early",
+      "detail": "Updated Aadhaar/ID match, category certificates (OBC-NCL/EWS formats), and clean passport photos prevent last-hour form panic."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NTA 2027 Combined Exam Calendar.",
-      "deliverables": [
-        "Itemized diagnostic report for NTA 2027 Combined Exam Calendar",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NTA 2027 Combined Exam Calendar without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE & NEET National Entrances.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified Verified IIT & AIIMS Rankers mentor."
-    },
-    {
-      "aspect": "Approach to NTA Notification",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NTA 2027 Combined Exam Calendar."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NTA 2027 Combined Exam Calendar: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Month-by-Month Sprint Calendar: January Through June 2027",
+      "subheading": "Preventing clashes across boards, medical, engineering & backups",
       "paragraphs": [
-        "When students and parents face challenges surrounding nta 2027 combined exam calendar, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE & NEET National Entrances, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of time-management traps, syllabus backlogs, and mock score plateaus."
+        "January 2027 brings school practical exams alongside JEE Main Session 1 (Jan 20–28, 2027). Engineering aspirants treat Session 1 as their high-ROI primary push—because February and March immediately shift attention toward CBSE/state board theory papers. Meanwhile, NEET aspirants stay focused on finishing Class 12 NCERT Biology/Chemistry plus Physics mock pacing without letting board practical files hijack two full weeks.",
+        "April 2027 opens intensely: JEE Main Session 2 takes place Apr 2–7, 2027, immediately giving engineering students ~6 weeks toward JEE Advanced (typically late May) and giving PCB/PCMB students their final four-week runway toward tentative NEET UG 2027 (~May 2, 2027). May–June wrap up NEET provisional keys/results, CUET UG test slots, and counseling prep on mcc.nic.in and JoSAA."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Never Miss Form Deadlines",
+          "detail": "Check jeemain.nta.nic.in, neet.nta.nic.in, and nta.ac.in weekly every Sunday—server traffic spikes badly on closing nights."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix nta 2027 combined exam calendar until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Track Category Paperwork Early",
+          "detail": "Renew EWS and OBC-NCL financial-year certificates inside official NTA validity windows well before counseling begins."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE & NEET National Entrances",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Smart Strategy for PCMB & Multi-Exam Backup Aspirants",
+      "subheading": "Avoiding burnout when sitting JEE, NEET & CUET together",
       "paragraphs": [
-        "Achieving a decisive breakthrough in nta 2027 combined exam calendar requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in PCM & PCB Core Disciplines, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "Many PCB students wisely keep CUET UG (Biology, Chemistry, Physics, English/General Test) open as a parallel backup for B.Sc. Honors, Biotechnology, Pharmacy, or Central Universities—without adding heavy extra syllabus, since CUET mirrors Class 12 NCERT directly! Just avoid studying obscure JEE Advanced Maths if your goal stays pure MBBS.",
+        "PCMB students writing both JEE Main and NEET must draw hard calendar boundaries: focus heavily on Physics and Chemistry overlap through January, sit Session 1 calmly, prioritize boards in Feb–March, and choose ONE primary target during April instead of splitting fragile energy fifty-fifty across conflicting mock formats (computer-based 75-Q vs pen-paper 180-Q OMR)."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Reuse Core NCERT Overlap",
+          "detail": "Active Physics and Chemistry chapters serve JEE Main, NEET, and CUET simultaneously—skip deleted chapters across all three."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Protect One Recovery Day",
+          "detail": "Schedule at least 48 quiet rest hours after each major national exam before pivoting sharply toward the next."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Official Bulletin Verification Checklist for 2027",
+      "subheading": "Staying protected against viral rumors and rescheduled circulars",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to nta 2027 combined exam calendar, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Social media circulates fabricated NTA press releases almost monthly between December and April. Always cross-verify three details directly on official portals: exact registration close timestamp, admit card city-intimation slip release, and any updated syllabus or tie-break clause (nmc.org.in for NEET syllabus rules; jeemain.nta.nic.in for JEE Main).",
+        "Save PDFs of every submitted confirmation page, fee receipt, and admit card inside a single cloud folder labeled 'Exams 2027'—counseling authorities routinely ask for original exam admit cards and scorecards months later during summer seat allotment."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Check Exam Format Print",
+          "detail": "Confirm NEET stays 180 compulsory MCQs (180m) and JEE Main stays 75 compulsory Qs (20 MCQ + 5 numerical/subject) inside official PDFs."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Ignore Unverified Date Changes",
+          "detail": "Only signed public notices hosted directly on nta.ac.in, jeemain.nta.nic.in, or neet.nta.nic.in carry official force."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered JEE & NEET National Entrances and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NTA 2027 Combined Exam Calendar."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NTA 2027 Combined Exam Calendar?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NTA 2027 Combined Exam Calendar, and builds a personalized daily timetable."
+      "question": "When are JEE Main 2027 Session 1 and Session 2 scheduled?",
+      "answer": "JEE Main 2027 Session 1 runs Jan 20–28, 2027 and Session 2 runs Apr 2–7, 2027, following 75 compulsory questions (20 MCQ + 5 compulsory numericals per subject) in 180 minutes. Verify shift slips on jeemain.nta.nic.in."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "Is May 2, 2027 officially finalized for NEET UG 2027?",
+      "answer": "May 2, 2027 is the tentative expected Sunday window based on historical early-May scheduling. Treat it as your planning anchor while checking neet.nta.nic.in and nta.ac.in for the confirmed official bulletin."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including Verified IIT & AIIMS Rankers. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Can a pure PCB student appear for JEE Main Session 1 for Physics and Chemistry practice?",
+      "answer": "Yes—many PCB students register purely to test exam-hall temperament on CBT Physics and Chemistry, though without Maths your aggregate percentile will not target engineering admissions. Ensure it does not interrupt NCERT Biology mocks."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Do JEE Main, NEET, and CUET all follow the same rationalized syllabus cuts?",
+      "answer": "Mostly aligned—chapters like States of Matter, Surface Chemistry, Polymers, Everyday Life, Metallurgy, Hydrogen, s-Block, Environmental Chemistry, and Communication Systems were trimmed broadly, though minor topic specifics differ. Always download each exam's exact 2027 syllabus PDF."
     }
   ],
   "relatedLinks": [
@@ -289,7 +182,7 @@ const config: BookCallPageConfig = {
       "href": "/tools/jee-neet-backlog-clearance-calculator"
     },
     {
-      "label": "Free Strategy Call (\u20b90)",
+      "label": "Free Strategy Call (₹0)",
       "href": "/free-mentorship-session"
     },
     {
@@ -301,8 +194,30 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
+    },
+    {
+      "label": "NTA NEET-UG Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://neet.nta.nic.in/",
+      "note": "Official NTA site for NEET-UG information bulletins, applications, and results."
+    },
+    {
+      "label": "National Medical Commission (NMC) Official Website",
+      "url": "https://www.nmc.org.in/",
+      "note": "Official NEET-UG syllabus notifications and medical education regulations."
     }
   ]
 };

@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Physics 120+ Marks in 30 Days Blueprint: The High-Yield Formula & Concept Triage | Mentskool",
-  description: "Struggling with Physics numerical anxiety? You don't need to solve complex HC Verma problems to score 120+ in NEET. Master the 14 formula-driven chapters t",
-  keywords: ["neet physics 120 plus marks in 30 days", "120+ in neet physics in 30 days", "neet main exam strategy", "neet 2027 preparation guide", "neet 1 on 1 mentorship call", "neet topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-physics-120-plus-marks-in-30-days",
+  "title": "NEET Physics 120+ Marks in 30 Days Blueprint",
+  "description": "Struggling with Physics numerical anxiety? You don't need to solve complex HC Verma problems to score 120+ in NEET.",
+  "keywords": [
+    "neet physics 120 plus marks in 30 days",
+    "120+ in neet physics in 30 days",
+    "neet main exam strategy",
+    "neet 2027 preparation guide",
+    "neet 1 on 1 mentorship call",
+    "neet topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-physics-120-plus-marks-in-30-days"
   },
-  openGraph: {
-    title: "NEET Physics 120+ Marks in 30 Days Blueprint: The High-Yield Formula & Concept Triage | Mentskool",
-    description: "Struggling with Physics numerical anxiety? You don't need to solve complex HC Verma problems to score 120+ in NEET. Master the 14 formula-driven chapters t",
-    url: "https://mentskool.com/neet-physics-120-plus-marks-in-30-days",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Physics 120+ Marks in 30 Days Blueprint",
+    "description": "Struggling with Physics numerical anxiety? You don't need to solve complex HC Verma problems to score 120+ in NEET.",
+    "url": "https://mentskool.com/neet-physics-120-plus-marks-in-30-days",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The High-Yield Formula & Concept Triage",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Physics 120+ Marks in 30 Days Blueprint: The High-Yield Formula & Concept Triage"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-physics-120-plus-marks-in-30-days",
   "breadcrumbLabel": "120+ in NEET Physics in 30 Days",
   "examFocus": "NEET",
-  "metaTitle": "NEET Physics 120+ Marks in 30 Days Blueprint: The High-Yield Formula & Concept Triage | Mentskool",
-  "metaDescription": "Struggling with Physics numerical anxiety? You don't need to solve complex HC Verma problems to score 120+ in NEET. Master the 14 formula-driven chapters t",
+  "metaTitle": "NEET Physics 120+ Marks in 30 Days Blueprint",
+  "metaDescription": "Struggling with Physics numerical anxiety? You don't need to solve complex HC Verma problems to score 120+ in NEET.",
   "keywords": [
     "neet physics 120 plus marks in 30 days",
     "120+ in neet physics in 30 days",
@@ -47,245 +54,116 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The High-Yield Formula & Concept Triage",
   "heroDescription": "Struggling with Physics numerical anxiety? You don't need to solve complex HC Verma problems to score 120+ in NEET. Master the 14 formula-driven chapters that guarantee 30 direct questions.",
   "serviceTitle": "1:1 120+ in NEET Physics in 30 Days Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "Struggling with Physics numerical anxiety? You don't need to solve complex HC Verma problems to score 120+ in NEET. Master the 14 formula-driven chapters that guarantee 30 direct questions.",
   "quickStats": [
     {
-      "label": "Target Score Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college threshold"
+      "label": "30-Day Score Target",
+      "value": "120–136 / 180",
+      "hint": "30–34 accurate solves out of 45"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "Focus Chapter Pool",
+      "value": "14 High-ROI Units",
+      "hint": "Skip low-yield derivations"
     },
     {
-      "label": "Mentor Credential",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS"
+      "label": "Daily Physics Block",
+      "value": "3.5–4 hrs / day",
+      "hint": "1.5 hr concepts + 2 hr timed PYQs"
     },
     {
-      "label": "First Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "Diagnostic audit"
+      "label": "Exam Time Budget",
+      "value": "60–65 min",
+      "hint": "Mandatory 180-min NEET pattern"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in 120+ in NEET Physics in 30 Days",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with 120+ in neet physics in 30 days are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that modern physics (dual nature, atoms, nuclei - 5-6 qs), semiconductors (3 qs), current electricity (3 qs), ray & wave optics (4 qs), thermal physics (3 qs), gravitation (2 qs) requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "A Realistic 30-Day Emergency Triage to Bank 30+ Questions in NEET Physics",
+  "overviewIntro": "With only 30 days left before NEET, attempting to restart Rotational Dynamics, Rolling with Friction, or complex damped-oscillation problems guarantees frustration and zero marks gained. You do NOT need 45 out of 45 to break 120—just 31 clean corrects with 4 blanks and minimal errors nets 120+. This week-by-week triage strips Physics down to 14 predictable, formula-first chapters aligned strictly to NTA's active syllabus (leaving deleted Communication Systems, transistors, and Davisson-Germer out).",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in NEET Physics formula sheet with boundary units stem from concept failure or calculation slips."
+      "title": "Week 1: Modern + Semiconductors (36–44 Marks)",
+      "detail": "Dual Nature, Atoms, Nuclei, Logic Gates/Diodes, and EM Waves deliver dense theory-plus-formula marks with minimal algebra."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is attempting complex multi-step mechanics questions and developing a mental phobia that prevents scoring 100+ easy marks in modern physics. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Week 2: Current, Electrostatics & Optics (40–48 Marks)",
+      "detail": "Resistor/capacitor networks, Gauss/Coulomb basics, lens-mirror formula, prism deviation, and YDSE fringe-width ratios."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Week 3: Class 11 Scoring Core (36–44 Marks)",
+      "detail": "Units/Dimensions/Errors, 1D/Projectile basics, Gravitation, Thermal Properties, KTG, and First-Law Thermodynamics."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Week 4: Consolidation + 5 Timed Blocks",
+      "detail": "Add Magnetism/EMI/AC formulas plus SHM/Organ pipes, then drill five timed 45-question papers mirroring exact 180-min exam stress."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in NEET Physics formula sheet with boundary units and PYQ collection from 2018 to 2026.",
-      "deliverables": [
-        "Itemized diagnostic audit of 120+ in NEET Physics in 30 Days",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Modern Physics (Dual Nature, Atoms, Nuclei - 5-6 Qs), Semiconductors (3 Qs), Current Electricity (3 Qs), Ray & Wave Optics (4 Qs), Thermal Physics (3 Qs), Gravitation (2 Qs).",
-      "deliverables": [
-        "Mastery of core concepts in NEET Physics formula sheet with boundary units and PYQ collection from 2018 to 2026",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to 120+ in NEET Physics in 30 Days",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in NEET Physics formula sheet with boundary units and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing 120+ in NEET Physics in 30 Days: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Days 1–14: Locking the Easiest 75–85 Marks First (Class 12 Formula Core)",
+      "subheading": "Short chapters where a single NCERT read plus 50 PYQs drives immediate accuracy",
       "paragraphs": [
-        "When students and parents confront challenges around 120+ in neet physics in 30 days, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by attempting complex multi-step mechanics questions and developing a mental phobia that prevents scoring 100+ easy marks in modern physics.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in NEET Physics formula sheet with boundary units, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Days 1–4 cover Modern Physics & Semiconductors: memorise photoelectric equation eV₀ = hc/λ − φ, de Broglie λ = 12.27/√V Å (for electrons!), Bohr radius r_n = 0.53 n²/Z Å and energy E_n = −13.6 Z²/n² eV, nuclear mass defect Δm × 931.5 MeV, and p-n junction/Zener/logic gates (AND, OR, NOT, NAND, NOR truth tables + De Morgan laws). Day 5 clears EM Waves (speed c = E₀/B₀ = 1/√(μ₀ε₀), wave direction E × B, spectrum wavelength order γ → X → UV → Visible → IR → Micro → Radio). Those five days alone protect ~9 to 11 questions!",
+        "Days 6–9 tackle Current Electricity & Electrostatics/Capacitance: Ohm's law, drift velocity, series/parallel equivalence, Wheatstone balance, cell internal resistance V = E − Ir, power P = V²/R (bulb ratings!), Coulomb/field/potential ratios, parallel-plate capacitance C = Kε₀A/d, and stored energy ½CV². Days 10–14 finish Ray & Wave Optics: mirror 1/v + 1/u = 1/f and lens 1/v − 1/u = 1/f sign conventions, total internal reflection sin i_c = 1/μ, prism minimum deviation, compound microscope/telescope magnification, YDSE fringe width β = λD/d, diffraction central maximum width 2λD/a, and Malus's law I = I₀ cos²θ."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "12.27/√V Å electron shortcut",
+          "detail": "Eliminates plugging m = 9.1×10⁻³¹ and h = 6.63×10⁻³⁴—double-check this shortcut applies ONLY to electrons, never protons!"
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve 120+ in neet physics in 30 days until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Bulb rating rule",
+          "detail": "Remember R = V_rated² / P_rated; lower-wattage bulbs have HIGHER resistance and shine brighter in series, dimmer in parallel."
         },
         {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Daily error re-solve",
+          "detail": "Close every study day by re-solving 5 missed PYQs from the previous day without looking at solutions."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Days 15–30: High-Yield Class 11 Triage & Full-Paper Time Discipline",
+      "subheading": "Adding 45–55 reliable marks while skipping time-sink mechanics traps",
       "paragraphs": [
-        "Achieving a decisive turnaround in 120+ in neet physics in 30 days requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of modern physics (dual nature, atoms, nuclei - 5-6 qs), semiconductors (3 qs), current electricity (3 qs), ray & wave optics (4 qs), thermal physics (3 qs), gravitation (2 qs) into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in PYQ collection from 2018 to 2026, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "Days 15–17 bank Units, Dimensions & Errors (dimensional formulas of G, h, ε₀, η, Stefan's σ; Vernier caliper least count = 1 MSD − 1 VSD; screw gauge pitch/divisions; percentage error sums) and Motion in 1D/2D (v-t slopes/areas, free-fall 1:3:5 distance ratios, horizontal range & max height). Days 18–21 cover Gravitation (g_h, g_d, escape speed √2× orbital speed, Kepler T² ∝ R³), Work-Energy-Power (W = ΔK, P = F·v), and Elastic Collisions/Centre of Mass formulas. Days 22–24 clear Thermal Properties, KTG & Thermodynamics (ΔQ = ΔU + ΔW, W_isothermal, W_adiabatic, Cp − Cv = R, f/2 degrees of freedom, Carnot η, Stefan P ∝ T⁴, Wien λ_m T = const).",
+        "Days 25–27 scoop quick points from Magnetism/EMI/AC (circular-loop B = μ₀I/2R, force F = qvB sinθ, Faraday |ε| = dΦ/dt, transformer V_s/V_p = N_s/N_p, LCR resonance X_L = X_C) plus SHM/Organ pipes (T = 2π√(l/g), spring T = 2π√(m/k), closed pipe odd harmonics 1:3:5 vs open 1:2:3). Days 28–30 run zero new theory: attempt two full 45-Q timed Physics sets per day (60 min strict cap!), forcing yourself to jump past any messy problem after 90 seconds so easy questions at Q40–Q45 never go unread."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Skip deep rotation guilt-free",
+          "detail": "In a 30-day sprint, learn ONLY standard moments of inertia (disc/ring/sphere/rod) and L = Iω conservation—skip tilted pulley-plus-friction sets."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
+          "title": "Strict 90-second skip timer",
+          "detail": "Every question carries the same +4 marks; abandoning one ugly numerical buys time for three clean formula reads."
         },
         {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
-        }
-      ]
-    },
-    {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
-      "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in 120+ in neet physics in 30 days, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in NEET Physics formula sheet with boundary units,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
-        },
-        {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "One formula-trigger notebook",
+          "detail": "Keep a single 20-page sheet pairing each equation with a 3-word trigger ('same V bulbs' → P ∝ 1/R) for rapid morning scans."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding 120+ in neet physics in 30 days for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in 120+ in NEET Physics in 30 Days?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Is going from 60 marks to 120+ marks in 30 days genuinely realistic?",
+      "answer": "Yes—if you already hold decent Biology and Chemistry momentum and dedicate 3.5–4 focused hours daily strictly to these 14 formula-rich chapters plus 2018–2026 NEET PYQs. Jumping from 120 to 165 takes months, whereas jumping from 60 to 120 is mainly syllabus triage and skipping hard mechanics."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "Should I touch HC Verma or DC Pandey during a 30-day crash window?",
+      "answer": "No. Rely on NCERT solved examples, class formula sheets, and strictly NEET PYQs (last 10 years, excluding deleted topics). Thick reference books stall your calendar before you even reach Optics or Modern Physics."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "How many Physics questions should I leave blank to protect my score?",
+      "answer": "Leaving 8 to 11 genuinely tough questions untouched while getting 31–33 right with only 2–3 wrong comfortably lands 118–130 marks. Guessing wildly on 10 tough questions destroys hard-earned Biology marks."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "Are Vernier calipers and Screw Gauge still high-yield in NEET?",
+      "answer": "Yes—Experimental Physics (Vernier, Screw Gauge, Meter Bridge, focal length experiments) appears directly in current NTA NEET papers and takes under 2 hours to lock in."
     }
   ],
   "relatedLinks": [
@@ -304,6 +182,13 @@ const config: BookCallPageConfig = {
     {
       "label": "JEE & NEET Study Hour Calculator",
       "href": "/tools/jee-neet-daily-study-hour-calculator"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
     }
   ]
 };

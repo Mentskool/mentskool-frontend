@@ -27,15 +27,7 @@ export const metadata: Metadata = {
   title: "The Parent's Practical Guide to JEE & NEET: Supporting Mental Health & Mentorship",
   description:
     "An authoritative guide for parents of JEE and NEET aspirants. Discover how to recognize silent burnout, evaluate coaching promises, manage test anxiety constructively, and leverage 1-on-1 ranker mentorship.",
-  keywords: [
-    "parents guide for jee neet",
-    "how parents can support jee aspirants",
-    "handling student stress jee neet",
-    "recognizing burnout in competitive exam students",
-    "parent counseling for iit jee",
-    "how to motivate child for neet",
-    "role of parents in jee preparation",
-  ],
+  keywords: ["parents guide for jee neet", "how parents can support jee aspirants", "handling student stress jee neet", "recognizing burnout in competitive exam students", "parent counseling for iit jee", "how to motivate child for neet", "role of parents in jee preparation"],
   alternates: {
     canonical: "https://mentskool.com/parents-guide-to-jee-neet-counseling-and-mentorship",
   },

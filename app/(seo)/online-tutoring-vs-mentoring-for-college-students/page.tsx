@@ -6,16 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Chegg & Doubt Apps vs 1:1 Cohort Mentoring: Which Pays More Per Hour? | Mentskool",
+  title: "Chegg & Doubt Apps vs 1:1 Cohort Mentoring",
   description:
     "Comparing Chegg, Filo, and per-question tutoring apps against 1:1 JEE & NEET cohort mentorship on Mentskool. See why top rankers earn 3x–5x more per hour mentoring.",
-  keywords: [
-    "Chegg alternative India for IITians",
-    "online tutoring vs mentoring college students",
-    "Chegg vs Mentskool earnings",
-    "better than Filo doubt solving job",
-    "high paying alternative to Chegg India",
-  ],
+  keywords: ["Chegg alternative India for IITians", "online tutoring vs mentoring college students", "Chegg vs Mentskool earnings", "better than Filo doubt solving job", "high paying alternative to Chegg India"],
   alternates: {
     canonical: "https://mentskool.com/online-tutoring-vs-mentoring-for-college-students",
   },

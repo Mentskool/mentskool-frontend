@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "jee-advanced-differential-equations-trick-problems",
   "breadcrumbLabel": "JEE Advanced Differential Equations Tricks",
   "examFocus": "JEE",
-  "metaTitle": "JEE Advanced Differential Equations: Trick Problems, Exact Forms & Integrating Factors",
+  "metaTitle": "JEE Advanced Differential Equations",
   "metaDescription": "Master JEE Advanced Differential Equations with exact differential shortcuts, Bernoulli substitutions, and orthogonal trajectory tricks. Solve multi-step DE problems in under 2 minutes.",
   "keywords": [
     "JEE Advanced differential equations trick problems",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "integrating factor tricks"
   ],
   "h1": "JEE Advanced Differential Equations: Trick Problems & Exact Shortcuts",
-  "readTime": "12 min read",
+  "readTime": "11 min read",
   "quickSummary": "Differential Equations in JEE Advanced rarely arrive in neat dy/dx + Py = Q form. Instead, IIT papers hide exact differentials inside messy products like x dy + y dx or x dy - y dx. Once you recognize the 6 standard exact differential groups, even terrifying 4-line equations collapse into 1-line integrations.",
   "sections": [
     {
@@ -295,164 +295,6 @@ const config: EditorialGuideConfig = {
         "label": "JEE Main Matrices & Determinants: Fastest 60-Second Shortcuts",
         "href": "/jee-main-matrices-determinants-fastest-approach"
       }
-    },
-    {
-      "heading": "How NTA Frames Traps in JEE Advanced Differential Equations Tricks (And How to Spot Them Fast)",
-      "paragraphs": [
-        "Knowing the formulas for JEE Advanced Differential Equations Tricks is only step one. In JEE Main and JEE Advanced, most lost marks happen because of small wording twists or hidden domain limits.",
-        "Top rankers protect their score by running a 10-second sanity check before marking an option. Look closely at every sign, unit, and boundary condition."
-      ],
-      "table": {
-        "caption": "Common Exam Traps vs Safe Checks for JEE Advanced Differential Equations Tricks",
-        "headers": [
-          "Trap Type",
-          "What Goes Wrong",
-          "10-Second Safe Check"
-        ],
-        "rows": [
-          [
-            "Domain & Division by Zero",
-            "Canceling a variable factor erases a valid root or solution",
-            "Check if the canceled factor equals zero separately"
-          ],
-          [
-            "Sign & Frame Convention",
-            "Mixing up clockwise vs anti-clockwise or axis signs",
-            "Draw a quick labeled sketch on your rough pad first"
-          ],
-          [
-            "Unit & Constant Mismatch",
-            "Using SI units in half the problem and CGS/eV in the rest",
-            "Write units next to every given number before multiplying"
-          ],
-          [
-            "Numerical Rounding",
-            "Rounding intermediate steps shifts integer answers by ±1",
-            "Keep fractions exact until the final calculation line"
-          ]
-        ]
-      }
-    },
-    {
-      "heading": "Step-by-Step 7-Day Revision Plan for JEE Advanced Differential Equations Tricks",
-      "paragraphs": [
-        "You do not need to solve 400 random problems to master JEE Advanced Differential Equations Tricks. Solving 60 to 80 high-quality official PYQs with proper review builds far stronger accuracy.",
-        "Split your revision across short, focused daily blocks so your speed stays sharp alongside school or coaching homework."
-      ],
-      "table": {
-        "caption": "7-Day Mastery Schedule for JEE Advanced Differential Equations Tricks",
-        "headers": [
-          "Day",
-          "Focus Task",
-          "Target Output"
-        ],
-        "rows": [
-          [
-            "Day 1–2",
-            "Review core formulas & solve 20 foundational problems untimed",
-            "Zero concept gaps; clean derivation flow"
-          ],
-          [
-            "Day 3–4",
-            "Solve 25 JEE Main / Advanced PYQs (2020–2026) under a stopwatch",
-            "Under 2 minutes per question"
-          ],
-          [
-            "Day 5",
-            "Audit every wrong or slow question in a Mistake Notebook",
-            "Spot recurring sign or setup patterns"
-          ],
-          [
-            "Day 6–7",
-            "Take a 20-question mixed timed sprint & re-solve marked errors",
-            "85%+ accuracy with zero silly slips"
-          ]
-        ]
-      }
-    },
-    {
-      "heading": "Rough-Sheet & Exam-Hall Time Strategy for JEE Advanced Differential Equations Tricks",
-      "paragraphs": [
-        "During the 180-minute CBT exam, messy rough work is the silent killer of JEE Advanced Differential Equations Tricks accuracy. Divide each scribble sheet into neat numbered boxes so you can re-check a step in 5 seconds.",
-        "Respect the 2.5-minute cutoff rule: if a question stalls after 150 seconds, mark it for Review & Next and secure easier +4 marks elsewhere first."
-      ],
-      "bullets": [
-        {
-          "lead": "Number Your Rough Boxes",
-          "text": "Write Q-numbers clearly in each box so Pass-2 verification never starts from scratch."
-        },
-        {
-          "lead": "Test Extreme Cases",
-          "text": "When choosing between symbolic options, plug in simple values like 0, 1, or 90° to eliminate wrong choices instantly."
-        },
-        {
-          "lead": "Never Guess Blindly",
-          "text": "Only mark an MCQ if you have narrowed it down cleanly; avoid -1 negative marks on wild guesses."
-        }
-      ],
-      "mustRead": {
-        "label": "JEE Main Integration Problems: Shortcut Methods & King's Rule",
-        "href": "/jee-main-integration-problems-shortcut-methods"
-      }
-    },
-    {
-      "heading": "How 1:1 IITian Mentorship Fixes JEE Advanced Differential Equations Tricks Mistakes Faster",
-      "paragraphs": [
-        "Most JEE aspirants already have good lecture notes for JEE Advanced Differential Equations Tricks. What makes the difference between 95 percentile and 99.5+ percentile is having an IITian senior inspect your actual rough sheets.",
-        "On Mentskool, your 1:1 mentor from IIT Bombay, IIT Delhi, or top IITs audits your weekly mock tests question by question, builds custom target sheets, and tracks your daily problem count on a live dashboard.",
-        "If you want a personalized study roadmap without rigid annual lock-ins, book a Free 1:1 Strategy Call (₹0) on Mentskool today."
-      ],
-      "bullets": [
-        {
-          "lead": "94% Daily Accountability",
-          "text": "Log solved problems every evening so backlogs never pile up."
-        },
-        {
-          "lead": "Strict 30-Student Cap",
-          "text": "Every mentor works with at most 30 students for real 1-on-1 attention."
-        },
-        {
-          "lead": "Month-to-Month Freedom",
-          "text": "Zero long-term contracts and instant mentor switching anytime."
-        }
-      ]
-    },
-    {
-      "heading": "Worked Example Walkthroughs for JEE Advanced Differential Equations Tricks",
-      "paragraphs": [
-        "Seeing a rule in action makes JEE Advanced Differential Equations Tricks far easier to remember than reading abstract theory. Study how a top ranker breaks down a typical exam question step by step.",
-        "Notice how each step isolates the exact formula first before plugging in any numbers."
-      ],
-      "formulaBox": {
-        "label": "3-Step Exam Solving Framework",
-        "formula": "1. Identify Pattern  →  2. Apply Shortcut / Symmetry  →  3. Run Boundary Check",
-        "example": "When tackling JEE Advanced Differential Equations Tricks, spend the first 15 seconds classifying the question type before writing algebra—this alone prevents 80% of wasted rough work."
-      },
-      "table": {
-        "caption": "Class 11 vs Class 12 vs Dropper Strategy for JEE Advanced Differential Equations Tricks",
-        "headers": [
-          "Student Stage",
-          "Primary Priority",
-          "Weekly Time Allocation"
-        ],
-        "rows": [
-          [
-            "Class 11 Student",
-            "Build strong first-principles intuition without rushing shortcuts",
-            "3–4 Hours/week alongside coaching"
-          ],
-          [
-            "Class 12 Student",
-            "Balance school boards with timed JEE Main & Advanced PYQ sprints",
-            "2–3 Hours/week focused drills"
-          ],
-          [
-            "JEE Dropper / Repeater",
-            "Eliminate recurring mock errors & hit sub-90-second solve speed",
-            "Daily 45-min error-log practice"
-          ]
-        ]
-      }
     }
   ],
   "faqs": [
@@ -517,6 +359,13 @@ const config: EditorialGuideConfig = {
       "label": "Book Free 1:1 Strategy Call (₹0)",
       "href": "/free-mentorship-session",
       "tag": "Free"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JEE Advanced Official Portal (Brochure & Past Papers)",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official information brochure, syllabus PDF, and archive papers."
     }
   ]
 };

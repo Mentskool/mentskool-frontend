@@ -27,19 +27,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "Best Mentorship Program for NEET-UG (2027/2028) — The Definitive Medical Guide",
+  title: "Best Mentorship Program for NEET-UG (2027/2028)",
   description:
     "Searching for the best mentorship for NEET? Discover how 1-on-1 mentorship by AIIMS New Delhi & premier GMC doctors delivers NCERT active recall, Physics numerical confidence, and mock error elimination.",
-  keywords: [
-    "best mentorship for NEET",
-    "best mentorship program for NEET UG",
-    "best NEET mentorship by AIIMS doctors",
-    "best mentorship for NEET droppers",
-    "top NEET mentors online",
-    "NEET personal mentor 1 on 1",
-    "NEET 2028 mentorship",
-    "NEET 2027 mentorship",
-  ],
+  keywords: ["best mentorship for NEET", "best mentorship program for NEET UG", "best NEET mentorship by AIIMS doctors", "best mentorship for NEET droppers", "top NEET mentors online", "NEET personal mentor 1 on 1", "NEET 2028 mentorship", "NEET 2027 mentorship"],
   alternates: {
     canonical: "https://mentskool.com/best-neet-mentorship",
   },

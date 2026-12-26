@@ -6,281 +6,176 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Mentorship Program: 1:1 Guidance from Verified AIIMS Doctors with Daily Task Audits | Mentskool",
-  description: "Stop guessing what to study next. Pair with a top ranker doctor from AIIMS New Delhi or premier GMCs for weekly 1:1 video calls, daily question quotas, and",
-  keywords: ["neet mentorship program", "neet mentorship program 2027", "neet mentorship program", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-mentorship-program",
+  "title": "NEET Mentorship Program",
+  "description": "Stop guessing what to study next. Pair with verified AIIMS or GMC mentors for weekly 1:1 video calls, daily question quotas, and mock post-mortems.",
+  "keywords": [
+    "neet mentorship program",
+    "neet mentorship program 2027",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-mentorship-program"
   },
-  openGraph: {
-    title: "NEET Mentorship Program: 1:1 Guidance from Verified AIIMS Doctors with Daily Task Audits | Mentskool",
-    description: "Stop guessing what to study next. Pair with a top ranker doctor from AIIMS New Delhi or premier GMCs for weekly 1:1 video calls, daily question quotas, and",
-    url: "https://mentskool.com/neet-mentorship-program",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "NEET Mentorship Program",
+    "description": "Stop guessing what to study next. Pair with verified AIIMS or GMC mentors for weekly 1:1 video calls, daily question quotas, and mock post-mortems.",
+    "url": "https://mentskool.com/neet-mentorship-program",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET Mentorship Program",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Mentorship Program: 1:1 Guidance from Verified AIIMS Doctors with Daily Task Audits"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "neet-mentorship-program",
   "breadcrumbLabel": "NEET Mentorship Program",
   "examFocus": "NEET",
-  "metaTitle": "NEET Mentorship Program: 1:1 Guidance from Verified AIIMS Doctors with Daily Task Audits | Mentskool",
-  "metaDescription": "Stop guessing what to study next. Pair with a top ranker doctor from AIIMS New Delhi or premier GMCs for weekly 1:1 video calls, daily question quotas, and",
+  "metaTitle": "NEET Mentorship Program",
+  "metaDescription": "Stop guessing what to study next. Pair with verified AIIMS or GMC mentors for weekly 1:1 video calls, daily question quotas, and mock post-mortems.",
   "keywords": [
     "neet mentorship program",
     "neet mentorship program 2027",
-    "neet mentorship program",
     "1 on 1 neet mentorship call",
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "Dedicated AIIMS Doctors \u2022 1:1 Video Mentorship",
+  "badgeText": "Dedicated AIIMS Doctors • 1:1 Video Mentorship",
   "h1Prefix": "NEET Mentorship Program:",
   "h1Highlight": "1:1 Guidance from Verified AIIMS Doctors with Daily Task Audits",
   "heroDescription": "Stop guessing what to study next. Pair with a top ranker doctor from AIIMS New Delhi or premier GMCs for weekly 1:1 video calls, daily question quotas, and mock test post-mortems.",
   "serviceTitle": "1:1 NEET Mentorship Program Diagnostic & Onboarding Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Stop guessing what to study next. Pair with a top ranker doctor from AIIMS New Delhi or premier GMCs for weekly 1:1 video calls, daily question quotas, and mock test post-mortems.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Mentor Pool",
+      "value": "AIIMS / GMC",
+      "hint": "Verified MBBS seniors"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Seat Landscape",
+      "value": "~1,36,939",
+      "hint": "MBBS seats across 823 colleges"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Exam Structure",
+      "value": "180 Qs",
+      "hint": "180 min, 720 marks, +4/-1"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Cohort Limit",
+      "value": "30 Max",
+      "hint": "Students per assigned mentor"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET Mentorship Program",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet mentorship program are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet mentorship program requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Medical Entrance Guidance Led Directly by Future Doctors",
+  "overviewIntro": "Between endless NCERT revisions, tricky statement-reason biology items, and unforgiving Physics calculations, self-directed medical aspirants often drown in conflicting YouTube advice. Pairing 1:1 with a verified AIIMS or government medical college senior turns daily confusion into clean weekly quotas and crisp OMR precision.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET Mentorship Program."
+      "title": "Direct MBBS Perspective",
+      "detail": "Learn high-yield retention shortcuts straight from current medical students who mastered the exact NCERT syllabus."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET Mentorship Program is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Three-Subject Equilibrium",
+      "detail": "Prevent Biology comfort from starving Physics numericals or Inorganic exception drills."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Post-Test Diagnosis",
+      "detail": "Every Sunday paper undergoes honest mistake tagging so weak chapters shrink steadily month over month."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Flexible Monthly Control",
+      "detail": "No annual lock-ins; adjust intensity around boards or switch mentors freely whenever needs shift."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET Mentorship Program.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET Mentorship Program",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET Mentorship Program without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Mentorship Program",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET Mentorship Program."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET Mentorship Program: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Why Current Medical Students Outperform Generic Academic Coaches",
+      "subheading": "Translating dense NCERT prose into rapid visual memory triggers",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet mentorship program, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "General counselors hand out identical pastel timetables claiming six hours of reading fixes every score. A verified AIIMS or GMC senior knows precisely why a student blanks on Lac Operon polarity, confuses Kingdom Fungi spores, or panics inside Ray Optics sign conventions.",
+        "Because every mentor here handles strictly up to 30 active students, weekly calls dive straight into your actual chapter progress, diagram errors, and energy slumps rather than delivering recycled broadcast scripts."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Verified Campus Credentials",
+          "detail": "Mentors verify official MBBS enrollment and past entrance credentials before appearing in our directory."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet mentorship program until you isolate whether the root cause is conceptual, behavioral, or strategic."
+          "title": "Practical Mnemonic Systems",
+          "detail": "Replace sloppy brute-force cramming with tested anatomical hooks and reaction-condition maps."
         },
         {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Calm Peer Tone",
+          "detail": "Speak openly about low mock days with an approachable senior instead of hiding scores out of fear."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Structuring Weekly Balance Across Biology, Chemistry, and Physics",
+      "subheading": "Allocating time deliberately for the 180-compulsory-question format",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet mentorship program requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "With Biology carrying half the 720-mark paper (90 compulsory questions), strong Botany and Zoology keep you alive—yet government MBBS cutoffs across roughly 63,296 seats demand dependable Chemistry and calm Physics execution too.",
+        "Your weekly blueprint typically balances sharp daily Biology active recall, rapid NCERT Inorganic/Organic sweeps, and non-negotiable morning Physics numerical sets—tailored flexibly whether you are entering Class 11, balancing Class 12 boards, or pushing through a dedicated repeat year."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Daily Physics Minimum",
+          "detail": "Lock 45 to 60 minutes of pen-on-paper sums daily so calculation muscles never rust during heavy Bio weeks."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Chemistry Bridges Gaps",
+          "detail": "Tight command over Chemical Bonding, p/d-Block trends, and named Organic steps stabilizes overall mock totals."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Accountability Rhythm That Carries You Calmly to May 2027",
+      "subheading": "Simple weekly feedback loops keeping preparation honest without burnout",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet mentorship program, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "Each week follows a clean rhythm: Sunday night check-in of solved MCQ totals and flagged mock blunders, a focused 1:1 Google Meet review mapping the coming seven days down to exact textbook ranges, and short mid-week accountability pings to rescue slipped targets immediately.",
+        "As the tentative first Sunday of May (~May 2, 2027) draws nearer, plans shift smoothly from syllabus building to afternoon 2 PM–5 PM OMR stamina training and rapid NCERT error-book reviews."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "No Unchecked Weeks",
+          "detail": "Micro-adjustments every seven days stop tiny three-hour slippages from snowballs."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Single Source Discipline",
+          "detail": "Keep desks minimal—NCERT volumes, one clean PYQ bank, and your rolling mistake log."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET Mentorship Program."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET Mentorship Program?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET Mentorship Program, and builds a personalized daily timetable."
+      "question": "Can I pick a mentor from my home state or preferred language before enrolling?",
+      "answer": "Yes. Browse verified profiles filtered by college, rank, and preferred communication language (English, Hindi, or Hinglish) so weekly calls feel relaxed and genuinely relatable."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "How is progress tracked between two weekly video meetings?",
+      "answer": "You submit concise daily task updates listing completed NCERT pages, solved MCQ counts, and accuracy slips. Mentors spot skipped Physics blocks or declining accuracy mid-week rather than waiting silently until Sunday."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Do mentors push students to buy expensive supplementary Biology modules?",
+      "answer": "Never. Our mentors emphasize exhaustive mastery of NCERT textbooks, back-exercises, summary boxes, and genuine previous-year questions—recommending extra sources only where concise question banks are missing."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Is this program suitable for aspirants aiming at semi-government or AIIMS seats alike?",
+      "answer": "Yes. Whether you are lifting from 420 toward state-quota government cutoffs or polishing from 620 toward premier AIIMS campuses, targets and mock audit intensity scale strictly to your present baseline."
     }
   ],
   "relatedLinks": [
@@ -301,7 +196,7 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
     }
   ]

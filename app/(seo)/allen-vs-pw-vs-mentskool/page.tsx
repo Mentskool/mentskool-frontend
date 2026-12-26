@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC3Extensions } from "@/lib/seo/extensions/batchC3";
 
 export const metadata: Metadata = {
-  title: "Allen vs Physics Wallah vs Mentskool: The Preparation Ecosystem Compared",
+  title: "Allen vs Physics Wallah vs Mentskool",
   description:
     "An objective comparison of Allen (offline/hybrid coaching), Physics Wallah (mass digital lectures), and Mentskool (1-on-1 personal mentorship). Discover why personal accountability is the missing layer in JEE and NEET prep.",
-  keywords: [
-    "allen vs pw vs mentskool",
-    "physics wallah vs allen",
-    "do i need a mentor with coaching",
-    "allen fees vs physics wallah fees",
-    "why students fail after pw or allen",
-    "best mentorship for jee neet",
-    "personal guidance for competitive exams",
-  ],
+  keywords: ["allen vs pw vs mentskool", "physics wallah vs allen", "do i need a mentor with coaching", "allen fees vs physics wallah fees", "why students fail after pw or allen", "best mentorship for jee neet", "personal guidance for competitive exams"],
   alternates: {
     canonical: "https://mentskool.com/allen-vs-pw-vs-mentskool",
   },

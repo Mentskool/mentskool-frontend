@@ -6,14 +6,14 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "NIT Toppers: Earn Money Online Mentoring JEE Aspirants | Mentskool",
+  title: "NIT Toppers: Earn Money Online Mentoring JEE Aspirants",
   description: "How top rankers at NIT Trichy, Surathkal, Warangal, and Rourkela earn ₹15,000–₹40,000 per month mentoring JEE Main and Advanced aspirants online.",
   keywords: ["nit topper earn money online mentorship", "online jobs for nit students", "part time earning for nit trichy surathkal students", "how nit students earn money online", "jee main mentor recruitment nitians", "mentskool nit mentor program"],
   alternates: {
     canonical: "https://mentskool.com/nit-topper-earn-money-online-mentorship",
   },
   openGraph: {
-    title: "NIT Toppers: Earn Money Online Mentoring JEE Aspirants | Mentskool",
+    title: "NIT Toppers: Earn Money Online Mentoring JEE Aspirants",
     description: "How top rankers at NIT Trichy, Surathkal, Warangal, and Rourkela earn ₹15,000–₹40,000 per month mentoring JEE Main and Advanced aspirants online.",
     url: "https://mentskool.com/nit-topper-earn-money-online-mentorship",
     siteName: "Mentskool",
@@ -32,7 +32,7 @@ const config: MentorGuidePageConfig = {
   "slug": "nit-topper-earn-money-online-mentorship",
   "breadcrumbLabel": "NIT Topper Online Mentorship",
   "audience": "IIT",
-  "metaTitle": "NIT Toppers: Earn Money Online Mentoring JEE Aspirants | Mentskool",
+  "metaTitle": "NIT Toppers: Earn Money Online Mentoring JEE Aspirants",
   "metaDescription": "How top rankers at NIT Trichy, Surathkal, Warangal, and Rourkela earn ₹15,000–₹40,000 per month mentoring JEE Main and Advanced aspirants online.",
   "keywords": [
     "nit topper earn money online mentorship",

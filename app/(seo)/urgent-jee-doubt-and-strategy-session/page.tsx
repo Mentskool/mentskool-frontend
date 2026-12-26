@@ -6,33 +6,39 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Urgent 1:1 JEE Strategy Session | Rapid 45-Min Triage | Mentskool",
-  description: "Facing an emergency roadblock before a major JEE mock test? Book an urgent 1-on-1 video session with an IITian ranker to fix score drops and get an instant comeback plan.",
-  keywords: ["urgent jee strategy session", "urgent 1 on 1 doubt call jee", "emergency jee preparation help", "fast jee strategy video call", "talk to iitian today"],
-  alternates: {
-    canonical: "https://mentskool.com/urgent-jee-doubt-and-strategy-session",
+  "title": "Urgent 1:1 JEE Strategy Session | Rapid 45-Min Triage",
+  "description": "Facing an emergency roadblock before a major JEE mock test? Book an urgent 1-on-1 video session with an IITian ranker to fix score drops and get an instant comeback plan.",
+  "keywords": [
+    "urgent jee strategy session",
+    "urgent 1 on 1 doubt call jee",
+    "emergency jee preparation help",
+    "fast jee strategy video call",
+    "talk to iitian today"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/urgent-jee-doubt-and-strategy-session"
   },
-  openGraph: {
-    title: "Urgent 1:1 JEE Strategy Session | Rapid 45-Min Triage | Mentskool",
-    description: "Facing an emergency roadblock before a major JEE mock test? Book an urgent 1-on-1 video session with an IITian ranker to fix score drops and get an instant comeback plan.",
-    url: "https://mentskool.com/urgent-jee-doubt-and-strategy-session",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Urgent 1:1 JEE Strategy Session | Rapid 45-Min Triage",
+    "description": "Facing an emergency roadblock before a major JEE mock test? Book an urgent 1-on-1 video session with an IITian ranker to fix score drops and get an instant comeback plan.",
+    "url": "https://mentskool.com/urgent-jee-doubt-and-strategy-session",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Urgent 1:1 JEE Strategy & Roadblock Clearance Call",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book an Urgent 1:1 Strategy Session for Critical JEE Preparation Roadblocks"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "urgent-jee-doubt-and-strategy-session",
   "breadcrumbLabel": "Urgent 1:1 JEE Strategy Session",
   "examFocus": "JEE",
-  "metaTitle": "Urgent 1:1 JEE Strategy Session | Rapid 45-Min Triage | Mentskool",
+  "metaTitle": "Urgent 1:1 JEE Strategy Session | Rapid 45-Min Triage",
   "metaDescription": "Facing an emergency roadblock before a major JEE mock test? Book an urgent 1-on-1 video session with an IITian ranker to fix score drops and get an instant comeback plan.",
   "keywords": [
     "urgent jee strategy session",
@@ -91,7 +97,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 08 Min",
+      "timeframe": "00 – 08 Min",
       "phaseTitle": "Rapid Crisis Audit",
       "description": "Identify the primary source of panic: upcoming test, severe backlog, or bad mock score.",
       "deliverables": [
@@ -101,7 +107,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "08 \u2013 22 Min",
+      "timeframe": "08 – 22 Min",
       "phaseTitle": "Damage Control & Triage",
       "description": "Ruthlessly cut low-yield syllabus topics and focus exclusively on high-certainty chapters.",
       "deliverables": [
@@ -111,7 +117,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "22 \u2013 35 Min",
+      "timeframe": "22 – 35 Min",
       "phaseTitle": "Exam Hall Tactical Blueprint",
       "description": "Formulate a defensive attempt strategy to protect baseline marks and prevent negative score spirals.",
       "deliverables": [
@@ -121,7 +127,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "35 \u2013 45 Min",
+      "timeframe": "35 – 45 Min",
       "phaseTitle": "7-Day Stabilization Routine",
       "description": "Finalize an hour-by-hour rescue routine for the upcoming week with zero cognitive overload.",
       "deliverables": [
@@ -165,7 +171,7 @@ const config: BookCallPageConfig = {
       "heading": "Handling an Unexpected Mock Score Crash",
       "subheading": "How to Prevent One Bad Test from Derailing an Entire Month",
       "paragraphs": [
-        "Experiencing a 40-mark plunge on a Sunday mock test triggers acute panic. Aspirants frequently make the catastrophic mistake of immediately overhauling their entire preparation\u2014buying new books, switching coaching notes, or resolving to study 16 hours a day. Within 72 hours, exhaustion sets in and the situation worsens.",
+        "Experiencing a 40-mark plunge on a Sunday mock test triggers acute panic. Aspirants frequently make the catastrophic mistake of immediately overhauling their entire preparation—buying new books, switching coaching notes, or resolving to study 16 hours a day. Within 72 hours, exhaustion sets in and the situation worsens.",
         "In an urgent 1:1 session, an IITian breaks down the anatomy of test crashes. Frequently, a crash is caused by external shift difficulty, a poorly calibrated test series, or simple sleep deprivation the night before. By mathematically adjusting your score against shift percentiles, your mentor prevents irrational overreactions."
       ],
       "keyTakeaways": [
@@ -209,7 +215,7 @@ const config: BookCallPageConfig = {
       "heading": "Reclaiming Control After Weeks of Procrastination",
       "subheading": "Overcoming the Shame Spiral and Resetting Momentum",
       "paragraphs": [
-        "Every JEE aspirant experiences periods where they lose their grip\u2014spending days on YouTube or gaming while tasks pile up. As the backlog grows, the shame of falling behind makes opening a book painful, creating an ongoing procrastination loop.",
+        "Every JEE aspirant experiences periods where they lose their grip—spending days on YouTube or gaming while tasks pile up. As the backlog grows, the shame of falling behind makes opening a book painful, creating an ongoing procrastination loop.",
         "Your IITian mentor helps you break this cycle without judgment. Because they navigated the exact same psychological hurdles during their own preparation, they offer a realistic 'Minimum Viable Day' framework to kickstart momentum with low-friction, high-satisfaction tasks that immediately restore confidence."
       ],
       "keyTakeaways": [

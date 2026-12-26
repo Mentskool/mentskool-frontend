@@ -18,16 +18,10 @@ import { SeoCtaBanner } from "@/components/seo/SeoCtaBanner";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "Is Online JEE & NEET Mentorship Safe for Students? Parent Checklist",
+  title: "Is Online JEE & NEET Mentorship Safe for Students? Parent",
   description:
     "A parent's guide to online mentorship safety. Learn how Mentskool verifies IIT & AIIMS credentials, protects student privacy, enables parent session attendance, and prevents coaching scams.",
-  keywords: [
-    "is online mentorship safe for students",
-    "how to verify iitian mentor",
-    "online mentorship safety for parents",
-    "jee mentorship verification process",
-    "safe online tutoring for minors india",
-  ],
+  keywords: ["is online mentorship safe for students", "how to verify iitian mentor", "online mentorship safety for parents", "jee mentorship verification process", "safe online tutoring for minors india"],
   alternates: {
     canonical: "https://mentskool.com/is-online-mentorship-safe-for-students-parents",
   },

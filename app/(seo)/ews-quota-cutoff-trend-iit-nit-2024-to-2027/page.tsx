@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "ews-quota-cutoff-trend-iit-nit-2024-to-2027",
   "breadcrumbLabel": "EWS Cutoff Trend at IITs & NITs",
   "examFocus": "JEE",
-  "metaTitle": "EWS Quota Cutoff Trend in IITs & NITs (2024–2027): Ranks, Rules & Eligibility",
+  "metaTitle": "EWS Quota Cutoff Trend in IITs & NITs (2024–2027)",
   "metaDescription": "In-depth analysis of 10% EWS reservation cutoffs in IITs and NITs: 4-year closing rank trends, income and asset certificate criteria, and JoSAA category rank shifts.",
   "keywords": [
     "EWS cutoff trend IIT NIT",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "NIT Trichy EWS closing rank"
   ],
   "h1": "EWS Quota Cutoff Trends: IITs & NITs 4-Year Closing Analysis (2024–2027)",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "The 10% Economically Weaker Sections (EWS) reservation introduced by the 103rd Constitutional Amendment has altered admission thresholds across IITs, NITs, and IIITs. Analyze closing category rank trajectories, shifts against the Common Rank List (CRL), income certificate scrutiny, and branch allocation realities.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for EWS Cutoff Trend at IITs & NITs",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Stage 1 (April)",
-            "Certificate Procurement & Tehsildar Verification",
-            "Obtain an official EWS certificate issued on or after April 1st of the admission year by a competent authority (Tehsildar/SDM).",
-            "Valid EWS certificate; Family income verification; Property & asset documentation; DigiLocker synchronization"
-          ],
-          [
-            "Stage 2 (June)",
-            "JEE Advanced Rank & Category Audit",
-            "Compare your EWS Category Rank against historical JoSAA opening and closing ranks across target IITs and NITs.",
-            "EWS category rank card; CRL comparison audit; Category merit positioning; JoSAA choice framework"
-          ],
-          [
-            "Stage 3 (July)",
-            "JoSAA Online Document Scrutiny",
-            "Upload original EWS certificate during Round 1 seat allocation. Respond within 24 hours to any verification queries raised by reporting centers.",
-            "Document upload confirmation; Reporting center verification approval; Query response resolution; Provisional seat slip"
-          ],
-          [
-            "Stage 4 (August)",
-            "Campus Physical Registration & Fee Remission",
-            "Present original revenue certificates during campus physical reporting to secure institute tuition fee waivers.",
-            "Physical document hand-over; Hostel room allocation; Tuition waiver approval; Freshman orientation"
-          ]
-        ]
       }
     },
     {
@@ -389,6 +347,23 @@ const config: EditorialGuideConfig = {
       "label": "IIT Branch Change Policy",
       "href": "/iit-branch-change-policy-cgpa-cutoff-all-iits-2027",
       "tag": "Rules Guide"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "JEE Advanced Official Portal (Brochure & Past Papers)",
+      "url": "https://jeeadv.ac.in/",
+      "note": "Official information brochure, syllabus PDF, and archive papers."
+    },
+    {
+      "label": "JoSAA Official Counseling & Cutoff Ranks",
+      "url": "https://josaa.nic.in/",
+      "note": "Official opening and closing ranks for IITs, NITs, IIITs, and GFTIs."
+    },
+    {
+      "label": "CSAB Special Round Portal",
+      "url": "https://csab.nic.in/",
+      "note": "Special round schedules and seat vacancy data."
     }
   ]
 };

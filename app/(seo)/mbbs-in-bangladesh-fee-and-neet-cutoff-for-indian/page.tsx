@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "mbbs-in-bangladesh-fee-and-neet-cutoff-for-indian",
   "breadcrumbLabel": "MBBS in Bangladesh Reality",
   "examFocus": "NEET",
-  "metaTitle": "MBBS in Bangladesh 2027: Fees, Strict GPA/NEET Cutoff & Highest FMGE Pass Rate",
+  "metaTitle": "MBBS in Bangladesh 2027",
   "metaDescription": "Complete 2027 guide to MBBS in Bangladesh for Indian students. Check why Bangladesh leads FMGE pass rates (~40%+), strict Class 10/12 GPA & NEET cutoffs, SAARC quota, and ₹32L–₹45L fees.",
   "keywords": [
     "MBBS in Bangladesh fee structure 2027",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "SAARC quota MBBS Bangladesh"
   ],
   "h1": "MBBS in Bangladesh 2027: Fees, Strict GPA Cutoffs & Highest FMGE Pass Rate",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "If your top priority in MBBS abroad is actually clearing India's FMGE/NExT licensing exam on the first attempt, Bangladesh stands head and shoulders above Russia, Georgia, and Central Asia—regularly posting the highest NBE FMGE pass rates (38%–45%+)! Why? Identical British-Indian MBBS textbooks, massive South Asian hospital patient volumes, and strict Class 10/12 GPA + NEET entry filters.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for MBBS in Bangladesh Reality",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Pre-Admission (GPA Audit)",
-            "DGME GPA Calculation & Document Attestation",
-            "Calculate your exact Bangladesh GPA from Class 10 & 12 marksheets, check the 1-year gap limit after Class 12, and get MEA apostille.",
-            "Verify combined GPA ≥ 7.0 & Bio ≥ 3.5; Confirm Class 12 pass year (max 1-2 yr gap); Apply for DGME Equivalence Certificate; Target SAARC Govt quota if GPA = 9.5+"
-          ],
-          [
-            "Years 1 - 2 (Pre-Clinical)",
-            "1st Prof MBBS (Anatomy, Physio, Biochem)",
-            "Study directly from Indian-standard books (BD Chaurasia, Sembulingam, Vasudevan) under strict British-style viva & OSPE exams.",
-            "Pass 1st Professional Board Exam; Master cadaver dissection labs; Build foundational NCERT-to-MBBS links; Adapt to strict 75%+ attendance rules"
-          ],
-          [
-            "Years 3 - 5 (Clinical)",
-            "2nd, 3rd & Final Prof Hospital Wards",
-            "Rotate through bustling 500–1,000+ bed teaching hospitals treating high-volume tropical & surgical cases alongside Indian peers.",
-            "Clear 2nd & 3rd Prof board exams; Master Park's PSM & Indian-aligned Medicine; Complete Marrow/PrepLadder MCQ banks; Pass Final Prof MBBS (5 full years)"
-          ],
-          [
-            "Years 6 - 7 (Intern & India)",
-            "1-Yr Bangladesh Internship → FMGE/NExT → CRMI",
-            "Complete 12 months of internship in Bangladesh (NMC mandate), pass FMGE/NExT in India, and finish Indian CRMI.",
-            "Finish 12-month Bangladesh internship; Pass FMGE / NExT on first attempt; Complete 12-month Indian CRMI; Obtain permanent NMC registration"
-          ]
-        ]
       }
     },
     {
@@ -383,6 +341,13 @@ const config: EditorialGuideConfig = {
       "label": "Book Free 1:1 Strategy Call",
       "href": "/free-mentorship-session",
       "tag": "Free"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "MCC NEET-UG Official Counseling Portal",
+      "url": "https://mcc.nic.in/",
+      "note": "Official AIQ 15%, AIIMS, JIPMER, BHU, AMU, and Deemed counseling notices."
     }
   ]
 };

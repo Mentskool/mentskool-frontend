@@ -46,43 +46,22 @@ export const metadata: Metadata = {
   keywords: [
     "JEE mentorship",
     "NEET mentorship",
-    "1 on 1 JEE mentorship by IITians",
-    "1 on 1 NEET mentorship AIIMS rankers",
-    "best mentorship program for JEE Mains and Advanced",
-    "best mentorship program for NEET UG",
-    "best mentorship for JEE",
-    "best mentorship for NEET",
-    "personal mentor for IIT JEE preparation",
-    "NEET personal mentor online",
+    "1 on 1 JEE mentorship",
+    "1 on 1 NEET mentorship",
+    "IIT JEE personal mentor",
+    "NEET personal mentor",
     "JEE dropper mentorship",
-    "NEET dropper mentorship program",
-    "JEE 2028 mentorship",
-    "JEE 2027 & 2028 foundation mentorship",
-    "NEET 2027 2028 mentorship",
-    "how to clear JEE backlog with mentor",
-    "JEE mock test analysis negative marks reduction",
-    "daily study timetable maker for JEE droppers",
-    "accountability partner for IIT JEE self study",
-    "personal guidance alongside Allen PW Aakash",
-    "free mentorship session for JEE",
-    "free 60 minute NEET mentorship demo",
-    "1:1 personal mentor",
+    "NEET dropper mentorship",
+    "JEE backlog clearance",
+    "NEET mock test analysis",
     "Mentskool",
-    "mentor student accountability platform",
-    "Mentor Prep alternative",
-    "MentorKhoj alternative",
-    "PW Disha alternative",
-    "eSaral mentorship alternative",
-    "ToppersClubs alternative",
-    "JeetNeeti alternative",
-    "JEE Society alternative",
   ],
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://mentskool.com",
     siteName: "Mentskool",
-    title: "Mentskool — #1 Personal 1:1 JEE & NEET Mentorship by IIT & AIIMS Rankers",
+    title: "Mentskool — Personal 1:1 JEE & NEET Mentorship by IIT & AIIMS Rankers",
     description:
       "Guided by rankers from top IITs & AIIMS. 1:1 mentorship, weekly task accountability, and verified student efficiency scores.",
     images: [
@@ -96,7 +75,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mentskool — #1 Personal 1:1 JEE & NEET Mentorship by IIT & AIIMS Rankers",
+    title: "Mentskool — Personal 1:1 JEE & NEET Mentorship by IIT & AIIMS Rankers",
     description:
       "1:1 mentorship and weekly accountability by IIT & AIIMS rankers. Switch mentors anytime.",
     images: ["https://mentskool.com/logo.png"],
@@ -139,9 +118,9 @@ export default function RootLayout({
         description:
           "Structured mentor-student accountability platform connecting JEE and NEET aspirants with verified IIT and AIIMS rankers.",
         sameAs: [
-          "https://twitter.com/mentskool",
-          "https://linkedin.com/company/mentskool",
-          "https://instagram.com/mentskool",
+          "https://x.com/mentskool",
+          "https://www.linkedin.com/company/mentskool",
+          "https://www.instagram.com/mentskool/",
         ],
         contactPoint: {
           "@type": "ContactPoint",
@@ -246,7 +225,6 @@ export default function RootLayout({
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
               gtag('config', 'G-16WK7KBJLF');
-              gtag('config', 'G-B5LEC5Y2B2');
             `,
           }}
         />

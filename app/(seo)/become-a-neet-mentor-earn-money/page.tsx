@@ -6,17 +6,10 @@ import {
 } from "@/components/seo/MentorProgramGuideTemplate";
 
 export const metadata: Metadata = {
-  title: "Become a NEET Mentor (MBBS Students) — Earn Monthly Income Online | Mentskool",
+  title: "Become a NEET Mentor (MBBS Students)",
   description:
     "AIIMS & Govt MBBS students: monetize your NEET rank with flexible 1-on-1 online NEET mentorship on Mentskool. Earn ₹15,000–₹45,000/month between clinical postings.",
-  keywords: [
-    "become a NEET mentor",
-    "online jobs for MBBS students India",
-    "earn money as MBBS student online",
-    "NEET mentorship job for AIIMS students",
-    "medical student side income India",
-    "Mentskool NEET mentor",
-  ],
+  keywords: ["become a NEET mentor", "online jobs for MBBS students India", "earn money as MBBS student online", "NEET mentorship job for AIIMS students", "medical student side income India", "Mentskool NEET mentor"],
   alternates: {
     canonical: "https://mentskool.com/become-a-neet-mentor-earn-money",
   },

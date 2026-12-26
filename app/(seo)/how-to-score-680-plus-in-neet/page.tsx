@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchC1Extensions } from "@/lib/seo/extensions/batchC1";
 
 export const metadata: Metadata = {
-  title: "How to Score 680+ in NEET: The Flawless 3-Round Protocol & Subject Blueprint",
+  title: "How to Score 680+ in NEET",
   description:
-    "Master the definitive 680+ score roadmap for NEET UG. Subject-wise target distribution (355 Bio + 165 Chem + 162 Phys), 200-minute time management framework, and OMR bubbling discipline from AIIMS rankers.",
-  keywords: [
-    "how to score 680 in neet",
-    "neet 680 marks strategy",
-    "how to get aiims delhi in neet",
-    "subject wise marks for 680 in neet",
-    "neet 200 minute time allocation strategy",
-    "how to get government medical college neet",
-    "neet ranker study routine",
-  ],
+    "Master the definitive 680+ score roadmap for NEET UG. Subject-wise target distribution (355 Bio + 165 Chem + 162 Phys), 180-minute time management framework, and OMR bubbling discipline from AIIMS rankers.",
+  keywords: ["how to score 680 in neet", "neet 680 marks strategy", "how to get aiims delhi in neet", "subject wise marks for 680 in neet", "neet 200 minute time allocation strategy", "how to get government medical college neet", "neet ranker study routine"],
   alternates: {
     canonical: "https://mentskool.com/how-to-score-680-plus-in-neet",
   },
@@ -68,7 +60,7 @@ const faqs: FaqItem[] = [
       "The recommended distribution is: Biology: 355 to 360 marks (allowing at most 1 error); Chemistry: 165 to 170 marks (allowing 2–3 errors); and Physics: 160 to 165 marks (allowing 2 errors and 2 unattempted questions). Total: 680 to 695 marks.",
   },
   {
-    question: "How should an aspirant allocate the 200 minutes of exam time across subjects?",
+    question: "How should an aspirant allocate the 180 minutes of exam time across subjects?",
     answer:
       "A tested allocation strategy is: 1) Biology (90 questions): 40 to 45 minutes; 2) Chemistry (45 questions): 45 to 50 minutes; 3) Physics (45 questions): 65 to 70 minutes; 4) OMR bubbling & verification: 20 minutes; and 5) Final review buffer: 15 minutes.",
   },
@@ -80,7 +72,7 @@ const faqs: FaqItem[] = [
   {
     question: "How many mock tests should a serious NEET aspirant complete before exam day?",
     answer:
-      "Aspirants targeting 680+ typically complete 25 to 35 full-length, 200-minute mock tests using authentic printed OMR sheets and black ballpoint pens between January and April. Maintaining an Error Book to diagnose every lost mark is critical.",
+      "Aspirants targeting 680+ typically complete 25 to 35 full-length, 180-minute mock tests using authentic printed OMR sheets and black ballpoint pens between January and April. Maintaining an Error Book to diagnose every lost mark is critical.",
   },
 ];
 
@@ -98,7 +90,7 @@ export default function HowToScore680PlusInNeetPage() {
         "@type": "Article",
         headline: "How to Score 680+ in NEET: The Flawless 3-Round Protocol & Subject Blueprint",
         description:
-          "Authoritative strategic blueprint for scoring 680+ in NEET UG, subject allocation targets, 200-minute time management, and OMR accuracy protocols.",
+          "Authoritative strategic blueprint for scoring 680+ in NEET UG, subject allocation targets, 180-minute time management, and OMR accuracy protocols.",
         url: "https://mentskool.com/how-to-score-680-plus-in-neet",
         author: {
           "@type": "Organization",
@@ -222,11 +214,11 @@ export default function HowToScore680PlusInNeetPage() {
             </div>
           </section>
 
-          {/* Section 2: The 200-Minute Pacing Architecture */}
+          {/* Section 2: The 180-Minute Pacing Architecture */}
           <section className="mb-16 space-y-6">
             <h2 className="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
               <Clock className="w-7 h-7 text-emerald-400" />
-              The 200-Minute Test-Taking Protocol (2:00 PM – 5:20 PM)
+              The 180-Minute Test-Taking Protocol (2:00 PM – 5:00 PM)
             </h2>
             <div className="space-y-4">
               <div className="p-5 rounded-xl border border-slate-800 bg-slate-900/60">
@@ -235,7 +227,7 @@ export default function HowToScore680PlusInNeetPage() {
                   Phase 1 (2:00 PM – 2:45 PM): Biology Speed Sweep (90 Questions)
                 </h3>
                 <p className="text-slate-300 text-sm mt-2 leading-relaxed">
-                  Start with Biology Section A and Section B. Mark answers directly in the question booklet. Bubble the OMR after completing each 10-question block. Target: secure 340+ marks within the first 45 minutes to build momentum.
+                  Start with Biology (90 compulsory questions). Mark answers directly in the question booklet. Bubble the OMR after completing each 10-question block. Target: secure 340+ marks within the first 45 minutes to build momentum.
                 </p>
               </div>
 

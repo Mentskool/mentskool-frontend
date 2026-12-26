@@ -25,18 +25,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "NEET CBT vs Pen-Paper Mode: Pattern Shift, OMR Differences & Adaptation Strategy",
+  title: "NEET CBT vs Pen-Paper Mode",
   description:
     "Comprehensive comparison between NEET Computer-Based Test (CBT) and traditional Pen-Paper OMR format. Analysis of answer changes, screen fatigue, rough work tactics, normalization, and hybrid practice.",
-  keywords: [
-    "neet cbt mode",
-    "neet computer based test",
-    "neet online vs offline exam",
-    "will neet be conducted in cbt mode",
-    "neet omr vs cbt comparison",
-    "screen fatigue during neet cbt",
-    "neet multi shift normalization",
-  ],
+  keywords: ["neet cbt mode", "neet computer based test", "neet online vs offline exam", "will neet be conducted in cbt mode", "neet omr vs cbt comparison", "screen fatigue during neet cbt", "neet multi shift normalization"],
   alternates: {
     canonical: "https://mentskool.com/neet-cbt-vs-pen-paper-guide",
   },
@@ -66,7 +58,7 @@ const faqs: FaqItem[] = [
   {
     question: "What is the biggest advantage of CBT mode over Pen-and-Paper OMR?",
     answer:
-      "The single greatest advantage of CBT is the ability to change your answer at any time during the 200 minutes with a single click. In pen-and-paper OMR, once a bubble is darkened with a black/blue ballpoint pen, it is permanent; any erasure or double bubbling invalidates the answer or incurs negative marks.",
+      "The single greatest advantage of CBT is the ability to change your answer at any time during the 180 minutes with a single click. In pen-and-paper OMR, once a bubble is darkened with a black/blue ballpoint pen, it is permanent; any erasure or double bubbling invalidates the answer or incurs negative marks.",
   },
   {
     question: "How much time is saved in CBT mode compared to physical OMR bubbling?",
@@ -76,7 +68,7 @@ const faqs: FaqItem[] = [
   {
     question: "What are the major disadvantages or challenges of CBT mode for medical aspirants?",
     answer:
-      "The primary challenges are: 1) Screen fatigue and eye strain over 200 minutes, 2) Difficulty annotating complex Biology passage questions, assertion-reason statements, or pedigree charts directly on-screen, and 3) The necessity of multi-shift normalization, which introduces percentile variance similar to JEE Main.",
+      "The primary challenges are: 1) Screen fatigue and eye strain over 180 minutes, 2) Difficulty annotating complex Biology passage questions, assertion-reason statements, or pedigree charts directly on-screen, and 3) The necessity of multi-shift normalization, which introduces percentile variance similar to JEE Main.",
   },
   {
     question: "How should NEET 2027 and 2028 aspirants train for potential mode transitions?",
@@ -154,7 +146,7 @@ export default function NeetCbtVsPenPaperGuidePage() {
               </span>
             </h1>
             <p className="mt-6 text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl mx-auto">
-              With expert committees recommending a transition to Computer-Based Testing (CBT) to modernize NEET UG and bolster exam security, medical aspirants must understand the profound operational and psychological differences between bubbling an OMR sheet and taking a 200-minute digital test.
+              With expert committees recommending a transition to Computer-Based Testing (CBT) to modernize NEET UG and bolster exam security, medical aspirants must understand the profound operational and psychological differences between bubbling an OMR sheet and taking a 180-minute digital test.
             </p>
           </header>
 
@@ -233,7 +225,7 @@ export default function NeetCbtVsPenPaperGuidePage() {
             </div>
           </section>
 
-          {/* Section 2: Combatting Screen Fatigue during 200-Minute CBT Tests */}
+          {/* Section 2: Combatting Screen Fatigue during 180-Minute CBT Tests */}
           <section className="mb-16 space-y-6">
             <h2 className="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
               <Monitor className="w-7 h-7 text-emerald-400" />

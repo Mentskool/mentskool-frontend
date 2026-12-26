@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchB3Extensions } from "@/lib/seo/extensions/batchB3";
 
 export const metadata: Metadata = {
-  title: "JEE Study Plan with Personal Mentor (2027/2028) — Dynamic Living Timetable",
+  title: "JEE Study Plan with Personal Mentor (2027/2028)",
   description:
     "Static PDF timetables fail after 4 days. Build a living, weekly JEE 2027 & 2028 study plan with an IIT Bombay & Delhi mentor that adapts to your school, coaching homework, and mock test scores.",
-  keywords: [
-    "JEE study plan with mentor",
-    "personalized JEE timetable 2027",
-    "JEE 2028 daily timetable",
-    "living study plan for IIT JEE",
-    "JEE daily timetable for Class 11 and 12",
-    "JEE dropper daily study plan 2027",
-    "IITian study schedule",
-  ],
+  keywords: ["JEE study plan with mentor", "personalized JEE timetable 2027", "JEE 2028 daily timetable", "living study plan for IIT JEE", "JEE daily timetable for Class 11 and 12", "JEE dropper daily study plan 2027", "IITian study schedule"],
   alternates: {
     canonical: "https://mentskool.com/jee-study-plan-with-mentor",
   },

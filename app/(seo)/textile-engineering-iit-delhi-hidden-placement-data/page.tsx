@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "textile-engineering-iit-delhi-hidden-placement-data",
   "breadcrumbLabel": "IIT Delhi Textile Placement Review",
   "examFocus": "JEE",
-  "metaTitle": "IIT Delhi Textile Engineering Placements (2027): Cutoff, Salary & Tech Career Reality",
+  "metaTitle": "IIT Delhi Textile Engineering Placements (2027)",
   "metaDescription": "Uncover the hidden truth of Textile Engineering at IIT Delhi: Closing JEE Advanced ranks, ₹20+ LPA average tech/quant placements, low academic stress, and coding opportunities.",
   "keywords": [
     "IIT Delhi textile placement",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "non core placement IIT Delhi"
   ],
   "h1": "IIT Delhi Textile Engineering: Cutoff, Placement Data & Career Scope (2027)",
-  "readTime": "12 min read",
+  "readTime": "16 min read",
   "quickSummary": "Textile Engineering at IIT Delhi is frequently misjudged as an outdated manufacturing discipline. In reality, it stands as one of the most strategically advantageous branches at India's premier engineering institute, offering a modest academic workload that empowers students to secure high-paying roles in software development, quantitative finance, and management consulting.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "JEE Main Maths Chapter Weightage (2025–2027)",
         "href": "/jee-main-maths-chapter-wise-weightage-2025-2026-2027"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for IIT Delhi Textile Placement Review",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Year 1 (Sem 1-2)",
-            "Common Engineering Foundation & CGPA Push",
-            "Master institute-wide common courses in Mathematics, Physics, and Computing while aiming for an 8.5+ CGPA to unlock branch-change options or academic minor eligibility.",
-            "Maintain 8.5+ first-year CGPA; Complete Introduction to Computer Science; Explore competitive programming clubs; Department change eligibility audit"
-          ],
-          [
-            "Year 2 (Sem 3-4)",
-            "Core Basics & Software / Quant Specialization",
-            "Balance introductory fiber science courses with rigorous self-directed development in Data Structures, Algorithms, Web/App Engineering, or Financial Mathematics.",
-            "Complete 300+ LeetCode problems; Enroll in CS/AI Minor Degree track; Build full-stack production projects; Secure summer research or industry intern"
-          ],
-          [
-            "Year 3 (Sem 5-6)",
-            "Pre-Final Year Internship Recruiting",
-            "Target August-October campus internship drives. Compete for high-stipend summer analyst and SDE roles in Bengaluru, Gurugram, Mumbai, and international hubs.",
-            "Mock technical interview drills; System design fundamentals; Summer internship offer letter; PPO conversion preparation"
-          ],
-          [
-            "Year 4 (Sem 7-8)",
-            "Final Campus Placements & Career Launch",
-            "Participate in Day 1 / Day 2 placement interviews for domestic and overseas postings across Tier-1 consulting, fintech trading desks, and tech engineering teams.",
-            "Final placement offer; B.Tech capstone project; Alumni network onboarding; Post-graduation career roadmap"
-          ]
-        ]
       }
     },
     {

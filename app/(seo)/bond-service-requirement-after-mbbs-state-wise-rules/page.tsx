@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "bond-service-requirement-after-mbbs-state-wise-rules",
   "breadcrumbLabel": "State-Wise MBBS Service Bonds",
   "examFocus": "NEET",
-  "metaTitle": "State-Wise MBBS Service Bond Rules 2027: Rural Bond Duration & Penalty Amounts",
+  "metaTitle": "State-Wise MBBS Service Bond Rules 2027",
   "metaDescription": "Complete state-wise guide to compulsory rural service bonds after MBBS in India (2027). Check bond years and penalty fines in Maharashtra, UP, Tamil Nadu, Rajasthan, Karnataka & Delhi.",
   "keywords": [
     "MBBS service bond state wise rules 2027",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "NEET UG counseling bond rules"
   ],
   "h1": "MBBS Service Bonds in India: State-Wise Rural Rules & Penalty Breakdown (2027)",
-  "readTime": "12 min read",
+  "readTime": "15 min read",
   "quickSummary": "Before locking choices in MCC All India Quota (15%) or State NEET UG Counseling (85%), every aspirant and parent must check one hidden clause: the Compulsory Rural Service Bond. Depending on which state college you pick, you could be legally bound to serve 1 to 5 years in rural government clinics after graduation—or pay hefty penalties ranging from ₹5 Lakh up to ₹40 Lakh!",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for State-Wise MBBS Service Bonds",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Before MCC Choice Filling",
-            "Verify Latest State Gazette & MCC Bond PDF",
-            "Check the official MCC Participating Institute 'Bond Info' sheet for every college before locking Round 1 preferences.",
-            "Download official MCC institute bond PDF; Compare AIIMS/Central zero-bond options; Check whether PG deferment is permitted; Discuss penalty risk with parents"
-          ],
-          [
-            "Admission Reporting",
-            "Executing Legal Bond Affidavits",
-            "At physical college reporting, review the stamp-paper indemnity bond carefully and retain certified photocopies for your records.",
-            "Verify exact penalty & year clauses; Keep notarized copy of signed bond; Check seat-leaving vs service-bond clauses; Verify original document retention rules"
-          ],
-          [
-            "Final Year & CRMI",
-            "Bond Posting vs NEET PG Deferment Filing",
-            "During internship, check state DHS (Directorate of Health Services) allotment schedules or apply for formal PG deferment if preparing for NEET PG.",
-            "Track state DHS bond counseling dates; File PG deferment if cracking NEET PG; Check paid Medical Officer salary (₹50k–₹85k/mo); Avoid unapproved absence penalties"
-          ],
-          [
-            "Post-Bond / Post-PG",
-            "Obtaining Official Bond Release Certificate",
-            "Upon completing rural service or paying the pro-rata penalty, collect your formal No-Objection / Bond Release Certificate from the state DME.",
-            "Complete required rural PHC/CHC tenure; Receive official Bond Release Certificate; Unlock original degree/NOC for fellowships; Proceed freely to Senior Residency / practice"
-          ]
-        ]
       }
     },
     {

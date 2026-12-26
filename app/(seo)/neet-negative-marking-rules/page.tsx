@@ -24,18 +24,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { batchDExtensions } from "@/lib/seo/extensions/batchD";
 
 export const metadata: Metadata = {
-  title: "NEET Negative Marking Rules: Saving 30+ Marks & Eliminating OMR Errors",
+  title: "NEET Negative Marking Rules",
   description:
     "Master the psychology and mathematics of NEET negative marking. Understand the brutal 5-mark loss, how 1 wrong answer drops 1,500 ranks, OMR row-shift prevention, and second-guessing traps.",
-  keywords: [
-    "neet negative marking rules",
-    "how to reduce negative marks in neet",
-    "neet omr bubbling mistakes",
-    "neet negative marking calculation",
-    "avoid guessing in neet exam",
-    "neet rank drop per negative mark",
-    "how to avoid silly mistakes in neet",
-  ],
+  keywords: ["neet negative marking rules", "how to reduce negative marks in neet", "neet omr bubbling mistakes", "neet negative marking calculation", "avoid guessing in neet exam", "neet rank drop per negative mark", "how to avoid silly mistakes in neet"],
   alternates: {
     canonical: "https://mentskool.com/neet-negative-marking-rules",
   },

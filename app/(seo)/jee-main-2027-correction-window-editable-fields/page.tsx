@@ -6,281 +6,162 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main 2027 Application Form Correction Window: Editable vs Locked Fields, Category Changes & Additional Fee Rules | Mentskool",
-  description: "Made a typo in your JEE Main application? Discover exactly which fields NTA permits you to edit, how to correct uploaded photos, and what fee applies for c",
-  keywords: ["jee main 2027 correction window editable fields", "jee main 2027 correction window editable fields 2027", "jee main 2027 correction window editable fields", "1 on 1 jee mentorship call", "best jee guidance platform", "jee topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-main-2027-correction-window-editable-fields",
+  "title": "JEE Main 2027 Application Form Correction Window",
+  "description": "Learn which JEE Main 2027 fields stay locked versus editable, Session 2 correction dates (Feb 8–10, 2027), category edits, and extra fee rules.",
+  "keywords": [
+    "jee main 2027 correction window editable fields",
+    "jee main 2027 correction window editable fields 2027",
+    "1 on 1 jee mentorship call",
+    "best jee guidance platform",
+    "jee topper study strategy"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-main-2027-correction-window-editable-fields"
   },
-  openGraph: {
-    title: "JEE Main 2027 Application Form Correction Window: Editable vs Locked Fields, Category Changes & Additional Fee Rules | Mentskool",
-    description: "Made a typo in your JEE Main application? Discover exactly which fields NTA permits you to edit, how to correct uploaded photos, and what fee applies for c",
-    url: "https://mentskool.com/jee-main-2027-correction-window-editable-fields",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main 2027 Application Form Correction Window",
+    "description": "Learn which JEE Main 2027 fields stay locked versus editable, Session 2 correction dates (Feb 8–10, 2027), category edits, and extra fee rules.",
+    "url": "https://mentskool.com/jee-main-2027-correction-window-editable-fields",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "JEE Main 2027 Correction Window",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Main 2027 Application Form Correction Window: Editable vs Locked Fields, Category Changes & Additional Fee Rules"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-main-2027-correction-window-editable-fields",
   "breadcrumbLabel": "JEE Main 2027 Correction Window",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main 2027 Application Form Correction Window: Editable vs Locked Fields, Category Changes & Additional Fee Rules | Mentskool",
-  "metaDescription": "Made a typo in your JEE Main application? Discover exactly which fields NTA permits you to edit, how to correct uploaded photos, and what fee applies for c",
+  "metaTitle": "JEE Main 2027 Application Form Correction Window",
+  "metaDescription": "Learn which JEE Main 2027 fields stay locked versus editable, Session 2 correction dates (Feb 8–10, 2027), category edits, and extra fee rules.",
   "keywords": [
     "jee main 2027 correction window editable fields",
     "jee main 2027 correction window editable fields 2027",
-    "jee main 2027 correction window editable fields",
     "1 on 1 jee mentorship call",
     "best jee guidance platform",
     "jee topper study strategy"
   ],
-  "badgeText": "One-Time Edit Window \u2022 Zero Errors",
+  "badgeText": "One-Time Edit Window • Zero Errors",
   "h1Prefix": "JEE Main 2027 Application Form Correction Window:",
   "h1Highlight": "Editable vs Locked Fields, Category Changes & Additional Fee Rules",
   "heroDescription": "Made a typo in your JEE Main application? Discover exactly which fields NTA permits you to edit, how to correct uploaded photos, and what fee applies for changing your category status.",
   "serviceTitle": "1:1 JEE 2027 Form Correction & Strategy Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 IIT Bombay & Delhi mentor.",
+  "serviceDescription": "Made a typo in your JEE Main application? Discover exactly which fields NTA permits you to edit, how to correct uploaded photos, and what fee applies for changing your category status.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "99%ile / 210+ Marks",
-      "hint": "Top college admission bar"
+      "label": "S1 Correction Window",
+      "value": "Nov 27–29",
+      "hint": "2026 — already closed"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "S2 Correction Window",
+      "value": "Feb 8–10",
+      "hint": "2027 — upcoming one-time edit"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 IIT Bombay & Delhi",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Extra Fee Rule",
+      "value": "Differential",
+      "hint": "Triggered by category or paper upgrades"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "S2 Registration",
+      "value": "Jan 5–Feb 3",
+      "hint": "Late fee Feb 4–7 (₹500 extra)"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in JEE Main 2027 Correction Window",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting jee main 2027 correction window are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering jee main 2027 correction window requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Current Status & One-Time Correction Rules",
+  "overviewIntro": "As of late December 2026, the Session 1 correction window (November 27–29, 2026) has closed and no further edits are permitted for January forms. Applicants registering or updating details for Session 2 must rely on the upcoming February 8–10, 2027 window—and treat it strictly as a single final pass.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 IIT Bombay & Delhi mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in JEE Main 2027 Correction Window."
+      "title": "One Final Submit Lock",
+      "detail": "NTA typically permits you to click final submit only once during the correction phase; reopen it twice and you are locked out immediately."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in JEE Main 2027 Correction Window is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Contact Credentials Stay Frozen",
+      "detail": "Registered mobile number, email ID, permanent address, and correspondence address generally remain uneditable across correction rounds."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Aadhaar Authentication Matters",
+      "detail": "Candidates authenticated via Aadhaar often see slightly stricter locks on identity particulars than non-Aadhaar applicants—check your live portal screen."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Pay Fee Differences Immediately",
+      "detail": "Edits that raise your payable fee (such as shifting from reserved to General or adding Paper 2) remain invalid until online payment clears."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in JEE Main 2027 Correction Window.",
-      "deliverables": [
-        "Itemized diagnostic report for JEE Main 2027 Correction Window",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in JEE Main 2027 Correction Window without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for JEE Main & Advanced 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 IIT Bombay & Delhi mentor."
-    },
-    {
-      "aspect": "Approach to Application Guide",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in JEE Main 2027 Correction Window."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing JEE Main 2027 Correction Window: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Editable vs Locked Fields: What NTA Typically Allows",
+      "subheading": "Always cross-verify inside your live jeemain.nta.nic.in dashboard",
       "paragraphs": [
-        "When students and parents face challenges surrounding jee main 2027 correction window, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like JEE Main & Advanced 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of calculation traps, lengthy math integrals, and multi-concept physics mechanics."
+        "During the designated correction window, NTA divides form fields into strictly immutable identifiers and conditionally adjustable details. Registered phone numbers, email addresses, residential addresses, emergency contact numbers, and uploaded identity proofs remain locked so accounts cannot be hijacked or transferred. For candidate name, father's name, and mother's name, you may normally adjust only one of them (depending on whether Aadhaar verification locked your personal name).",
+        "Academic particulars (Class 10 and Class 12 passing year, board name, school location), category status (General, EWS, OBC-NCL, SC, ST), PwD declaration, exam city preferences (within the same state), question-paper medium, and additional paper choices (such as adding B.Arch/B.Planning) are usually editable—subject to fresh verification rules stated in NTA's Session 2 correction notice."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Match Name Strictly to Class 10 Marksheet",
+          "detail": "Even a missing middle initial between your application and Class 10 certificate can spark extra verification friction during JoSAA document checks."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix jee main 2027 correction window until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Verify Category Certificate Before Switching",
+          "detail": "Never change your category to OBC-NCL or EWS unless you can produce a valid central-format certificate during counseling."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for JEE Main & Advanced 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Differential Fee Rules When Changing Category, Gender, or Paper",
+      "subheading": "Reference JEE Main 2027 single-paper fees in India",
       "paragraphs": [
-        "Achieving a decisive breakthrough in jee main 2027 correction window requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in Physics, Chemistry and Mathematics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "For India centers (one paper per session), standard 2027 fees stand at ₹1,000 for General Male, ₹800 for General Female, ₹900 for OBC-NCL/EWS Male, ₹800 for OBC-NCL/EWS Female, and ₹500 for SC/ST/PwD/Third Gender. Moving upward into a higher-fee tier during correction—for example, SC Male (₹500) to General Male (₹1,000), or adding Paper 2 alongside Paper 1—generates an automatic balance payment prompt.",
+        "Remember that NTA does not refund downward fee differences if you switch from General to a reserved category during edits. Worse, if you change fields and exit without settling the differential payment before the February 10 deadline, the entire correction remains unrecorded."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Download a Fresh Confirmation Page",
+          "detail": "Your edit is complete only after the updated PDF confirmation page displays the corrected values and 'Transaction Successful' status."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Use Fast Payment Channels",
+          "detail": "Prefer reliable net banking or UPI early on February 8 instead of risking gateway timeouts during the closing hours on February 10."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "What If You Missed a Typo in a Closed Session 1 Form?",
+      "subheading": "Practical damage control before Jan 20–28, 2027",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to jee main 2027 correction window, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
-      ],
-      "keyTakeaways": [
-        {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
-        },
-        {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
-        }
+        "Since the November 27–29, 2026 window for Session 1 is shut, you cannot re-open your January dashboard to tweak entries. Check your January 13, 2027 admit card carefully once released: minor spelling discrepancies or address typos generally do not block exam entry when backed by your original Class 10 marksheet and Aadhaar/passport, though you should email NTA's official helpdesk immediately for serious name, photo, or category mismatches.",
+        "Importantly, watch NTA's official Session 2 public notice when applying for April 2027 (Jan 5 – Feb 3, 2027). Do not panic-create a second duplicate application number to bypass a Session 1 typo—duplicate registrations invite disqualification flags."
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified IIT Mentor",
-      "description": "Choose from top rankers who recently conquered JEE Main & Advanced 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in JEE Main 2027 Correction Window."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with JEE Main 2027 Correction Window?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in JEE Main 2027 Correction Window, and builds a personalized daily timetable."
+      "question": "Can I still edit my JEE Main 2027 Session 1 application right now in late December?",
+      "answer": "No. The Session 1 correction window closed on November 29, 2026. Monitor your city slip (Dec 30) and admit card (Jan 13), and contact the official NTA helpdesk only for critical identity mismatches."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "When does the JEE Main 2027 Session 2 correction window open?",
+      "answer": "NTA's schedule places Session 2 corrections from February 8 to February 10, 2027, immediately after regular registration (Jan 5–Feb 3) and late-fee registration (Feb 4–7) close."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 IIT Bombay & Delhi. Every mentor's scorecard and college identity are verified by our team."
+      "question": "Will NTA refund ₹500 if I correct my category from General Male to SC Male?",
+      "answer": "No. Additional charges apply only when switching to a higher-fee tier or adding another paper; downward changes carry no refund."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Should I fix a Class 12 state-of-eligibility mistake if my school is in a different state from my home?",
+      "answer": "Yes, correct it during the window if editable. Your State Code of Eligibility is strictly the state where you pass Class 12—not your hometown or permanent domicile address."
     }
   ],
   "relatedLinks": [
@@ -301,8 +182,20 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NTA JEE Main Official Portal (Bulletin, Registration & Admit Card)",
+      "url": "https://jeemain.nta.nic.in/",
+      "note": "Official NTA site for JEE Main information bulletins, syllabus, city slips, and scorecards."
+    },
+    {
+      "label": "National Testing Agency (NTA) Public Notices",
+      "url": "https://nta.ac.in/",
+      "note": "Official circulars, exam calendars, and public announcements."
     }
   ]
 };

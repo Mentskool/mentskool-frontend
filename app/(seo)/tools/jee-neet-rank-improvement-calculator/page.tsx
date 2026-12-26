@@ -24,18 +24,10 @@ import { batchB3Extensions } from "@/lib/seo/extensions/batchB3";
 import { RankImprovementCalculatorWidget } from "@/components/seo/tools/RankImprovementCalculatorWidget";
 
 export const metadata: Metadata = {
-  title: "JEE & NEET Rank Improvement Calculator: Predict Mock Score Growth Trajectory",
+  title: "JEE & NEET Rank Improvement Calculator",
   description:
     "Interactive Mock Score Growth & Rank Improvement Calculator for JEE and NEET. Forecast your score progression across 4-week cycles with systematic error auditing, test analysis, and 1-on-1 mentorship.",
-  keywords: [
-    "jee mock score improvement calculator",
-    "neet score trajectory",
-    "rank improvement tool",
-    "how to increase mock test marks jee",
-    "neet mock score stuck at 500",
-    "how to break score plateau jee neet",
-    "mock test score progress calculator",
-  ],
+  keywords: ["jee mock score improvement calculator", "neet score trajectory", "rank improvement tool", "how to increase mock test marks jee", "neet mock score stuck at 500", "how to break score plateau jee neet", "mock test score progress calculator"],
   alternates: {
     canonical: "https://mentskool.com/tools/jee-neet-rank-improvement-calculator",
   },

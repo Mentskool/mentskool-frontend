@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "JEE Main Last 30 Days Formula Revision Blueprint: 100% Retention Protocol | Mentskool",
-  description: "The ultimate formula revision strategy for the final 30 days before JEE Main. Active recall sheets, daily micro-revision cycles, and memory retention techniques.",
-  keywords: ["jee last 30 days formula revision blueprint", "how to revise all formulas for jee main", "jee formula sheet pdf revision method", "active recall for jee formulas", "last month jee revision strategy", "score improvement in last 30 days jee"],
-  alternates: {
-    canonical: "https://mentskool.com/jee-last-30-days-formula-revision-blueprint",
+  "title": "JEE Main Last 30 Days Formula Revision Blueprint",
+  "description": "The ultimate formula revision strategy for the final 30 days before JEE Main. Active recall sheets, daily micro-revision cycles, and memory retention techniques.",
+  "keywords": [
+    "jee last 30 days formula revision blueprint",
+    "how to revise all formulas for jee main",
+    "jee formula sheet pdf revision method",
+    "active recall for jee formulas",
+    "last month jee revision strategy",
+    "score improvement in last 30 days jee"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/jee-last-30-days-formula-revision-blueprint"
   },
-  openGraph: {
-    title: "JEE Main Last 30 Days Formula Revision Blueprint: 100% Retention Protocol | Mentskool",
-    description: "The ultimate formula revision strategy for the final 30 days before JEE Main. Active recall sheets, daily micro-revision cycles, and memory retention techniques.",
-    url: "https://mentskool.com/jee-last-30-days-formula-revision-blueprint",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "JEE Main Last 30 Days Formula Revision Blueprint",
+    "description": "The ultimate formula revision strategy for the final 30 days before JEE Main. Active recall sheets, daily micro-revision cycles, and memory retention techniques.",
+    "url": "https://mentskool.com/jee-last-30-days-formula-revision-blueprint",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Formula Revision Blueprint",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "JEE Last 30 Days: The Formula Revision Blueprint"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "jee-last-30-days-formula-revision-blueprint",
   "breadcrumbLabel": "Last 30 Days Formula Blueprint",
   "examFocus": "JEE",
-  "metaTitle": "JEE Main Last 30 Days Formula Revision Blueprint: 100% Retention Protocol | Mentskool",
+  "metaTitle": "JEE Main Last 30 Days Formula Revision Blueprint",
   "metaDescription": "The ultimate formula revision strategy for the final 30 days before JEE Main. Active recall sheets, daily micro-revision cycles, and memory retention techniques.",
   "keywords": [
     "jee last 30 days formula revision blueprint",

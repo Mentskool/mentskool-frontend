@@ -6,33 +6,40 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Book 1:1 NEET Mentorship Session with AIIMS Rankers | Mentskool",
-  description: "Book a private 1-on-1 video mentorship session with AIIMS and top GMC doctors. Audit your NEET UG preparation, fix negative marks, and craft a 680+ study roadmap.",
-  keywords: ["book 1:1 neet mentorship session", "book neet counseling 1 on 1", "aiims doctor neet 1 on 1 call", "neet strategy call with topper", "neet mock score analysis 1 on 1", "medical entrance mentorship session"],
-  alternates: {
-    canonical: "https://mentskool.com/book-1-on-1-neet-mentorship-session",
+  "title": "Book 1:1 NEET Mentorship Session with AIIMS Rankers",
+  "description": "Book a private 1-on-1 video mentorship session with AIIMS and top GMC doctors. Audit your NEET UG preparation, fix negative marks, and craft a 680+ study roadmap.",
+  "keywords": [
+    "book 1:1 neet mentorship session",
+    "book neet counseling 1 on 1",
+    "aiims doctor neet 1 on 1 call",
+    "neet strategy call with topper",
+    "neet mock score analysis 1 on 1",
+    "medical entrance mentorship session"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/book-1-on-1-neet-mentorship-session"
   },
-  openGraph: {
-    title: "Book 1:1 NEET Mentorship Session with AIIMS Rankers | Mentskool",
-    description: "Book a private 1-on-1 video mentorship session with AIIMS and top GMC doctors. Audit your NEET UG preparation, fix negative marks, and craft a 680+ study roadmap.",
-    url: "https://mentskool.com/book-1-on-1-neet-mentorship-session",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Book 1:1 NEET Mentorship Session with AIIMS Rankers",
+    "description": "Book a private 1-on-1 video mentorship session with AIIMS and top GMC doctors. Audit your NEET UG preparation, fix negative marks, and craft a 680+ study roadmap.",
+    "url": "https://mentskool.com/book-1-on-1-neet-mentorship-session",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "1:1 NEET Mentorship & Strategy Video Session",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Book a 1:1 NEET Mentorship Session with Top AIIMS & GMC Doctors"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "book-1-on-1-neet-mentorship-session",
   "breadcrumbLabel": "Book 1:1 NEET Mentorship Session",
   "examFocus": "NEET",
-  "metaTitle": "Book 1:1 NEET Mentorship Session with AIIMS Rankers | Mentskool",
+  "metaTitle": "Book 1:1 NEET Mentorship Session with AIIMS Rankers",
   "metaDescription": "Book a private 1-on-1 video mentorship session with AIIMS and top GMC doctors. Audit your NEET UG preparation, fix negative marks, and craft a 680+ study roadmap.",
   "keywords": [
     "book 1:1 neet mentorship session",
@@ -71,7 +78,7 @@ const config: BookCallPageConfig = {
     }
   ],
   "overviewHeading": "Session Scope: Why a 1:1 NEET Consultation is Essential for a Govt MBBS Seat",
-  "overviewIntro": "With over 24 lakh candidates competing for roughly 55,000 government medical seats, NEET UG has zero tolerance for strategic errors. A student scoring 580 marks might lose a government seat by just 15 marks\u2014the exact equivalent of 3 silly mistakes and 3 unattempted questions. A 1:1 session with an AIIMS doctor uncovers the precise root cause behind your score stagnation.",
+  "overviewIntro": "With over 24 lakh candidates competing for roughly 55,000 government medical seats, NEET UG has zero tolerance for strategic errors. A student scoring 580 marks might lose a government seat by just 15 marks—the exact equivalent of 3 silly mistakes and 3 unattempted questions. A 1:1 session with an AIIMS doctor uncovers the precise root cause behind your score stagnation.",
   "overviewPoints": [
     {
       "title": "NCERT Line-by-Line Audit",
@@ -92,7 +99,7 @@ const config: BookCallPageConfig = {
   ],
   "timelinePhases": [
     {
-      "timeframe": "00 \u2013 10 Min",
+      "timeframe": "00 – 10 Min",
       "phaseTitle": "Score Trajectory & Subject Diagnostic",
       "description": "The doctor reviews your recent mock percentiles, test series history (Allen, Aakash, PW), and Biology-Chemistry-Physics distribution.",
       "deliverables": [
@@ -102,7 +109,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "10 \u2013 25 Min",
+      "timeframe": "10 – 25 Min",
       "phaseTitle": "Biology & Organic NCERT Deep-Dive",
       "description": "Inspect how you revise NCERT textbook lines, diagrams, tables, and assertion-reasoning question formats to ensure zero conceptual bleed.",
       "deliverables": [
@@ -112,9 +119,9 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "25 \u2013 38 Min",
+      "timeframe": "25 – 38 Min",
       "phaseTitle": "Physics Numerical Triage & Speed Hacks",
-      "description": "Formulate a concrete attack strategy for NEET Physics\u2014focusing on unit dimensions, standard question archetypes, and formula shortcuts.",
+      "description": "Formulate a concrete attack strategy for NEET Physics—focusing on unit dimensions, standard question archetypes, and formula shortcuts.",
       "deliverables": [
         "40 high-yield Physics question types",
         "Time-budgeting: 50 min Bio, 45 min Chem, 70 min Phy",
@@ -122,7 +129,7 @@ const config: BookCallPageConfig = {
       ]
     },
     {
-      "timeframe": "38 \u2013 45 Min",
+      "timeframe": "38 – 45 Min",
       "phaseTitle": "Customized 30-Day Score Surge Plan",
       "description": "Synthesize findings into a daily revision and mock attempt schedule, followed by Q&A for the student and attending parents.",
       "deliverables": [
@@ -166,7 +173,7 @@ const config: BookCallPageConfig = {
       "heading": "Mastering the 340+ Biology Benchmark with Zero Guesswork",
       "subheading": "NCERT as an Exegesis: How AIIMS Toppers Read What Others Skip",
       "paragraphs": [
-        "In modern NEET UG, Biology is not just a scoring subject\u2014it is the prerequisite for survival. With 360 marks allocated to Botany and Zoology, scoring anything under 330 severely damages your chances of landing a top government medical college. Yet, most students who read NCERT 5 times still make 6 to 8 mistakes on assertion-reasoning or statement-based questions.",
+        "In modern NEET UG, Biology is not just a scoring subject—it is the prerequisite for survival. With 360 marks allocated to Botany and Zoology, scoring anything under 330 severely damages your chances of landing a top government medical college. Yet, most students who read NCERT 5 times still make 6 to 8 mistakes on assertion-reasoning or statement-based questions.",
         "During your 1:1 call, an AIIMS doctor demonstrates how to convert passive reading into active interrogation. You will learn how to parse chapter summary boxes, scientist biographies, chart labels, and subtle qualifiers ('always', 'mostly', 'primarily') that NTA paper setters exploit to build trap questions. You will leave with a proven system to retain all 38 chapters without forgetting older units."
       ],
       "keyTakeaways": [
@@ -210,7 +217,7 @@ const config: BookCallPageConfig = {
       "heading": "Eliminating Negative Marks: The Fastest Way to Gain 40 Marks",
       "subheading": "Auditing Your Risk-Reward Ratio Under Real Exam Stress",
       "paragraphs": [
-        "Every negative mark in NEET UG costs you 5 marks (4 marks missed + 1 penalty mark). A candidate with 15 incorrect answers loses 75 marks. In terms of All India Rank, that 75-mark gulf is the difference between AIIMS Rishikesh and having to pay \u20b980 lakhs at a private medical college.",
+        "Every negative mark in NEET UG costs you 5 marks (4 marks missed + 1 penalty mark). A candidate with 15 incorrect answers loses 75 marks. In terms of All India Rank, that 75-mark gulf is the difference between AIIMS Rishikesh and having to pay ₹80 lakhs at a private medical college.",
         "In your 1:1 session, your mentor conducts an error audit of your recent OMR tests. You will learn to categorize your mistakes into 'optical illusions' (misreading 'incorrect' for 'correct'), 'conceptual slips', and 'ego gambles' (refusing to skip a problem after spending 3 minutes on it). You will establish strict personal boundary criteria for the exam hall."
       ],
       "keyTakeaways": [
@@ -220,7 +227,7 @@ const config: BookCallPageConfig = {
         },
         {
           "title": "The 2-Pass OMR Strategy",
-          "detail": "Fill OMR bubbles in two distinct batches\u2014first for Biology and Chemistry, then for Physics\u2014to avoid bubble offset errors."
+          "detail": "Fill OMR bubbles in two distinct batches—first for Biology and Chemistry, then for Physics—to avoid bubble offset errors."
         },
         {
           "title": "The 180-Minute Pacing Clock",
@@ -258,7 +265,7 @@ const config: BookCallPageConfig = {
     },
     {
       "question": "Can a 45-minute call really improve my NEET mock score?",
-      "answer": "Yes. Most NEET score plateaus are caused by systemic errors like poor time distribution, negative marking on assertion-reasoning questions, or skipping high-yield Physics chapters. Diagnosing and correcting these habits frequently unlocks a 40\u201380 mark surge within 3 weeks."
+      "answer": "Yes. Most NEET score plateaus are caused by systemic errors like poor time distribution, negative marking on assertion-reasoning questions, or skipping high-yield Physics chapters. Diagnosing and correcting these habits frequently unlocks a 40–80 mark surge within 3 weeks."
     },
     {
       "question": "Should I take this call if I am in Class 11 or a Dropper?",

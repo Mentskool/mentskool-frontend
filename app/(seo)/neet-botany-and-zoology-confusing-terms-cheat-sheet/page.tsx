@@ -6,34 +6,8 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "NEET Biology Confusing Terms Cheat Sheet: Homologous vs Analogous, Polygenic vs Pleiotropy & Key NCERT Nuances | Mentskool",
-  description: "Confusing terminology costs students 20+ marks in every mock test. Review this curated list of twin concepts and similar-sounding terms across Class 11 & 1",
-  keywords: ["neet botany zoology confusing terms cheat sheet", "neet botany zoology confusing terms cheat sheet 2027", "neet botany and zoology confusing terms cheat sheet", "1 on 1 neet mentorship call", "best neet guidance platform", "neet topper study strategy"],
-  alternates: {
-    canonical: "https://mentskool.com/neet-botany-and-zoology-confusing-terms-cheat-sheet",
-  },
-  openGraph: {
-    title: "NEET Biology Confusing Terms Cheat Sheet: Homologous vs Analogous, Polygenic vs Pleiotropy & Key NCERT Nuances | Mentskool",
-    description: "Confusing terminology costs students 20+ marks in every mock test. Review this curated list of twin concepts and similar-sounding terms across Class 11 & 1",
-    url: "https://mentskool.com/neet-botany-and-zoology-confusing-terms-cheat-sheet",
-    siteName: "Mentskool",
-    images: [
-      {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "NEET Biology Confusing Terms Cheat Sheet",
-      },
-    ],
-  },
-};
-
-const config: BookCallPageConfig = {
-  "slug": "neet-botany-and-zoology-confusing-terms-cheat-sheet",
-  "breadcrumbLabel": "Confusing Terms in NEET Biology",
-  "examFocus": "NEET",
-  "metaTitle": "NEET Biology Confusing Terms Cheat Sheet: Homologous vs Analogous, Polygenic vs Pleiotropy & Key NCERT Nuances | Mentskool",
-  "metaDescription": "Confusing terminology costs students 20+ marks in every mock test. Review this curated list of twin concepts and similar-sounding terms across Class 11 & 1",
+  "title": "NEET Biology Confusing Terms Cheat Sheet",
+  "description": "Side-by-side NEET Biology confusing terms cheat sheet: homologous vs analogous, pleiotropy vs polygenic, apomixis vs parthenocarpy, and key NCERT twin pairs.",
   "keywords": [
     "neet botany zoology confusing terms cheat sheet",
     "neet botany zoology confusing terms cheat sheet 2027",
@@ -42,245 +16,164 @@ const config: BookCallPageConfig = {
     "best neet guidance platform",
     "neet topper study strategy"
   ],
-  "badgeText": "Terminology Vault \u2022 Save 20 Marks",
+  "alternates": {
+    "canonical": "https://mentskool.com/neet-botany-and-zoology-confusing-terms-cheat-sheet"
+  },
+  "openGraph": {
+    "title": "NEET Biology Confusing Terms Cheat Sheet",
+    "description": "Side-by-side NEET Biology confusing terms cheat sheet: homologous vs analogous, pleiotropy vs polygenic, apomixis vs parthenocarpy, and key NCERT twin pairs.",
+    "url": "https://mentskool.com/neet-botany-and-zoology-confusing-terms-cheat-sheet",
+    "siteName": "Mentskool",
+    "images": [
+      {
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "NEET Biology Confusing Terms Cheat Sheet: Homologous vs Analogous, Polygenic vs Pleiotropy & Key NCERT Nuances"
+      }
+    ]
+  }
+};
+
+const config: BookCallPageConfig = {
+  "slug": "neet-botany-and-zoology-confusing-terms-cheat-sheet",
+  "breadcrumbLabel": "Confusing Terms in NEET Biology",
+  "examFocus": "NEET",
+  "metaTitle": "NEET Biology Confusing Terms Cheat Sheet",
+  "metaDescription": "Side-by-side NEET Biology confusing terms cheat sheet: homologous vs analogous, pleiotropy vs polygenic, apomixis vs parthenocarpy, and key NCERT twin pairs.",
+  "keywords": [
+    "neet botany zoology confusing terms cheat sheet",
+    "neet botany zoology confusing terms cheat sheet 2027",
+    "neet botany and zoology confusing terms cheat sheet",
+    "1 on 1 neet mentorship call",
+    "best neet guidance platform",
+    "neet topper study strategy"
+  ],
+  "badgeText": "Terminology Vault • Save 20 Marks",
   "h1Prefix": "NEET Biology Confusing Terms Cheat Sheet:",
   "h1Highlight": "Homologous vs Analogous, Polygenic vs Pleiotropy & Key NCERT Nuances",
   "heroDescription": "Confusing terminology costs students 20+ marks in every mock test. Review this curated list of twin concepts and similar-sounding terms across Class 11 & 12 NCERT.",
   "serviceTitle": "1:1 Biology Memory & Retention Consultation",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with a verified AIR < 500 AIIMS & MAMC Doctors mentor.",
+  "serviceDescription": "Confusing terminology costs students 20+ marks in every mock test. Review this curated list of twin concepts and similar-sounding terms across Class 11 & 12 NCERT.",
   "quickStats": [
     {
-      "label": "Target Benchmark",
-      "value": "680+ Marks / AIR < 1500",
-      "hint": "Top college admission bar"
+      "label": "Marks At Risk",
+      "value": "16–24 Marks",
+      "hint": "Twin-word swaps fool fast readers"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Private video diagnostic"
+      "label": "Most Tested Pair",
+      "value": "Evolution/Genetics",
+      "hint": "Divergent vs convergent traps"
     },
     {
-      "label": "Mentor Qualification",
-      "value": "AIR < 500 AIIMS & MAMC Doctors",
-      "hint": "Verified top 0.1% rankers"
+      "label": "Recall Aid",
+      "value": "One-Word Hook",
+      "hint": "Contrast pairs, never standalone"
     },
     {
-      "label": "Diagnostic Session",
-      "value": "\u20b90 Free",
-      "hint": "Zero-cost diagnostic slot"
+      "label": "Syllabus Check",
+      "value": "Active NCERT",
+      "hint": "Aligned to 32 rationalized units"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in NEET Biology Confusing Terms Cheat Sheet",
-  "overviewIntro": "In traditional coaching classrooms across India, students confronting neet biology confusing terms cheat sheet are treated with a uniform, mass-batch approach: generic homework, fast-paced lectures, and zero individual diagnostic attention. However, top rankers demonstrate that mastering neet biology confusing terms cheat sheet requires personalized error logging, targeted problem-solving sprints, and step-by-step habit rewiring. The analysis below illustrates why 1-on-1 mentorship consistently outperforms mass coaching.",
+  "overviewHeading": "Why Similar-Sounding Biology Terms Cause Instant Five-Mark Swings",
+  "overviewIntro": "Reading options hastily inside a 180-minute exam causes even well-prepared minds to blur twin terms like 'pleiotropy' and 'polygenic,' or 'homologous' and 'analogous.' Studying confusing concepts explicitly side by side wires sharp contrast boundaries that withstand exam stress.",
   "overviewPoints": [
     {
-      "title": "Individual Execution Audit vs Generic Broadcasts",
-      "detail": "Mass coaching classrooms broadcast identical generic advice to batches of 150+ students. A dedicated AIR < 500 AIIMS & MAMC Doctors mentor inspects your exact rough work and test logs to diagnose personal bottlenecks in NEET Biology Confusing Terms Cheat Sheet."
+      "title": "Always Revise Pairs Together",
+      "detail": "Never flashcard 'homologous' on Monday and 'analogous' on Friday; seeing both in one table forces instant contrast."
     },
     {
-      "title": "Root-Cause Bottleneck Resolution",
-      "detail": "Rather than telling you to vaguely 'study harder,' your mentor isolates whether your score leak in NEET Biology Confusing Terms Cheat Sheet is driven by conceptual gaps, poor question selection, or exam hall time panic."
+      "title": "Anchor Prefix Roots",
+      "detail": "Roots like 'allo-/auto-,' 'endo-/exo-,' 'poly-/pleio-,' and 'hom-/ana-' decode unfamiliar MCQ phrasing even when nervous."
     },
     {
-      "title": "Objective Daily Task Accountability",
-      "detail": "Without external verification, study plans collapse into distraction. Log daily solved problem numbers and revision milestones on a private dashboard verified daily with an average 94% mentee efficiency score."
+      "title": "Tie One NCERT Example Each",
+      "detail": "Memory attaches faster to concrete species—such as sweet potato versus potato—than abstract dictionary lines."
     },
     {
-      "title": "Continuous Long-Term Mentorship Continuity",
-      "detail": "Unlike hourly marketplaces where random advisors disappear after 60 minutes, Mentskool pairs you with a continuous mentor who stays with you week after week until exam day."
+      "title": "Verify Option Spelling Slowly",
+      "detail": "Terms like 'spermiogenesis' vs 'spermiation' or 'archegonium' vs 'antheridium' hide single-syllable exam traps."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 \u2022 Days 1 to 7",
-      "phaseTitle": "Diagnostic Intake & Error Audit",
-      "description": "Comprehensive review of your recent mock test scorecards, chapter coverage, and daily routine to isolate foundational weaknesses in NEET Biology Confusing Terms Cheat Sheet.",
-      "deliverables": [
-        "Itemized diagnostic report for NEET Biology Confusing Terms Cheat Sheet",
-        "Identification of top 3 recurring negative marking traps",
-        "Customized daily time-blocking schedule aligned with your peak alertness hours"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 \u2022 Days 8 to 21",
-      "phaseTitle": "Remediation & Targeted Problem Sprints",
-      "description": "Targeted execution of high-yield question drills and active recall routines to master core requirements in NEET Biology Confusing Terms Cheat Sheet without feeling overwhelmed.",
-      "deliverables": [
-        "Mastery of high-weightage chapters and core formulas",
-        "Creation of a physical Error Notebook / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without looking at solutions"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 \u2022 Days 22 to 45",
-      "phaseTitle": "Mock Simulation & Speed Calibration",
-      "description": "Full-length paper simulations under real NTA time constraints to eliminate panic and master question selection heuristics for NEET UG 2027/2028.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marks by minimum 60%",
-        "Subject-wise pacing calibrated to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 \u2022 Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Locking in consistent study momentum with spaced repetition review cycles and strategic mentor check-ins before major examination milestones.",
-      "deliverables": [
-        "Active Spaced Repetition review schedule (1-3-7-30 days)",
-        "Consolidated formula vaults and NCERT summary cheat sheets",
-        "Unshakeable test temperament with zero exam hall blackout panic"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why individual diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded lecture hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test errors by a verified AIR < 500 AIIMS & MAMC Doctors mentor."
-    },
-    {
-      "aspect": "Approach to Subject Strategy",
-      "genericCoaching": "Generic announcements, rushed lectures, or asking students to 'just solve modules'.",
-      "mentskool1on1": "Detailed step-by-step guidance tailored specifically to your exact standing in NEET Biology Confusing Terms Cheat Sheet."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are permanently left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Depth",
-      "genericCoaching": "Standing in long queues after class for a hurried 2-minute rushed explanation from a teaching assistant.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying first principles behind every concept."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping heuristics, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you actually solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Daily question logging on web dashboard, weekly progress audits, and continuous momentum tracking."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure batch rankings that often trigger intense comparison anxiety and imposter syndrome.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the exact same exam."
-    },
-    {
-      "aspect": "Cost & Flexibility",
-      "genericCoaching": "\u20b91.5 to \u20b93.5 Lakhs non-refundable annual lock-in contracts.",
-      "mentskool1on1": "Fair month-to-month flexibility with zero annual debt and instant mentor switching anytime."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing NEET Biology Confusing Terms Cheat Sheet: The Hidden Failure Modes",
-      "subheading": "Why traditional study routines break down and how to diagnose the real bottleneck",
+      "heading": "Evolution & Genetics Twin Pairs That Repeat Often",
+      "subheading": "Sorting origin, function, and gene-count reversals cleanly",
       "paragraphs": [
-        "When students and parents face challenges surrounding neet biology confusing terms cheat sheet, the default reaction is often to enroll in another batch, purchase more reference books, or force exhausting 14-hour study marathons. In competitive exams like NEET UG 2027/2028, academic stagnation is rarely due to a lack of effort. It stems from passive information consumption, lack of immediate feedback loops, and cognitive fatigue caused by uncalibrated daily routines.",
-        "In conventional coaching classrooms, students spend hours passively watching instructors solve problems on a board. This builds a false sense of competence\u2014nodding along with a solution feels easy, but when sitting alone with an unfamiliar numerical, the mind freezes. True rank-level mastery requires active problem generation, unassisted derivations, and ruthless logging of NCERT statement traps, botanical terminology, and physics numerical speed."
+        "Start with Homologous versus Analogous structures: Homologous organs share common ancestry and anatomical structure yet diverge in function (divergent evolution—whale flippers, bat wings, cheetah forelimbs, human arms; thorn of Bougainvillea and tendril of Cucurbita). Analogous organs differ in origin yet converge toward similar function (convergent evolution—wings of butterfly and birds; eyes of octopus and mammals; sweet potato root and potato stem).",
+        "Next lock Pleiotropy versus Polygenic inheritance: Polygenic means MANY genes shape ONE trait (human skin color, height—think 'Poly-genes'). Pleiotropy means ONE single gene produces MULTIPLE phenotypic effects (phenylketonuria mutations, starch synthesis/seed shape in pea). Similarly, separate Codominance (AB blood group expressing both alleles equally) from Incomplete Dominance (snapdragon pink flowers blending intermediates), and Linkage (genes staying together) from Recombination (non-parental combos)."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving produces zero long-term analytical retention."
+          "title": "Potato Pair Shortcut",
+          "detail": "Potato = stem tuber; Sweet potato = root tuber. Different origin, same storage job = analogous (convergent)."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot fix neet biology confusing terms cheat sheet until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Quality Over Clutter",
-          "detail": "Mastering 60 high-yield problems with complete understanding yields far higher ranks than skimming 300 questions superficially."
+          "title": "Allopatric vs Sympatric",
+          "detail": "Allopatric involves physical geographic isolation; Sympatric splits populations inside the same shared habitat."
         }
       ]
     },
     {
-      "heading": "The Operational Blueprint: Systematic Mastery for NEET UG 2027/2028",
-      "subheading": "How top 0.1% rankers architect their daily study blocks to achieve consistent score leaps",
+      "heading": "Botany Reproduction & Anatomy Lookalikes",
+      "subheading": "Tiny syllable shifts that alter entire exam questions",
       "paragraphs": [
-        "Achieving a decisive breakthrough in neet biology confusing terms cheat sheet requires replacing sporadic bursts of motivation with reliable operational habits. Top rankers at premier institutions do not rely on mood. They structure their preparation around three non-negotiable anchors: (1) Protected morning analytical problem-solving blocks, (2) Active recall drills for factual retention, and (3) Ruthless error archiving.",
-        "By organizing study hours into focused 90-minute study blocks followed by short screen-free breaks, mental stamina remains sharp from morning until evening. During each sprint, your smartphone is kept in another room, distractions are removed, and the sole objective is deep focus: solving 20 to 25 challenging problems without checking answer keys. If you encounter an obstacle in NCERT Biology, Chemistry and Physics, you log the exact trigger in your Mistake Book rather than giving up in frustration."
+        "In Flowering Plants, distinguish Parthenocarpy (seedless fruit formed without fertilization, e.g., banana), Apomixis (seed formed WITHOUT fertilization mimicking sexual reproduction, e.g., some Asteraceae and grasses), and Polyembryony (multiple embryos inside one seed, e.g., Citrus and mango). Separate Geitonogamy (functionally cross-pollination across flowers on one plant, genetically self-pollination) from Xenogamy (genetically different plants).",
+        "In Anatomy and Morphology, watch Periderm layers (phellogen cork cambium, phellem cork, phelloderm secondary cortex—remember 'em' cork sits outside, 'derm' inner cortex) and distinguish Exarch (protoxylem outer, typical of roots) from Endarch (protoxylem inner toward pith, typical of stems). Also keep Gametophyte (haploid, gamete-maker) cleanly split from Sporophyte (diploid, spore-maker)."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Blocks",
-          "detail": "Align your hardest problem-solving sprints with your natural alertness cycles followed by 10-minute mental resets."
+          "title": "Seed vs Fruit Check",
+          "detail": "Apomixis makes seeds without fertilization; Parthenocarpy makes fruits without fertilization."
         },
         {
-          "title": "The Golden Morning Hours",
-          "detail": "Schedule your toughest calculations during the first 3 hours of the day when working memory is completely fresh."
-        },
-        {
-          "title": "Device Isolation",
-          "detail": "Digital notifications reduce cognitive bandwidth during complex multi-step reasoning; isolate devices completely."
+          "title": "Pericarp vs Perisperm",
+          "detail": "Pericarp is the ovary-derived fruit wall; Perisperm is persistent diploid nucellus tissue (as in black pepper and beet)."
         }
       ]
     },
     {
-      "heading": "The Error Notebook Protocol: Converting Mock Mistakes into Marks",
-      "subheading": "The exact methodology used by top rankers to permanently eliminate recurring errors",
+      "heading": "Zoology & Human Physiology Precision Pairs",
+      "subheading": "Eliminating rush slips across reproduction, immunity & neurology",
       "paragraphs": [
-        "Most students treat mock tests as mere scorecards: they look at the final marks, feel brief relief or deep anxiety, and file the paper away. High-performing rankers, in contrast, treat every test as a diagnostic scan of their intellectual blindspots. For every question missed related to neet biology confusing terms cheat sheet, top scorers extract three essential data points: (1) The Question Context and Trigger, (2) The Exact Cognitive Trap, and (3) The Behavioral Guardrail.",
-        "For example, instead of vaguely noting 'Made a silly mistake,' an elite student logs: 'Misread unit from cm to m in question 14. Guardrail: Always underline given units in the question stem before performing intermediate calculations.' Reviewing this personalized mistake book twice weekly programs your subconscious reflexes to avoid common traps during the high-stress environment of the actual examination."
+        "In Human Reproduction, nail the trio: Spermatogenesis (entire gamete formation process), Spermiogenesis (spermatids transforming into motile spermatozoa), and Spermiation (releasing mature sperm from Sertoli cells into seminiferous tubule lumens). In Immunity, distinguish Active Immunity (body builds own antibodies slowly, creates memory) from Passive Immunity (ready-made antibodies transferred directly—colostrum IgA, antivenom injections).",
+        "In Neural & Chemical Control, remember Afferent/Sensory fibers conduct impulses TO the CNS while Efferent/Motor conduct AWAY to tissues. In Cell Division, keep Karyokinesis (nuclear division) separate from Cytokinesis (cytoplasm split), and Synapsis (pairing homologous chromosomes in zygotene) separate from Synopsis. Remember Digestion & Absorption is excluded from rationalized NCERT—skip outdated brush-border lookalike drills from that deleted chapter."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Logging",
-          "detail": "Record the Context, Cognitive Trap, and Behavioral Guardrail for every lost mark in tests."
+          "title": "Colostrum vs Vaccine",
+          "detail": "Colostrum IgA = natural passive immunity; tetanus toxoid vaccine = artificial active immunity; antivenom = artificial passive."
         },
         {
-          "title": "Bi-Weekly Review Cycle",
-          "detail": "Re-solve missed problems 7 days later without peeking at previous scratch work to verify retention."
-        },
-        {
-          "title": "Pre-Exam Defensive Prime",
-          "detail": "Review your Mistake Book in the final 24 hours before your test to prime your defensive instincts."
+          "title": "Build a Personal Trap Sheet",
+          "detail": "Whenever a mock test fools you with two near-identical spellings, immediately append the pair to one two-column contrast page."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Mentor",
-      "description": "Choose from top rankers who recently conquered NEET UG 2027/2028 and match your exact subject challenges."
-    },
-    {
-      "step": "02",
-      "title": "Pick Your Preferred 1:1 Video Slot",
-      "description": "Select a convenient time for a private 45-minute diagnostic session via Google Meet. Initial diagnostic session is 100% Free (\u20b90)."
-    },
-    {
-      "step": "03",
-      "title": "Receive Your Custom Execution Plan",
-      "description": "Walk away with a prioritized weekly timetable, error audit protocol, and continuous daily accountability in NEET Biology Confusing Terms Cheat Sheet."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How does 1:1 mentorship help specifically with NEET Biology Confusing Terms Cheat Sheet?",
-      "answer": "Unlike general coaching classes that broadcast one lecture to 150 students, a dedicated 1-on-1 mentor audits your individual test papers, diagnoses why you make calculation or conceptual mistakes in NEET Biology Confusing Terms Cheat Sheet, and builds a personalized daily timetable."
+      "question": "Is parthenogenesis identical to parthenocarpy?",
+      "answer": "No. Parthenocarpy produces seedless fruits without fertilization in plants (like banana). Parthenogenesis develops an entire organism directly from an unfertilized female gamete (like honeybee drones or certain lizards and turkey)."
     },
     {
-      "question": "Is this program suitable for students enrolled in coaching institutes like Allen, PW, or Aakash?",
-      "answer": "Yes. Over 70% of Mentskool mentees are actively enrolled in coaching batches. Your mentor acts as your personal execution partner: helping you prioritize coaching homework, clearing backlogs, and ensuring you do not get lost in large batches."
+      "question": "How do I remember exarch versus endarch xylem permanently?",
+      "answer": "Anchor the prefix on 'protoxylem' (first-formed xylem): 'Exarch' puts protoxylem on the outer/exterior side (found in roots), while 'Endarch' tucks protoxylem inward toward the pith (found in stems)."
     },
     {
-      "question": "Who are the mentors conducting these 1:1 strategy calls?",
-      "answer": "100% of our mentors are verified top rankers currently studying at India's premier institutions, including AIR < 500 AIIMS & MAMC Doctors. Every mentor's scorecard and college identity are verified by our team."
+      "question": "What is the quickest memory cue for homologous versus analogous?",
+      "answer": "Use 'Homo = same heritage (origin)' leading to Divergent evolution, and 'Ana = another origin, alike action (function)' leading to Convergent evolution."
     },
     {
-      "question": "What is the cost of the initial 1:1 strategy and diagnostic session?",
-      "answer": "Your initial 1:1 diagnostic and strategy session is 100% Free (\u20b90). You can discuss your preparation roadblocks, test scores, and 30-day comeback plan with an assigned senior mentor with zero upfront obligation."
-    },
-    {
-      "question": "How do mentors track my daily study discipline?",
-      "answer": "Mentees log solved problem counts, study hours, and completed chapters on the Mentskool web dashboard every evening. Your mentor audits these logs daily to maintain a verified 94% task completion efficiency score."
+      "question": "Are outdated confusing pairs from deleted chapters still tested?",
+      "answer": "Skip pairs exclusively belonging to Digestion & Absorption, Transport in Plants, or Mineral Nutrition unless confirmed in the latest official NMC NEET 2027 syllabus on nmc.org.in."
     }
   ],
   "relatedLinks": [
@@ -301,8 +194,27 @@ const config: BookCallPageConfig = {
       "href": "/book-call"
     },
     {
-      "label": "Claim Free Diagnostic Session (\u20b90)",
+      "label": "Claim Free Diagnostic Session (₹0)",
       "href": "/free-mentorship-session"
+    }
+  ],
+  "officialResources": [
+    {
+      "label": "NCERT Official Textbooks (Free Chapter-Wise PDFs)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "note": "Download authentic Class 11 & 12 Physics, Chemistry, Maths & Biology PDFs directly from NCERT."
+    },
+    {
+      "label": "Download Free NEET Error Log Template (CSV)",
+      "url": "/downloads/neet-error-log-template.csv",
+      "note": "Track NCERT lines, statement traps, and OMR slips.",
+      "download": true
+    },
+    {
+      "label": "Download Free NEET Mock Test Tracker (CSV)",
+      "url": "/downloads/neet-mock-test-tracker-template.csv",
+      "note": "Track Bio/Chem/Physics scores, time budget, and OMR mistakes.",
+      "download": true
     }
   ]
 };

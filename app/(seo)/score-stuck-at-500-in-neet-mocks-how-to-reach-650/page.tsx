@@ -6,34 +6,41 @@ import {
 } from "@/components/seo/BookCallPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Score Stuck at 500 in NEET Mocks? How to Reach 650+: The Final 150-Mark Precision Breakthrough | Mentskool",
-  description: "500 marks in NEET proves strong conceptual foundations, but falls just short of a government medical college seat. Learn how AIIMS toppers break through th",
-  keywords: ["score stuck at 500 in neet mocks how to reach 650", "stuck at 500 in neet mocks", "neet main exam strategy", "neet 2027 preparation guide", "neet 1 on 1 mentorship call", "neet topper study routine"],
-  alternates: {
-    canonical: "https://mentskool.com/score-stuck-at-500-in-neet-mocks-how-to-reach-650",
+  "title": "Score Stuck at 500 in NEET Mocks? How to Reach 650+",
+  "description": "Breaking the 500–540 NEET plateau to hit 650+: eliminate volatile chapters, sharpen speed inside 180 compulsory MCQs, and lock top-quartile accuracy.",
+  "keywords": [
+    "score stuck at 500 in neet mocks how to reach 650",
+    "stuck at 500 in neet mocks",
+    "neet main exam strategy",
+    "neet 2027 preparation guide",
+    "neet 1 on 1 mentorship call",
+    "neet topper study routine"
+  ],
+  "alternates": {
+    "canonical": "https://mentskool.com/score-stuck-at-500-in-neet-mocks-how-to-reach-650"
   },
-  openGraph: {
-    title: "Score Stuck at 500 in NEET Mocks? How to Reach 650+: The Final 150-Mark Precision Breakthrough | Mentskool",
-    description: "500 marks in NEET proves strong conceptual foundations, but falls just short of a government medical college seat. Learn how AIIMS toppers break through th",
-    url: "https://mentskool.com/score-stuck-at-500-in-neet-mocks-how-to-reach-650",
-    siteName: "Mentskool",
-    images: [
+  "openGraph": {
+    "title": "Score Stuck at 500 in NEET Mocks? How to Reach 650+",
+    "description": "Breaking the 500–540 NEET plateau to hit 650+: eliminate volatile chapters, sharpen speed inside 180 compulsory MCQs, and lock top-quartile accuracy.",
+    "url": "https://mentskool.com/score-stuck-at-500-in-neet-mocks-how-to-reach-650",
+    "siteName": "Mentskool",
+    "images": [
       {
-        url: "https://mentskool.com/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "The Final 150-Mark Precision Breakthrough",
-      },
-    ],
-  },
+        "url": "https://mentskool.com/logo.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Score Stuck at 500 in NEET Mocks? How to Reach 650+: The Final 150-Mark Precision Breakthrough"
+      }
+    ]
+  }
 };
 
 const config: BookCallPageConfig = {
   "slug": "score-stuck-at-500-in-neet-mocks-how-to-reach-650",
   "breadcrumbLabel": "Stuck at 500 in NEET Mocks",
   "examFocus": "NEET",
-  "metaTitle": "Score Stuck at 500 in NEET Mocks? How to Reach 650+: The Final 150-Mark Precision Breakthrough | Mentskool",
-  "metaDescription": "500 marks in NEET proves strong conceptual foundations, but falls just short of a government medical college seat. Learn how AIIMS toppers break through th",
+  "metaTitle": "Score Stuck at 500 in NEET Mocks? How to Reach 650+",
+  "metaDescription": "Breaking the 500–540 NEET plateau to hit 650+: eliminate volatile chapters, sharpen speed inside 180 compulsory MCQs, and lock top-quartile accuracy.",
   "keywords": [
     "score stuck at 500 in neet mocks how to reach 650",
     "stuck at 500 in neet mocks",
@@ -47,245 +54,126 @@ const config: BookCallPageConfig = {
   "h1Highlight": "The Final 150-Mark Precision Breakthrough",
   "heroDescription": "500 marks in NEET proves strong conceptual foundations, but falls just short of a government medical college seat. Learn how AIIMS toppers break through the 500 ceiling by converting volatile chapters into guaranteed points.",
   "serviceTitle": "1:1 Stuck at 500 in NEET Mocks Strategy & Diagnostic Call",
-  "serviceDescription": "Audit your preparation and create a customized 30-day comeback plan with an AIIMS Doctor Mentor.",
+  "serviceDescription": "500 marks in NEET proves strong conceptual foundations, but falls just short of a government medical college seat. Learn how AIIMS toppers break through the 500 ceiling by converting volatile chapters into guaranteed points.",
   "quickStats": [
     {
-      "label": "Target Score Benchmark",
-      "value": "99%ile / 650+",
-      "hint": "Top college threshold"
+      "label": "Jump Required",
+      "value": "+130 to 150 Marks",
+      "hint": "Roughly 30 more clean Qs"
     },
     {
-      "label": "1:1 Session Duration",
-      "value": "45 Minutes",
-      "hint": "Intensive video diagnostic"
+      "label": "650+ Target Split",
+      "value": "345B / 160C / 145P",
+      "hint": "Near KGMU 2026 UR zone"
     },
     {
-      "label": "Mentor Credential",
-      "value": "AIR < 500",
-      "hint": "Verified IIT & AIIMS"
+      "label": "Accuracy Floor",
+      "value": "90–93% Attempted",
+      "hint": "Max 10–14 errors total"
     },
     {
-      "label": "First Diagnostic Session",
-      "value": "₹0 Free",
-      "hint": "Diagnostic audit"
+      "label": "Time Ceiling",
+      "value": "165 Min Solve",
+      "hint": "15 min OMR + trap audit"
     }
   ],
-  "overviewHeading": "Why Standard Coaching Methods Break Down in Stuck at 500 in NEET Mocks",
-  "overviewIntro": "In traditional coaching classrooms across India, students struggling with stuck at 500 in neet mocks are treated with a one-size-fits-all approach: more video lectures, generic homework assignments, and public test score shaming. However, empirical analysis of top rankers reveals that transforming volatile memory chapters (morphology, mineral nutrition, inorganic p-block, named reactions) into bulletproof recall via active flashcards and daily 30-minute recall sprints requires surgical diagnostic intervention, individual habit rewiring, and step-by-step problem solving. The table below illustrates why personalized 1-on-1 mentorship consistently outperforms mass batch broadcasting.",
+  "overviewHeading": "Why Jumping From 500 to 650 Needs Surgery, Not Harder Grinding",
+  "overviewIntro": "Touching 500–540 consistently means your syllabus fundamentals work—yet crossing into the government-MBBS-safe zone around 650+ (~KGMU 2026 UR benchmark near AIR 1,349–1,600+) demands a completely different gear. Moving from 520 to 650 is about eliminating volatile weak pockets, slashing silly mistakes into single digits, and hitting 90%+ accuracy across 180 compulsory MCQs with zero 200-minute buffer.",
   "overviewPoints": [
     {
-      "title": "Individual Cognitive Diagnostic vs Uniform Lectures",
-      "detail": "Mass batches assume all 100 students have the exact same comprehension gaps. A dedicated AIIMS Doctor Mentor audits your exact rough work to detect whether errors in Anki or physical active-recall flashcard deck stem from concept failure or calculation slips."
+      "title": "Zero 'Blank' Syllabus Chapters Left",
+      "detail": "At 500 you can hide from Optics, Ionic Equilibrium, or Genetics Pedigree charts; at 650+ every skipped chapter donates 8 to 16 uncontested marks."
     },
     {
-      "title": "Overcoming the Primary Bottleneck",
-      "detail": "For most aspirants, the central obstacle is neglecting the last 15% of high-difficulty multi-statement questions in biology and multi-concept circuit/thermo questions in physics. Rather than giving generic motivational advice, 1-on-1 mentorship breaks this barrier into actionable daily micro-targets."
+      "title": "Micro-Precision in Biology (315→345+)",
+      "detail": "Those last 30 Biology marks hide inside exact NCERT phrasing—'may/must', graph axes, ecological equations, and subtle Assertion-Reason causal links."
     },
     {
-      "title": "First-Principles Problem Solving",
-      "detail": "Instead of passively watching an instructor solve complex problems on a board, 1-on-1 mentorship forces you to articulate your deductive reasoning live, cementing long-term analytical retention."
+      "title": "Trimming Total Wrong Items Below 14",
+      "detail": "Every wrong question costs 5 marks relative to a right one. Turning just 10 silly/rush slips right instantly adds +50 raw marks."
     },
     {
-      "title": "Continuous Accountability & Behavioral Guardrails",
-      "detail": "Without external accountability, self-study schedules collapse into social media distraction. Your mentor conducts weekly audits of your error logs, study hours, and mock test post-mortems."
+      "title": "Speed Buffer Inside 180 Minutes",
+      "detail": "Finishing Biology in 38–42 minutes buys calm calculation room for tricky Physics numericals and final OMR verification."
     }
   ],
-  "timelinePhases": [
-    {
-      "timeframe": "Phase 1 • Days 1 to 7",
-      "phaseTitle": "Initial Mock & Syllabus Review",
-      "description": "Your mentor evaluates your recent test papers, study notes, and daily schedule to identify foundational leaks in Anki or physical active-recall flashcard deck and Full syllabus Allen/Aakash test series error logs.",
-      "deliverables": [
-        "Itemized diagnostic audit of Stuck at 500 in NEET Mocks",
-        "Identification of top 3 recurring error patterns",
-        "Customized daily time-blocking schedule aligned with energy peaks"
-      ]
-    },
-    {
-      "timeframe": "Phase 2 • Days 8 to 21",
-      "phaseTitle": "Prerequisite Reconstruction & Problem Drills",
-      "description": "Targeted execution of high-yield conceptual drills and level-1/level-2 problem sets to build solid confidence in Transforming volatile memory chapters (Morphology, Mineral Nutrition, Inorganic p-Block, Named Reactions) into bulletproof recall via active flashcards and daily 30-minute recall sprints.",
-      "deliverables": [
-        "Mastery of core concepts in Anki or physical active-recall flashcard deck and Full syllabus Allen/Aakash test series error logs",
-        "Creation of a physical Error Vault / Mistake Copy",
-        "Timed 45-minute problem-solving sprints without answer key peeking"
-      ]
-    },
-    {
-      "timeframe": "Phase 3 • Days 22 to 45",
-      "phaseTitle": "Timed Simulation & Triage Refinement",
-      "description": "Simulating real exam conditions to eliminate speed panic, practice question skipping heuristics, and maximize net score in NEET UG.",
-      "deliverables": [
-        "Execution of the 3-round paper attempting protocol",
-        "Reduction of negative marking by minimum 60%",
-        "Subject-wise speed calibration to under 2.5 minutes per numerical"
-      ]
-    },
-    {
-      "timeframe": "Phase 4 • Days 46 to 60+",
-      "phaseTitle": "Autonomous Mastery & Revision Loops",
-      "description": "Transitioning into fully autonomous, self-sustaining study rhythms supported by periodic 1-on-1 strategic checkpoints before major milestones.",
-      "deliverables": [
-        "Establishment of a 1-3-7-30 day spaced repetition review cycle",
-        "Comprehensive formula & reaction blinder sheets",
-        "Fortified test temperament with zero panic under difficult paper conditions"
-      ]
-    }
-  ],
-  "comparisonTitle": "1:1 Personal Mentorship vs Mass Coaching Batches",
-  "comparisonSubtitle": "Why personalized diagnostic intervention beats generic classroom broadcasting",
-  "comparisonRows": [
-    {
-      "aspect": "Diagnostic Personalization",
-      "genericCoaching": "Zero individual diagnosis; student is merely 1 of 120 in a crowded hall.",
-      "mentskool1on1": "Complete 1-on-1 audit of your personal rough work and test paper errors by a verified AIIMS Doctor Mentor."
-    },
-    {
-      "aspect": "Approach to Stuck at 500 in NEET Mocks",
-      "genericCoaching": "Broadcasts generic one-shot lectures or tells students to 'just practice more'.",
-      "mentskool1on1": "Pinpoints exact conceptual bottlenecks in Anki or physical active-recall flashcard deck and builds a personalized remediation plan."
-    },
-    {
-      "aspect": "Pacing & Adaptability",
-      "genericCoaching": "Rigid teacher syllabus schedule; if you fall sick or miss a topic, you are left behind.",
-      "mentskool1on1": "Flexible, high-yield pacing adapted to your learning speed, school commitments, and exam deadlines."
-    },
-    {
-      "aspect": "Doubt Resolution Speed",
-      "genericCoaching": "Standing in 40-student queues after class for a hurried 2-minute rushed explanation.",
-      "mentskool1on1": "Dedicated 1-on-1 video sessions where mentors explain the underlying 'why' behind every question."
-    },
-    {
-      "aspect": "Exam Strategy & Paper Triage",
-      "genericCoaching": "Rarely teaches real-time test temperament, question skipping, or panic management.",
-      "mentskool1on1": "Trains you in the 3-round attempting heuristic to eliminate silly errors and stop negative marks."
-    },
-    {
-      "aspect": "Accountability & Daily Tracking",
-      "genericCoaching": "Nobody checks if you solved homework or spent 4 hours scrolling social media.",
-      "mentskool1on1": "Weekly progress audits, daily micro-targets, and continuous check-ins via private dashboard."
-    },
-    {
-      "aspect": "Mental Health & Burnout Support",
-      "genericCoaching": "High-pressure environment that often exacerbates imposter syndrome and panic.",
-      "mentskool1on1": "Empathetic, confidential senior guidance from a mentor who personally conquered the same pressures."
-    },
-    {
-      "aspect": "Return on Investment (ROI)",
-      "genericCoaching": "₹2 to ₹4 Lakhs upfront fees with strict non-refundable policies and low personal care.",
-      "mentskool1on1": "Pay-as-you-go modular 1:1 sessions focused 100% on your specific rank-growth bottlenecks."
-    }
-  ],
+  "timelinePhases": [],
+  "comparisonTitle": "",
+  "comparisonSubtitle": "",
+  "comparisonRows": [],
   "sections": [
     {
-      "heading": "Deconstructing Stuck at 500 in NEET Mocks: The Root Causes of Failure",
-      "subheading": "Why traditional study methods collapse under the weight of competitive entrance pressure",
+      "heading": "Hunting Down Your 5 Most Volatile Chapters (and Closing Them Forever)",
+      "subheading": "Turning unpredictable coin-flip scores into reliable points",
       "paragraphs": [
-        "When students and parents confront challenges around stuck at 500 in neet mocks, the instinct is almost always to treat the surface symptoms: enrolling in another crash course, buying thicker reference books, or forcing 14-hour study marathons. In competitive exams like NEET UG, however, academic stagnation is rarely caused by a lack of effort. It is caused by common preparation mistakes: passive information consumption, lack of immediate feedback loops, and the cognitive fatigue caused by neglecting the last 15% of high-difficulty multi-statement questions in biology and multi-concept circuit/thermo questions in physics.",
-        "In conventional classroom setups, students spend 6 to 8 hours daily passively listening to teachers solve problems. This creates the dangerous psychological trap known as the 'Illusion of Competence'—nodding along with an expert's derivation feels like learning, but when the student sits alone with an unattempted question in Anki or physical active-recall flashcard deck, the mind goes blank. True competitive mastery requires active problem generation, unassisted derivation, and immediate correction of false cognitive pathways."
+        "Collect score analytics across five consecutive full mocks and list every chapter where accuracy drops below 65%. At the 500 plateau, students typically carry five to seven 'volatile ghosts'—chapters like Rotational Motion, Ray/Wave Optics, Fluids, Ionic Equilibrium, Thermodynamics, Biotechnology Processes, or Principle of Inheritance—that swing unpredictably from test to test.",
+        "Dedicate 10 surgical days to erasing those ghosts one at a time using 'bottom-up mastery': re-derive the core equation/mechanism yourself, write a half-page trap checklist showing the 3 classic errors examiners plant in that chapter, and clear 50 mixed PYQs plus tough assertion-reason drills until accuracy holds past 85%."
       ],
       "keyTakeaways": [
         {
-          "title": "The Passive Trap",
-          "detail": "Watching lectures without immediate, unassisted problem-solving creates zero long-term retention."
+          "title": "Ban Comfort Revision Completely",
+          "detail": "Your strongest 35 chapters only need crisp 15-minute flashcard sweeps—80% of deep hours belong to red-zone chapters."
         },
         {
-          "title": "Diagnostic Priority",
-          "detail": "You cannot solve stuck at 500 in neet mocks until you isolate whether the root cause is conceptual, behavioral, or strategic."
-        },
-        {
-          "title": "Symptom vs Cause",
-          "detail": "Buying more study materials only increases clutter; ruthlessly mastering one core problem set yields real rank leaps."
+          "title": "Build a Dedicated 'Volatile Error Deck'",
+          "detail": "Review just those 2 pages of notorious exceptions every Friday night before weekend mock tests."
         }
       ]
     },
     {
-      "heading": "The Strategic Turnaround Framework: Execution Over Motivation",
-      "subheading": "How top rankers architect their daily study blocks to achieve effortless mastery",
+      "heading": "Precision Conditioning for 345+ Biology and 160+ Chemistry",
+      "subheading": "Eliminating the last 10–12 sneaky distractor losses",
       "paragraphs": [
-        "Achieving a decisive turnaround in stuck at 500 in neet mocks requires shifting from emotional motivation to systematic operational engineering. Top 0.1% rankers at IITs and AIIMS do not rely on burst-and-crash motivation cycles. Instead, they design their days around three non-negotiable structural anchors: (1) Protected morning analytical problem slots, (2) Active recall blinder sessions for factual retention, and (3) Ruthless error archiving.",
-        "By breaking the daunting mountain of transforming volatile memory chapters (morphology, mineral nutrition, inorganic p-block, named reactions) into bulletproof recall via active flashcards and daily 30-minute recall sprints into discrete 90-minute focused 90-minute study sessions, cognitive fatigue is permanently mitigated. During each sprint, your phone is physically isolated in another room, all notifications are severed, and the objective is clear: solve 20 to 25 challenging problems without checking solutions. If you stumble on a concept in Full syllabus Allen/Aakash test series error logs, you note the precise trigger in your Error Vault rather than abandoning the problem set in frustration."
+        "At this tier, Biology errors rarely mean you never read the paragraph—they happen because two options sound nearly identical. Practice 'justification reading' during review: for every tricky Statement 1/2 question, verbally explain why the three wrong choices fail and check whether Statement 2 truly *causes* Statement 1 (using 'because') rather than simply stating another true fact.",
+        "In Chemistry, tighten Inorganic NCERT block trends, Coordination geometry/magnetism exceptions, and Physical unit conversions (kJ vs J, atm-L vs J, K vs °C). Keep organic stereochemistry crystal clean (R/S, enantiomers vs diastereomers, optical activity, and reaction selectivity)."
       ],
       "keyTakeaways": [
         {
-          "title": "Focused 90-Min Study Blocks",
-          "detail": "Work with natural cognitive alertness cycles followed by 15-minute zero-screen mental rest."
+          "title": "Test 'Because' Between Assertion & Reason",
+          "detail": "Read A and R aloud connected by 'because'; verify causal validity independently after confirming both lines are true."
         },
         {
-          "title": "The Golden Morning Slot",
-          "detail": "Schedule your toughest analytical calculations in the first 3 hours after waking when working memory is clean."
-        },
-        {
-          "title": "Physical Device Isolation",
-          "detail": "Digital distractions reduce IQ by up to 10 points during problem solving; remove devices completely."
+          "title": "Audit Physical Chemistry Calculation Tricks",
+          "detail": "Master quick fraction simplifications and log(2)=0.30, log(3)=0.48, ln(2)=0.693 approximations cold."
         }
       ]
     },
     {
-      "heading": "The Error Vault Protocol: Converting Mock Blunders into Guaranteed Marks",
-      "subheading": "The exact methodology used by AIR < 500 toppers to eliminate repeat mistakes",
+      "heading": "Physics Execution at 145+ Under Real 2:00–5:00 PM Fatigue",
+      "subheading": "Reclaiming the mental sharpness lost in the final hour",
       "paragraphs": [
-        "Most aspirants treat mock test papers as vanity scorecards: they look at the total marks, feel either transient relief or crushing depression, and file the paper away into a drawer. High achievers, by contrast, view every test paper as an MRI scan of their intellectual blindspots. For every question missed in stuck at 500 in neet mocks, a top ranker extracts three pieces of diagnostic data: (1) The Question Context and Trigger, (2) The Cognitive Misstep, and (3) The Behavioral Guardrail.",
-        "For example, rather than writing 'Forgot formula in Anki or physical active-recall flashcard deck,' an elite student logs: 'Cognitive trap: did not verify whether acceleration was constant before applying equations of motion. Guardrail: Always circle non-constant force expressions in red pen and integrate explicitly.' By reviewing this Error Vault twice weekly, you program your subconscious instincts to avoid traps instinctively during the high-stress environment of the actual examination."
+        "Getting 145–155 in Physics (~37–39 accurate attempts) is what separates solid scorers from top AIIMS/VMMC contenders (MCC 2026 UR: AIIMS Bhopal 573/~669, JIPMER 407/~675, AIIMS Jodhpur 344/~676). Run full 180-minute tests strictly at 2:00 PM twice weekly—never pausing for snacks or restroom mid-mock—so your prefrontal cortex stays crisp during Physics calculations at minute 150.",
+        "Use a clean two-pass Physics sweep: Pass 1 grabs every under-45-second direct formula/graph item (~28 questions); Pass 2 resolves longer multi-step items calmly. Reserve the last 12 minutes for checking signs, powers of ten, and ensuring zero unbubbled OMR rows."
       ],
       "keyTakeaways": [
         {
-          "title": "Triple-Column Error Logging",
-          "detail": "Log the Context, the Cognitive Trap, and the Behavioral Guardrail for every single lost mark."
+          "title": "Practice Mental Approximation Daily",
+          "detail": "Rounding smartly (e.g., g=9.8 vs 10 only when options sit far apart) saves vital seconds safely."
         },
         {
-          "title": "Bi-Weekly Review Rhythm",
-          "detail": "Re-solve every missed problem after 7 days without looking at your previous notes."
-        },
-        {
-          "title": "Defensive Prime Before Tests",
-          "detail": "Spend the final 2 hours before a major exam reviewing your Error Vault to activate defensive instincts."
+          "title": "Track Exact Time Spent Per Subject",
+          "detail": "Log minute stamps at Bio end and Chem end on every mock booklet to spot pacing drift early."
         }
       ]
     }
   ],
-  "bookingSteps": [
-    {
-      "step": "01",
-      "title": "Select Your Verified AIIMS Doctor Mentor",
-      "description": "Browse verified mentors from top IITs or AIIMS whose rank journey, subject strengths, and background match your target aspirations."
-    },
-    {
-      "step": "02",
-      "title": "Submit Your Test Scores & Challenges",
-      "description": "Provide your recent mock papers, current study timetable, and specific challenges regarding stuck at 500 in neet mocks for pre-call review."
-    },
-    {
-      "step": "03",
-      "title": "45-Minute 1-on-1 Video Strategy Call",
-      "description": "Engage in a live, interactive strategy diagnosis: deconstruct your error patterns, streamline study resources, and construct a personalized roadmap."
-    },
-    {
-      "step": "04",
-      "title": "Receive Action Plan & Ongoing Check-ins",
-      "description": "Walk away with an itemized execution checklist, weekly target milestones, and direct mentor support to keep your preparation on track."
-    }
-  ],
+  "bookingSteps": [],
   "faqs": [
     {
-      "question": "How quickly can 1-on-1 mentorship help me resolve my challenges in Stuck at 500 in NEET Mocks?",
-      "answer": "Most students experience immediate clarity and relief within the first 45-minute diagnostic call, as your mentor cuts through confusion and provides an exact weekly action plan. Within 14 to 21 days of disciplined execution, students consistently report noticeable score gains and reduced test anxiety."
+      "question": "Why does crossing from 500 to 600 feel faster than pushing from 600 to 650+?",
+      "answer": "Early jumps fix obvious unread chapters. Moving past 600 shrinks error margins so aggressively that you must eliminate subtle traps, arithmetic slips, and mental fatigue across all three subjects simultaneously."
     },
     {
-      "question": "Is this strategy call suitable if I am enrolled in an offline coaching institute (Allen, Aakash, FIITJEE)?",
-      "answer": "Yes, absolutely. Over 70% of Mentskool students are enrolled in regular coaching institutes. Your mentor will help you audit which coaching obligations are genuinely helpful and which are wasting your time, teaching you how to optimize your limited self-study hours for maximum score growth."
+      "question": "How many wrong questions can I afford if I want 650+ out of 720?",
+      "answer": "Attempting 176 questions with 165 right and 11 wrong yields 660 - 11 = 649. Attempting all 180 with 166 right and 14 wrong yields 664 - 14 = 650. Discipline directly controls that band."
     },
     {
-      "question": "Will I get to speak directly with an IITian or AIIMS doctor on this video call?",
-      "answer": "Yes, 100%. Mentskool does not employ sales counselors or non-academic advisors. Every single 1-on-1 strategy call is conducted directly by a verified IIT ranker or AIIMS/Govt MBBS doctor who personally conquered the exam."
+      "question": "Should I read extra coaching modules beyond NCERT for Biology at this level?",
+      "answer": "Stay 95% anchored to rationalized NCERT Biology—word-for-word mastery—and use module notes only to clarify a confusing diagram or mechanism (such as lac operon or cardiac cycle pressure curves)."
     },
     {
-      "question": "Can parents join the 1-on-1 strategy session?",
-      "answer": "Yes, parents are strongly encouraged to attend, especially during the first 10 minutes and concluding 15 minutes of the call. Your mentor will provide objective guidance on cutoffs, realistic expectations, and how to create a supportive, stress-free home study environment."
-    },
-    {
-      "question": "What materials should I prepare before attending the session?",
-      "answer": "To maximize value, have your last 1 to 2 mock test scorecards, rough work notebooks, current daily schedule, and a list of your top 3 most frustrating academic challenges ready for your mentor to inspect."
+      "question": "What if my score stalls at 580 for a full month despite disciplined error logs?",
+      "answer": "Check execution factors outside textbooks: sleep debt, dehydration at 4:00 PM, reading speed, or emotional rushing after encountering two tough Physics questions early."
     }
   ],
   "relatedLinks": [

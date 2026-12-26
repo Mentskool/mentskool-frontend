@@ -12,17 +12,10 @@ import { SeoDeepDiveExtension } from "@/components/seo/SeoDeepDiveExtension";
 import { compareExtensions } from "@/lib/seo/extensions/comparePages";
 
 export const metadata: Metadata = {
-  title: "Mentor Prep Alternative & Review (2027/2028) — Why Students Switch to Mentskool",
+  title: "Mentor Prep Alternative & Review (2027/2028)",
   description:
     "Looking for a Mentor Prep alternative for JEE & NEET? Compare verified task accountability, dynamic 94% efficiency scoring, strict 30-student cohort caps, and flexible monthly pricing.",
-  keywords: [
-    "Mentor Prep alternative",
-    "Mentor Prep review",
-    "Mentor Prep pricing",
-    "Mentor Prep vs Mentskool",
-    "best JEE mentorship platform",
-    "1 on 1 NEET mentorship",
-  ],
+  keywords: ["Mentor Prep alternative", "Mentor Prep review", "Mentor Prep pricing", "Mentor Prep vs Mentskool", "best JEE mentorship platform", "1 on 1 NEET mentorship"],
   alternates: {
     canonical: "https://mentskool.com/compare/mentorprep-alternative",
   },

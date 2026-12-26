@@ -9,7 +9,7 @@ const config: EditorialGuideConfig = {
   "slug": "mbbs-in-kyrgyzstan-fee-and-pass-rate-reality",
   "breadcrumbLabel": "MBBS in Kyrgyzstan Reality",
   "examFocus": "NEET",
-  "metaTitle": "MBBS in Kyrgyzstan 2027: Ultra-Low Fees, FMGE Pass Rate Reality (15–22%) & NMC Risks",
+  "metaTitle": "MBBS in Kyrgyzstan 2027",
   "metaDescription": "Unfiltered 2027 truth about MBBS in Kyrgyzstan for Indian students. Examine the ₹18L–₹26L budget, alarming 15%–22% FMGE pass rates, clinical infrastructure gaps, and NMC rules.",
   "keywords": [
     "MBBS in Kyrgyzstan fee structure",
@@ -19,7 +19,7 @@ const config: EditorialGuideConfig = {
     "MBBS Kyrgyzstan reality"
   ],
   "h1": "MBBS in Kyrgyzstan 2027: Low Fees vs Alarming 18% FMGE Pass Rate Reality",
-  "readTime": "12 min read",
+  "readTime": "14 min read",
   "quickSummary": "Kyrgyzstan is aggressively marketed by Indian education agents as the cheapest way to become a doctor, with total 6-year budgets advertised around ₹18–26 Lakh. Yet official NBE screening data reveals a sobering reality: Kyrgyzstan consistently records one of the lowest FMGE pass rates in the world (15%–22%), meaning nearly 4 out of 5 graduates fail to clear India's licensing exam on their first attempt.",
   "sections": [
     {
@@ -82,48 +82,6 @@ const config: EditorialGuideConfig = {
       "mustRead": {
         "label": "NEET Biology Chapter-Wise Weightage (2024–2026)",
         "href": "/neet-biology-chapter-wise-weightage-2024-2025-2026"
-      }
-    },
-    {
-      "heading": "Step-by-Step Action Roadmap for MBBS in Kyrgyzstan Reality",
-      "paragraphs": [
-        "Breaking your preparation or admission decisions into clear time-bound phases prevents last-minute panic and keeps weekly targets measurable.",
-        "Follow this structured 4-stage execution table alongside your regular study schedule."
-      ],
-      "table": {
-        "caption": "4-Phase Execution & Milestone Table",
-        "headers": [
-          "Stage / Timeframe",
-          "Milestone",
-          "Core Focus",
-          "Actionable Deliverables"
-        ],
-        "rows": [
-          [
-            "Years 1 - 3 (Pre-Clinical)",
-            "Surviving Infrastructure Gaps via Digital Prep",
-            "Attend university classes for attendance while relying heavily on standard Indian textbooks (BD Chaurasia, Guyton, Robbins) and video banks.",
-            "Verify 6-year 54+12 month NMC compliance; Start Indian MBBS standard textbooks early; Learn basic Russian/Kyrgyz for daily survival; Maintain 100% clean academic records"
-          ],
-          [
-            "Years 4 - 6 (Clinical & Intern)",
-            "Hospital Rotations & Aggressive MCQ Drills",
-            "Complete clinical postings and the mandatory 12-month internship while completing full Marrow/PrepLadder Indian NExT Q-banks.",
-            "Complete 12-month same-university internship; Finish 15,000+ clinical Indian MCQs; Shadow Indian doctors during summer breaks; Clear Kyrgyzstan state licensing requirements"
-          ],
-          [
-            "Year 7 (FMGE / NExT)",
-            "Overcoming the 18% National Pass Barrier",
-            "Return to India, attend intensive Delhi/Hyderabad FMGE coaching if needed, and clear the 150/300 (50%) screening threshold.",
-            "Verify apostilled docs with NMC/NBE; Clear FMGE / NExT Step 1; Apply for State Medical Council registration; Secure Indian CRMI hospital slot"
-          ],
-          [
-            "Year 8 (CRMI India)",
-            "12-Month Indian Internship & Career Reset",
-            "Complete 12 months of real hands-on Indian ward training (CRMI) to bridge earlier clinical gaps and earn permanent registration.",
-            "Complete 12-month CRMI rotations; Earn permanent NMC medical license; Begin Junior Residency or NEET PG prep; Enter active clinical practice"
-          ]
-        ]
       }
     },
     {

@@ -20,18 +20,10 @@ import { SeoMentorFunnel } from "@/components/seo/SeoMentorFunnel";
 import { HeroGridBackground } from "@/components/HeroGridBackground";
 
 export const metadata: Metadata = {
-  title: "JEE 2028 2-Year Preparation Roadmap: Class 11 Foundation to IIT Bombay",
+  title: "JEE 2028 2-Year Preparation Roadmap",
   description:
     "Comprehensive 24-month JEE Main & Advanced 2028 roadmap for Class 11 students. Master foundational Physics, Chemistry, Maths, avoid backlogs, and balance CBSE school with an IITian mentor.",
-  keywords: [
-    "jee 2028 roadmap",
-    "jee 2028 preparation plan",
-    "class 11 jee 2028 schedule",
-    "2 year study plan for jee 2028",
-    "how to start preparing for jee in class 11",
-    "jee 2028 syllabus timeline",
-    "jee 2028 exam dates",
-  ],
+  keywords: ["jee 2028 roadmap", "jee 2028 preparation plan", "class 11 jee 2028 schedule", "2 year study plan for jee 2028", "how to start preparing for jee in class 11", "jee 2028 syllabus timeline", "jee 2028 exam dates"],
   alternates: {
     canonical: "https://mentskool.com/jee-2028-exam-dates-roadmap",
   },
